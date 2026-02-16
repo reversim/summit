@@ -13,6 +13,10 @@ Reversim Summit is a non-profit initiative dedicated solely to enriching the sof
 
 This archive serves as a gateway to past summits, featuring video playlists, photos, and historical websites.
 
+# [Reversim Summit 2026](http://summit2026.reversim.com/)
+Coming soon...
+
+
 # [Reversim Summit 2025](http://summit2025.reversim.com/)
 * [Website](http://summit2025.reversim.com/)
 * [Photos](https://photos.app.goo.gl/Mo9zY33YMrpYBDXo6)
