@@ -14,7 +14,7 @@ Reversim Summit is a non-profit initiative dedicated solely to enriching the sof
 This archive serves as a gateway to past summits, featuring video playlists, photos, and historical websites.
 
 # [Reversim Summit 2026](http://summit2026.reversim.com/)
-Coming soon...
+Reversim Summit 2026 is in progress and will take place Nov 30, Oct 1. More details on the website [http://summit2026.reversim.com/](http://summit2026.reversim.com/)
 
 
 # [Reversim Summit 2025](http://summit2025.reversim.com/)
