@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Generate llms.txt, llms-full.txt and Markdown twins of the pages.
+
+Reads _pages/*.md (the single source of truth) and writes the files into the
+built site directory. Run it after `jekyll build`. Python 3, stdlib only.
+
+Usage: python3 scripts/gen_llms.py [--src _pages] [--out _site] [--base-url URL]
+"""
+import argparse
+import re
+import sys
+from pathlib import Path
+
+DEFAULT_BASE_URL = "https://summit.reversim.com"
+ROOT = Path(__file__).resolve().parent.parent
+
+SUMMARY = (
+    "Reversim Summit is Israel's premier community-driven software conference, "
+    "held annually since 2013 by a volunteer team. "
+    "This archive links to past summits: video playlists, photos, and historical websites."
+)
+
+IFRAME_RE = re.compile(r"<iframe\b[^>]*?\bsrc=\"[^\"]*?/embed/videoseries\?list=([\w-]+)[^\"]*\"[^>]*>\s*</iframe>", re.I | re.S)
+COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+BR_RE = re.compile(r"<br\s*/?>", re.I)
+FENCE_RE = re.compile(r"^\s*(```|~~~)")
+HEADING_RE = re.compile(r"^(#{1,5})(?=\s)")
+
+
+def default_base_url():
+    try:
+        text = (ROOT / "_config.yml").read_text(encoding="utf-8")
+        m = re.search(r"^url\s*:\s*[\"']?(https?://[^\s\"'#]+)", text, re.M)
+        if m:
+            return m.group(1).rstrip("/")
+    except OSError:
+        pass
+    return DEFAULT_BASE_URL
+
+
+def parse_page(path):
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"\A---\s*\n(.*?)\n---\s*\n?", text, re.S)
+    if not m:
+        raise ValueError(f"{path}: no front matter")
+    meta = {}
+    for line in m.group(1).splitlines():
+        km = re.match(r"^(title|permalink)\s*:\s*(.*?)\s*$", line)
+        if km:
+            meta[km.group(1)] = km.group(2).strip("\"'")
+    if "title" not in meta or "permalink" not in meta:
+        raise ValueError(f"{path}: front matter needs title and permalink")
+    return meta["title"], meta["permalink"], text[m.end():]
+
+
+def twin_path(permalink):
+    """llmstxt.org rule: URL + .md; URLs without a file name get index.html.md."""
+    p = permalink if permalink.startswith("/") else "/" + permalink
+    if p.endswith("/"):
+        return p.lstrip("/") + "index.html.md"
+    return p.lstrip("/") + ".md"
+
+
+def demote_headings(body):
+    out, in_fence = [], False
+    for line in body.split("\n"):
+        if FENCE_RE.match(line):
+            in_fence = not in_fence
+        elif not in_fence:
+            line = HEADING_RE.sub(lambda m: m.group(1) + "#", line, count=1)
+        out.append(line)
+    return "\n".join(out)
+
+
+def transform(title, permalink, body, base, is_home):
+    body = COMMENT_RE.sub("", body)
+    body = BR_RE.sub("", body)
+    body = IFRAME_RE.sub(
+        lambda m: "\n\n[Videos (YouTube playlist)](https://www.youtube.com/playlist?list=%s)\n\n" % m.group(1),
+        body,
+    )
+    body = demote_headings(body)
+    if is_home:
+        body = re.sub(r"\]\((/\d{4})/?\)", lambda m: "](%s%s.md)" % (base, m.group(1)), body)
+    body = re.sub(r"\]\(/(?!/)", "](%s/" % base, body)
+    body = "\n".join(l.rstrip() for l in body.split("\n"))
+    body = re.sub(r"\n{3,}", "\n\n", body).strip("\n")
+    canonical = base + (permalink if permalink.startswith("/") else "/" + permalink)
+    return "# %s\n\nSource: %s\n\n%s\n" % (title, canonical, body)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--src", default="_pages")
+    ap.add_argument("--out", default="_site")
+    ap.add_argument("--base-url", default=None)
+    args = ap.parse_args()
+    base = (args.base_url or default_base_url()).rstrip("/")
+
+    src, out = Path(args.src), Path(args.out)
+    if not out.is_dir():
+        sys.exit(f"error: output directory '{out}' does not exist. Run `jekyll build` first.")
+    files = sorted(src.glob("*.md")) if src.is_dir() else []
+    if not files:
+        sys.exit(f"error: no pages found in '{src}'.")
+
+    pages = []
+    for f in files:
+        try:
+            title, permalink, body = parse_page(f)
+        except ValueError as e:
+            sys.exit(f"error: {e}")
+        pages.append({"title": title, "permalink": permalink, "body": body})
+
+    written = []
+
+    def write(rel, content):
+        dest = out / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(content, encoding="utf-8")
+        written.append(str(dest))
+
+    home = media = None
+    years = []
+    for p in pages:
+        p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
+        p["twin"] = twin_path(p["permalink"])
+        write(p["twin"], p["md"])
+        if p["permalink"] == "/":
+            home = p
+        elif p["permalink"].strip("/") == "media":
+            media = p
+        m = re.fullmatch(r"/(\d{4})/?", p["permalink"])
+        if m:
+            p["year"] = int(m.group(1))
+            years.append(p)
+    years.sort(key=lambda p: -p["year"])
+
+    # Aliases for directory-style permalinks.
+    if home:
+        write("index.md", home["md"])
+    if media:
+        write("media.md", media["md"])
+
+    def url(p):
+        return "%s/%s" % (base, p["twin"] if p["permalink"] != "/" else "index.html.md")
+
+    lines = ["# Reversim Summit", "", "> " + SUMMARY, "",
+             "Every page of this site has a Markdown version. "
+             "Add `.md` to the page URL (for example %s/2025.md). "
+             "The full text of all pages is in %s/llms-full.txt." % (base, base), ""]
+    lines += ["## Pages", ""]
+    if home:
+        lines.append("- [Home](%s): About Reversim Summit and the list of all summits with links" % url(home))
+    if media:
+        lines.append("- [Media](%s): News, blog posts, and social media links" % url(media))
+    lines += ["", "## Summits by year", ""]
+    for p in years:
+        lines.append("- [Reversim Summit %d](%s): Website, photos, YouTube playlist, team, sponsors, and agenda" % (p["year"], url(p)))
+    header = "\n".join(lines) + "\n"
+    write("llms.txt", header)
+
+    ordered = [p for p in (home, media) if p] + years
+    full = header + "".join("\n---\n\n" + p["md"] for p in ordered)
+    write("llms-full.txt", full)
+
+    print("Wrote %d files:" % len(written))
+    for w in written:
+        print("  " + w)
+
+
+if __name__ == "__main__":
+    main()

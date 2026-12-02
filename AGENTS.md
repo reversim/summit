@@ -1,0 +1,81 @@
+# AGENTS.md
+
+Guidance for AI coding agents that work in this repository.
+`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.
+
+## What this is
+
+The source of <https://summit.reversim.com>, the archive site for Reversim Summit.
+The site links to each year's website, photos, and YouTube playlist.
+
+It is a Jekyll site with the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme.
+The theme is loaded as a `remote_theme`, pinned in `_config.yml`.
+There are no custom layouts, CSS, or JavaScript. All content is Markdown.
+
+## Layout
+
+- `_pages/home.md`: the main page (`/`). One section per year, newest first.
+- `_pages/<year>.md`: the detail page for one year (`/<year>`).
+- `_pages/media.md`: press, blog, and social links (`/media/`).
+- `_data/navigation.yml`: the top menu.
+- `_config.yml`: site settings, author links, footer links.
+- `assets/images/`: screenshots for the year pages.
+
+## Add a new year
+
+1. Add a section at the top of the year list in `_pages/home.md`. Copy the format of the previous year.
+2. Create `_pages/<year>.md`. Copy the previous year's page and update the links.
+3. Add the images to `assets/images/`. Use these names:
+   - `<year>-team.<ext>`
+   - `<year>-sponsors.<ext>`
+   - `<year>-agenda-d1.<ext>` and `<year>-agenda-d2.<ext>`
+
+Year pages use `layout: single`. The home page and the media page use `layout: splash`.
+
+## Run locally
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Jekyll does not reload `_config.yml`. Restart the server after you change it.
+`Gemfile.lock` and `_site/` are ignored by git. Do not commit them.
+
+## Agent-readable output (llms.txt)
+
+The deploy job generates Markdown files for AI agents. Do not commit them.
+
+- `/llms.txt`: an index of the site in the llmstxt.org format.
+- `/llms-full.txt`: the text of all pages in one file.
+- A Markdown copy of each page. The URL is the page URL plus `.md`. Example: `/2025.md`.
+  The home page is `/index.html.md` (alias `/index.md`).
+  The media page is `/media/index.html.md` (alias `/media.md`).
+
+`scripts/gen_llms.py` makes these files from `_pages/*.md`. It uses only the Python 3 standard library.
+It reads the base URL from `url` in `_config.yml`.
+The script finds new year pages by itself. Do not edit the script when you add a year.
+The workflow runs the script after the Jekyll build.
+The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does not publish it.
+
+To run it locally, build the site first:
+
+```sh
+bundle exec jekyll build
+python3 scripts/gen_llms.py --out _site
+```
+
+The script stops with an error if `_site` does not exist.
+Do not edit the generated files. Edit `_pages/*.md` and run the script again.
+
+## Deploy
+
+A push to `main` builds and deploys the site to GitHub Pages
+(`.github/workflows/jekyll-gh-pages.yml`).
+There are no tests and no lint. A push to `main` is a production release.
+
+## Conventions
+
+- Keep the content in Markdown. Inline HTML is used only for YouTube `<iframe>` embeds and `<br/>`.
+- Use root-relative paths for internal links and images (`/2025`, `/assets/images/...`).
+- Do not change the theme version or the skin unless the user asks.
