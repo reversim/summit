@@ -29,6 +29,9 @@ There are no custom layouts, CSS, or JavaScript. All content is Markdown.
    - `<year>-team.<ext>`
    - `<year>-sponsors.<ext>`
    - `<year>-agenda-d1.<ext>` and `<year>-agenda-d2.<ext>`
+4. Add a text version of each image to `_image_text/<image-stem>.md`. Example: `_image_text/2025-team.md` for `2025-team.png`.
+   Transcribe only the visible text. Do not guess. Mark unclear text with `[?]`.
+   Copy the format of an existing file of the same kind (agenda, team, or sponsors).
 
 Year pages use `layout: single`. The home page and the media page use `layout: splash`.
 
@@ -54,6 +57,9 @@ The deploy job generates Markdown files for AI agents. Do not commit them.
 
 `scripts/gen_llms.py` makes these files from `_pages/*.md`. It uses only the Python 3 standard library.
 It reads the base URL from `url` in `_config.yml`.
+The script inserts the text of `_image_text/<image-stem>.md` after each matching image link.
+Only the Markdown copies get this text. The HTML pages do not change.
+Jekyll does not publish `_image_text/`, because the folder name starts with `_`.
 The script finds new year pages by itself. Do not edit the script when you add a year.
 The workflow runs the script after the Jekyll build.
 The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does not publish it.

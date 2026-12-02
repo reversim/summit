@@ -1,0 +1,21 @@
+_Text version of the image, read by machine. It can contain errors._
+
+- **Akamai**
+- **Cellebrite** — Digital intelligence for a safer world
+- **datorama**
+- **LIVEPERSON**
+- **Wix Engineering**
+- **ORACLE**
+- **Kenshoo**
+- **outbrain**
+- **capriza**
+- **Clicktale**
+- **AppsFlyer**
+- **Cloudinary**
+- **GIGYA** — The Leader in Customer Identity Management
+- **facebook**
+- **MyHeritage**
+- **Google**
+- **TIKAL**
+- **AUTOMATTIC**
+- **Klarna**

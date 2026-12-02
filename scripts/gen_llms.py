@@ -72,6 +72,20 @@ def demote_headings(body):
     return "\n".join(out)
 
 
+IMAGE_TEXT_DIR = ROOT / "_image_text"
+IMAGE_LINE_RE = re.compile(r"^.*!\[[^\]]*\]\(/assets/images/([^)/]+)\.\w+\).*$", re.M)
+
+
+def insert_image_text(body):
+    """After each line with a site image, insert _image_text/<image-stem>.md if it exists."""
+    def repl(m):
+        f = IMAGE_TEXT_DIR / (m.group(1) + ".md")
+        if not f.is_file():
+            return m.group(0)
+        return "%s\n\n%s\n" % (m.group(0), f.read_text(encoding="utf-8").strip())
+    return IMAGE_LINE_RE.sub(repl, body)
+
+
 def transform(title, permalink, body, base, is_home):
     body = COMMENT_RE.sub("", body)
     body = BR_RE.sub("", body)
@@ -80,6 +94,7 @@ def transform(title, permalink, body, base, is_home):
         body,
     )
     body = demote_headings(body)
+    body = insert_image_text(body)
     if is_home:
         body = re.sub(r"\]\((/\d{4})/?\)", lambda m: "](%s%s.md)" % (base, m.group(1)), body)
     body = re.sub(r"\]\(/(?!/)", "](%s/" % base, body)
