@@ -2,3 +2,5 @@
 Gemfile.lock
 _site/
 
+/transcripts/
+__pycache__/

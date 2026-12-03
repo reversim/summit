@@ -72,7 +72,13 @@ The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does n
 Each file starts with `# <title>` and the lines `- Speaker:` and `- YouTube:`.
 The script copies the files to `/transcripts/<year>/` without change.
 It also writes `/transcripts/index.md` and `/transcripts/<year>/index.md`, and adds links in `llms.txt`.
-Each year page has a `* [Talk transcripts](/transcripts/<year>/index.md)` link in its link list.
+Each year page has a `* [Talk transcripts](/transcripts/<year>/)` link in its link list.
+In the `.md` copies, the script changes this link to `/transcripts/<year>/index.md`.
+
+`scripts/gen_transcript_pages.py` makes the HTML pages for people. The workflow runs it BEFORE the Jekyll build.
+It writes Jekyll pages into `transcripts/` (ignored by git, do not commit):
+`/transcripts/`, `/transcripts/<year>/`, and `/transcripts/<year>/<NN>-<video_id>/`.
+A talk page embeds the YouTube video. A click on a timestamp plays the video from that time (small inline script).
 
 ### Agent skill
 
@@ -83,6 +89,7 @@ Update it when you change the URL layout or the transcript format.
 To run it locally, build the site first:
 
 ```sh
+python3 scripts/gen_transcript_pages.py
 bundle exec jekyll build
 python3 scripts/gen_llms.py --out _site
 ```

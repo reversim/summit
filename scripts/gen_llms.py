@@ -128,6 +128,7 @@ def transform(title, permalink, body, base, is_home):
     )
     body = demote_headings(body)
     body = insert_image_text(body)
+    body = re.sub(r"\]\(/transcripts/(\d{4})/\)", r"](/transcripts/\1/index.md)", body)
     if is_home:
         body = re.sub(r"\]\((/\d{4})/?\)", lambda m: "](%s%s.md)" % (base, m.group(1)), body)
     body = re.sub(r"\]\(/(?!/)", "](%s/" % base, body)

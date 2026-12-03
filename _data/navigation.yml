@@ -13,3 +13,5 @@ main:
     url: https://www.linkedin.com/company/reversim-summit/
   - title: "<span class='fas fa-fw fa-newspaper'>&nbsp;</span>Media"
     url: /media
+  - title: "<span class='fas fa-fw fa-file-alt'>&nbsp;</span>Transcripts"
+    url: /transcripts/
