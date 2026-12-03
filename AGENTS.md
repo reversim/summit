@@ -25,6 +25,7 @@ There are no custom layouts, CSS, or JavaScript. All content is Markdown.
 
 1. Add a section at the top of the year list in `_pages/home.md`. Copy the format of the previous year.
 2. Create `_pages/<year>.md`. Copy the previous year's page and update the links.
+   Keep the `Talk transcripts` link only if `_transcripts/<year>/` exists.
 3. Add the images to `assets/images/`. Use these names:
    - `<year>-team.<ext>`
    - `<year>-sponsors.<ext>`
@@ -70,8 +71,8 @@ The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does n
 `NN` is the position of the video in the year's YouTube playlist.
 Each file starts with `# <title>` and the lines `- Speaker:` and `- YouTube:`.
 The script copies the files to `/transcripts/<year>/` without change.
-It also writes `/transcripts/index.md` and `/transcripts/<year>/index.md`, and adds links in `llms.txt` and in the year page `.md` copies.
-The HTML pages do not link to the transcripts.
+It also writes `/transcripts/index.md` and `/transcripts/<year>/index.md`, and adds links in `llms.txt`.
+Each year page has a `* [Talk transcripts](/transcripts/<year>/index.md)` link in its link list.
 
 ### Agent skill
 

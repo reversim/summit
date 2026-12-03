@@ -194,9 +194,6 @@ def main():
     years = []
     for p in pages:
         p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
-        ym = re.fullmatch(r"/(\d{4})/?", p["permalink"])
-        if ym and int(ym.group(1)) in transcripts:
-            p["md"] += "\n## Talk transcripts\n\n%s/transcripts/%s/index.md\n" % (base, ym.group(1))
         p["twin"] = twin_path(p["permalink"])
         write(p["twin"], p["md"])
         if p["permalink"] == "/":
