@@ -25,6 +25,7 @@ STYLE = """
 <style>
 .transcript p { margin: 0 0 1em; line-height: 1.7; }
 .transcript .ts { font-family: monospace; font-size: .85em; margin-inline-end: .5em; text-decoration: none; }
+.transcript p.hit { background: rgba(255, 220, 0, .25); }
 </style>
 """
 
@@ -43,6 +44,15 @@ document.querySelectorAll('.transcript .ts').forEach(function (a) {
     f.scrollIntoView({behavior: 'smooth', block: 'center'});
   });
 });
+(function () {
+  var t = parseInt(new URLSearchParams(location.search).get('t'), 10);
+  if (!(t >= 0)) return;
+  var f = document.getElementById('talk-video');
+  if (f) f.src = f.src.split('?')[0] + '?enablejsapi=1&start=' + t;
+  var ps = document.querySelectorAll('.transcript .ts'), hit = null;
+  ps.forEach(function (a) { if (+a.dataset.t <= t) hit = a.parentNode; });
+  if (hit) { hit.classList.add('hit'); hit.scrollIntoView({block: 'center'}); }
+})();
 </script>
 """
 
@@ -119,15 +129,102 @@ def year_page(year, talks):
     return "".join(out)
 
 
+SEARCH = r"""
+<form id="ts-form" role="search" onsubmit="return false">
+<input id="ts-q" type="search" placeholder="Search all transcripts (Hebrew or English)" aria-label="Search transcripts" autocomplete="off">
+</form>
+<p id="ts-status"></p>
+<div id="ts-results"></div>
+<style>
+#ts-q { width: 100%; font-size: 1.1em; padding: .5em; }
+#ts-results .talk { margin: 1.2em 0 .3em; font-weight: bold; }
+#ts-results .snip { margin: 0 0 .5em; font-size: .9em; }
+#ts-results .snip a { font-family: monospace; margin-inline-end: .5em; text-decoration: none; }
+#ts-results mark { padding: 0; }
+</style>
+<script>
+(function () {
+  var data = null, loading = null, MAX = 300;
+  var q = document.getElementById('ts-q'), st = document.getElementById('ts-status'), out = document.getElementById('ts-results');
+  var norm = function (s) { return s.toLowerCase().replace(/[\u0591-\u05C7]/g, ''); };
+  var esc = function (s) { return s.replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
+  var fmt = function (t) { var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = t % 60, p = function (n) { return (n < 10 ? '0' : '') + n; }; return (h ? h + ':' + p(m) : p(m)) + ':' + p(s); };
+  function load() {
+    if (!loading) {
+      st.textContent = 'Loading the search index...';
+      loading = fetch('/transcripts/search.json').then(function (r) { return r.json(); }).then(function (d) {
+        d.forEach(function (k) { k.n = norm(k.ti + ' ' + k.s); k.p.forEach(function (p) { p.push(norm(p[1])); }); });
+        data = d; st.textContent = '';
+      });
+    }
+    return loading;
+  }
+  function snippet(text, words) {
+    var n = norm(text), i = n.indexOf(words[0]), a = Math.max(0, i - 120), b = Math.min(text.length, i + 180);
+    var s = esc((a ? '...' : '') + text.slice(a, b) + (b < text.length ? '...' : ''));
+    words.forEach(function (w) {
+      var re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      s = s.replace(re, '<mark>$1</mark>');
+    });
+    return s;
+  }
+  function run() {
+    var words = norm(q.value).split(/\s+/).filter(Boolean);
+    history.replaceState(null, '', words.length ? '?q=' + encodeURIComponent(q.value) : location.pathname);
+    if (!words.length) { out.innerHTML = ''; st.textContent = ''; return; }
+    load().then(function () {
+      var html = [], hits = 0, talks = 0;
+      data.forEach(function (k) {
+        var ps = k.p.filter(function (p) { return words.every(function (w) { return p[2].indexOf(w) >= 0; }); });
+        var inTitle = words.every(function (w) { return k.n.indexOf(w) >= 0; });
+        if (!ps.length && !inTitle) return;
+        talks++;
+        html.push('<p class="talk"><a href="' + k.u + '">' + esc(k.ti) + '</a> <small>' + k.y + (k.s ? ' \u00b7 ' + esc(k.s) : '') + '</small></p>');
+        ps.slice(0, 5).forEach(function (p) {
+          if (hits++ > MAX) return;
+          html.push('<p class="snip" dir="auto"><a href="' + k.u + '?t=' + p[0] + '">' + fmt(p[0]) + '</a> ' + snippet(p[1], words) + '</p>');
+        });
+        if (ps.length > 5) html.push('<p class="snip"><a href="' + k.u + '">' + (ps.length - 5) + ' more matches in this talk</a></p>');
+      });
+      st.textContent = talks ? talks + (talks === 1 ? ' talk' : ' talks') + ' found.' : 'No results.';
+      out.innerHTML = html.join('');
+    });
+  }
+  var timer;
+  q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 250); });
+  q.addEventListener('focus', load, {once: true});
+  var q0 = new URLSearchParams(location.search).get('q');
+  if (q0) { q.value = q0; run(); }
+})();
+</script>
+"""
+
+
 def index_page(transcripts):
     out = [front_matter("Talk transcripts", "/transcripts/"),
            "<p>Transcripts of the Reversim Summit talk videos. Most are machine transcripts and can contain errors. "
            'For agents: <a href="/transcripts/index.md">Markdown index</a>, '
-           '<a href="/skills/transcriptions/SKILL.md">skill</a>.</p>\n<ul>\n']
+           '<a href="/skills/transcriptions/SKILL.md">skill</a>.</p>\n', SEARCH, "<h2>By year</h2>\n<ul>\n"]
     for year in sorted(transcripts, reverse=True):
         out.append('<li><a href="/transcripts/%d/">%d</a>: %s</li>\n' % (year, year, n_talks(transcripts[year])))
     out.append("</ul>\n")
     return "".join(out)
+
+
+def search_index(transcripts):
+    """One entry per talk: url, title, speaker, year, and [seconds, text] per paragraph."""
+    idx = []
+    for year in sorted(transcripts, reverse=True):
+        for t in transcripts[year]:
+            body = t["text"].partition("\n---\n")[2]
+            paras = []
+            for block in re.split(r"\n\s*\n", body.strip()):
+                m = PARA_RE.match(block.strip())
+                if m:
+                    sec = int(m.group(2) or 0) * 3600 + int(m.group(3)) * 60 + int(m.group(4))
+                    paras.append([sec, " ".join(m.group(5).split())])
+            idx.append({"u": talk_url(year, t), "ti": t["title"], "s": t["speaker"], "y": year, "p": paras})
+    return json.dumps(idx, ensure_ascii=False, separators=(",", ":"))
 
 
 def main():
@@ -147,6 +244,7 @@ def main():
             (d / (t["file"].stem + ".html")).write_text(talk_page(year, t, prev, nxt), encoding="utf-8")
             n += 1
     (OUT / "index.html").write_text(index_page(transcripts), encoding="utf-8")
+    (OUT / "search.json").write_text(search_index(transcripts), encoding="utf-8")
     print("Wrote %d talk pages for %d years into %s" % (n, len(transcripts), OUT))
 
 
