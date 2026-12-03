@@ -262,6 +262,9 @@ def wiki_pages():
         m = re.match(r"# (.+)\n", text)
         title = m.group(1).strip() if m else rel.stem
         body = text[m.end():] if m else text
+        # LLM-written text: no raw HTML, no Liquid, only http(s) or site-relative links.
+        body = body.replace("<", "&lt;").replace("{%", "{&#37;").replace("{{", "{&#123;")
+        body = re.sub(r"\]\((?!https?://|/)[^)]*\)", "]", body)
         body = re.sub(r"\]\(([^)\s]+)\)", wiki_link, body)
         stem = rel.as_posix()[:-3]
         permalink = "/wiki/" + (stem[:-5] if stem.endswith("index") else stem + "/")
