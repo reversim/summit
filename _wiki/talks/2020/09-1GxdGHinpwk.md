@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=1GxdGHinpwk
 - Transcript: [/transcripts/2020/09-1GxdGHinpwk.md](/transcripts/2020/09-1GxdGHinpwk.md)
 - Language: Hebrew · Type: talk · Level: advanced
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

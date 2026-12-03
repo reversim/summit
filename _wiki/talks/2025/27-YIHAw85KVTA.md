@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=YIHAw85KVTA
 - Transcript: [/transcripts/2025/27-YIHAw85KVTA.md](/transcripts/2025/27-YIHAw85KVTA.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Testing](/wiki/topics/testing.md), [Debugging](/wiki/topics/debugging.md), [DevOps](/wiki/topics/devops.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Testing](/wiki/topics/testing.md), [Debugging](/wiki/topics/debugging.md), [DevOps](/wiki/topics/devops.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

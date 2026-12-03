@@ -1,6 +1,6 @@
 # open source, Build a big data dashboard with Ember
 
-- Speaker: [Shai (Tutango)](/wiki/speakers/shai-tutango.md)
+- Speaker: Shai (Tutango)
 - Event: [Reversim Summit 2015](/wiki/years/2015.md)
 - Video: https://www.youtube.com/watch?v=lNk-Kz_WqdY
 - Transcript: [/transcripts/2015/12-lNk-Kz_WqdY.md](/transcripts/2015/12-lNk-Kz_WqdY.md)

@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Generative AI](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Microservices](/wiki/topics/microservices.md), [JavaScript](/wiki/topics/javascript.md)
+Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Microservices](/wiki/topics/microservices.md), [JavaScript](/wiki/topics/javascript.md)
 
 ## Talks
 

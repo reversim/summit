@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Data Science](/wiki/topics/data-science.md), [Generative AI](/wiki/topics/generative-ai.md)
+Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Data Science](/wiki/topics/data-science.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## Talks
 

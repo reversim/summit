@@ -2,7 +2,7 @@
 
 10 talks at Reversim Summit.
 
-Topics: [Soft Skills](/wiki/topics/soft-skills.md), [Software Engineering](/wiki/topics/software-engineering.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [Generative AI](/wiki/topics/generative-ai.md)
+Topics: [Soft Skills](/wiki/topics/soft-skills.md), [Software Engineering](/wiki/topics/software-engineering.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## Talks
 

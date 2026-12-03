@@ -34,7 +34,7 @@ Also: [Speakers](/wiki/speakers/index.md) · [Technologies](/wiki/technologies.m
 - [Soft Skills](/wiki/topics/soft-skills.md): Public speaking, storytelling, mental health, emotional intelligence, and interpersonal communication. (66 talks)
 - [Databases](/wiki/topics/databases.md): SQL, NoSQL, database design, data persistence, and query optimization. (53 talks)
 - [Infrastructure](/wiki/topics/infrastructure.md): Kubernetes, containers, hardware management, and bare-metal servers. (53 talks)
-- [Generative AI](/wiki/topics/generative-ai.md): Large language models, prompt engineering, AI agents, and generative artificial intelligence tools. (52 talks)
+- [AI and LLMs](/wiki/topics/generative-ai.md): Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents. (52 talks)
 - [Microservices](/wiki/topics/microservices.md): Distributed systems, service mesh, API design, and decoupled system architectures. (49 talks)
 - [Startups](/wiki/topics/startups.md): Entrepreneurship, MVP creation, fundraising, and startup growth strategies. (45 talks)
 - [Security](/wiki/topics/security.md): Cybersecurity, cryptography, vulnerability management, authentication, and web safety. (43 talks)

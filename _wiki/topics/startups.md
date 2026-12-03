@@ -69,7 +69,7 @@ Examining shifting paradigms in software creation, including the decline of trad
 
 ## Related topics
 
-[Product Management](/wiki/topics/product-management.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [Generative AI](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md)
+[Product Management](/wiki/topics/product-management.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## All talks
 

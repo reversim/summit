@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=l9Tez1wEkow
 - Transcript: [/transcripts/2025/53-l9Tez1wEkow.md](/transcripts/2025/53-l9Tez1wEkow.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [DevOps](/wiki/topics/devops.md), [Generative AI](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Developer Experience](/wiki/topics/developer-experience.md)
+- Topics: [DevOps](/wiki/topics/devops.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Developer Experience](/wiki/topics/developer-experience.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

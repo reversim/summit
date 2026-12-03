@@ -17,3 +17,5 @@ main:
     url: /transcripts/
   - title: "<span class='fas fa-fw fa-chart-bar'>&nbsp;</span>Explore"
     url: /explore/
+  - title: "<span class='fas fa-fw fa-book'>&nbsp;</span>Wiki"
+    url: /wiki/

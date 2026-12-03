@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=B7t_yKNXBNs
 - Transcript: [/transcripts/2025/04-B7t_yKNXBNs.md](/transcripts/2025/04-B7t_yKNXBNs.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Soft Skills](/wiki/topics/soft-skills.md), [Engineering Culture](/wiki/topics/engineering-culture.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Soft Skills](/wiki/topics/soft-skills.md), [Engineering Culture](/wiki/topics/engineering-culture.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=_ajyx6ry22A
 - Transcript: [/transcripts/2022/56-_ajyx6ry22A.md](/transcripts/2022/56-_ajyx6ry22A.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Game Development](/wiki/topics/game-development.md), [Generative AI](/wiki/topics/generative-ai.md)
+- Topics: [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Game Development](/wiki/topics/game-development.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Generative AI](/wiki/topics/generative-ai.md), [Testing](/wiki/topics/testing.md), [Debugging](/wiki/topics/debugging.md), [DevOps](/wiki/topics/devops.md)
+Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Testing](/wiki/topics/testing.md), [Debugging](/wiki/topics/debugging.md), [DevOps](/wiki/topics/devops.md)
 
 ## Talks
 

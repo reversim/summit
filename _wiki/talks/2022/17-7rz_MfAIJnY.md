@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=7rz_MfAIJnY
 - Transcript: [/transcripts/2022/17-7rz_MfAIJnY.md](/transcripts/2022/17-7rz_MfAIJnY.md)
 - Language: Hebrew and English · Type: ignite · Level: advanced
-- Topics: [Performance](/wiki/topics/performance.md), [Algorithms](/wiki/topics/algorithms.md), [Frontend](/wiki/topics/frontend.md), [Generative AI](/wiki/topics/generative-ai.md)
+- Topics: [Performance](/wiki/topics/performance.md), [Algorithms](/wiki/topics/algorithms.md), [Frontend](/wiki/topics/frontend.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

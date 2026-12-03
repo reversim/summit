@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=h-XVdJfXbhE
 - Transcript: [/transcripts/2025/29-h-XVdJfXbhE.md](/transcripts/2025/29-h-XVdJfXbhE.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Startups](/wiki/topics/startups.md), [Product Management](/wiki/topics/product-management.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Startups](/wiki/topics/startups.md), [Product Management](/wiki/topics/product-management.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

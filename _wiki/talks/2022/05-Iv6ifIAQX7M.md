@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=Iv6ifIAQX7M
 - Transcript: [/transcripts/2022/05-Iv6ifIAQX7M.md](/transcripts/2022/05-Iv6ifIAQX7M.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Performance](/wiki/topics/performance.md), [Generative AI](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Performance](/wiki/topics/performance.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=hujAPFtrZ2o
 - Transcript: [/transcripts/2015/18-hujAPFtrZ2o.md](/transcripts/2015/18-hujAPFtrZ2o.md)
 - Language: Hebrew and English · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Microservices](/wiki/topics/microservices.md), [Software Engineering](/wiki/topics/software-engineering.md), [Generative AI](/wiki/topics/generative-ai.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Microservices](/wiki/topics/microservices.md), [Software Engineering](/wiki/topics/software-engineering.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

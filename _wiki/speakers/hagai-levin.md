@@ -2,7 +2,7 @@
 
 2 talks at Reversim Summit.
 
-Topics: [Startups](/wiki/topics/startups.md), [UX Design](/wiki/topics/ux-design.md), [Product Management](/wiki/topics/product-management.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Engineering Culture](/wiki/topics/engineering-culture.md)
+Topics: [Startups](/wiki/topics/startups.md), [UX Design](/wiki/topics/ux-design.md), [Product Management](/wiki/topics/product-management.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Engineering Culture](/wiki/topics/engineering-culture.md)
 
 ## Talks
 

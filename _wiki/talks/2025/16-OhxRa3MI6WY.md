@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=OhxRa3MI6WY
 - Transcript: [/transcripts/2025/16-OhxRa3MI6WY.md](/transcripts/2025/16-OhxRa3MI6WY.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Product Management](/wiki/topics/product-management.md), [Generative AI](/wiki/topics/generative-ai.md), [UX Design](/wiki/topics/ux-design.md), [Agile](/wiki/topics/agile.md)
+- Topics: [Product Management](/wiki/topics/product-management.md), [AI and LLMs](/wiki/topics/generative-ai.md), [UX Design](/wiki/topics/ux-design.md), [Agile](/wiki/topics/agile.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

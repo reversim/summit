@@ -266,7 +266,8 @@ def speakers_of(t):
     if not s or s.lower().startswith("multiple"):
         return []
     parts = re.split(r"\s*(?:,|&|\band\b|/)\s*", s)
-    return [x.strip() for x in parts if len(x.strip().split()) >= 2]
+    # Skip parts that are not a full name, for example "Shai (Tutango)".
+    return [x.strip() for x in parts if len(x.strip().split()) >= 2 and not re.search(r"[()\d]", x)]
 
 
 # ---------------------------------------------------------------- topics

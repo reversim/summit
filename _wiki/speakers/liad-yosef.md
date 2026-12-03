@@ -2,7 +2,7 @@
 
 2 talks at Reversim Summit.
 
-Topics: [Generative AI](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Networking](/wiki/topics/networking.md), [Game Development](/wiki/topics/game-development.md)
+Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Networking](/wiki/topics/networking.md), [Game Development](/wiki/topics/game-development.md)
 
 ## Talks
 

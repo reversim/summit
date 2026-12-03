@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=gIUM9tIPArQ
 - Transcript: [/transcripts/2024/46-gIUM9tIPArQ.md](/transcripts/2024/46-gIUM9tIPArQ.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Agile](/wiki/topics/agile.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md)
+- Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Agile](/wiki/topics/agile.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

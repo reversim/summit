@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Startups](/wiki/topics/startups.md), [Product Management](/wiki/topics/product-management.md)
+Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Startups](/wiki/topics/startups.md), [Product Management](/wiki/topics/product-management.md)
 
 ## Talks
 

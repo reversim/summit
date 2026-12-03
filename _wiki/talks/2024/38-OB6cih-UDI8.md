@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=OB6cih-UDI8
 - Transcript: [/transcripts/2024/38-OB6cih-UDI8.md](/transcripts/2024/38-OB6cih-UDI8.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Cloud Computing](/wiki/topics/cloud.md), [Performance](/wiki/topics/performance.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Cloud Computing](/wiki/topics/cloud.md), [Performance](/wiki/topics/performance.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

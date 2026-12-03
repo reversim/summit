@@ -152,6 +152,9 @@ def transform(title, permalink, body, base, is_home):
     body = demote_headings(body)
     body = insert_image_text(body)
     body = re.sub(r"\]\(/transcripts/(\d{4})/\)", r"](/transcripts/\1/index.md)", body)
+    # Wiki links for people (HTML) become the Markdown pages for agents.
+    body = re.sub(r"\]\(/wiki/((?:speakers/)?)\)", r"](/wiki/\1index.md)", body)
+    body = re.sub(r"\]\(/wiki/([\w/-]+?)/\)", r"](/wiki/\1.md)", body)
     if is_home:
         body = re.sub(r"\]\((/\d{4})/?\)", lambda m: "](%s%s.md)" % (base, m.group(1)), body)
     body = re.sub(r"\]\(/(?!/)", "](%s/" % base, body)

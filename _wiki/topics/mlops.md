@@ -49,7 +49,7 @@ Designing modular architectures, scalable AI infrastructure, and cost-optimizati
 
 ## Related topics
 
-[Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Data Engineering](/wiki/topics/data-engineering.md), [Software Engineering](/wiki/topics/software-engineering.md)
+[Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Data Engineering](/wiki/topics/data-engineering.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## All talks
 

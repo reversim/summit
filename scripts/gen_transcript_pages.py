@@ -227,7 +227,57 @@ def search_index(transcripts):
     return json.dumps(idx, ensure_ascii=False, separators=(",", ":"))
 
 
+WIKI_SRC = ROOT / "_wiki"
+WIKI_OUT = ROOT / "wiki"
+
+
+def wiki_link(m):
+    url = m.group(1)
+    if url.startswith("/wiki/") and url.endswith(".md"):
+        url = url[:-3]
+        url = url[:-5] if url.endswith("/index") else url + "/"
+    elif url == "/transcripts/index.md":
+        url = "/transcripts/"
+    elif re.fullmatch(r"/transcripts/\d{4}/index\.md", url):
+        url = url[:-8]
+    elif re.fullmatch(r"/transcripts/\d{4}/[\w-]+\.md", url):
+        url = url[:-3] + "/"
+    elif re.fullmatch(r"/\d{4}\.md", url):
+        url = url[:-3]
+    return "](%s)" % url
+
+
+def wiki_pages():
+    """HTML versions (Jekyll pages) of the talk wiki, for people. Agents use the .md files at the same paths."""
+    if WIKI_OUT.exists():
+        shutil.rmtree(WIKI_OUT)
+    if not (WIKI_SRC / "index.md").is_file():
+        return 0
+    n = 0
+    for f in sorted(WIKI_SRC.rglob("*.md")):
+        rel = f.relative_to(WIKI_SRC)
+        if rel.parts[0] == "data":
+            continue
+        text = f.read_text(encoding="utf-8")
+        m = re.match(r"# (.+)\n", text)
+        title = m.group(1).strip() if m else rel.stem
+        body = text[m.end():] if m else text
+        body = re.sub(r"\]\(([^)\s]+)\)", wiki_link, body)
+        stem = rel.as_posix()[:-3]
+        permalink = "/wiki/" + (stem[:-5] if stem.endswith("index") else stem + "/")
+        md = rel.as_posix()
+        note = "<p class=\"notice--info\">For agents: <a href=\"/wiki/%s\">Markdown version</a> · " \
+               "<a href=\"/wiki/\">Wiki index</a> · <a href=\"/explore/\">Explore</a></p>\n\n" % md
+        out = WIKI_OUT / (stem + ".html.md")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(front_matter("Wiki: " + title if stem != "index" else title, permalink) + note
+                       + "{% raw %}\n" + body + "\n{% endraw %}\n", encoding="utf-8")
+        n += 1
+    return n
+
+
 def main():
+    print("Wrote %d wiki pages into %s" % (wiki_pages(), WIKI_OUT))
     transcripts = read_transcripts()
     if OUT.exists():
         shutil.rmtree(OUT)

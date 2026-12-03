@@ -1,6 +1,6 @@
-# Generative AI
+# AI and LLMs
 
-Large language models, prompt engineering, AI agents, and generative artificial intelligence tools.
+Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents.
 
 52 talks, 2015–2025.
 

@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=GoyqeE-jHT4
 - Transcript: [/transcripts/2022/44-GoyqeE-jHT4.md](/transcripts/2022/44-GoyqeE-jHT4.md)
 - Language: Hebrew · Type: talk · Level: advanced
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

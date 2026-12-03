@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Product Management](/wiki/topics/product-management.md), [UX Design](/wiki/topics/ux-design.md), [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md)
+Topics: [Product Management](/wiki/topics/product-management.md), [UX Design](/wiki/topics/ux-design.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md)
 
 ## Talks
 

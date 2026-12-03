@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Generative AI](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Machine Learning](/wiki/topics/machine-learning.md), [Productivity](/wiki/topics/productivity.md)
+Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Machine Learning](/wiki/topics/machine-learning.md), [Productivity](/wiki/topics/productivity.md)
 
 ## Talks
 

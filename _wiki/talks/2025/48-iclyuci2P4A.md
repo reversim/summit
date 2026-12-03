@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=iclyuci2P4A
 - Transcript: [/transcripts/2025/48-iclyuci2P4A.md](/transcripts/2025/48-iclyuci2P4A.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Databases](/wiki/topics/databases.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Databases](/wiki/topics/databases.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

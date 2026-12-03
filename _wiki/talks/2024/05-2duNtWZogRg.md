@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=2duNtWZogRg
 - Transcript: [/transcripts/2024/05-2duNtWZogRg.md](/transcripts/2024/05-2duNtWZogRg.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Security](/wiki/topics/security.md), [Python](/wiki/topics/python.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Security](/wiki/topics/security.md), [Python](/wiki/topics/python.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

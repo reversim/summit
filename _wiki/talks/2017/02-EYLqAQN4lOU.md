@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=EYLqAQN4lOU
 - Transcript: [/transcripts/2017/02-EYLqAQN4lOU.md](/transcripts/2017/02-EYLqAQN4lOU.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Engineering Culture](/wiki/topics/engineering-culture.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Data Engineering](/wiki/topics/data-engineering.md)
+- Topics: [Engineering Culture](/wiki/topics/engineering-culture.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Data Engineering](/wiki/topics/data-engineering.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

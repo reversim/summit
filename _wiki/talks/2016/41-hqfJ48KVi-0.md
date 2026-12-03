@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=hqfJ48KVi-0
 - Transcript: [/transcripts/2016/41-hqfJ48KVi-0.md](/transcripts/2016/41-hqfJ48KVi-0.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Product Management](/wiki/topics/product-management.md), [UX Design](/wiki/topics/ux-design.md), [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md)
+- Topics: [Product Management](/wiki/topics/product-management.md), [UX Design](/wiki/topics/ux-design.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

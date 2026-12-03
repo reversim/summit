@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=SdSqQMwgw_4
 - Transcript: [/transcripts/2021/32-SdSqQMwgw_4.md](/transcripts/2021/32-SdSqQMwgw_4.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

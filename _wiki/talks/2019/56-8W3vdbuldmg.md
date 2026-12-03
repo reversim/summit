@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=8W3vdbuldmg
 - Transcript: [/transcripts/2019/56-8W3vdbuldmg.md](/transcripts/2019/56-8W3vdbuldmg.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Product Management](/wiki/topics/product-management.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Product Management](/wiki/topics/product-management.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

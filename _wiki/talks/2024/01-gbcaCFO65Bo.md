@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=gbcaCFO65Bo
 - Transcript: [/transcripts/2024/01-gbcaCFO65Bo.md](/transcripts/2024/01-gbcaCFO65Bo.md)
 - Language: Hebrew · Type: other · Level: general
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Soft Skills](/wiki/topics/soft-skills.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Soft Skills](/wiki/topics/soft-skills.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

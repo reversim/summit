@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=whbgMCqrJZ0
 - Transcript: [/transcripts/2017/36-whbgMCqrJZ0.md](/transcripts/2017/36-whbgMCqrJZ0.md)
 - Language: Hebrew and English · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Mobile Development](/wiki/topics/mobile-development.md), [Security](/wiki/topics/security.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Mobile Development](/wiki/topics/mobile-development.md), [Security](/wiki/topics/security.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

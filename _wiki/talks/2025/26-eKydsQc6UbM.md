@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=eKydsQc6UbM
 - Transcript: [/transcripts/2025/26-eKydsQc6UbM.md](/transcripts/2025/26-eKydsQc6UbM.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Databases](/wiki/topics/databases.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Databases](/wiki/topics/databases.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

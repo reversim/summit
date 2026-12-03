@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=ZyFmScTLLM0
 - Transcript: [/transcripts/2025/30-ZyFmScTLLM0.md](/transcripts/2025/30-ZyFmScTLLM0.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Software Engineering](/wiki/topics/software-engineering.md), [Developer Experience](/wiki/topics/developer-experience.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Software Engineering](/wiki/topics/software-engineering.md), [Developer Experience](/wiki/topics/developer-experience.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

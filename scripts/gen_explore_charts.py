@@ -56,7 +56,7 @@ def x_axis(xs, y0, years):
 
 # ------------------------------------------------------------------ 1. Generative AI and ML share per year
 def chart_ai():
-    series = [("Generative AI", "generative-ai", S2), ("Machine learning", "machine-learning", S1)]
+    series = [("AI and LLMs", "generative-ai", S2), ("Machine learning", "machine-learning", S1)]
     W, H, L, R, T, B = 720, 300, 44, 130, 16, 30
     pw, ph = W - L - R, H - T - B
     xs = [L + pw * i / (len(YEARS) - 1) for i in range(len(YEARS))]
@@ -83,8 +83,8 @@ def chart_ai():
     for y, name, v in ends:
         body += text(xs[-1] + 10, y + 4, "%s %.0f%%" % (name, v), color=TEXT, anchor="start")
     rows = [[y] + ["%.0f%%" % data[k][i] for _, k, _ in series] + [N[y]] for i, y in enumerate(YEARS)]
-    write("ai.html", svg(W, H, body, "Share of talks about generative AI and machine learning, per year")
-          + table(["Year", "Generative AI", "Machine learning", "Talks"], rows))
+    write("ai.html", svg(W, H, body, "Share of talks about AI and LLMs and about machine learning, per year")
+          + table(["Year", "AI and LLMs", "Machine learning", "Talks"], rows))
 
 
 # ------------------------------------------------------------------ 2. Topic heatmap

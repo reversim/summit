@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=hkd0NBNJsDY
 - Transcript: [/transcripts/2025/52-hkd0NBNJsDY.md](/transcripts/2025/52-hkd0NBNJsDY.md)
 - Language: Hebrew and English · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Networking](/wiki/topics/networking.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Machine Learning](/wiki/topics/machine-learning.md), [Networking](/wiki/topics/networking.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

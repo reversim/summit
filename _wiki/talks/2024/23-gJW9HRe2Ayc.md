@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=gJW9HRe2Ayc
 - Transcript: [/transcripts/2024/23-gJW9HRe2Ayc.md](/transcripts/2024/23-gJW9HRe2Ayc.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Machine Learning](/wiki/topics/machine-learning.md), [Soft Skills](/wiki/topics/soft-skills.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Career Growth](/wiki/topics/career-growth.md), [Machine Learning](/wiki/topics/machine-learning.md), [Soft Skills](/wiki/topics/soft-skills.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

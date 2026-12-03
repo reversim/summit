@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Career Growth](/wiki/topics/career-growth.md), [Software Engineering](/wiki/topics/software-engineering.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md)
+Topics: [Career Growth](/wiki/topics/career-growth.md), [Software Engineering](/wiki/topics/software-engineering.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## Talks
 

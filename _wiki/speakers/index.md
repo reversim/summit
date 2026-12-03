@@ -1,6 +1,6 @@
 # Speakers
 
-451 speakers. Sorted by the number of talks.
+450 speakers. Sorted by the number of talks.
 
 - [Iftach Bar](/wiki/speakers/iftach-bar.md): 10 talks, 2016–2025
 - [Tomer Gabel](/wiki/speakers/tomer-gabel.md): 8 talks, 2014–2025
@@ -383,7 +383,6 @@
 - [Shachar Shemesh](/wiki/speakers/shachar-shemesh.md): 1 talk, 2022
 - [Shahak Lahav](/wiki/speakers/shahak-lahav.md): 1 talk, 2022
 - [Shahar Kedar](/wiki/speakers/shahar-kedar.md): 1 talk, 2018
-- [Shai (Tutango)](/wiki/speakers/shai-tutango.md): 1 talk, 2015
 - [Shai Geva](/wiki/speakers/shai-geva.md): 1 talk, 2021
 - [Shai Kfir](/wiki/speakers/shai-kfir.md): 1 talk, 2016
 - [Shai Yallin](/wiki/speakers/shai-yallin.md): 1 talk, 2022

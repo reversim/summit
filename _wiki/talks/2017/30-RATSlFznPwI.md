@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=RATSlFznPwI
 - Transcript: [/transcripts/2017/30-RATSlFznPwI.md](/transcripts/2017/30-RATSlFznPwI.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Algorithms](/wiki/topics/algorithms.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md)
+- Topics: [Algorithms](/wiki/topics/algorithms.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

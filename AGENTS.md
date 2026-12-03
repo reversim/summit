@@ -91,6 +91,8 @@ This section is its schema.
   and tag-to-topic map), `synth/` (topic and year pages), `log.jsonl`. Committed. Not published.
 - `_wiki/*.md` and `_wiki/talks.jsonl`: the pages. `render` writes them from `data/`. Do not edit them by hand.
 - `scripts/gen_llms.py` publishes the pages at `/wiki/` and adds a "Talk wiki" section to `llms.txt`.
+- `scripts/gen_transcript_pages.py` also makes HTML versions for people, at the same path without `.md`
+  (`/wiki/topics/<slug>/`). It writes them into `wiki/` (ignored by git), before the Jekyll build.
 
 `scripts/build_wiki.py` has four stages: `ingest`, `topics`, `synth`, `render`.
 All stages except `render` call Gemini and need `GEMINI_API_KEY`. The deploy job does not run it.

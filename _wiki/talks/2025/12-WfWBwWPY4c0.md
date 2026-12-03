@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=WfWBwWPY4c0
 - Transcript: [/transcripts/2025/12-WfWBwWPY4c0.md](/transcripts/2025/12-WfWBwWPY4c0.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Game Development](/wiki/topics/game-development.md), [Scalability](/wiki/topics/scalability.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Game Development](/wiki/topics/game-development.md), [Scalability](/wiki/topics/scalability.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

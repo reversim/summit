@@ -90,7 +90,7 @@ Navigating the practical challenges of rolling out AI coding assistants and agen
 
 ## Related topics
 
-[Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [Generative AI](/wiki/topics/generative-ai.md), [Technical Debt](/wiki/topics/technical-debt.md)
+[Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Technical Debt](/wiki/topics/technical-debt.md)
 
 ## All talks
 

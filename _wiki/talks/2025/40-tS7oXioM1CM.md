@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=tS7oXioM1CM
 - Transcript: [/transcripts/2025/40-tS7oXioM1CM.md](/transcripts/2025/40-tS7oXioM1CM.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Machine Learning](/wiki/topics/machine-learning.md), [Productivity](/wiki/topics/productivity.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [DevOps](/wiki/topics/devops.md), [Machine Learning](/wiki/topics/machine-learning.md), [Productivity](/wiki/topics/productivity.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

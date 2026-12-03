@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=mc4UN_b-lZI
 - Transcript: [/transcripts/2015/35-mc4UN_b-lZI.md](/transcripts/2015/35-mc4UN_b-lZI.md)
 - Language: Hebrew · Type: ignite · Level: general
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [IoT](/wiki/topics/iot.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [IoT](/wiki/topics/iot.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

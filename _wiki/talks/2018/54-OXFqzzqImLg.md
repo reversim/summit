@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=OXFqzzqImLg
 - Transcript: [/transcripts/2018/54-OXFqzzqImLg.md](/transcripts/2018/54-OXFqzzqImLg.md)
 - Language: Hebrew · Type: ignite · Level: intermediate
-- Topics: [Algorithms](/wiki/topics/algorithms.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [UX Design](/wiki/topics/ux-design.md)
+- Topics: [Algorithms](/wiki/topics/algorithms.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [UX Design](/wiki/topics/ux-design.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

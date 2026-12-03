@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Game Development](/wiki/topics/game-development.md), [Scalability](/wiki/topics/scalability.md)
+Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Game Development](/wiki/topics/game-development.md), [Scalability](/wiki/topics/scalability.md)
 
 ## Talks
 

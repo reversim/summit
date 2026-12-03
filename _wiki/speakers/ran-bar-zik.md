@@ -2,7 +2,7 @@
 
 6 talks at Reversim Summit.
 
-Topics: [Security](/wiki/topics/security.md), [Networking](/wiki/topics/networking.md), [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Data Science](/wiki/topics/data-science.md)
+Topics: [Security](/wiki/topics/security.md), [Networking](/wiki/topics/networking.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Data Science](/wiki/topics/data-science.md)
 
 ## Talks
 

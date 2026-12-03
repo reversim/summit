@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [DevOps](/wiki/topics/devops.md), [Developer Experience](/wiki/topics/developer-experience.md), [Generative AI](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md)
+Topics: [DevOps](/wiki/topics/devops.md), [Developer Experience](/wiki/topics/developer-experience.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## Talks
 

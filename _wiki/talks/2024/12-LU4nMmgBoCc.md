@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=LU4nMmgBoCc
 - Transcript: [/transcripts/2024/12-LU4nMmgBoCc.md](/transcripts/2024/12-LU4nMmgBoCc.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Architecture](/wiki/topics/architecture.md), [Software Engineering](/wiki/topics/software-engineering.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Architecture](/wiki/topics/architecture.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

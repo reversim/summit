@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=JBXFg0QAQuc
 - Transcript: [/transcripts/2025/49-JBXFg0QAQuc.md](/transcripts/2025/49-JBXFg0QAQuc.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Data Science](/wiki/topics/data-science.md), [UX Design](/wiki/topics/ux-design.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Data Science](/wiki/topics/data-science.md), [UX Design](/wiki/topics/ux-design.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

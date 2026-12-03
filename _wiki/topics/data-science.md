@@ -113,7 +113,7 @@ Real-world data science applications across urban planning, fraud detection, fin
 
 ## Related topics
 
-[Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Scalability](/wiki/topics/scalability.md), [Databases](/wiki/topics/databases.md), [Data Engineering](/wiki/topics/data-engineering.md)
+[Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Scalability](/wiki/topics/scalability.md), [Databases](/wiki/topics/databases.md), [Data Engineering](/wiki/topics/data-engineering.md)
 
 ## All talks
 

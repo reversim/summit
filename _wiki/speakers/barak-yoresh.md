@@ -2,7 +2,7 @@
 
 2 talks at Reversim Summit.
 
-Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md), [Game Development](/wiki/topics/game-development.md), [Infrastructure](/wiki/topics/infrastructure.md)
+Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Performance](/wiki/topics/performance.md), [Game Development](/wiki/topics/game-development.md), [Infrastructure](/wiki/topics/infrastructure.md)
 
 ## Talks
 

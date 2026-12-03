@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=RoRjItepmSo
 - Transcript: [/transcripts/2025/18-RoRjItepmSo.md](/transcripts/2025/18-RoRjItepmSo.md)
 - Language: Hebrew · Type: talk · Level: general
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Soft Skills](/wiki/topics/soft-skills.md), [Machine Learning](/wiki/topics/machine-learning.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md), [Soft Skills](/wiki/topics/soft-skills.md), [Machine Learning](/wiki/topics/machine-learning.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

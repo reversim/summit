@@ -2,7 +2,7 @@
 
 1 talk at Reversim Summit.
 
-Topics: [Generative AI](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Performance](/wiki/topics/performance.md), [MLOps](/wiki/topics/mlops.md)
+Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Machine Learning](/wiki/topics/machine-learning.md), [Performance](/wiki/topics/performance.md), [MLOps](/wiki/topics/mlops.md)
 
 ## Talks
 

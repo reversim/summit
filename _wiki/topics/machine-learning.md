@@ -114,7 +114,7 @@ Showcases practical implementations of computer vision, mobile augmented reality
 
 ## Related topics
 
-[Generative AI](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md), [MLOps](/wiki/topics/mlops.md), [Software Engineering](/wiki/topics/software-engineering.md)
+[AI and LLMs](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md), [MLOps](/wiki/topics/mlops.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## All talks
 

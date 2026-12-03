@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=kpqYcjoVmoI
 - Transcript: [/transcripts/2024/47-kpqYcjoVmoI.md](/transcripts/2024/47-kpqYcjoVmoI.md)
 - Language: Hebrew · Type: talk · Level: advanced
-- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Generative AI](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md), [Architecture](/wiki/topics/architecture.md)
+- Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Data Science](/wiki/topics/data-science.md), [Architecture](/wiki/topics/architecture.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

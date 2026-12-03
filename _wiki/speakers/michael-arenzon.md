@@ -2,7 +2,7 @@
 
 3 talks at Reversim Summit.
 
-Topics: [Developer Experience](/wiki/topics/developer-experience.md), [DevOps](/wiki/topics/devops.md), [Software Engineering](/wiki/topics/software-engineering.md), [Microservices](/wiki/topics/microservices.md), [Generative AI](/wiki/topics/generative-ai.md), [Productivity](/wiki/topics/productivity.md)
+Topics: [Developer Experience](/wiki/topics/developer-experience.md), [DevOps](/wiki/topics/devops.md), [Software Engineering](/wiki/topics/software-engineering.md), [Microservices](/wiki/topics/microservices.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Productivity](/wiki/topics/productivity.md)
 
 ## Talks
 

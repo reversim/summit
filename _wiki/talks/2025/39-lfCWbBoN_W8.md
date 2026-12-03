@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=lfCWbBoN_W8
 - Transcript: [/transcripts/2025/39-lfCWbBoN_W8.md](/transcripts/2025/39-lfCWbBoN_W8.md)
 - Language: Hebrew and English · Type: talk · Level: intermediate
-- Topics: [Generative AI](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Microservices](/wiki/topics/microservices.md), [JavaScript](/wiki/topics/javascript.md)
+- Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Frontend](/wiki/topics/frontend.md), [Microservices](/wiki/topics/microservices.md), [JavaScript](/wiki/topics/javascript.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

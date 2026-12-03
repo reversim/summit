@@ -5,7 +5,7 @@
 - Video: https://www.youtube.com/watch?v=kusesp7q1KY
 - Transcript: [/transcripts/2025/38-kusesp7q1KY.md](/transcripts/2025/38-kusesp7q1KY.md)
 - Language: Hebrew · Type: talk · Level: intermediate
-- Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Generative AI](/wiki/topics/generative-ai.md), [Developer Experience](/wiki/topics/developer-experience.md), [Productivity](/wiki/topics/productivity.md)
+- Topics: [Software Engineering](/wiki/topics/software-engineering.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Developer Experience](/wiki/topics/developer-experience.md), [Productivity](/wiki/topics/productivity.md)
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 

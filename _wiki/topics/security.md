@@ -70,7 +70,7 @@ Investigates vulnerabilities in machine learning models, adversarial inputs, mul
 
 ## Related topics
 
-[Cloud Computing](/wiki/topics/cloud.md), [Infrastructure](/wiki/topics/infrastructure.md), [Open Source](/wiki/topics/open-source.md), [Software Engineering](/wiki/topics/software-engineering.md), [Generative AI](/wiki/topics/generative-ai.md)
+[Cloud Computing](/wiki/topics/cloud.md), [Infrastructure](/wiki/topics/infrastructure.md), [Open Source](/wiki/topics/open-source.md), [Software Engineering](/wiki/topics/software-engineering.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## All talks
 
