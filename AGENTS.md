@@ -17,6 +17,7 @@ There are no custom layouts, CSS, or JavaScript. All content is Markdown.
 - `_pages/home.md`: the main page (`/`). One section per year, newest first.
 - `_pages/<year>.md`: the detail page for one year (`/<year>`).
 - `_pages/media.md`: press, blog, and social links (`/media/`).
+- `_pages/explore.md`: examples and charts made from the talk wiki (`/explore/`).
 - `_data/navigation.yml`: the top menu.
 - `_config.yml`: site settings, author links, footer links.
 - `assets/images/`: screenshots for the year pages.
@@ -107,6 +108,15 @@ python3 scripts/build_wiki.py render
 
 Talk pages call the speaker "the speaker" and do not name other people. Speaker names come only from the
 transcript header. Keep it so: transcripts misspell names.
+
+### Explore page
+
+`_pages/explore.md` (`/explore/`) shows examples of what people and agents can do with the archive.
+Its charts are inline SVG in `_includes/explore/*.html`. `scripts/gen_explore_charts.py` makes them from
+`_wiki/talks.jsonl` (stdlib only). Run it after `build_wiki.py render` and commit the output.
+The numbers and quotes in the page text are real results. Check them again when the data changes.
+This page is an exception to the Markdown-only rule: it has a `<style>` block and includes.
+In the `.md` copy, `gen_llms.py` removes the style and replaces each chart with its data table.
 
 ### Agent skill
 

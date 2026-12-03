@@ -120,7 +120,29 @@ def read_transcripts():
     return years
 
 
+STYLE_RE = re.compile(r"<style\b.*?</style>", re.S | re.I)
+INCLUDE_RE = re.compile(r"\{%\s*include\s+([\w./-]+)\s*%\}")
+
+
+def include_md(m):
+    """Markdown for a Jekyll include: its data table, or the text of its tiles."""
+    path = ROOT / "_includes" / m.group(1)
+    if not path.is_file():
+        return ""
+    html = path.read_text(encoding="utf-8")
+    cell = lambda c: re.sub(r"<[^>]+>", "", c).strip()  # noqa: E731
+    rows = [[cell(c) for c in re.findall(r"<t[hd]>(.*?)</t[hd]>", r)] for r in re.findall(r"<tr>(.*?)</tr>", html)]
+    if rows:
+        out = ["| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])]
+        out += ["| " + " | ".join(r) + " |" for r in rows[1:]]
+        return "\n" + "\n".join(out) + "\n"
+    tiles = re.findall(r'viz-num">(.*?)</div><div class="viz-lbl">(.*?)</div>', html)
+    return " · ".join("%s %s" % t for t in tiles)
+
+
 def transform(title, permalink, body, base, is_home):
+    body = STYLE_RE.sub("", body)
+    body = INCLUDE_RE.sub(include_md, body)
     body = COMMENT_RE.sub("", body)
     body = BR_RE.sub("", body)
     body = IFRAME_RE.sub(
@@ -201,7 +223,7 @@ def main():
                 write("wiki/%s" % rel.as_posix(), f.read_text(encoding="utf-8"))
                 wiki.append(rel.as_posix())
 
-    home = media = None
+    home = media = explore = None
     years = []
     for p in pages:
         p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
@@ -211,6 +233,8 @@ def main():
             home = p
         elif p["permalink"].strip("/") == "media":
             media = p
+        elif p["permalink"].strip("/") == "explore":
+            explore = p
         m = re.fullmatch(r"/(\d{4})/?", p["permalink"])
         if m:
             p["year"] = int(m.group(1))
@@ -222,6 +246,8 @@ def main():
         write("index.md", home["md"])
     if media:
         write("media.md", media["md"])
+    if explore:
+        write("explore.md", explore["md"])
 
     def url(p):
         return "%s/%s" % (base, p["twin"] if p["permalink"] != "/" else "index.html.md")
@@ -236,6 +262,8 @@ def main():
         lines.append("- [Home](%s): About Reversim Summit and the list of all summits with links" % url(home))
     if media:
         lines.append("- [Media](%s): News, blog posts, and social media links" % url(media))
+    if explore:
+        lines.append("- [Explore](%s): Examples of what agents can do with the talks, from search to analytics, with data tables" % url(explore))
     lines += ["", "## Summits by year", ""]
     for p in years:
         lines.append("- [Reversim Summit %d](%s): Website, photos, YouTube playlist, team, sponsors, and agenda" % (p["year"], url(p)))
@@ -259,7 +287,7 @@ def main():
     header = "\n".join(lines) + "\n"
     write("llms.txt", header)
 
-    ordered = [p for p in (home, media) if p] + years
+    ordered = [p for p in (home, media, explore) if p] + years
     full = header + "".join("\n---\n\n" + p["md"] for p in ordered)
     write("llms-full.txt", full)
 

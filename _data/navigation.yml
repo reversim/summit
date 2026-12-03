@@ -15,3 +15,5 @@ main:
     url: /media
   - title: "<span class='fas fa-fw fa-file-alt'>&nbsp;</span>Transcripts"
     url: /transcripts/
+  - title: "<span class='fas fa-fw fa-chart-bar'>&nbsp;</span>Explore"
+    url: /explore/
