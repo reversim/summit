@@ -87,6 +87,7 @@ def insert_image_text(body):
 
 
 TRANSCRIPTS_DIR = ROOT / "_transcripts"
+SKILL_PATH = "skills/reversim-summit/SKILL.md"
 
 
 def n_talks(talks):
@@ -167,6 +168,10 @@ def main():
         dest.write_text(content, encoding="utf-8")
         written.append(str(dest))
 
+    skill = ROOT / "_skill" / "SKILL.md"
+    if skill.is_file():
+        write(SKILL_PATH, skill.read_text(encoding="utf-8"))
+
     transcripts = read_transcripts()
     for year, talks in transcripts.items():
         idx = ["# Reversim Summit %d: talk transcripts" % year, "",
@@ -216,7 +221,8 @@ def main():
     lines = ["# Reversim Summit", "", "> " + SUMMARY, "",
              "Every page of this site has a Markdown version. "
              "Add `.md` to the page URL (for example %s/2025.md). "
-             "The full text of all pages is in %s/llms-full.txt." % (base, base), ""]
+             "The full text of all pages is in %s/llms-full.txt." % (base, base), "",
+             "Agent skill: %s/%s explains how to find, read, and cite talks and transcripts." % (base, SKILL_PATH), ""]
     lines += ["## Pages", ""]
     if home:
         lines.append("- [Home](%s): About Reversim Summit and the list of all summits with links" % url(home))
