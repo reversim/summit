@@ -19,6 +19,7 @@ You need only HTTP GET. No API key.
 | https://summit.reversim.com/wiki/index.md | **Talk wiki.** Topics, years, speakers, technologies. Start here for questions about content. |
 | https://summit.reversim.com/wiki/topics/<slug>.md | One topic: overview, themes, how it changed over the years, different views, all talks. |
 | https://summit.reversim.com/wiki/talks/<year>/<NN>-<video_id>.md | One talk: summary, key points with video links, takeaways, technologies. |
+| https://summit.reversim.com/wiki/years/<year>.md | One year: overview, themes, and all talks of that year. |
 | https://summit.reversim.com/wiki/speakers/index.md | All speakers. Each speaker page lists their talks. |
 | https://summit.reversim.com/wiki/technologies.md | Technologies and the talks that discuss them. |
 | https://summit.reversim.com/wiki/talks.jsonl | One JSON record per talk (year, topics, tags, technologies, language, type, summary). Use it for counts and charts. |
@@ -38,6 +39,9 @@ Use the wiki first, then the transcript. The wiki is in English, even for Hebrew
 3. By speaker: read `wiki/speakers/index.md`, then the speaker page.
 4. By year: read `wiki/years/<year>.md` for the themes of the year.
 5. For counts, trends, and charts: download `wiki/talks.jsonl` and compute. Do not count by hand from pages.
+   Fields: `id`, `year`, `title`, `speaker`, `youtube`, `language`, `talk_type`, `audience_level`,
+   `topics` (topic slugs), `tags`, `technologies`, `summary`, `key_points` (list of `{sec, point}`),
+   `takeaways`, `questions`, `wiki` and `transcript` (site paths of the talk's wiki page and transcript).
 6. By agenda (time slot, track, day): read `<year>.md`. It has the agenda as text.
 7. By exact words: the wiki does not have them. Search the transcripts. The site has a full-text search at
    https://summit.reversim.com/transcripts/ for people. Agents download the transcripts of candidate talks
@@ -73,6 +77,8 @@ A transcript file has a header and a body:
 
 - The wiki pages are LLM summaries of machine transcripts. Use them to find and compare talks.
   Before you quote or state a detail as fact, read the transcript paragraph at that time.
+  Each key point on a talk page starts with a time, for example `[7:53]`. The talk page has a `Transcript:` link.
+  Open the transcript and read the paragraph with that time stamp, or the paragraphs just after it.
 - The transcripts are machine-made. Names, numbers, and rare terms can be wrong.
   Do not present a quote as exact. Check important claims in the video.
 - Cite the talk title, the speaker, the year, and the video link at the time of the quote.
