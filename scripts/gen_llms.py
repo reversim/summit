@@ -87,7 +87,7 @@ def insert_image_text(body):
 
 
 TRANSCRIPTS_DIR = ROOT / "_transcripts"
-SKILL_PATH = "skills/reversim-summit/SKILL.md"
+SKILL_PATH = "skills/transcriptions/SKILL.md"
 
 
 def n_talks(talks):

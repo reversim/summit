@@ -1,5 +1,5 @@
 ---
-name: reversim-summit
+name: transcriptions
 description: Find, read, and cite talks from Reversim Summit, the Israeli software engineering conference (2013 onward). Use when a question is about a Reversim Summit talk, speaker, agenda, team, sponsors, or what was said about a topic at the summit.
 ---
 

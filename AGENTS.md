@@ -76,7 +76,7 @@ The HTML pages do not link to the transcripts.
 ### Agent skill
 
 `_skill/SKILL.md` is a skill file for agents that use the site. It tells them how to find, read, and cite talks.
-The script publishes it at `/skills/reversim-summit/SKILL.md` and links it from `llms.txt`.
+The script publishes it at `/skills/transcriptions/SKILL.md` and links it from `llms.txt`.
 Update it when you change the URL layout or the transcript format.
 
 To run it locally, build the site first:
