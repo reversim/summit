@@ -1,5 +1,6 @@
-# Introduction to node.js, by Ran Mizrahi, Reversim Summit 2013
+# Introduction to node.js
 
+- Speaker: Ran Mizrahi
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=hVyHwU1gfjg
 - Model: gemini-3.5-flash-lite

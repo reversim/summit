@@ -1,5 +1,6 @@
-# Panel Startups, moderated by Danny Cohen, Reversim Summit 2013
+# Panel Startups, moderated
 
+- Speaker: Danny Cohen
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=8go-a2KpOvE
 - Model: gemini-3.5-flash-lite

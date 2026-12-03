@@ -1,5 +1,6 @@
-# I want to cache it. Now, by Dimitri Krassovski & Eugene Olshenbaum, Reversim Summit 2013
+# I want to cache it. Now
 
+- Speaker: Dimitri Krassovski & Eugene Olshenbaum
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=b-Lt5SI72cM
 - Model: gemini-3.5-flash-lite

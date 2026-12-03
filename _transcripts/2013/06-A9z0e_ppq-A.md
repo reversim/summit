@@ -1,5 +1,6 @@
-# Doing Lean in B2B, by Oren Raboy, Reversim Summit 2013
+# Doing Lean in B2B
 
+- Speaker: Oren Raboy
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=A9z0e_ppq-A
 - Model: gemini-3.5-flash-lite

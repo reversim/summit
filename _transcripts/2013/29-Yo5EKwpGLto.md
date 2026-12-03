@@ -1,5 +1,6 @@
-# Streaming BI, by Haggai Sachar, Reversim Summit 2013
+# Streaming BI
 
+- Speaker: Haggai Sachar
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=Yo5EKwpGLto
 - Model: gemini-3.5-flash-lite

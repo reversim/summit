@@ -1,5 +1,6 @@
-# Distirbuted - reinventing the workplace, by Yoav Farhi, Reversim Summit 2013
+# Distirbuted - reinventing the workplace
 
+- Speaker: Yoav Farhi
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=rH7foZ2WiwY
 - Model: gemini-3.5-flash-lite

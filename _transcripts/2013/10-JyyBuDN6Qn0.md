@@ -1,5 +1,6 @@
-# Big data in the cloud, by Nati Shalom, Reversim Summit 2013
+# Big data in the cloud
 
+- Speaker: Nati Shalom
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=JyyBuDN6Qn0
 - Model: gemini-3.5-flash-lite

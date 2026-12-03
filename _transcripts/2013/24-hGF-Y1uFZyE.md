@@ -1,5 +1,6 @@
-# Kenshoo and the GreenPlum, by Lior Harel, Reversim Summit 2013
+# Kenshoo and the GreenPlum
 
+- Speaker: Lior Harel
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=hGF-Y1uFZyE
 - Model: gemini-3.5-flash-lite

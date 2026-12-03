@@ -1,5 +1,6 @@
-# Defensive Programming, by Lior Sion, Reversim Summit 2013
+# Defensive Programming
 
+- Speaker: Lior Sion
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=NcXEBc3dX5A
 - Model: gemini-3.5-flash-lite

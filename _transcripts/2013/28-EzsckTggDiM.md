@@ -1,5 +1,6 @@
-# River - A data flow management infrastructure, by Harel Ben Attia, Reversim Summit 2013
+# River - A data flow management infrastructure
 
+- Speaker: Harel Ben Attia
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=EzsckTggDiM
 - Model: gemini-3.5-flash-lite

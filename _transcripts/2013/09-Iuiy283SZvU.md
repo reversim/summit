@@ -1,5 +1,6 @@
-# Data, Design, Meaning, by Idan Gazit, Reversim Summit 2013
+# Data, Design, Meaning
 
+- Speaker: Idan Gazit
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=Iuiy283SZvU
 - Model: gemini-3.5-flash-lite

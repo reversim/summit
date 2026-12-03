@@ -1,5 +1,6 @@
-# Lazy Developer Zen, by Eran Sandler, Reversim Summit 2013
+# Lazy Developer Zen
 
+- Speaker: Eran Sandler
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=Y-IfitsRbqc
 - Model: gemini-3.5-flash-lite

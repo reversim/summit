@@ -1,5 +1,6 @@
-# Panel Final Class, moderated by Gili Nachum, Reversim Summit 2013
+# Panel Final Class, moderated
 
+- Speaker: Gili Nachum
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=ObVGae8w3Xc
 - Model: gemini-3.5-flash-lite

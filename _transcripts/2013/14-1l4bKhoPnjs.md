@@ -1,5 +1,6 @@
-# QA without QA, by Uri Nativ, Reversim Summit 2013
+# QA without QA
 
+- Speaker: Uri Nativ
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=1l4bKhoPnjs
 - Model: gemini-3.5-flash-lite

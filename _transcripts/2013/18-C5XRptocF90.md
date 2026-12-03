@@ -1,5 +1,6 @@
-# Building a web infrastructure for 10M user, by Yoav Abrahami, Reversim Summit 2013
+# Building a web infrastructure for 10M user
 
+- Speaker: Yoav Abrahami
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=C5XRptocF90
 - Model: gemini-3.5-flash-lite

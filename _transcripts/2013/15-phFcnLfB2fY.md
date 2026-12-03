@@ -1,5 +1,6 @@
-# Continuous Deployment at scale, by Itai Hochman, Reversim Summit 2013
+# Continuous Deployment at scale
 
+- Speaker: Itai Hochman
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=phFcnLfB2fY
 - Model: gemini-3.5-flash-lite

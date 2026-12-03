@@ -1,5 +1,6 @@
-# Products have feelings too, by Iris Shoor, Reversim Summit 2013
+# Products have feelings too
 
+- Speaker: Iris Shoor
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=EBCDGVzg2H4
 - Model: gemini-3.5-flash-lite

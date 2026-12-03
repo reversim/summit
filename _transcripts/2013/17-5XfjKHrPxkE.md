@@ -1,5 +1,6 @@
-# Building Lightweight Products, by Uri Lavi, Reversim Summit 2013
+# Building Lightweight Products
 
+- Speaker: Uri Lavi
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=5XfjKHrPxkE
 - Model: gemini-3.5-flash-lite

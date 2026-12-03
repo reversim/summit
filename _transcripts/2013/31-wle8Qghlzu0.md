@@ -1,5 +1,6 @@
-# To provide & serve...content, by Roy Benyosef, Reversim Summit 2013
+# To provide & serve...content
 
+- Speaker: Roy Benyosef
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=wle8Qghlzu0
 - Model: gemini-3.5-flash-lite

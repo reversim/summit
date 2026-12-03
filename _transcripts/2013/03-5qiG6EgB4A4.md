@@ -1,5 +1,6 @@
-# How To Fuckup, by Yosi Taguri, Reversim Summit 2013
+# How To Fuckup
 
+- Speaker: Yosi Taguri
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=5qiG6EgB4A4
 - Model: gemini-3.5-flash-lite

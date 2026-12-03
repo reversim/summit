@@ -1,5 +1,6 @@
-# Vagrant and Puppet, your ops sketching board, by Ronen Narkis, Reversim Summit 2013
+# Vagrant and Puppet, your ops sketching board
 
+- Speaker: Ronen Narkis
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=R8CD97SE6Eg
 - Model: gemini-3.5-flash-lite

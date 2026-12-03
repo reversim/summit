@@ -1,5 +1,6 @@
-# Android App to the challenge, by Udi Cohen, Reversim Summit 2013
+# Android App to the challenge
 
+- Speaker: Udi Cohen
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=f-C9BJtkfbU
 - Model: gemini-3.5-flash-lite

@@ -1,5 +1,6 @@
-# Building Network and Battery Efficient Apps, by Ran Nachmani, Reversim Summit 2013
+# Building Network and Battery Efficient Apps
 
+- Speaker: Ran Nachmani
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=EHgtBq2zz4Q
 - Model: gemini-3.5-flash-lite

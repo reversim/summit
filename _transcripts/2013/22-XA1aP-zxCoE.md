@@ -1,5 +1,6 @@
-# Panel Are we an industry or just a bunch of companies, moderated by Ori Lahav, Reversim Summit 2013
+# Panel Are we an industry or just a bunch of companies, moderated
 
+- Speaker: Ori Lahav
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=XA1aP-zxCoE
 - Model: gemini-3.5-flash-lite

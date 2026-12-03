@@ -1,5 +1,6 @@
-# The Mathematical Side of User Happiness, by Roee Adler, Reversim Summit 2013
+# The Mathematical Side of User Happiness
 
+- Speaker: Roee Adler
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=QvMjIi3N1XA
 - Model: gemini-3.5-flash-lite

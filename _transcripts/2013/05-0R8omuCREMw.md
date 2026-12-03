@@ -1,5 +1,6 @@
-# Ember.js for Large Scale Applications, by Oren Rubin, Reversim Summit 2013
+# Ember.js for Large Scale Applications
 
+- Speaker: Oren Rubin
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=0R8omuCREMw
 - Model: gemini-3.5-flash-lite

@@ -1,5 +1,6 @@
-# Functional OOP, Clojure style, by Yoav Rubin, Reversim Summit 2013
+# Functional OOP, Clojure style
 
+- Speaker: Yoav Rubin
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=GOAX1ypl2jc
 - Model: gemini-3.5-flash-lite

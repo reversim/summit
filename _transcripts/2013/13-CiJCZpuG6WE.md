@@ -1,5 +1,6 @@
-# How Scala promotes TDD, by Shai Yalin, Reversim Summit 2013
+# How Scala promotes TDD
 
+- Speaker: Shai Yalin
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=CiJCZpuG6WE
 - Model: gemini-3.5-flash-lite

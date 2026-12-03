@@ -1,5 +1,6 @@
-# HTML5 APIs For Modern Web Apps, by Ido Green, Reversim Summit 2013
+# HTML5 APIs For Modern Web Apps
 
+- Speaker: Ido Green
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=p12xEOD4d5w
 - Model: gemini-3.5-flash-lite

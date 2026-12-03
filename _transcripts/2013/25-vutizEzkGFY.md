@@ -1,5 +1,6 @@
-# Introduction to Storm, by Shay Elkin, Reversim Summit 2013
+# Introduction to Storm
 
+- Speaker: Shay Elkin
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=vutizEzkGFY
 - Model: gemini-3.5-flash-lite

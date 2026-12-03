@@ -1,5 +1,6 @@
-# A Successful Git branching model with git-flow, by Igal Tabachnik , Reversim Summit 2013
+# A Successful Git branching model with git-flow
 
+- Speaker: Igal Tabachnik
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=qKLz4CNRBb0
 - Model: gemini-3.5-flash-lite

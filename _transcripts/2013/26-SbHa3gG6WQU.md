@@ -1,5 +1,6 @@
-# Play framework, by Andrew Skiba, Reversim Summit 2013
+# Play framework
 
+- Speaker: Andrew Skiba
 - Event: Reversim Summit 2013
 - YouTube: https://www.youtube.com/watch?v=SbHa3gG6WQU
 - Model: gemini-3.5-flash-lite
