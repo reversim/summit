@@ -43,6 +43,7 @@ author_profile: false
 <style>
 .transcript p { margin: 0 0 1em; line-height: 1.7; }
 .transcript .ts { font-family: monospace; font-size: .85em; margin-inline-end: .5em; text-decoration: none; }
+.transcript p.hit { background: rgba(255, 220, 0, .25); }
 </style>
 
 <script>
@@ -59,4 +60,13 @@ document.querySelectorAll('.transcript .ts').forEach(function (a) {
     f.scrollIntoView({behavior: 'smooth', block: 'center'});
   });
 });
+(function () {
+  var t = parseInt(new URLSearchParams(location.search).get('t'), 10);
+  if (!(t >= 0)) return;
+  var f = document.getElementById('talk-video');
+  if (f) f.src = f.src.split('?')[0] + '?enablejsapi=1&start=' + t;
+  var ps = document.querySelectorAll('.transcript .ts'), hit = null;
+  ps.forEach(function (a) { if (+a.dataset.t <= t) hit = a.parentNode; });
+  if (hit) { hit.classList.add('hit'); hit.scrollIntoView({block: 'center'}); }
+})();
 </script>
