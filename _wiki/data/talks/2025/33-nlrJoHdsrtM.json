@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker explores the hidden complexities of time management in software engineering, sparked by a bizarre bug related to time zones. The talk reveals that standard functions like datetime.now() rely not on governments or tech giants, but on a small group of volunteers maintaining the Time Zone Database. The audience learns about the historical and political chaos behind time zones, how different programming languages handle time, and why developers should never make simplistic assumptions about time. Ultimately, the speaker highlights the fragility of this critical internet infrastructure and provides practical advice for handling time in code safely.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "A strange bug involving a precise time discrepancy of two hours, 20 minutes, and 54 seconds led the speaker to investigate the complexities of time zones."
+  },
+  {
+   "sec": 60,
+   "point": "While developers would prefer everything to be in UTC or Unix time, reality involves complex rules like daylight saving time and leap years."
+  },
+  {
+   "sec": 120,
+   "point": "The Time Zone Database (TZDB) is managed by a small group of volunteers, including computer science professors and astronomers, rather than governments."
+  },
+  {
+   "sec": 182,
+   "point": "When a government changes its time zone, volunteers update the database, which then propagates through operating systems, Docker images, and programming languages differently."
+  },
+  {
+   "sec": 244,
+   "point": "Historical time regulations in Israel, such as transitioning between Gregorian and Hebrew calendars, created unique complications for calculating daylight saving time."
+  },
+  {
+   "sec": 304,
+   "point": "The speaker concludes by advising developers not to make naive assumptions about time and to use well-maintained libraries."
+  }
+ ],
+ "takeaways": [
+  "Never assume time zones and daylight saving rules are static or handled uniformly across different programming languages and environments.",
+  "Be cautious when relying on deprecated date and time libraries in production systems.",
+  "Understand how and where time flows and is parsed within your application's architecture."
+ ],
+ "tags": [
+  "datetime",
+  "history",
+  "infrastructure",
+  "software bugs",
+  "time zones"
+ ],
+ "technologies": [
+  "Python",
+  "Java",
+  "JavaScript",
+  "Git",
+  "Docker",
+  "Linux"
+ ],
+ "questions": [
+  "How do different programming languages handle system time and time zone lookups?",
+  "Who actually maintains the global Time Zone Database and how do updates reach production environments?",
+  "What are the best practices for handling time and daylight saving shifts reliably in modern applications?"
+ ],
+ "id": "2025/33-nlrJoHdsrtM",
+ "year": 2025,
+ "title": "The Secret Masters of Time: Who Really Controls Your datetime.now()?",
+ "speaker": "Alon Wolenitz",
+ "youtube": "https://www.youtube.com/watch?v=nlrJoHdsrtM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00117
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker explores fundamental web security concepts through accessible examples, demonstrating how vulnerabilities like code injection and cross-site scripting occur. The main argument is that understanding basic hacking principles helps developers write significantly more robust and secure applications. Through live demonstrations, the audience learns how dangerous insecure string evaluation and lack of sanitization can be, and how to prevent them.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 135,
+   "point": "The speaker humorously warns about the legal consequences of unauthorized website hacking under the computer law."
+  },
+  {
+   "sec": 256,
+   "point": "Developers should learn hacking not to break things, but to understand how to build resilient applications."
+  },
+  {
+   "sec": 498,
+   "point": "The speaker introduces server-side code injection vulnerabilities, demonstrating how using eval with user input compromises the server."
+  },
+  {
+   "sec": 866,
+   "point": "Static code analysis tools should be integrated into the build process to catch dangerous constructs like eval automatically."
+  },
+  {
+   "sec": 991,
+   "point": "Command injection occurs when applications insecurely execute strings as operating system commands."
+  },
+  {
+   "sec": 1177,
+   "point": "Validation and sanitization are essential defenses to ensure untrusted user input never reaches the core application safely."
+  },
+  {
+   "sec": 1424,
+   "point": "Cross-site scripting (XSS) remains prevalent and dangerous, allowing attackers to execute arbitrary scripts in victims' browsers."
+  }
+ ],
+ "takeaways": [
+  "Always incorporate static code analysis into your build pipeline to catch dangerous functions like eval.",
+  "Treat all incoming user data as untrusted by applying strict validation and sanitization.",
+  "Avoid using regular expressions for complex tasks like email validation and rely on tested validation libraries instead."
+ ],
+ "tags": [
+  "code injection",
+  "input validation",
+  "javascript",
+  "static analysis",
+  "web security",
+  "xss"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Node.js",
+  "Express",
+  "PHP",
+  "Python",
+  "Go",
+  "Visual Studio Code"
+ ],
+ "questions": [
+  "How can I prevent server-side code injection when dealing with dynamic string evaluation?",
+  "What is the difference between input validation and sanitization, and when should I use each?",
+  "How do stored and reflected XSS vulnerabilities differ, and what are the best ways to mitigate them?"
+ ],
+ "id": "2018/34-kCoaNTayKEE",
+ "year": 2018,
+ "title": "Web security",
+ "speaker": "Ran Bar Zik",
+ "youtube": "https://www.youtube.com/watch?v=kCoaNTayKEE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00223
+}

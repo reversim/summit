@@ -1,0 +1,53 @@
+{
+ "overview": "The Reversim community frequently addresses the tension between rapid feature delivery and the accumulation of technical debt, emphasizing that messy code and architectural decay often stem from time pressure, fear, and lack of code familiarity. Speakers highlight that avoiding premature over-engineering, embracing continuous refactoring, and maintaining rigorous testing are essential for keeping systems sustainable.",
+ "evolution": "Over the years, talks on technical debt have shifted from low-level code mechanics and testing practices in earlier years (2013-2016) toward broader architectural strategies, refactoring patterns, and organizational debt management in later years (2017-2024).",
+ "themes": [
+  {
+   "name": "Legacy Code Refactoring",
+   "description": "Strategies and step-by-step methodologies for safely untangling, refactoring, and modernizing legacy codebases.",
+   "talks": [
+    "2013/08-NcXEBc3dX5A",
+    "2015/48-pN40_0waGVw",
+    "2017/10-k16gXpiQNjc",
+    "2018/36-TK_u496ZE4Q",
+    "2022/38-X3dGfpK8Ey4"
+   ]
+  },
+  {
+   "name": "Code Quality and Design Principles",
+   "description": "Applying design principles, component architecture, and refactoring tools to prevent technical debt and maintain clean code.",
+   "talks": [
+    "2016/12-D9vFLE3lR-0",
+    "2018/11-OlYURxvOReI",
+    "2018/18-4TeRRxxAhUI",
+    "2019/31-4hhRDiWVOg0",
+    "2022/07-48nIJc1ek8o",
+    "2024/19-V2W_D2s_0bw"
+   ]
+  },
+  {
+   "name": "Testing and Static Analysis",
+   "description": "Utilizing unit tests, static code analysis, and model-based testing to catch defects and enable confident refactoring.",
+   "talks": [
+    "2014/54-kl0BOJ8xu3U",
+    "2016/55-lsM346P9-K8",
+    "2024/20-ZPDgqJKocvs",
+    "2024/42-WWbdSvEr-Tg"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2015/48-pN40_0waGVw",
+  "2018/36-TK_u496ZE4Q",
+  "2022/38-X3dGfpK8Ey4"
+ ],
+ "related": [
+  "software-engineering",
+  "architecture",
+  "agile",
+  "testing",
+  "developer-experience"
+ ],
+ "n_talks": 41
+}

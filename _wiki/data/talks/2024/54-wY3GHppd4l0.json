@@ -1,0 +1,74 @@
+{
+ "summary": "This talk explores the practical journey of designing, building, and validating a Disaster Recovery Plan (DRP) for a high-scale startup. The speaker details a seven-step methodology starting from business impact analysis and defining Recovery Point and Time Objectives to technical implementation using Terraform and managing AWS regional constraints. The audience learns how to balance the cost and complexity of multi-region architectures while ensuring system resilience.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 204,
+   "point": "The first step of building a DRP is analyzing business impact and identifying potential disasters such as regional outages or security breaches."
+  },
+  {
+   "sec": 331,
+   "point": "Teams must define Recovery Point Objective (RPO) and Recovery Time Objective (RTO) targets, balancing financial costs against acceptable downtime and data loss."
+  },
+  {
+   "sec": 530,
+   "point": "DRP architectural strategies range from active-active setups to backup-and-restore and pilot light approaches depending on budget and recovery speed needs."
+  },
+  {
+   "sec": 723,
+   "point": "Stateful components like PostgreSQL databases require cross-region replicas to meet strict RPO requirements."
+  },
+  {
+   "sec": 979,
+   "point": "Global cloud services often rely on regional control planes, meaning developers must consider service limitations when designing for disaster recovery."
+  },
+  {
+   "sec": 1177,
+   "point": "Infrastructure-as-code tools like Terraform help automate multi-region environments by using modular configurations and deployment flags."
+  },
+  {
+   "sec": 1316,
+   "point": "Testing the DRP execution plan on staging environments or new customer setups is critical before facing a real production outage."
+  },
+  {
+   "sec": 1510,
+   "point": "Chaos engineering and resilience testing tools help validate system stability against smaller, non-catastrophic failures."
+  }
+ ],
+ "takeaways": [
+  "Define clear RPO and RTO metrics aligned with business agreements before writing any disaster recovery code.",
+  "Evaluate cloud service control plane limitations to avoid unexpected single points of failure during regional outages.",
+  "Maintain thorough documentation of the DRP execution steps so that team members can operate it smoothly under pressure."
+ ],
+ "tags": [
+  "aws",
+  "cloud architecture",
+  "devops",
+  "disaster recovery",
+  "high availability",
+  "infrastructure as code",
+  "resilience"
+ ],
+ "technologies": [
+  "AWS",
+  "Terraform",
+  "PostgreSQL",
+  "Redis",
+  "Kubernetes",
+  "Docker"
+ ],
+ "questions": [
+  "How do you choose between active-active and pilot-light disaster recovery architectures for a startup budget?",
+  "What is the difference between data plane and control plane operations when designing multi-region cloud systems?",
+  "How can you maintain and test a disaster recovery environment so it doesn't become stale over time?"
+ ],
+ "id": "2024/54-wY3GHppd4l0",
+ "year": 2024,
+ "title": "Building Resilience: A Journey of Crafting and Validating Our DR Plan",
+ "speaker": "Yedidya Schwartz",
+ "youtube": "https://www.youtube.com/watch?v=wY3GHppd4l0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0024
+}

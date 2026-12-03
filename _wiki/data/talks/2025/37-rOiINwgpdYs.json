@@ -1,0 +1,61 @@
+{
+ "summary": "This talk explores how to effectively analyze business trends and evaluate campaign performance using statistical methods. The speaker explains the limitations of simple absolute and relative changes when dealing with day-to-day data volatility. By introducing rolling averages and standard scores, the audience learns how to establish reliable benchmarks that automatically adjust to seasonality. Ultimately, the speaker demonstrates how standard scores provide a universal metric to monitor any KPI in real-time and accurately detect anomalies.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "Looking at raw business data on a graph helps visualize the overall pulse of the business, but absolute numbers often fail to separate true campaign success from normal daily fluctuations."
+  },
+  {
+   "sec": 73,
+   "point": "Absolute and relative changes compared to yesterday or last week are insufficient benchmarks because business cycles vary constantly."
+  },
+  {
+   "sec": 73,
+   "point": "Using a seven-day rolling average helps neutralize specific daily noise while keeping the baseline current and preventing the graph from collapsing."
+  },
+  {
+   "sec": 144,
+   "point": "Standard deviation acts as a custom ruler measuring how far data points deviate from the average, adhering to standard statistical distribution rules."
+  },
+  {
+   "sec": 205,
+   "point": "Calculating the standard score by subtracting the rolling average from yesterday's sales and dividing by the standard deviation reveals how many standard deviations away a result is."
+  },
+  {
+   "sec": 205,
+   "point": "Standard scores automatically self-adjust for both highly volatile data and slow-moving data, making them universally applicable across different metrics."
+  },
+  {
+   "sec": 275,
+   "point": "Applying standard scores to all KPIs simultaneously allows teams to monitor the entire value chain in real-time and immediately spot anomalies."
+  }
+ ],
+ "takeaways": [
+  "Use rolling averages instead of fixed historical comparisons to neutralize weekly seasonality and noise.",
+  "Calculate standard scores to normalize metrics and accurately judge whether a performance spike is statistically significant.",
+  "Apply standard scores universally across different business KPIs to automate anomaly detection in real-time."
+ ],
+ "tags": [
+  "anomaly detection",
+  "data analysis",
+  "kpi tracking",
+  "statistics",
+  "trend analysis"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I evaluate campaign performance when daily business traffic naturally fluctuates throughout the week?",
+  "What is the best way to normalize different business metrics so they can be monitored using a single threshold?",
+  "How do standard scores help automatically adjust benchmarks for both volatile and stable data streams?"
+ ],
+ "id": "2025/37-rOiINwgpdYs",
+ "year": 2025,
+ "title": "Standard Score for Trend Analysis",
+ "speaker": "Guy Louzon",
+ "youtube": "https://www.youtube.com/watch?v=rOiINwgpdYs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00115
+}

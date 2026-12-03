@@ -1,0 +1,57 @@
+{
+ "summary": "This ignite talk presents a curated list of influential video lectures that every software developer should watch. The speaker guides the audience through historical milestones, software design philosophies, language-specific deep dives, and iconic presentations. Through these recommendations, the speaker emphasizes the value of learning from historical demos, understanding engineering principles, and studying language design. Ultimately, the audience learns how watching seminal tech lectures can profoundly shape their perspective on software development.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces the concept of learning through video lectures instead of traditional mediums like books and blog posts."
+  },
+  {
+   "sec": 75,
+   "point": "The speaker highlights 'The Mother of all Demos' from 1968 and its significance in shifting the paradigm of what computers are meant for."
+  },
+  {
+   "sec": 135,
+   "point": "The talk discusses software design principles and distinguishes between concepts like simple versus easy using influential community lectures."
+  },
+  {
+   "sec": 199,
+   "point": "The speaker explores three Java-related lectures that cover the good, the bad, and the ugly aspects of language and API design."
+  },
+  {
+   "sec": 260,
+   "point": "The talk touches upon JavaScript history and concludes with the revolutionary iPhone introduction lecture by Steve Jobs."
+  }
+ ],
+ "takeaways": [
+  "Study historical foundational demos to understand the roots of modern computing paradigms.",
+  "Explore talks on software design to better distinguish between simple and complex architectures.",
+  "Learn from post-mortems and design stories of mainstream programming languages and their APIs."
+ ],
+ "tags": [
+  "history of computing",
+  "java",
+  "javascript",
+  "software design",
+  "software engineering",
+  "tech talks"
+ ],
+ "technologies": [
+  "Java",
+  "JavaScript"
+ ],
+ "questions": [
+  "Which historical video lectures are considered essential viewing for software developers?",
+  "What can developers learn from studying the design and evolution of programming languages like Java and JavaScript?",
+  "How do foundational tech demos influence modern software engineering principles?"
+ ],
+ "id": "2014/30-TNpQzMX30yQ",
+ "year": 2014,
+ "title": "Ignites - Top video lectures that every developer should see",
+ "speaker": "Yoav Rubin",
+ "youtube": "https://www.youtube.com/watch?v=TNpQzMX30yQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

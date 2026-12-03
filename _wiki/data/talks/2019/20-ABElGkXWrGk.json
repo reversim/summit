@@ -1,0 +1,65 @@
+{
+ "summary": "This talk explores the psychological roots of procrastination and how our evolutionary brain struggles with modern tasks. The speaker explains that our brains are still wired with primitive reward mechanisms that favor instant gratification over long-term goals. To combat procrastination, the speaker suggests breaking large tasks down into extremely small, manageable steps that trigger the same dopamine rewards as video games. Through this approach, individuals can trick their brains into completing difficult work.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Evolution is responsible for our behavior, having programmed us primarily to survive and reproduce."
+  },
+  {
+   "sec": 74,
+   "point": "The brain releases dopamine as a reward when we engage in survival-related activities like eating or reproducing."
+  },
+  {
+   "sec": 143,
+   "point": "Modern life requires us to do unpleasant tasks like studying and paying taxes, but our evolution has not provided an update for these incentives."
+  },
+  {
+   "sec": 207,
+   "point": "The instinctive part of our brain acts like a baby that only understands immediate gratification and cannot comprehend long-term future benefits."
+  },
+  {
+   "sec": 279,
+   "point": "Evolution also rewarded goal achievement, a mechanism that modern games and apps heavily exploit to become addictive."
+  },
+  {
+   "sec": 414,
+   "point": "When choosing between a complex task like a thesis and playing a game, the brain naturally chooses the game because it offers clear, short, and immediately rewarding steps."
+  },
+  {
+   "sec": 536,
+   "point": "To trick procrastination, we must hack our workflow by making big tasks resemble the structure of a video game."
+  },
+  {
+   "sec": 601,
+   "point": "Instead of setting overwhelming goals, break tasks down into micro-tasks, such as writing a tiny fixed amount of words at a specific time."
+  }
+ ],
+ "takeaways": [
+  "Accept that your brain naturally seeks instant gratification and cannot be reasoned with regarding distant future rewards.",
+  "Break down large and intimidating projects into extremely small, well-defined micro-tasks.",
+  "Cross off completed micro-tasks to give your brain a dopamine boost and build momentum for the next step."
+ ],
+ "tags": [
+  "brain chemistry",
+  "habits",
+  "motivation",
+  "procrastination",
+  "productivity",
+  "psychology"
+ ],
+ "technologies": [],
+ "questions": [
+  "Why do humans naturally procrastinate on important long-term tasks?",
+  "How can I break down overwhelming software development tasks into manageable pieces to maintain high motivation?"
+ ],
+ "id": "2019/20-ABElGkXWrGk",
+ "year": 2019,
+ "title": "אני אכתוב את זה מחר: לחיות עם דחיינות (חלקי)",
+ "speaker": "דורון פישלר",
+ "youtube": "https://www.youtube.com/watch?v=ABElGkXWrGk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00152
+}

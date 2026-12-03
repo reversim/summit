@@ -1,0 +1,90 @@
+{
+ "overview": "The Reversim community's discussions on infrastructure span everything from bare-metal servers, custom hardware tinkering, and operating system design to cloud architecture, containerization, and orchestration. A recurring theme across these talks is the vital importance of treating infrastructure and operations work with the same rigorous engineering, automation, and testing standards applied to application development. Speakers emphasize that robust automation, declarative workflows, and infrastructure portability prevent vendor lock-in and operational chaos.",
+ "evolution": "In the early years (2013-2015), talks focused heavily on foundational cloud migration, configuration management tools like Puppet and Ansible, early container adoption with Docker, and custom workflow engines. By 2016-2019, the discourse matured toward microservices infrastructure, serverless architectures, Kubernetes orchestration, and applying DevOps principles to specialized domains like data science and machine learning. In the 2020-2025 period, talks increasingly tackled advanced resilience patterns, multi-architecture container builds for ARM and x86, performance optimization via eBPF and hardware analysis, and specialized infrastructure for AI workloads.",
+ "themes": [
+  {
+   "name": "Cloud, Containers, and Orchestration",
+   "description": "Explores the transition to cloud environments, containerization platforms, and orchestration tools like Docker, Kubernetes, and Mesos Marathon.",
+   "talks": [
+    "2013/10-JyyBuDN6Qn0",
+    "2014/39-iLrw_c4tXx0",
+    "2014/51-DtspTq7yFPk",
+    "2015/02-9z8safOdyFE",
+    "2016/49-RjNV6Iw6uME",
+    "2019/02-T7x4fC-9H9c",
+    "2020/03-n3z7u79VSkM",
+    "2021/12-Fi-jIiI6IM0",
+    "2024/15-QjYo8eJj0tg",
+    "2024/48-kwACp1K_yrQ"
+   ]
+  },
+  {
+   "name": "Hardware, IoT, and Physical Computing",
+   "description": "Examines hobbyist and engineering projects bridging physical devices, microcontrollers, custom hardware, and IoT protocols.",
+   "talks": [
+    "2014/03-dzN88byWM-0",
+    "2016/47-gzLFDc65VEY",
+    "2017/52-rjvmdwOogqY",
+    "2018/16-X8AgwnoYWmw",
+    "2022/29-LhenT8G5hVc",
+    "2022/53-x8Fd5qpIogM",
+    "2022/54-ib6Tz7JbRDs",
+    "2022/55-_ajfVpwXdTA",
+    "2024/29-5o7UNB4eptk",
+    "2025/07-6olanhgSjAk"
+   ]
+  },
+  {
+   "name": "Configuration, Deployment, and Internal Platforms",
+   "description": "Discusses unified CI/CD pipelines, configuration management, secrets management, and building self-service internal developer platforms.",
+   "talks": [
+    "2013/32-R8CD97SE6Eg",
+    "2014/17-h02GppHlZQg",
+    "2015/05-KT1blvwXzL8",
+    "2015/45-S6QomjOdAC0",
+    "2016/20-AT1M_MDDJKo",
+    "2016/24-H5Yo5a8SG6g",
+    "2017/61-hsNxTW8v_bc",
+    "2018/26-AUqQdzWc2Yc",
+    "2019/45-GXx2Fl2AtzA"
+   ]
+  },
+  {
+   "name": "System Performance, Memory, and Low-Level Architecture",
+   "description": "Investigates operating system internals, processor analysis, memory management, key-value stores, and GPU acceleration.",
+   "talks": [
+    "2014/23-oOQ0XQZK0WY",
+    "2016/06-2_ueSCacllY",
+    "2018/59-Tolv2Za-MyY",
+    "2019/51-NabAgEgopLs",
+    "2021/07-EX-cYcThGK4",
+    "2021/23-HQiCPwfBWwQ",
+    "2022/13-PuyuDvWhH4E",
+    "2022/36-9og0WmsEXW8",
+    "2025/33-nlrJoHdsrtM"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some speakers argue for the economic necessity and portability of public cloud infrastructures, while others evaluate private data center deployments against cloud assumptions around costs and scalability.",
+   "talks": [
+    "2013/10-JyyBuDN6Qn0",
+    "2019/25-2LcRJd3Mq5E"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/39-iLrw_c4tXx0",
+  "2016/49-RjNV6Iw6uME",
+  "2019/02-T7x4fC-9H9c"
+ ],
+ "related": [
+  "devops",
+  "cloud",
+  "distributed-systems",
+  "scalability",
+  "microservices"
+ ],
+ "n_talks": 53
+}

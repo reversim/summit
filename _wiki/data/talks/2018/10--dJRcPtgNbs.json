@@ -1,0 +1,63 @@
+{
+ "summary": "This talk explores how neurobiology, specifically the hormone oxytocin, influences user trust, love, and engagement with software products. The speaker argues that instead of purely focusing on short-term conversion metrics, developers and product creators should design user experiences that foster emotional connection and long-term relationships akin to a marriage. Through research examples and practical product strategies, the audience learns how to leverage visuals, onboarding funnels, messaging, and branding to naturally increase user oxytocin and retention.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 77,
+   "point": "The talk focuses on the neurobiology of users and how to trigger feelings of love, affection, and trust toward software products."
+  },
+  {
+   "sec": 286,
+   "point": "The human brain functions similarly to a network of neurons communicating via neurotransmitters across synaptic gaps."
+  },
+  {
+   "sec": 353,
+   "point": "Oxytocin is highlighted as the primary neurotransmitter linked to love, trust, empathy, and social bonding."
+  },
+  {
+   "sec": 673,
+   "point": "Visual and auditory stimuli can trigger oxytocin pulses in humans, which can positively impact product onboarding, retention, and willingness to share."
+  },
+  {
+   "sec": 1241,
+   "point": "Onboarding funnels can be optimized using the 'give and take' psychological approach to build initial trust before asking for commitments."
+  },
+  {
+   "sec": 1432,
+   "point": "Brand elements and nostalgic or friendly imagery help elevate user oxytocin levels and create positive emotional associations."
+  },
+  {
+   "sec": 1626,
+   "point": "Socialization and data analysis over longer time horizons help software teams understand user retention as an ongoing relationship rather than a single interaction."
+  }
+ ],
+ "takeaways": [
+  "Design onboarding funnels that provide value or ask small favors first to build trust through the give-and-take principle.",
+  "Use friendly faces and positive visual elements to naturally induce positive emotional responses in users.",
+  "Evaluate user data and retention over long intervals like months rather than just weekly sprints to understand true product adoption."
+ ],
+ "tags": [
+  "branding",
+  "onboarding",
+  "product management",
+  "psychology",
+  "user engagement",
+  "user retention",
+  "ux ui"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can product developers ethically apply psychological triggers like oxytocin to improve user retention?",
+  "What are effective ways to structure an onboarding funnel to build trust early?",
+  "How do visual elements and brand design impact user engagement from a neurological perspective?"
+ ],
+ "id": "2018/10--dJRcPtgNbs",
+ "year": 2018,
+ "title": "UX/UI and the Trusting Brain",
+ "speaker": "Jonathan Saring",
+ "youtube": "https://www.youtube.com/watch?v=-dJRcPtgNbs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00239
+}

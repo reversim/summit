@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker discusses how organizations can achieve exponential growth by creating 'multipliers,' which are consistent changes in the rate at which value and impact are created. The main argument is that helping individuals expand their circle of influence by shifting their locus of control from external to internal is key to driving these multipliers. The audience learns practical techniques, such as responding to complaints with curiosity rather than judgment and asking targeted questions, to help team members take ownership and enact meaningful change.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 63,
+   "point": "Companies aiming for significant growth need to think in terms of multipliers that fundamentally change the rate of value creation."
+  },
+  {
+   "sec": 258,
+   "point": "A person's circle of influence encompasses the things they believe they can affect, and expanding this circle drives organizational impact."
+  },
+  {
+   "sec": 383,
+   "point": "Locus of control in psychology describes whether people attribute outcomes to internal abilities or external circumstances."
+  },
+  {
+   "sec": 507,
+   "point": "Shifting an individual's mindset from an external to an internal locus of control naturally expands their circle of influence."
+  },
+  {
+   "sec": 584,
+   "point": "Complaints are often driven by an external locus of control, but they represent valuable opportunities to identify gaps and spark change."
+  },
+  {
+   "sec": 708,
+   "point": "Instead of being judgmental toward complaints, we should adopt a mindset of curiosity to understand the root issues."
+  },
+  {
+   "sec": 1037,
+   "point": "Using the 'double-click' technique by parsing statements word-by-word helps uncover the specific problems behind vague complaints."
+  },
+  {
+   "sec": 1467,
+   "point": "True empowerment requires believing that anyone, regardless of their position or authority, has the power to create change."
+  }
+ ],
+ "takeaways": [
+  "Treat complaints as opportunities for improvement rather than annoyances.",
+  "Be curious instead of judgmental when listening to others describe problems.",
+  "Ask probing questions to help team members shift from an external to an internal locus of control.",
+  "Break down broad complaints into specific, actionable problems through deeper questioning."
+ ],
+ "tags": [
+  "communication",
+  "culture",
+  "leadership",
+  "management",
+  "mindset",
+  "problem solving",
+  "team growth"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can managers help team members take ownership instead of blaming external factors?",
+  "What techniques can be used to unpack vague complaints into actionable insights?",
+  "How do organizational multipliers contribute to exponential growth?"
+ ],
+ "id": "2021/17-81UAsPwhdO4",
+ "year": 2021,
+ "title": "Lets Talk About Multipliers",
+ "speaker": "Iftach Bar",
+ "youtube": "https://www.youtube.com/watch?v=81UAsPwhdO4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker explores the hidden financial costs of architectural decisions in large-scale cloud systems. Through a real-world financial transaction processing system example, the speaker illustrates how moving from a monolith to distributed microservices introduces unexpected expenses like cross-AZ network traffic, encryption overhead, and capacity mismatches. The audience learns a practical framework based on service granularity and management level to design cost-aware architectures from day one.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 464,
+   "point": "The system started as a simple, cost-effective monolith when traffic and scale were low."
+  },
+  {
+   "sec": 888,
+   "point": "As traffic scaled with high workload variance, the monolith resulted in heavy over-provisioning and lower cost-effectiveness."
+  },
+  {
+   "sec": 1372,
+   "point": "Breaking the system into microservices improved flexibility and availability, but introduced unexpected networking and infrastructure costs."
+  },
+  {
+   "sec": 1490,
+   "point": "Cross-AZ communication and internal data shuffling in distributed systems can double data transfer expenses if left unoptimized."
+  },
+  {
+   "sec": 1613,
+   "point": "Multi-threaded encryption key caching issues led to quadratic cost increases in key management services."
+  },
+  {
+   "sec": 1683,
+   "point": "Serverless and managed services can reduce costs for low-utilization components, but understanding the billing metric is crucial to avoid expensive traps."
+  },
+  {
+   "sec": 1748,
+   "point": "Architectures should be evaluated along two dimensions: service granularity and management level to maintain cost awareness."
+  }
+ ],
+ "takeaways": [
+  "Monitor cloud usage and cost reports regularly to catch architectural cost inefficiencies early.",
+  "Evaluate workload variance before choosing between a monolith and distributed microservices.",
+  "Understand the exact billing metrics of serverless and managed cloud services before adoption."
+ ],
+ "tags": [
+  "aws",
+  "cloud architecture",
+  "cost optimization",
+  "distributed systems",
+  "microservices",
+  "serverless"
+ ],
+ "technologies": [
+  "AWS",
+  "Kubernetes",
+  "Kafka",
+  "OpenSearch",
+  "DynamoDB",
+  "Lambda",
+  "TimeScaleDB"
+ ],
+ "questions": [
+  "When is the right time to transition a monolithic cloud application into microservices from a cost perspective?",
+  "How can you prevent hidden cross-AZ and data transfer expenses in distributed architectures?",
+  "What factors should be considered when deciding whether to use serverless services versus provisioned clusters?"
+ ],
+ "id": "2025/54-n53OrKRjHUI",
+ "year": 2025,
+ "title": "Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags",
+ "speaker": "Devora Roth Goldshmidt",
+ "youtube": "https://www.youtube.com/watch?v=n53OrKRjHUI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00228
+}

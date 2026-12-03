@@ -1,0 +1,61 @@
+{
+ "summary": "This talk humorously explores the concept of vibe coding, where software is created purely through prompting language models without understanding or writing the actual code. Through a musical and satirical performance, the speakers demonstrate the chaotic reality of letting AI handle everything from UI design to API creation. The audience learns about the pitfalls of blindly trusting AI-generated code, including security vulnerabilities, broken UX, and out-of-control token budgets.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speakers introduce the trendy concept of vibe coding, joking about having years of experience in writing software without knowing how to code."
+  },
+  {
+   "sec": 67,
+   "point": "They present a comedic song about how anyone can build software simply by chatting with an AI until it seemingly works."
+  },
+  {
+   "sec": 128,
+   "point": "When trying to center a button and facing CSS issues, the first rule of vibe coding is established: never touch the code yourself, just rely on prompts."
+  },
+  {
+   "sec": 191,
+   "point": "Attempting to implement a dark mode leads to broken UI elements, but the philosophy dictates blindly accepting all AI changes and deploying anyway."
+  },
+  {
+   "sec": 254,
+   "point": "Exposing a profile API using AI generation results in critical security vulnerabilities and data leaks."
+  },
+  {
+   "sec": 317,
+   "point": "The consequences of vibe coding catch up as performance drops, security issues hit the news, and the AI token budget runs out."
+  }
+ ],
+ "takeaways": [
+  "Do not blindly trust AI-generated code without reviewing it for security and correctness.",
+  "Ignoring fundamental software engineering practices and letting AI handle everything leads to broken production environments.",
+  "Relying solely on prompts can quickly drain your budget and ruin user experience."
+ ],
+ "tags": [
+  "ai coding",
+  "development practices",
+  "humor",
+  "prompt engineering",
+  "software security"
+ ],
+ "technologies": [
+  "CSS",
+  "API",
+  "DB"
+ ],
+ "questions": [
+  "What are the risks of relying entirely on AI code generation without human code review?",
+  "How does vibe coding impact application security and performance?",
+  "When should a developer intervene in AI-generated code instead of continuing to prompt?"
+ ],
+ "id": "2025/18-RoRjItepmSo",
+ "year": 2025,
+ "title": "קידוד לפי תחושה",
+ "speaker": "Iftach Bar & Yoni Tsafir",
+ "youtube": "https://www.youtube.com/watch?v=RoRjItepmSo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

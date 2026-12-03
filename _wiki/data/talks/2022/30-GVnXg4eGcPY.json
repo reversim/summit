@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares the story of how they built a successful internal community for junior developers while working at a large corporation. The main argument is that standard HR onboarding and corporate-driven events often fail to address the actual daily needs of newcomers. By organizing a peer-led community focused on practical professional, social, and career content, the organization successfully improved retention, onboarding, and engagement. The audience learns actionable strategies for supporting junior developers through community-building and mentorship rather than superficial perks.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "Junior developers often experience a difficult onboarding process characterized by isolation and irrelevant introductory content."
+  },
+  {
+   "sec": 144,
+   "point": "Corporate HR initiatives and team leaders often fail to address the real professional and social gaps that new graduates face."
+  },
+  {
+   "sec": 343,
+   "point": "The speaker initiated a peer-led community run by juniors, for juniors, to provide a safe space and practical knowledge."
+  },
+  {
+   "sec": 486,
+   "point": "Surveys revealed that juniors cared about professional growth, social connection, and taboo career topics like bonuses and promotions."
+  },
+  {
+   "sec": 752,
+   "point": "Securing executive sponsorship and funding helped scale the community and gained backing from senior leadership."
+  },
+  {
+   "sec": 935,
+   "point": "Successful sessions for juniors require accessible content, minimal jargon, practical examples, and authentic speaker advice."
+  },
+  {
+   "sec": 1130,
+   "point": "Tactics like using planted questions helped overcome passive silence and encouraged active participation during virtual sessions."
+  },
+  {
+   "sec": 1322,
+   "point": "The founders successfully passed leadership to newer juniors to ensure the community remained sustainable and relevant."
+  }
+ ],
+ "takeaways": [
+  "Establish peer-led communities to create a safe space for junior employees to ask questions and share struggles.",
+  "Structure internal content around professional skills, social bonding, and career advancement based on actual surveys.",
+  "Focus on empowering team leaders to provide better mentorship rather than relying solely on HR perks and generic onboarding videos."
+ ],
+ "tags": [
+  "career growth",
+  "community building",
+  "corporate culture",
+  "junior developers",
+  "mentorship",
+  "onboarding"
+ ],
+ "technologies": [
+  "Microsoft Teams",
+  "Azure",
+  "C#"
+ ],
+ "questions": [
+  "How can organizations improve the onboarding experience for junior developers beyond standard HR videos?",
+  "What are effective ways to transition a passive audience into active participants during internal tech sessions?",
+  "How do you maintain a developer community and successfully pass leadership to new members over time?"
+ ],
+ "id": "2022/30-GVnXg4eGcPY",
+ "year": 2022,
+ "title": "Incorporate Juniors to a Corporate: How We Built Microsoft’s Jr Developers Community",
+ "speaker": "Shay Ben Haim",
+ "youtube": "https://www.youtube.com/watch?v=GVnXg4eGcPY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00243
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker discusses the limitations of refactoring tools in the JavaScript ecosystem, specifically highlighting how manual refactoring of React components is tedious and error-prone. The talk introduces a tool called Glean, a Visual Studio Code extension designed to automate common React refactoring tasks like extracting components and converting between class and functional components. Through a live demonstration, the speaker showcases how Glean handles complex code transformations, including TypeScript support and integration with React Hooks. The main takeaway is that developers can build their own productivity tools using existing knowledge to overcome ecosystem gaps.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The JavaScript community is innovative and fast-moving, but development environments lag behind other languages regarding refactoring capabilities."
+  },
+  {
+   "sec": 99,
+   "point": "Manual refactoring tasks in React, such as extracting a few lines into a new component, require tedious boilerplate changes like managing imports and fragments."
+  },
+  {
+   "sec": 164,
+   "point": "IDE and editor creators cannot keep up with the rapid pace of frontend framework changes and ecosystem evolution."
+  },
+  {
+   "sec": 227,
+   "point": "The speaker introduces Glean, a Visual Studio Code extension built by the community to provide automated React refactoring capabilities."
+  },
+  {
+   "sec": 287,
+   "point": "A live demonstration shows how Glean can automatically extract JSX into a new file and handle props and imports."
+  },
+  {
+   "sec": 356,
+   "point": "The extension supports converting between class components and functional components, including handling TypeScript annotations."
+  },
+  {
+   "sec": 421,
+   "point": "Advanced features include converting class component state and lifecycle methods to React Hooks using experimental flags."
+  }
+ ],
+ "takeaways": [
+  "Automate repetitive frontend refactoring tasks using specialized editor extensions.",
+  "Leverage community-driven open-source tools to bridge gaps in standard development environments.",
+  "Utilize modern refactoring tools to safely convert legacy class components into functional components with hooks."
+ ],
+ "tags": [
+  "developer tools",
+  "react",
+  "react hooks",
+  "refactoring",
+  "typescript",
+  "vscode"
+ ],
+ "technologies": [
+  "React",
+  "TypeScript",
+  "Visual Studio Code",
+  "JavaScript"
+ ],
+ "questions": [
+  "How can I automate the extraction of JSX code into a separate React component?",
+  "What tool can help me convert React class components to functional components using hooks?",
+  "How do modern editor extensions handle TypeScript types during React refactoring?"
+ ],
+ "id": "2019/31-4hhRDiWVOg0",
+ "year": 2019,
+ "title": "Refactoring React code with Glean",
+ "speaker": "Boris Litvinsky",
+ "youtube": "https://www.youtube.com/watch?v=4hhRDiWVOg0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00127
+}

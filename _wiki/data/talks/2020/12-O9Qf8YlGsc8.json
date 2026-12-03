@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker explores product engineering principles inspired by Walt Disney's approach to creating magical experiences in theme parks. By analyzing techniques such as storytelling, wayfinding, perspective manipulation, and surprise elements, the talk demonstrates how software and product teams can apply these concepts to build better user experiences. The main argument is that great products are built on emotional connection and narrative, not just functional features. Audiences learn how to translate physical entertainment design patterns into digital product strategies.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 220,
+   "point": "The foundational engineering principle at Disney is that everything starts with a story."
+  },
+  {
+   "sec": 617,
+   "point": "Effective wayfinding relies on taxonomy and topology to help users navigate complex environments naturally."
+  },
+  {
+   "sec": 811,
+   "point": "The 'winnie' principle involves placing visual attractors to spark curiosity and guide users forward."
+  },
+  {
+   "sec": 1002,
+   "point": "Pre-shows and post-shows build emotional investment before the core experience and anchor memories afterward."
+  },
+  {
+   "sec": 1217,
+   "point": "Forced perspective techniques are used to make spaces or digital features feel much larger and more impressive than they are."
+  },
+  {
+   "sec": 1444,
+   "point": "Hidden details and easter eggs create a sense of exclusivity and make users active participants in discovering secrets."
+  },
+  {
+   "sec": 1569,
+   "point": "Deliberate magic moments and personalized touches turn standard interactions into unforgettable experiences."
+  }
+ ],
+ "takeaways": [
+  "Define the emotional state and narrative arc of your users before focusing strictly on functional requirements.",
+  "Use pre-onboarding content and storytelling to prime users and build investment before asking for commitment.",
+  "Incorporate hidden easter eggs and delightful surprises to foster user loyalty and engagement."
+ ],
+ "tags": [
+  "customer engagement",
+  "design systems",
+  "product management",
+  "storytelling",
+  "user experience",
+  "ux design"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software product teams apply physical theme park design principles to digital user interfaces?",
+  "What is the role of storytelling in shaping user onboarding and emotional engagement?",
+  "How can hidden details and easter eggs improve long-term user retention and brand loyalty?"
+ ],
+ "id": "2020/12-O9Qf8YlGsc8",
+ "year": 2020,
+ "title": "Engineering the Magic, Disney's Secret for Building Awesome Products",
+ "speaker": "Omri Fima",
+ "youtube": "https://www.youtube.com/watch?v=O9Qf8YlGsc8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00437
+}

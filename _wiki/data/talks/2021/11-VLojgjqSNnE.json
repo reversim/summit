@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker shares the experience of open-sourcing a successful internal Scala library that simplifies event-driven programming and Kafka usage. The talk discusses the architectural challenges of maintaining code used extensively inside a company while exposing it to the open-source community. The speaker explains how an automated synchronization service and a modular layer design allow teams to move fast without accumulating technical debt. Ultimately, the audience learns strategies for managing open-source syncs and safely accepting external contributions.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the challenge of open-sourcing a successful internal project without slowing down internal development or accumulating technical debt."
+  },
+  {
+   "sec": 91,
+   "point": "The speaker compares managing two separate code versions versus maintaining a private repository with automatic synchronization to a public one."
+  },
+  {
+   "sec": 151,
+   "point": "The speaker presents the internal Scala library, which wraps Kafka SDKs to provide a simpler event-driven programming model used by thousands of microservices."
+  },
+  {
+   "sec": 279,
+   "point": "The project was redesigned with a modular architecture to separate core functionality from company-specific internal configurations."
+  },
+  {
+   "sec": 340,
+   "point": "A dedicated synchronization service utilizing Google's Copybara tool was built to automatically create pull requests in the public repository for exposed layers."
+  },
+  {
+   "sec": 402,
+   "point": "External contributions from the open-source community are handled securely by triggering Slack alerts and manually reviewing PRs before merging them back into the private repository."
+  }
+ ],
+ "takeaways": [
+  "Design libraries with a modular layer structure to easily separate open-source code from internal, company-specific integrations.",
+  "Use automated synchronization tools like Copybara to keep private and public repositories in sync without manual overhead.",
+  "Establish a secure review workflow using notifications to safely accept and merge external contributions back into your internal codebase."
+ ],
+ "tags": [
+  "code sharing",
+  "devops",
+  "event-driven architecture",
+  "kafka",
+  "microservices",
+  "open source",
+  "scala"
+ ],
+ "technologies": [
+  "Scala",
+  "Java",
+  "Apache Kafka",
+  "Copybara"
+ ],
+ "questions": [
+  "How can a team maintain an open-source project without slowing down internal development and version releases?",
+  "What architectural patterns help separate internal business logic from public open-source libraries?",
+  "How can you securely review and merge external contributions from an open-source community back into a private enterprise repository?"
+ ],
+ "id": "2021/11-VLojgjqSNnE",
+ "year": 2021,
+ "title": "Open Sourcing a Successful Internal Project",
+ "speaker": "Natan Silnitsky",
+ "youtube": "https://www.youtube.com/watch?v=VLojgjqSNnE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00133
+}

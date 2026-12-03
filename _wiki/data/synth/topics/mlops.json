@@ -1,0 +1,48 @@
+{
+ "overview": "The Reversim community explores MLOps and production machine learning through the lens of applying rigorous software engineering principles to data-heavy systems. Key lessons emphasize that machine learning models in production act as unpredictable black boxes that degrade over time, requiring active monitoring, data validation, and robust pipeline testing rather than relying solely on delayed feedback. Furthermore, managing the high costs of data labeling and infrastructure scaling is critical for achieving a positive return on investment in AI projects.",
+ "evolution": "Over the years, talks on this topic shifted from early foundational explorations of applying software design patterns to deep learning and managing data labeling in 2018 and 2019, toward advanced organizational MLOps practices, data testing pipelines, and cost-efficient deployment strategies for large language models by 2024 and 2025.",
+ "themes": [
+  {
+   "name": "Data Quality and Efficient Labeling",
+   "description": "Strategies for reducing labeling costs and overcoming data scarcity using active learning, self-supervision, and weak supervision.",
+   "talks": [
+    "2019/72-lSrFh4vOno4",
+    "2021/33-wlRLI1J-nFs",
+    "2022/43-TQ5UuIphdSg"
+   ]
+  },
+  {
+   "name": "Production Monitoring and Testing",
+   "description": "Ensuring model and data reliability in production through proactive health KPIs, data drift detection, and expectation testing frameworks.",
+   "talks": [
+    "2019/61-kMI5TXJ-AwQ",
+    "2024/55-wlP-e-GMCCw"
+   ]
+  },
+  {
+   "name": "Infrastructure and Deployment Architecture",
+   "description": "Designing modular architectures, scalable AI infrastructure, and cost-optimization techniques for machine learning and generative AI systems.",
+   "talks": [
+    "2018/45-958313v1CfY",
+    "2019/26-VC0aBzpTsgo",
+    "2022/04-h7x2nyOuAkk",
+    "2025/09-BgJsdS9bLTg",
+    "2025/19-Lwu_KVuOktU"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2018/45-958313v1CfY",
+  "2019/61-kMI5TXJ-AwQ",
+  "2024/55-wlP-e-GMCCw"
+ ],
+ "related": [
+  "machine-learning",
+  "generative-ai",
+  "devops",
+  "data-engineering",
+  "software-engineering"
+ ],
+ "n_talks": 10
+}

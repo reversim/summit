@@ -1,0 +1,53 @@
+{
+ "summary": "This talk explores how the speaker used deep reinforcement learning to build an algorithm capable of playing and winning the 2048 game. The speaker shares the journey from identifying human play patterns on a daily commute to translating those concepts into machine learning models. The audience learns how reinforcement learning agents make decisions, balance short-term gains with long-term strategy, and learn through environmental feedback.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker noticed repeating patterns and the importance of planning ahead while playing the 2048 game on the bus."
+  },
+  {
+   "sec": 72,
+   "point": "Reinforcement learning was introduced as a method where algorithms receive environmental feedback to make decisions, mirroring human learning."
+  },
+  {
+   "sec": 132,
+   "point": "After beating the game manually using strategic concepts like keeping high-value tiles in corners, the speaker questioned if an algorithm could do the same."
+  },
+  {
+   "sec": 192,
+   "point": "Deep reinforcement learning was chosen as the approach, querying the model at each step for the best move and using the resulting board state for training."
+  },
+  {
+   "sec": 252,
+   "point": "A key challenge in reinforcement learning is balancing short-term rewards against long-term strategic advantages."
+  }
+ ],
+ "takeaways": [
+  "Identify human intuition and patterns before trying to automate them with algorithms.",
+  "Use reinforcement learning when agents need to learn optimal decision-making through trial and environmental feedback.",
+  "Design models that can successfully balance immediate rewards with long-term strategic goals."
+ ],
+ "tags": [
+  "algorithms",
+  "deep learning",
+  "game ai",
+  "machine learning",
+  "reinforcement learning"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can deep reinforcement learning be applied to turn-based puzzle games like 2048?",
+  "How do reinforcement learning models balance short-term rewards with long-term strategies?",
+  "What is the process of training a model using game board states and environmental feedback?"
+ ],
+ "id": "2018/43-JhBA-NhV1Eo",
+ "year": 2018,
+ "title": "Winning 2048 Game Using Deep Reinforcement Learning",
+ "speaker": "Eyal Altshuler",
+ "youtube": "https://www.youtube.com/watch?v=JhBA-NhV1Eo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00087
+}

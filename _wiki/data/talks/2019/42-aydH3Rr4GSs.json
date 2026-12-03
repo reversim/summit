@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker shares lessons learned from years of hiring software engineers and building R&D organizations. The main argument is that engineering managers must take full ownership of the hiring process rather than delegating it entirely to HR. The audience learns practical techniques for sourcing candidates, screening resumes, structuring interviews, assessing culture fit, and improving onboarding.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker shares early mistakes in hiring and the realization that managers must take full responsibility for recruitment."
+  },
+  {
+   "sec": 313,
+   "point": "Recruitment starts with awareness and effective sourcing, treating recruitment agencies as external partners and ambassadors."
+  },
+  {
+   "sec": 619,
+   "point": "Managers should actively train the recruiting team on technical terms and define clear requirements for each interview slot."
+  },
+  {
+   "sec": 871,
+   "point": "Culture fit is critical because bad cultural hires are costly and difficult to fix, making values alignment essential during interviews."
+  },
+  {
+   "sec": 1242,
+   "point": "Culture fit can be evaluated effectively by asking for concrete examples of past behaviors, opinions, and emotions."
+  },
+  {
+   "sec": 1545,
+   "point": "Maintaining direct, personal contact with candidates through offers and onboarding significantly improves acceptance rates and retention."
+  },
+  {
+   "sec": 1739,
+   "point": "Conducting regular retrospectives on recruitment data helps teams continuously refine their hiring process."
+  }
+ ],
+ "takeaways": [
+  "Take full ownership of the hiring process as a technical manager and work closely with HR.",
+  "Create a structured matrix of interview responsibilities so every interviewer knows what to cover.",
+  "Screen for culture fit by asking behavioral questions that reveal candidates' core values and past reactions.",
+  "Maintain personal contact with top candidates through the offer stage and prepare a clear onboarding plan."
+ ],
+ "tags": [
+  "culture fit",
+  "engineering management",
+  "hiring",
+  "interview process",
+  "onboarding",
+  "recruitment"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can engineering managers take a more active role in the hiring process?",
+  "What is the best way to screen candidates for culture fit during technical interviews?",
+  "How can a team structure its interview process to avoid redundant questions and missing data?"
+ ],
+ "id": "2019/42-aydH3Rr4GSs",
+ "year": 2019,
+ "title": "Lessons from hiring engineers and how to screen for culture",
+ "speaker": "Kfir Amitai",
+ "youtube": "https://www.youtube.com/watch?v=aydH3Rr4GSs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00207
+}

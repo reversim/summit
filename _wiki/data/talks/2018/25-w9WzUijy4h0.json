@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the concepts of pretraining and self-supervised learning, focusing on how to perform deep learning effectively even when labeled data is scarce. The speaker explains that while traditional supervised learning requires massive amounts of labeled data, self-supervised learning invents proxy tasks using unlabeled data to give models a strong starting point. Through various examples in vision, audio, and video domains, the speaker demonstrates how self-supervised models can achieve performance comparable to models trained on large supervised datasets. Ultimately, the audience learns how to leverage unlabeled data to overcome data scarcity in specialized domains.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker introduces deep learning requirements, noting that algorithms and inexpensive GPUs are readily available, but large amounts of labeled data remain a significant bottleneck."
+  },
+  {
+   "sec": 147,
+   "point": "Supervised learning relies on mapping inputs to outputs, which typically demands vast quantities of labeled data that can be expensive and impractical to obtain for every domain."
+  },
+  {
+   "sec": 235,
+   "point": "The training process is broken down into two phases: pretraining on a broad task to build a robust backbone, and fine-tuning the model's head for a specific task."
+  },
+  {
+   "sec": 431,
+   "point": "In domains like ultrasound imaging where standard image backbones do not apply, practitioners must find alternative ways to build meaningful representations without manual labeling."
+  },
+  {
+   "sec": 494,
+   "point": "Self-supervised learning solves this by using unlabeled data to create surrogate supervised tasks, allowing models to learn domain-specific features before fine-tuning."
+  },
+  {
+   "sec": 566,
+   "point": "Self-supervised tasks can be categorized into three types based on data characteristics: single channel, multi-channel, and sequential components involving time."
+  },
+  {
+   "sec": 640,
+   "point": "Single-channel techniques include image interpolation and word-to-vec for natural language processing, which train models to predict missing parts from context."
+  },
+  {
+   "sec": 778,
+   "point": "Rotating images by random angles forces the network to learn structural concepts like object orientation without requiring any manual image labels."
+  }
+ ],
+ "takeaways": [
+  "Leverage self-supervised learning techniques when you have plenty of unlabeled data but lack sufficient labeled examples.",
+  "Design clever proxy tasks, such as image rotation or frame sequencing, to pretrain neural network backbones effectively.",
+  "Apply transfer learning by freezing a pretrained backbone and fine-tuning only the task-specific head for specialized domains."
+ ],
+ "tags": [
+  "computer vision",
+  "deep learning",
+  "machine learning",
+  "nlp",
+  "self-supervised learning",
+  "transfer learning"
+ ],
+ "technologies": [
+  "TensorFlow"
+ ],
+ "questions": [
+  "How can I perform deep learning effectively when I have very little labeled data?",
+  "What are some practical examples of self-supervised proxy tasks for image and video data?",
+  "How does pretraining a model with self-supervised learning compare to traditional supervised pretraining?"
+ ],
+ "id": "2018/25-w9WzUijy4h0",
+ "year": 2018,
+ "title": "We don't need no labels: the future of pretraining and self-supervised learning",
+ "speaker": "Bar Vinograd",
+ "youtube": "https://www.youtube.com/watch?v=w9WzUijy4h0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00182
+}

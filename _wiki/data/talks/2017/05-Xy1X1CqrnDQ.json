@@ -1,0 +1,73 @@
+{
+ "summary": "This talk offers practical tips for developers on how to successfully publish and promote an open-source software library. The speaker shares personal experiences from growing a small Kotlin logging library from just ten stars to hundreds through iterative improvements. The audience learns the importance of prioritizing user experience, creating smooth installation processes, and investing in documentation and marketing. Ultimately, the talk emphasizes treating an open-source project like any other product and being prepared to handle both positive and negative feedback.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the session, which focuses on practical tips for publishing and growing a neglected open-source project."
+  },
+  {
+   "sec": 77,
+   "point": "The speaker introduces the example used for the talk: Kotlin logging, a library written for the Kotlin language."
+  },
+  {
+   "sec": 149,
+   "point": "After gaining experience and growing the library to a couple of hundred stars, the speaker shares lessons learned from previous mistakes."
+  },
+  {
+   "sec": 149,
+   "point": "The first major tip is that the library must be easy to access by hosting it on a platform like GitHub where developers naturally look for code."
+  },
+  {
+   "sec": 325,
+   "point": "The second tip stresses that installation must be simple and frictionless, such as integrating smoothly with Maven."
+  },
+  {
+   "sec": 325,
+   "point": "Developers must invest time in writing proper documentation rather than hoping that someone else will magically contribute it."
+  },
+  {
+   "sec": 387,
+   "point": "The speaker suggests building a continuous cycle of developing, writing blog posts, improving the readme, and measuring what actually works."
+  },
+  {
+   "sec": 387,
+   "point": "As a bonus tip, the speaker advises open-source maintainers to be ready for negative criticism and constructive pushback from the community."
+  }
+ ],
+ "takeaways": [
+  "Treat your open-source library like a real product by dedicating time to marketing and user experience.",
+  "Ensure installation and setup are as simple and automated as possible to reduce friction for new users.",
+  "Invest actively in writing clear documentation instead of waiting for community contributions.",
+  "Measure the impact of your promotional efforts, iterate on what works, and expect to receive critical feedback."
+ ],
+ "tags": [
+  "community building",
+  "developer marketing",
+  "documentation",
+  "kotlin",
+  "library distribution",
+  "open source"
+ ],
+ "technologies": [
+  "Kotlin",
+  "JVM",
+  "Maven",
+  "GitHub",
+  "Android"
+ ],
+ "questions": [
+  "How can I make my open-source library easier for other developers to discover and install?",
+  "Why is documentation critical for open-source adoption, and how can maintainers stop neglecting it?",
+  "How should a developer handle negative feedback and criticism after publishing an open-source project?"
+ ],
+ "id": "2017/05-Xy1X1CqrnDQ",
+ "year": 2017,
+ "title": "No forks, One star. Now what?! — How I published my Kotlin Open-Source lib",
+ "speaker": "Ohad Shai",
+ "youtube": "https://www.youtube.com/watch?v=Xy1X1CqrnDQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00124
+}

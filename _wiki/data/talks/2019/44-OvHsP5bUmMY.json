@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores how large-scale JavaScript bundling and code splitting are handled at Facebook to optimize browser performance. The speaker discusses the limitations of both extreme bundling approaches and manual code splitting configurations in large engineering teams. The presentation introduces an automated offline packaging algorithm that leverages multidimensional data such as display states, page phases, and user interaction frequencies. Ultimately, the audience learns how to design smarter, data-driven static resource loading strategies that improve page load times and user engagement without burdening product engineers.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 94,
+   "point": "The primary bottleneck in modern web applications is the time it takes to download large JavaScript bundles, which directly impacts user engagement."
+  },
+  {
+   "sec": 240,
+   "point": "Bundling everything into a single massive file maximizes network efficiency and Gzip compression, but lacks flexibility for large-scale applications."
+  },
+  {
+   "sec": 450,
+   "point": "Manual code splitting becomes unsustainable and prone to code duplication as development teams and entry points scale up."
+  },
+  {
+   "sec": 776,
+   "point": "Facebook addresses bundling challenges through a custom offline greedy packaging algorithm that generates static resource mappings."
+  },
+  {
+   "sec": 962,
+   "point": "The packaging algorithm relies on multiple dimensions including page types, phases, display states, and update frequencies."
+  },
+  {
+   "sec": 2229,
+   "point": "Early flushing strategies allow critical high-frequency JavaScript assets to be downloaded much earlier during server-side rendering phases."
+  },
+  {
+   "sec": 2700,
+   "point": "Developers can improve their applications by separating display logic from non-display logic and implementing early resource flushing."
+  }
+ ],
+ "takeaways": [
+  "Separate critical display code from non-display or asynchronous code into distinct bundles to improve initial load times.",
+  "Utilize data-driven metrics like code modification frequency and user interaction patterns to optimize bundle splitting.",
+  "Implement early resource flushing techniques to download high-probability JavaScript assets while the server is rendering."
+ ],
+ "tags": [
+  "bundling",
+  "code splitting",
+  "frontend infrastructure",
+  "performance optimization",
+  "scalability"
+ ],
+ "technologies": [
+  "JavaScript",
+  "React",
+  "Webpack",
+  "Rollup",
+  "Parcel"
+ ],
+ "questions": [
+  "How can you automate code splitting in a large application without relying on manual configuration?",
+  "What metrics should be used to determine whether a JavaScript module belongs in an initial bundle or a deferred bundle?",
+  "How does separating display and non-display logic impact the time-to-interactive metric?"
+ ],
+ "id": "2019/44-OvHsP5bUmMY",
+ "year": 2019,
+ "title": "Bundling at scale: How Javascript bundling works at Facebook",
+ "speaker": "Noam Elboim",
+ "youtube": "https://www.youtube.com/watch?v=OvHsP5bUmMY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00254
+}

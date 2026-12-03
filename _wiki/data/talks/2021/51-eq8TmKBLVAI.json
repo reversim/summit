@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores how to use machine learning and causal inference to personalize free benefits and discounts without blowing the marketing budget. The speaker explains how traditional A/B testing falls short when trying to identify which users actually need an incentive to convert versus those who would buy anyway. By applying uplift modeling and resource allocation techniques similar to the knapsack problem, the system optimizes who receives which discount. Ultimately, the audience learns how to design self-funded personalization systems that drive business metrics efficiently.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 143,
+   "point": "Offering discounts is a standard way to boost e-commerce and travel sales, but an unconstrained budget will deplete quickly."
+  },
+  {
+   "sec": 278,
+   "point": "Standard A/B tests measure overall impact but fail to capture how different user segments react heterogeneously to a treatment."
+  },
+  {
+   "sec": 466,
+   "point": "Conditional Average Treatment Effect (CATE) helps model the causal effect of an intervention based on user features."
+  },
+  {
+   "sec": 663,
+   "point": "Uplift modeling is introduced as a machine learning approach to find the exact causal impact of a treatment on individual users."
+  },
+  {
+   "sec": 1136,
+   "point": "The allocation problem under a limited budget can be framed and solved similarly to the classic knapsack problem."
+  },
+  {
+   "sec": 1266,
+   "point": "A greedy approximation algorithm by sorting users based on value-to-cost ratio provides an online-friendly solution for budget constraints."
+  },
+  {
+   "sec": 1396,
+   "point": "Extending the model to multiple competing discount types transforms the problem into a multi-dimensional knapsack challenge."
+  }
+ ],
+ "takeaways": [
+  "Move beyond correlation and use causal machine learning and uplift modeling to measure the true impact of interventions.",
+  "Frame resource allocation and discount targeting as a knapsack problem to optimize business value under budget constraints.",
+  "Utilize greedy approximation algorithms with sorted value-to-cost metrics to handle online budget allocation dynamically."
+ ],
+ "tags": [
+  "causal inference",
+  "e-commerce",
+  "machine learning",
+  "optimization",
+  "personalization",
+  "uplift modeling"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I measure the causal effect of a marketing campaign rather than just relying on correlation?",
+  "What machine learning techniques are best suited for uplift modeling?",
+  "How can I solve budget constraint problems in real-time user targeting systems?"
+ ],
+ "id": "2021/51-eq8TmKBLVAI",
+ "year": 2021,
+ "title": "How to Personalize Free Benefits Without Spending Money?",
+ "speaker": "Dima Goldenberg",
+ "youtube": "https://www.youtube.com/watch?v=eq8TmKBLVAI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00239
+}

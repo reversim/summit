@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares a personal journey of transitioning from a traditional software developer role to leading organizational growth and company-building. By applying software engineering and product development methodologies—such as agile, data-driven decision-making, A/B testing, and MVPs—to HR, marketing, and company operations, the speaker demonstrates how these tools can solve non-technical problems. The audience learns how to leverage familiar engineering frameworks to drive maximum impact across any organizational domain.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces a unique role transition from writing code to building the company itself using software and product development methodologies."
+  },
+  {
+   "sec": 171,
+   "point": "The organization operates using multidisciplinary pods and tribes, including a dedicated scale tribe responsible for organizational growth."
+  },
+  {
+   "sec": 397,
+   "point": "The talent acquisition team used A/B testing on job titles to optimize the recruitment pipeline and attract more relevant candidates."
+  },
+  {
+   "sec": 567,
+   "point": "The entire company conducts regular agile retrospectives, even at a scale of 200 people, to continuously evaluate and improve operations."
+  },
+  {
+   "sec": 893,
+   "point": "Company-wide offsites are treated like software features, utilizing user interviews, MVPs, and iterative feedback."
+  },
+  {
+   "sec": 958,
+   "point": "A major corporate rebrand was executed iteratively using the concept of a minimum viable brand and story-audience fit."
+  },
+  {
+   "sec": 1148,
+   "point": "Long-term hiring goals were broken down into weekly actionable metrics and funnel throughput targets to maintain focus."
+  },
+  {
+   "sec": 1483,
+   "point": "Applying engineering tools to non-technical domains requires open-mindedness, customization, and recognition that methods cannot always be copied and pasted directly."
+  }
+ ],
+ "takeaways": [
+  "Apply product development methodologies like MVPs, A/B testing, and short iterations to non-technical challenges such as HR, marketing, and operations.",
+  "Break down long-term organizational goals into short, measurable weekly metrics to track progress and maintain team focus.",
+  "Seek out roles where you can maximize your impact by stepping out of your comfort zone and utilizing your core problem-solving toolset."
+ ],
+ "tags": [
+  "agile",
+  "career growth",
+  "company culture",
+  "data-driven",
+  "employer branding",
+  "hiring",
+  "product management"
+ ],
+ "technologies": [
+  "Java",
+  "Node.js"
+ ],
+ "questions": [
+  "How can software development methodologies like A/B testing and MVPs be applied to human resources and marketing?",
+  "How do you break down long-term company goals into actionable short-term metrics?",
+  "How do multidisciplinary teams and tribes improve organizational growth and cross-departmental collaboration?"
+ ],
+ "id": "2022/42-zVFXVKrrI6A",
+ "year": 2022,
+ "title": "When the product is your company",
+ "speaker": "Lital Hassine",
+ "youtube": "https://www.youtube.com/watch?v=zVFXVKrrI6A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

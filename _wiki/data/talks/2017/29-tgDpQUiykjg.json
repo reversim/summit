@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker introduces an open-source search engine module built for Redis that enables fast full-text, numeric, and geo-spatial indexing and searching. Traditionally, building indices directly on basic Redis data structures is inefficient, memory-intensive, and hard to maintain. By leveraging the Redis module API written in C, the speaker's search engine treats Redis as an application framework while offering high write/read concurrency and scalability across multiple instances. Ultimately, developers learn how to perform complex queries and scale search operations efficiently without leaving the Redis ecosystem.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "Redis provides great, fast data structures, but natively lacks built-in full-text indexing capabilities."
+  },
+  {
+   "sec": 212,
+   "point": "Attempting to build search indices using sets and sorted sets in Redis is complex, memory-intensive, and slow at scale."
+  },
+  {
+   "sec": 343,
+   "point": "The introduction of modules in Redis 4.0 via a C API allows developers to extend Redis with new commands and data structures."
+  },
+  {
+   "sec": 407,
+   "point": "The speaker presents a newly developed open-source search engine written in C that is built specifically for Redis."
+  },
+  {
+   "sec": 545,
+   "point": "A brief demonstration shows how to create an index with a schema, insert documents, and execute filtered queries."
+  },
+  {
+   "sec": 824,
+   "point": "The search engine features asynchronous, non-blocking indexing and garbage collection, allowing thousands of concurrent reads and writes."
+  },
+  {
+   "sec": 1414,
+   "point": "Scaling the search engine to billions of documents across multiple servers is achieved by partitioning indices by document IDs and using a coordinator layer."
+  },
+  {
+   "sec": 1599,
+   "point": "Performance benchmarks demonstrate that the Redis search module achieves significantly higher throughput and lower latency than other popular search engines."
+  }
+ ],
+ "takeaways": [
+  "Use Redis modules to extend functionality and implement custom data structures when native data types fall short.",
+  "Avoid manually building full-text search indices with standard Redis sets and sorted sets in production due to memory and performance bottlenecks.",
+  "Partition indices by document ID across multiple instances to scale search workloads effectively over billions of documents."
+ ],
+ "tags": [
+  "c",
+  "indexing",
+  "open source",
+  "performance",
+  "redis",
+  "scalability",
+  "search engine"
+ ],
+ "technologies": [
+  "Redis",
+  "Python",
+  "Java",
+  "Go",
+  "PHP",
+  "Ruby",
+  "Elasticsearch",
+  "Solr"
+ ],
+ "questions": [
+  "How can you implement full-text search in Redis without using inefficient custom sets?",
+  "How do Redis modules enable writing custom data structures and commands in C?",
+  "How does partitioning index data by document ID allow a Redis search cluster to scale to billions of documents?"
+ ],
+ "id": "2017/29-tgDpQUiykjg",
+ "year": 2017,
+ "title": "Searching Billions of Documents with Redis",
+ "speaker": "Dvir Volk",
+ "youtube": "https://www.youtube.com/watch?v=tgDpQUiykjg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00262
+}

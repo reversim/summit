@@ -1,0 +1,66 @@
+{
+ "overview": "The Reversim community views data engineering as a critical discipline that evolves alongside enterprise scaling, transforming simple scripts into complex, reliable data platforms. Main ideas center on managing massive data volumes economically, moving beyond batch processing to low-latency streaming architectures, and treating data as a first-class product with robust governance. Key lessons emphasize that distributed systems introduce leaky abstractions and failure modes like data skew, making architectural choices crucial for long-term scalability.",
+ "evolution": "In 2013, talks focused on early cloud migrations, massively parallel processing (MPP) columnar databases, and introducing real-time streaming frameworks like Storm and Hadoop. By 2014 through 2019, discussions shifted toward Apache Spark pipelines, data flow orchestration, serverless architecture, and probabilistic streaming algorithms like HyperLogLog to handle big data constraints. In 2021 and beyond, the focus matured into organizational and architectural paradigms such as data mesh, Git-like version control for data lakes, and modern open table formats for cost-effective data and AI scaling.",
+ "themes": [
+  {
+   "name": "Stream Processing and Real-Time Analytics",
+   "description": "Building low-latency processing pipelines using distributed frameworks, message brokers, and streaming architectures.",
+   "talks": [
+    "2013/25-vutizEzkGFY",
+    "2013/29-Yo5EKwpGLto",
+    "2019/03-0HNr_cB8GEs",
+    "2019/43-YxRNT_8yeFc"
+   ]
+  },
+  {
+   "name": "Data Architecture and Storage Scaling",
+   "description": "Managing massive datasets, selecting appropriate databases or data warehouses, and evolving data lakes with version control.",
+   "talks": [
+    "2013/10-JyyBuDN6Qn0",
+    "2013/24-hGF-Y1uFZyE",
+    "2018/37-iL8GUwvUqqw",
+    "2021/15-ZeE-JxMZDLk",
+    "2025/34-psiqrVjyurM"
+   ]
+  },
+  {
+   "name": "Pipelines, Orchestration, and ETL",
+   "description": "Automating, orchestrating, and simplifying data workflows and Spark-based ETL jobs across distributed environments.",
+   "talks": [
+    "2013/28-EzsckTggDiM",
+    "2017/39-ariZeH1QUZA",
+    "2019/02-T7x4fC-9H9c",
+    "2019/46-GicM1h9KVl4"
+   ]
+  },
+  {
+   "name": "Organizational Paradigms and Governance",
+   "description": "Transitioning from centralized monolithic data architectures to decentralized domain-driven data mesh models.",
+   "talks": [
+    "2021/13-VIJmFlkUVMU",
+    "2021/46-Tz9pbW8E4PE"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Disagreement on framework selection for massive parallel processing, with one team choosing a commercial MPP columnar database over Hadoop for operational simplicity and standard SQL, while others lean toward distributed open-source frameworks like Hadoop or Spark.",
+   "talks": [
+    "2013/24-hGF-Y1uFZyE",
+    "2013/25-vutizEzkGFY"
+   ]
+  }
+ ],
+ "start_here": [
+  "2013/24-hGF-Y1uFZyE",
+  "2019/02-T7x4fC-9H9c",
+  "2021/46-Tz9pbW8E4PE"
+ ],
+ "related": [
+  "distributed-systems",
+  "cloud",
+  "databases",
+  "infrastructure"
+ ],
+ "n_talks": 31
+}

@@ -1,0 +1,74 @@
+{
+ "summary": "This talk explores ten real-world problems and practical solutions encountered while scaling a build and deployment process for a growing engineering organization. The speaker discusses common pitfalls related to infrastructure, Docker containers, networking, and visibility, sharing how their team automated workflows and built custom tooling. Ultimately, the audience learns how to anticipate deployment bottlenecks, prevent traffic loss, and empower developers with self-service deployment capabilities.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 150,
+   "point": "Infrastructure tuning like pre-fetching geo-files can resolve startup timeouts caused by slow initial EBS block access in the cloud."
+  },
+  {
+   "sec": 303,
+   "point": "Mismatched Java versions between build servers and runtime containers can lead to bizarre bugs, which is solved by standardizing base images."
+  },
+  {
+   "sec": 429,
+   "point": "Docker container name character limits and zombie process handling during unexpected container shutdowns require careful monitoring on older versions."
+  },
+  {
+   "sec": 494,
+   "point": "Scaling build pipelines requires separating compilation from Docker image creation and adding proxies to cache dependencies like NPM modules."
+  },
+  {
+   "sec": 580,
+   "point": "Implementing connection draining and utilizing container grace periods prevents traffic loss and dropped messages during deployments."
+  },
+  {
+   "sec": 646,
+   "point": "Allowing developers to deploy from non-default feature branches requires isolated key-value configurations and automated Slack notifications."
+  },
+  {
+   "sec": 1327,
+   "point": "Comprehensive visibility into production deployments is achieved by integrating deployment events with external dashboards, Slack channels, and logging systems."
+  }
+ ],
+ "takeaways": [
+  "Implement connection draining and container graceful shutdown periods to eliminate dropped traffic and lost messages during deployments.",
+  "Separate compilation steps from Docker image building workflows to optimize build times and resource usage.",
+  "Empower developers with self-service tools for scaling and deployments while maintaining automated safety checks and alerts."
+ ],
+ "tags": [
+  "automation",
+  "ci/cd",
+  "deployment",
+  "devops",
+  "docker",
+  "monitoring",
+  "scalability"
+ ],
+ "technologies": [
+  "Docker",
+  "Jenkins",
+  "AWS",
+  "RabbitMQ",
+  "Consul",
+  "S3",
+  "Node.js",
+  "Java",
+  "Mesos",
+  "Slack"
+ ],
+ "questions": [
+  "How can we prevent dropping incoming traffic and messages while a service container is being updated or stopped?",
+  "What is the best way to scale build times and registry throughput as the engineering team and number of microservices grow?",
+  "How do we safely allow developers to deploy experimental feature branches to staging or production-like environments without breaking things?"
+ ],
+ "id": "2016/24-H5Yo5a8SG6g",
+ "year": 2016,
+ "title": "10 Real problems and solutions for your Build & Deploy process",
+ "speaker": "Ariel M. Moskovich",
+ "youtube": "https://www.youtube.com/watch?v=H5Yo5a8SG6g",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

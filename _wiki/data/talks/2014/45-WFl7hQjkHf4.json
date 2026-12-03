@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker explores the creative side of defining Key Performance Indicators (KPIs) in software and product development. The main argument is that while data is plentiful and everything is measurable, finding the right KPIs requires creative thinking rather than relying on automated tools. The audience learns how to design meaningful metrics that directly align with company goals across various domains like sales, marketing, and retention.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 67,
+   "point": "The speaker introduces the foundational question of defining whether a metric focuses on acquisition or retention."
+  },
+  {
+   "sec": 127,
+   "point": "A KPI is defined as a measurable value that demonstrates the effectiveness of a business process in achieving key objectives."
+  },
+  {
+   "sec": 319,
+   "point": "The speaker argues that no automated tool or machine can replace human creative thinking when defining custom KPIs."
+  },
+  {
+   "sec": 441,
+   "point": "The core axiom is that almost everything is measurable in modern software environments, but data must only be queried if it drives operational decisions."
+  },
+  {
+   "sec": 879,
+   "point": "Vanity metrics should always be balanced with an anti-metric to maintain a realistic view of performance."
+  },
+  {
+   "sec": 1379,
+   "point": "Social media metrics cannot rely on vanity numbers like likes; engagement per post and relationship building matter much more."
+  },
+  {
+   "sec": 1884,
+   "point": "Mobile applications benefit from unique identifiers that make reverse engineering user behavior and cohort analysis much easier."
+  },
+  {
+   "sec": 2724,
+   "point": "Products that prioritize utility over engagement might adopt unconventional KPIs such as minimum engagement paired with maximum retention."
+  }
+ ],
+ "takeaways": [
+  "Only collect and query data if the results will lead directly to an operational decision.",
+  "Always pair vanity metrics with a counter-metric to avoid false assumptions about success.",
+  "Tailor KPIs to reflect the specific business model, such as focusing on minimum engagement for utility-driven products."
+ ],
+ "tags": [
+  "data-driven",
+  "growth hacking",
+  "kpi",
+  "metrics",
+  "mobile apps",
+  "product management"
+ ],
+ "technologies": [
+  "Google Analytics"
+ ],
+ "questions": [
+  "How do I distinguish between a regular performance indicator and a critical KPI?",
+  "What should I do if there are no industry benchmarks available for my product?",
+  "How can I measure user retention effectively using cohorts?"
+ ],
+ "id": "2014/45-WFl7hQjkHf4",
+ "year": 2014,
+ "title": "Creative Thinking in KPI Definitions",
+ "speaker": "Danya Shwartz",
+ "youtube": "https://www.youtube.com/watch?v=WFl7hQjkHf4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00315
+}

@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker demonstrates how to connect web browsers to physical devices using Web Bluetooth through a live-coding session. By pairing the browser with a brain-sensing headband, the speaker reads EEG data and processes it using reactive programming to detect eye blinks. The audience learns how JavaScript can interact with hardware peripherals and how stream processing libraries simplify handling real-time sensor data.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "The speaker introduces Web Bluetooth, an API that enables web browsers to communicate with nearby physical devices."
+  },
+  {
+   "sec": 186,
+   "point": "The speaker demonstrates a commercial brain-sensing headband that measures brain waves and connects via Bluetooth."
+  },
+  {
+   "sec": 435,
+   "point": "A project skeleton is initialized using vanilla JavaScript and module loading to interact with the hardware."
+  },
+  {
+   "sec": 558,
+   "point": "The speaker connects to the device asynchronously using promises and async/await syntax."
+  },
+  {
+   "sec": 620,
+   "point": "An event stream of EEG readings is established and subscribed to using reactive programming concepts."
+  },
+  {
+   "sec": 827,
+   "point": "The data stream is filtered to isolate readings from a specific electrode placed above the left eye."
+  },
+  {
+   "sec": 1073,
+   "point": "Operators from the reactive programming library are applied to transform raw numeric spikes into binary blink states."
+  },
+  {
+   "sec": 1373,
+   "point": "The processed blink events are bound to a visual element in the browser to complete the interactive demo."
+  }
+ ],
+ "takeaways": [
+  "Web Bluetooth allows web developers to build browser applications that interact directly with local hardware and IoT devices.",
+  "Reactive programming libraries are powerful tools for processing asynchronous real-time data streams like sensor inputs.",
+  "Small amounts of JavaScript can be combined with affordable consumer hardware to create innovative accessibility interfaces."
+ ],
+ "tags": [
+  "browser apis",
+  "hardware",
+  "iot",
+  "javascript",
+  "reactive programming",
+  "web bluetooth"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Web Bluetooth",
+  "RxJS",
+  "WebGL"
+ ],
+ "questions": [
+  "How can web applications communicate with physical devices via Bluetooth without native plugins?",
+  "How do you process and filter continuous streams of sensor data using reactive programming in JavaScript?",
+  "What are the current platform limitations and browser support status for Web Bluetooth?"
+ ],
+ "id": "2017/52-rjvmdwOogqY",
+ "year": 2017,
+ "title": "Reactive Brain Waves",
+ "speaker": "Uri Shaked",
+ "youtube": "https://www.youtube.com/watch?v=rjvmdwOogqY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00209
+}

@@ -1,0 +1,74 @@
+{
+ "summary": "This talk explores how functional programming paradigms influence software architecture, drawing on the speaker's experience scaling a fast-growing mobile analytics company. The speaker contrasts object-oriented modeling with functional programming concepts, emphasizing immutability and data-first design. The audience learns how message-driven patterns and event-driven architectures can shape scalable microservices.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 149,
+   "point": "Software engineering is largely about moving data from one state to another, which object-oriented programming encapsulates inside objects."
+  },
+  {
+   "sec": 210,
+   "point": "Functional programming treats data as a first-class citizen separate from functions, emphasizing immutability."
+  },
+  {
+   "sec": 376,
+   "point": "Object-oriented programming conditions developers to model problems around interfaces, inheritance, and classes."
+  },
+  {
+   "sec": 498,
+   "point": "Functional programming provides a different mindset focused on data transformation pipelines rather than imperative loops and object mutations."
+  },
+  {
+   "sec": 885,
+   "point": "Architectural paradigms like the Actor model and CSP rely on messaging and pipelines similar to functional programming concepts."
+  },
+  {
+   "sec": 1029,
+   "point": "The company transitioned away from Python to a functional language to better handle concurrency, asynchronous operations, and system scaling."
+  },
+  {
+   "sec": 1424,
+   "point": "Event-driven architecture using Kafka connects microservices into a decoupled, asynchronous processing pipeline."
+  }
+ ],
+ "takeaways": [
+  "Adopt a data-centric mindset when designing system architectures rather than defaulting exclusively to object-oriented inheritance.",
+  "Utilize event streams and messaging queues to decouple services and handle asynchronous workflows effectively.",
+  "Embrace immutability to simplify reasoning about data transformations within pipelines."
+ ],
+ "tags": [
+  "clojure",
+  "concurrency",
+  "event-driven architecture",
+  "functional programming",
+  "microservices",
+  "software architecture"
+ ],
+ "technologies": [
+  "Python",
+  "Clojure",
+  "Java",
+  "Scala",
+  "JavaScript",
+  "Kafka",
+  "RabbitMQ",
+  "Redis",
+  "Erlang",
+  "JVM",
+  "AWS"
+ ],
+ "questions": [
+  "How does functional programming change the way developers approach software architecture and system modeling?",
+  "What are the benefits of using event-driven pipelines and message queues for microservices communication?",
+  "How do you choose between object-oriented and functional paradigms when scaling a growing backend system?"
+ ],
+ "id": "2016/37-mBTv4g7xdgU",
+ "year": 2016,
+ "title": "Functional Programming Paradigms in Software Architecture",
+ "speaker": "Nir Rubinstein",
+ "youtube": "https://www.youtube.com/watch?v=mBTv4g7xdgU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0023
+}

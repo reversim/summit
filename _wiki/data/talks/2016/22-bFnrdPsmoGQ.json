@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores storytelling as a powerful technology rather than a mere anecdote, detailing how it can be engineered using classic structural principles. The speaker explains that a well-crafted story is essential for commanding attention, building internal alignment, and engaging external stakeholders such as investors or customers. By breaking down narrative design into six core elements—hero, desire, villain, actions, tension, and resolution—the speaker provides a practical framework for developers and founders. Ultimately, listeners learn how to apply these storytelling techniques to communicate their vision effectively and make their ideas memorable.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "Storytelling is not just an anecdote, but a technology with an optimal engineering structure designed to capture attention."
+  },
+  {
+   "sec": 134,
+   "point": "Stories serve both an internal function for alignment and an external function for pitching to investors and customers."
+  },
+  {
+   "sec": 419,
+   "point": "Western Aristotelian storytelling relies on six foundational elements: a hero, a desire, a villain, actions, tension, and a resolution."
+  },
+  {
+   "sec": 938,
+   "point": "Every effective story must focus on one single, distinct hero who anchors the audience's attention."
+  },
+  {
+   "sec": 1094,
+   "point": "The hero must have a specific, achievable, and recent desire, accompanied by high stakes if that desire goes unfulfilled."
+  },
+  {
+   "sec": 1387,
+   "point": "A strong villain or antagonist is crucial because a greater obstacle makes the hero's struggle and achievement more significant."
+  },
+  {
+   "sec": 1455,
+   "point": "Real-world actions and product delivery must ultimately reinforce the hero's identity and supersede mere words."
+  },
+  {
+   "sec": 1851,
+   "point": "Plot progression relies on dramatic escalation and clear consequences, leading to a satisfying conclusion that opens the door for the next chapter."
+  }
+ ],
+ "takeaways": [
+  "Identify a single hero for your narrative, whether it is your company, product, or user.",
+  "Define a clear antagonist and high stakes to make your project's mission compelling to outsiders.",
+  "Ensure your real-world actions and product capabilities align with and prove the story you are telling."
+ ],
+ "tags": [
+  "communication",
+  "marketing",
+  "pitching",
+  "startups",
+  "storytelling",
+  "strategy"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers and startup founders apply storytelling principles to technical pitches?",
+  "What are the core structural elements needed to build a compelling narrative for a product or company?",
+  "How do you balance verbal pitching with actual product actions and execution?"
+ ],
+ "id": "2016/22-bFnrdPsmoGQ",
+ "year": 2016,
+ "title": "You're great at writing code. You need to be greater at telling stories",
+ "speaker": "Boaz Gaon",
+ "youtube": "https://www.youtube.com/watch?v=bFnrdPsmoGQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00232
+}

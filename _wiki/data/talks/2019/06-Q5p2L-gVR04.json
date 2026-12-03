@@ -1,0 +1,75 @@
+{
+ "summary": "This talk explores the architectural challenges of scaling frontend applications and evaluates the applicability of the micro frontends pattern. The speaker shares how a rapidly growing company experienced unexpected complexity as a simple dashboard evolved into a massive portal managed by multiple teams. The presentation compares frontend scaling with backend microservices, highlighting unique client-side constraints like bundle size, performance, and UI consistency. Finally, the speaker reviews six different technical approaches and various communication methods to help teams choose the right scaling strategy.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 153,
+   "point": "Applications can quickly grow from a simple prototype into a massive portal with dozens of features as the organization scales."
+  },
+  {
+   "sec": 460,
+   "point": "While backend systems often solve scaling issues with microservices, frontend applications face unique challenges like bundle size, performance, and user experience consistency."
+  },
+  {
+   "sec": 717,
+   "point": "Decomposing an existing monolithic frontend into modular boundaries requires significant upfront effort and careful code organization."
+  },
+  {
+   "sec": 1059,
+   "point": "Publishing modules as separate NPM packages provides strict boundaries and independent release cycles at the cost of integration overhead."
+  },
+  {
+   "sec": 1245,
+   "point": "Monorepo tools like Lerna help manage multiple packages and dependencies efficiently while sharing common libraries like React."
+  },
+  {
+   "sec": 1389,
+   "point": "Alternative approaches include Web Components, routing-based splitting, iframes, and specialized meta-frameworks like single-spa."
+  },
+  {
+   "sec": 1712,
+   "point": "Inter-module communication can be achieved through shared state management, event emitters, or real-time databases depending on the architecture."
+  },
+  {
+   "sec": 1843,
+   "point": "Choosing a scaling strategy depends heavily on team structure, technology stack consistency, and organizational needs rather than just technical preferences."
+  }
+ ],
+ "takeaways": [
+  "Evaluate frontend scaling solutions early before architectural debt and chaos set in.",
+  "Account for client-side constraints such as bundle size and initial load time when designing modular architectures.",
+  "Match the micro frontend approach to your team's specific needs, framework consistency, and organizational structure."
+ ],
+ "tags": [
+  "frontend architecture",
+  "micro frontends",
+  "modularity",
+  "monorepo",
+  "scaling",
+  "web development"
+ ],
+ "technologies": [
+  "React",
+  "Angular",
+  "Vue",
+  "Redux",
+  "MobX",
+  "Lerna",
+  "npm",
+  "Firebase"
+ ],
+ "questions": [
+  "How do frontend micro-frontends differ from backend microservices in terms of performance and constraints?",
+  "What are the pros and cons of using NPM packages versus a monorepo approach for frontend modularity?",
+  "How can different framework components communicate effectively in a multi-framework frontend architecture?"
+ ],
+ "id": "2019/06-Q5p2L-gVR04",
+ "year": 2019,
+ "title": "“Micro Frontends”- You Keep Using That Word...",
+ "speaker": "Shem Magnezi",
+ "youtube": "https://www.youtube.com/watch?v=Q5p2L-gVR04",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00244
+}

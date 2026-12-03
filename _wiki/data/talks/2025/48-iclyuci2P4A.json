@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker shares a personal journey of using modern AI tools to uncover lost historical documents written by their great-grandfather, a journalist in Europe before World War II. Despite initial challenges with OCR, language barriers in Yiddish, and search engine limitations, the speaker successfully found and translated dozens of historical articles. The talk demonstrates how advanced language models and multimodal AI can be applied to genealogical research and historical preservation. Ultimately, the discovered articles were framed and presented as a birthday gift, connecting the family's past with the present.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 64,
+   "point": "Reading a family memoir written by grandparents led the speaker to discover that their great-grandfather was a journalist whose work had been lost."
+  },
+  {
+   "sec": 1188,
+   "point": "Initial attempts to find the ancestor's articles via standard search engines returned irrelevant results, leading to the use of AI chat assistants."
+  },
+  {
+   "sec": 2001,
+   "point": "Leveraging features like deep research and multimodal capabilities in modern language models helped navigate complex search queries and historical archives."
+  },
+  {
+   "sec": 2001,
+   "point": "Searching historical archives revealed massive issues with OCR quality, especially for Yiddish texts with inconsistent spelling and historical dialects."
+  },
+  {
+   "sec": 2001,
+   "point": "Understanding variations in Yiddish transliteration across different countries was the breakthrough needed to locate the correct historical documents."
+  },
+  {
+   "sec": 2001,
+   "point": "Recent advancements in multimodal AI models made it possible to directly translate scanned handwritten documents and old Yiddish newspapers."
+  },
+  {
+   "sec": 2001,
+   "point": "The recovered articles were translated, framed, and given to the speaker's grandmother as a meaningful birthday gift."
+  }
+ ],
+ "takeaways": [
+  "Combine AI research tools with domain-specific knowledge to overcome limitations in automated search engines and OCR.",
+  "Be aware of how historical data and older languages like Yiddish are indexed differently, requiring creative search strategies.",
+  "Leverage multimodal AI capabilities to process and translate scanned historical documents and foreign texts."
+ ],
+ "tags": [
+  "ai",
+  "genealogy",
+  "history",
+  "llm",
+  "ocr",
+  "search"
+ ],
+ "technologies": [
+  "ChatGPT",
+  "Python"
+ ],
+ "questions": [
+  "How can large language models assist in genealogical research and historical document discovery?",
+  "What are the main challenges of performing OCR on historical Yiddish texts and how can they be mitigated?",
+  "How do multimodal AI features improve the workflow of translating scanned archival documents?"
+ ],
+ "id": "2025/48-iclyuci2P4A",
+ "year": 2025,
+ "title": "Uncovering My Holocaust Legacy: Using LLMs for Historical Exploration",
+ "speaker": "Dean Langsam",
+ "youtube": "https://www.youtube.com/watch?v=iclyuci2P4A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

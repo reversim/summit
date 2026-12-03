@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker introduces River, a data flow management infrastructure built in-house to handle complex data processing tasks, dependencies, and execution history. The system addresses common challenges such as hardcoded dependencies and scattered logic by providing declarative definitions, automated retries, and comprehensive monitoring. Ultimately, the audience learns how to manage large-scale data workflows reliably while minimizing manual intervention by operations and development teams.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 98,
+   "point": "Data processing workflows consist of multiple stages where almost every output serves as input for subsequent processes."
+  },
+  {
+   "sec": 165,
+   "point": "Managing dependencies through code scripts or time-based scheduling creates significant scalability and maintenance issues."
+  },
+  {
+   "sec": 434,
+   "point": "The developed system, River, provides execution management, history tracking, built-in monitoring, and automated retries."
+  },
+  {
+   "sec": 608,
+   "point": "River simplifies development by using declarative process definitions and improving overall system visibility."
+  },
+  {
+   "sec": 910,
+   "point": "Switching to a data-driven approach instead of hardcoded or time-based dependencies makes the system more robust."
+  },
+  {
+   "sec": 971,
+   "point": "River breaks down tasks into jobs, steps, triggers, and execution locations to abstract away connection and infrastructure details."
+  },
+  {
+   "sec": 1475,
+   "point": "Global monitoring, metrics, and dashboards allow operators to easily track job durations, active tasks, and system health."
+  },
+  {
+   "sec": 2402,
+   "point": "The system runs successfully across multiple instances and teams, handling thousands of daily jobs with minimal manual intervention."
+  }
+ ],
+ "takeaways": [
+  "Adopt data-driven triggers instead of rigid time-based schedules or hardcoded dependencies to build resilient workflows.",
+  "Abstract infrastructure and connection management away from job developers so they can focus purely on business logic.",
+  "Implement automated error handling and smart retry mechanisms to drastically reduce operational overhead."
+ ],
+ "tags": [
+  "automation",
+  "data engineering",
+  "data pipelines",
+  "dependencies",
+  "infrastructure",
+  "monitoring",
+  "workflow management"
+ ],
+ "technologies": [
+  "Hadoop",
+  "Cassandra",
+  "MySQL",
+  "Spring",
+  "JDBC",
+  "Hive"
+ ],
+ "questions": [
+  "How does River manage data dependencies between different processing jobs without hardcoding them?",
+  "What mechanisms does the infrastructure use to handle automatic retries and failure recovery?",
+  "Why build a custom data flow infrastructure instead of using existing open-source tools like Oozie?"
+ ],
+ "id": "2013/28-EzsckTggDiM",
+ "year": 2013,
+ "title": "River - A data flow management infrastructure",
+ "speaker": "Harel Ben Attia",
+ "youtube": "https://www.youtube.com/watch?v=EzsckTggDiM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00357
+}

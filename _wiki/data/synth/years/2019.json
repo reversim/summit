@@ -1,0 +1,112 @@
+{
+ "overview": "The 2019 Reversim Summit program focused heavily on advanced architectural design, microservices, scaling strategies, data engineering, machine learning pipelines, and the human elements of software engineering such as management, team culture, and mental well-being. What stands out compared to a typical software conference of that time is its unique blend of deeply technical engineering challenges—ranging from custom RPC systems and serverless workflows to aerospace engineering and probabilistic data structures—with introspective topics on career psychology, ethics, and community-driven knowledge sharing.",
+ "themes": [
+  {
+   "name": "Distributed Systems and Microservices",
+   "description": "Explores the architectural evolution of microservices, managing distributed data, serverless architectures, and the inherent physics and trade-offs of large-scale cloud systems.",
+   "talks": [
+    "2019/02-T7x4fC-9H9c",
+    "2019/04-aejjRzjGYOE",
+    "2019/19-cR0d0hIpkxI",
+    "2019/23-vnwovI3C3V8",
+    "2019/25-2LcRJd3Mq5E",
+    "2019/53-_KQCLIwa5qM",
+    "2019/69-cZnlssdwG4Y"
+   ]
+  },
+  {
+   "name": "Data Science and Big Data Infrastructure",
+   "description": "Covers high-scale streaming algorithms, probabilistic data structures, data pipeline ETL frameworks, and the operational challenges of bringing machine learning into production.",
+   "talks": [
+    "2019/03-0HNr_cB8GEs",
+    "2019/05-uokr9WbYm10",
+    "2019/24-hR8zRnIocwY",
+    "2019/26-VC0aBzpTsgo",
+    "2019/27-YXGHuWhXrUE",
+    "2019/43-YxRNT_8yeFc",
+    "2019/46-GicM1h9KVl4",
+    "2019/50-ap5QD9yeqss",
+    "2019/60-MuETn0bBUZs",
+    "2019/61-kMI5TXJ-AwQ",
+    "2019/68-TVmfVE3Xc_U",
+    "2019/70-L6PnNAmT-4Q",
+    "2019/71-JNpbRhaZ3ms",
+    "2019/72-lSrFh4vOno4",
+    "2019/73-FOoLZwN-wMQ"
+   ]
+  },
+  {
+   "name": "Frontend Engineering and Web Performance",
+   "description": "Examines frontend scaling patterns, JavaScript runtimes, state management, bundling strategies, accessibility, and automated testing tools for modern web applications.",
+   "talks": [
+    "2019/06-Q5p2L-gVR04",
+    "2019/21-948by_y1VKI",
+    "2019/30-PF2Hj2zPveM",
+    "2019/31-4hhRDiWVOg0",
+    "2019/32-_R5WfSXBruk",
+    "2019/36-zjmo3u7-Gig",
+    "2019/38-Cz_0Dfg2KvA",
+    "2019/39-bLv9J0B8ySQ",
+    "2019/44-OvHsP5bUmMY",
+    "2019/76-2eZ4G-loZkY"
+   ]
+  },
+  {
+   "name": "Team Leadership and Engineering Management",
+   "description": "Focuses on building high-performing team cultures, scaling organizations, hiring strategies, mentorship, and navigating product-engineering dynamics.",
+   "talks": [
+    "2019/10-h884h8JzV0A",
+    "2019/12-bitmoAahAJ0",
+    "2019/14-Ag1PhNtJaYU",
+    "2019/15-PjIQzcx8kRc",
+    "2019/17-UMZnZBJ28ew",
+    "2019/28-hYDCgDJEX8o",
+    "2019/29-T-rhGKhiDb4",
+    "2019/41-AmZT-zr_gMM",
+    "2019/42-aydH3Rr4GSs",
+    "2019/57-aVDSBQSUIDM"
+   ]
+  },
+  {
+   "name": "Security and Privacy",
+   "description": "Discusses browser tracking mechanisms, supply chain vulnerabilities, malicious extensions, and security considerations in modern software environments.",
+   "talks": [
+    "2019/08-DQw64BdyOAQ",
+    "2019/35-PH5C-oDvZyw",
+    "2019/74-2rZBx2iy-EE"
+   ]
+  },
+  {
+   "name": "Software Craftsmanship and Developer Mindset",
+   "description": "Reflects on debugging practices, code quality, software design methodologies, testing habits, and the psychological aspects of programming like imposter syndrome.",
+   "talks": [
+    "2019/16-ZkapfiszoVE",
+    "2019/18-0Lfm4xBjEjw",
+    "2019/22-IHmgcO4Gaw0",
+    "2019/34-bOs9jr2dlrY",
+    "2019/51-NabAgEgopLs",
+    "2019/52--nGvI8NFrS8",
+    "2019/63-UpY3P1MmwMg",
+    "2019/64-FlpXes7QVk4",
+    "2019/75-JG37q97YDWM"
+   ]
+  },
+  {
+   "name": "Career Growth, Ethics, and Community",
+   "description": "Explores developer career optimization, professional happiness, ethical responsibilities in technology, cross-cultural communication, and the history of the local software community.",
+   "talks": [
+    "2019/01-uz4c-oXAPLM",
+    "2019/09-MUSTIr2Slg0",
+    "2019/11-XBobcMjH6t0",
+    "2019/13-YZf_h_dUXNs",
+    "2019/20-ABElGkXWrGk",
+    "2019/55-TspN1NLcabM",
+    "2019/56-8W3vdbuldmg",
+    "2019/58-kttJ7js7uC8",
+    "2019/59-dTBV3kCxklA",
+    "2019/65-R0d2iuxnxsk"
+   ]
+  }
+ ],
+ "start_here": []
+}

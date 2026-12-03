@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores how a company can achieve massive business growth while consciously keeping its team small and lean. The speaker argues that growing headcount often reduces individual employee impact and introduces organizational friction, whereas staying small maximizes productivity and employee satisfaction. By focusing on strong metrics, cultural empowerment, and growth automation, companies can scale revenues and users without inflating their workforce. Ultimately, the audience learns strategies to maintain a high-impact, small-team environment while growing successfully.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Companies often equate a massive increase in headcount with business success, but a better metric is the ratio of revenue or users to developers."
+  },
+  {
+   "sec": 84,
+   "point": "Staying in a small company gives employees full access to the codebase and stakeholders, resulting in higher impact and better performance."
+  },
+  {
+   "sec": 149,
+   "point": "According to Dunbar's number, human groups tend to struggle with complex communication and decision-making mechanisms once they exceed 150 people."
+  },
+  {
+   "sec": 149,
+   "point": "To grow business-wise while staying small, the speaker proposes a methodology called MEOW."
+  },
+  {
+   "sec": 149,
+   "point": "The first step of MEOW is measurement and focus, defining clear quarterly goals and assigning owners to each metric."
+  },
+  {
+   "sec": 227,
+   "point": "The second step focuses on deep company culture and empowering employees to care deeply about the company's success."
+  },
+  {
+   "sec": 227,
+   "point": "The third step is automating growth to handle more users and customer acquisition through software rather than expanding manual sales and support teams."
+  },
+  {
+   "sec": 287,
+   "point": "The final step is explicitly setting small size as a company goal rather than viewing it as a constraint."
+  }
+ ],
+ "takeaways": [
+  "Prioritize increasing revenue-per-employee over simply scaling your headcount.",
+  "Use automation for user acquisition, onboarding, and support to scale without adding manual staff.",
+  "Align every team member with clear business metrics so they understand how their daily work drives impact.",
+  "Treat a small team size as an intentional goal rather than a temporary limitation."
+ ],
+ "tags": [
+  "automation",
+  "business metrics",
+  "company growth",
+  "scaling",
+  "startup culture",
+  "team productivity"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can a tech company scale its user base and revenue without increasing the number of employees?",
+  "What is Dunbar's number and how does it affect organizational communication and growth?",
+  "How does growth automation replace the need for large sales and support teams?"
+ ],
+ "id": "2019/15-PjIQzcx8kRc",
+ "year": 2019,
+ "title": "How to grow and stay small?",
+ "speaker": "Gal Bar",
+ "youtube": "https://www.youtube.com/watch?v=PjIQzcx8kRc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00124
+}

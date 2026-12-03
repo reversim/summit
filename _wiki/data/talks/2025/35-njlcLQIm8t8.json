@@ -1,0 +1,73 @@
+{
+ "summary": "The speaker recounts a personal adventure from 2016 involving the reverse engineering of a popular mobile game's API to build a local radar scanner. Faced with strict anti-cheat mechanisms like certificate pinning and encrypted payloads, the speaker joined a collaborative online hacker community for a high-intensity hackathon. Through traffic sniffing, protocol analysis, and dynamic instrumentation, the team successfully bypassed the game's security measures. The talk highlights the technical challenges of mobile game security and the power of grassroots developer communities.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 210,
+   "point": "The speaker used an HTTP proxy to inspect network traffic between the mobile application and the game servers."
+  },
+  {
+   "sec": 281,
+   "point": "The network protocol was identified as Protocol Buffers (Protobuf) used for serialized data exchange."
+  },
+  {
+   "sec": 481,
+   "point": "By analyzing game identifiers and message structures, the specific API request for fetching nearby map objects was discovered."
+  },
+  {
+   "sec": 876,
+   "point": "The game introduced certificate pinning, which blocked standard proxy sniffing, requiring dynamic reverse engineering to bypass."
+  },
+  {
+   "sec": 1127,
+   "point": "Static and dynamic analysis tools were used to examine both Java and native C++ code to locate the function generating cryptographic request signatures."
+  },
+  {
+   "sec": 1393,
+   "point": "The encryption algorithm protecting the request payload was identified as a custom implementation resembling CBC mode."
+  },
+  {
+   "sec": 1518,
+   "point": "Through active probing and collaboration with an online hacker community, the required fields within the encrypted signature payload were successfully reverse-engineered."
+  }
+ ],
+ "takeaways": [
+  "HTTP proxies and packet inspection are effective first steps for analyzing mobile application network protocols.",
+  "Dynamic instrumentation tools allow developers to hook into runtime functions and bypass certificate pinning.",
+  "Understanding binary structures and native code is essential when dealing with obfuscated mobile security mechanisms."
+ ],
+ "tags": [
+  "community collaboration",
+  "cryptography",
+  "mobile security",
+  "network sniffing",
+  "protocol buffers",
+  "reverse engineering"
+ ],
+ "technologies": [
+  "Python",
+  "Java",
+  "C++",
+  "Protocol Buffers",
+  "Fiddler",
+  "Frida",
+  "Xposed",
+  "IDA",
+  "Ghidra",
+  "JADX"
+ ],
+ "questions": [
+  "How can you intercept and inspect HTTPS traffic from a mobile application using a proxy?",
+  "What steps are involved in bypassing certificate pinning during mobile app penetration testing?",
+  "How do you locate and analyze cryptographic signing functions in native mobile binaries?"
+ ],
+ "id": "2025/35-njlcLQIm8t8",
+ "year": 2025,
+ "title": "Breakin ‘Em All – Overcoming Pokemon’s Go Anti-Cheat Mechanism",
+ "speaker": "Tal Skverer",
+ "youtube": "https://www.youtube.com/watch?v=njlcLQIm8t8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00241
+}

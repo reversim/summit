@@ -1,0 +1,62 @@
+{
+ "summary": "This talk introduces an open-source workflow engine designed to help developers orchestrate and automate their DevOps and Docker processes. The speaker explains how relying solely on custom scripts for tool integration leads to maintenance challenges and unorganized workflows as systems grow. To solve this, the presented solution utilizes a YAML-based DSL that structures workflows and supports Python expressions and out-of-the-box integrations. Ultimately, the audience learns how a workflow engine can replace script spaghetti and enable easy sharing of DevOps processes within a community.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "DevOps focuses heavily on culture, automation, measurement, and sharing, with Docker emerging as a fundamental DevOps tool."
+  },
+  {
+   "sec": 67,
+   "point": "Managing complex Docker environments often requires integrating various ecosystem tools using numerous custom Python and Bash scripts, leading to maintenance issues."
+  },
+  {
+   "sec": 130,
+   "point": "An open-source workflow engine can provide orchestration and automation capabilities to solve the chaos of managing fragmented scripts."
+  },
+  {
+   "sec": 130,
+   "point": "The project uses a YAML-based DSL that allows defining inputs, outputs, and embedding inline Python scripts for advanced logic."
+  },
+  {
+   "sec": 193,
+   "point": "Out-of-the-box content and pre-built integration steps for tools like Docker and OpenStack save development time and encourage community sharing."
+  },
+  {
+   "sec": 261,
+   "point": "The workflow engine is agentless, performs remote operations, and comes with an embedded command-line interface."
+  }
+ ],
+ "takeaways": [
+  "Replace unmanageable script collections with structured workflow engines for complex automation.",
+  "Leverage YAML-based DSLs to clearly define inputs, outputs, and process steps.",
+  "Utilize out-of-the-box integrations and community-shared components instead of writing every integration from scratch."
+ ],
+ "tags": [
+  "automation",
+  "devops",
+  "docker",
+  "open source",
+  "orchestration",
+  "workflow engine"
+ ],
+ "technologies": [
+  "Docker",
+  "Python",
+  "OpenStack",
+  "Bash"
+ ],
+ "questions": [
+  "How can I manage and scale complex Docker integration scripts without losing track of the workflow?",
+  "What are the benefits of using a YAML-based workflow engine over custom shell or Python scripts for DevOps automation?"
+ ],
+ "id": "2015/05-KT1blvwXzL8",
+ "year": 2015,
+ "title": "open source, CloudSlang – open source workflow engine to automate your docker process",
+ "speaker": "Meir Wahnon",
+ "youtube": "https://www.youtube.com/watch?v=KT1blvwXzL8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

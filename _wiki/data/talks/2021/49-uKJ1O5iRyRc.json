@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker shares a personal journey with visual impairment and how it inspired the development of a solution to detect unreadable text on complex web backgrounds. Initially trying out-of-the-box OCR tools like Tesseract and EasyOCR, the speaker encountered accuracy issues and a lack of debuggability. By shifting perspective, breaking down the problem into smaller parts, using only the Craft model for text detection, and carefully balancing subjective and objective datasets, the speaker built a custom binary classifier for character readability. This approach was successfully integrated into an automated site scanner tool to improve web accessibility for millions of users with visual impairments.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces themselves and shares personal experiences with visual impairment due to albinism."
+  },
+  {
+   "sec": 241,
+   "point": "Millions of people worldwide suffer from visual impairments, making web accessibility a crucial issue."
+  },
+  {
+   "sec": 404,
+   "point": "The initial prototype used Tesseract OCR to extract text from images and compare it against original text for classification."
+  },
+  {
+   "sec": 584,
+   "point": "Tesseract works well for documents with black text on white backgrounds, but struggles with low-resolution web data and small text."
+  },
+  {
+   "sec": 733,
+   "point": "Testing alternative tools like EasyOCR showed better performance in natural scenes, but still struggled with special characters and specific contrasts."
+  },
+  {
+   "sec": 1104,
+   "point": "Instead of relying on monolithic OCR black boxes, the speaker changed perspective to design a custom modular solution."
+  },
+  {
+   "sec": 1292,
+   "point": "The final solution breaks the problem down, uses the Craft model for character bounding boxes, and applies a custom binary classifier trained on balanced datasets."
+  },
+  {
+   "sec": 1393,
+   "point": "The technology was integrated into a site scanner tool, revealing that unreadable text is common in visual-heavy websites and affects all users."
+  }
+ ],
+ "takeaways": [
+  "Break complex computer vision and machine learning problems down into smaller, manageable sub-components instead of relying entirely on black-box models.",
+  "Carefully curate and balance datasets when dealing with subjective classifications like text readability.",
+  "Consider web accessibility from the design and development phases to make digital content inclusive for users with visual impairments."
+ ],
+ "tags": [
+  "accessibility",
+  "computer vision",
+  "image processing",
+  "machine learning",
+  "ocr",
+  "python"
+ ],
+ "technologies": [
+  "Python",
+  "PyTorch",
+  "Tesseract",
+  "EasyOCR"
+ ],
+ "questions": [
+  "How can you evaluate text readability on complex or gradient web backgrounds automatically?",
+  "What are the limitations of using standard OCR libraries like Tesseract for web image analysis?",
+  "How do you train a custom binary classifier for character readability using subjective and objective labels?"
+ ],
+ "id": "2021/49-uKJ1O5iRyRc",
+ "year": 2021,
+ "title": "Can you Read This? (Or: how I Improved Text Readability on the Web...)",
+ "speaker": "Asya Frumkin",
+ "youtube": "https://www.youtube.com/watch?v=uKJ1O5iRyRc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00173
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker argues that traditional developer interview processes, which often rely on puzzles, whiteboard algorithms, and artificial constraints, are largely ineffective at identifying good software engineers. Such tests create unrealistic pressure environments and evaluate traits like memorization and puzzle-solving rather than real-world development skills. Instead, the speaker proposes replacing these methods with a three-part interview focusing on high-level system design, technology choices to spark discussion, and light coding using pseudocode. Ultimately, companies should aim for a conversational evaluation that mirrors actual engineering workflows and leverages personal recommendations when possible.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "Many companies use irrelevant criteria and technical tests during the developer hiring process."
+  },
+  {
+   "sec": 91,
+   "point": "Brain teasers and tricky puzzle questions are widely recognized as a complete waste of time."
+  },
+  {
+   "sec": 190,
+   "point": "Asking candidates to write sorting algorithms from scratch places them in an artificial environment without their usual resources like Google or forums."
+  },
+  {
+   "sec": 302,
+   "point": "Traditional tests select for people who work well under pressure and have good memory, which does not necessarily make them good developers."
+  },
+  {
+   "sec": 532,
+   "point": "For experienced candidates or strong personal referrals, companies should consider skipping technical tests altogether."
+  },
+  {
+   "sec": 611,
+   "point": "The first suggested interview question is a high-level system design challenge to evaluate problem-solving and abstraction skills."
+  },
+  {
+   "sec": 695,
+   "point": "The second and third parts involve discussing technology choices and writing light code or pseudocode to foster a dialogue with the candidate."
+  }
+ ],
+ "takeaways": [
+  "Discard puzzle-based brain teasers and academic algorithm writing from your interview process.",
+  "Allow candidates to use normal development resources or focus on high-level system design instead of syntax memorization.",
+  "Use the interview as a conversation starter about technology choices and problem-solving approaches rather than an interrogation."
+ ],
+ "tags": [
+  "career growth",
+  "developer recruitment",
+  "hiring",
+  "interview process",
+  "technical interviews"
+ ],
+ "technologies": [
+  "PHP"
+ ],
+ "questions": [
+  "Why are traditional whiteboard coding tests ineffective for most software development roles?",
+  "What is a better alternative to algorithmic tests when interviewing developer candidates?",
+  "How can you evaluate a developer's problem-solving skills without putting them under artificial pressure?"
+ ],
+ "id": "2015/47-UdBwK1iRpa4",
+ "year": 2015,
+ "title": "Ignites, Yall don't know how to interview developers",
+ "speaker": "Ori Hoch",
+ "youtube": "https://www.youtube.com/watch?v=UdBwK1iRpa4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00114
+}

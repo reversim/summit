@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explains how a development team adopted reactive programming using Scala and Akka to build a scalable benchmarking system. The speakers discuss the motivations for moving away from traditional multi-threading and blocking I/O toward an actor-based model to handle high concurrency and resilient processing. They share real-world code examples, common pitfalls, and design patterns used during the implementation of a web scraping and data processing pipeline. Finally, the audience learns practical tips regarding supervision strategies, testing, and debugging in a distributed actor system.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 206,
+   "point": "The shift from increasing CPU clock speeds to multicore processors makes traditional blocking code and multithreading inefficient for scaling."
+  },
+  {
+   "sec": 268,
+   "point": "Reactive programming principles focus on being responsive to load, resilient to failure, message-driven with minimal shared state, and responsive to users."
+  },
+  {
+   "sec": 404,
+   "point": "The actor model handles communication via asynchronous message passing, keeping state entirely private inside each actor and processing messages sequentially through a mailbox."
+  },
+  {
+   "sec": 827,
+   "point": "Supervision strategies allow parent actors to manage failures by deciding whether to resume, restart, stop, or escalate when child actors throw exceptions."
+  },
+  {
+   "sec": 1347,
+   "point": "Complex actor behaviors can be organized and composed using Scala traits and pattern matching to keep code modular and readable."
+  },
+  {
+   "sec": 1718,
+   "point": "Futures in Scala allow asynchronous callbacks, and integration features like pipe-to can convert a future result directly into an actor message."
+  },
+  {
+   "sec": 2288,
+   "point": "Best practices for Akka include giving actors descriptive names, avoiding deep class nesting, and keeping messages immutable."
+  }
+ ],
+ "takeaways": [
+  "Adopt the actor model to handle high concurrency without dealing with explicit locks, shared mutable state, or race conditions.",
+  "Use supervisor hierarchies to isolate failures and automatically restart or recover crashed worker components.",
+  "Leverage non-blocking libraries and convert asynchronous futures into actor messages to maintain a fully reactive pipeline."
+ ],
+ "tags": [
+  "actor model",
+  "concurrency",
+  "distributed systems",
+  "error handling",
+  "reactive programming",
+  "scalability"
+ ],
+ "technologies": [
+  "Scala",
+  "Akka",
+  "Java",
+  "HDFS",
+  "MongoDB",
+  "JVM"
+ ],
+ "questions": [
+  "How do you handle shared mutable state safely in a multi-threaded application without using explicit locks?",
+  "What is the best way to convert asynchronous operations like futures into messages that an actor can process?",
+  "How does supervision work in Akka when an actor fails, and how should parent actors manage child failures?"
+ ],
+ "id": "2014/13-hi1pz0IPkr0",
+ "year": 2014,
+ "title": "Scale up your thinking- Reactive programming with Scala and Akka",
+ "speaker": "Yardena Meiman and Lior Shapsa",
+ "youtube": "https://www.youtube.com/watch?v=hi1pz0IPkr0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0036
+}

@@ -1,0 +1,81 @@
+{
+ "summary": "The speaker addresses the anxieties surrounding artificial intelligence replacing software developers by reflecting on historical technological shifts in frontend engineering. The main argument is that specific technologies are transient, but a developer's core value lies in problem-solving, adaptability, and the master skill of learning new skills. Through practical examples of using AI for coding, the speaker demonstrates that AI cannot replace the human context, architecture decisions, and business alignment required to build software. Ultimately, the audience learns to embrace AI as a tool by building familiarity with terminology and focusing on core software engineering principles rather than succumbing to industry fear.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The tech industry is currently flooded with panic-inducing predictions that artificial intelligence will soon replace human developers entirely."
+  },
+  {
+   "sec": 127,
+   "point": "A historical look at frontend development from static HTML through JavaScript, CSS, Flash, and jQuery shows that technologies constantly emerge and evolve."
+  },
+  {
+   "sec": 267,
+   "point": "The era of modern frameworks like Angular and React proved that developers successfully adapt when foundational tools change."
+  },
+  {
+   "sec": 452,
+   "point": "Personal experience transitioning from nearly a decade of developing in GWT to learning JavaScript and React highlights the constant need for technological adaptability."
+  },
+  {
+   "sec": 700,
+   "point": "An experiment generating a basic table using an AI coding assistant reveals that AI-generated code often misses crucial corporate constraints like security policies, design systems, and performance optimizations."
+  },
+  {
+   "sec": 959,
+   "point": "AI tools still require deep human context, product requirements, prioritization, and technical guidance to produce truly production-ready software."
+  },
+  {
+   "sec": 1149,
+   "point": "Practical advice for navigating the AI crisis includes starting small, engaging with terminology, joining corridor conversations, and learning how to feed proper context to AI tools."
+  },
+  {
+   "sec": 1563,
+   "point": "A concluding reference to companies like Klarna shows that premature attempts to replace large portions of the workforce with AI often fail and require backtracking."
+  }
+ ],
+ "takeaways": [
+  "Focus on mastering core software engineering principles like security, scalability, and performance rather than tying your identity to a specific technology.",
+  "Treat AI as an assistant that requires clear context, architectural direction, and human oversight rather than expecting it to work magic from a single prompt.",
+  "Overcome the fear of new technology by actively learning vocabulary, joining discussions, and experimenting with tools in small steps."
+ ],
+ "tags": [
+  "adaptability",
+  "artificial intelligence",
+  "career growth",
+  "code quality",
+  "frontend development",
+  "software engineering",
+  "tech industry trends"
+ ],
+ "technologies": [
+  "HTML",
+  "JavaScript",
+  "CSS",
+  "Flash",
+  "jQuery",
+  "GWT",
+  "Angular",
+  "React",
+  "Vue.js",
+  "TypeScript",
+  "Unity",
+  "API",
+  "ChatGPT"
+ ],
+ "questions": [
+  "How can software developers maintain job security and relevance in the age of generative AI?",
+  "What limitations do AI coding assistants have when building production-grade applications in enterprise environments?",
+  "How does the historical evolution of frontend technologies help us understand and cope with current industry disruptions?"
+ ],
+ "id": "2025/36-sjEkLY2djKA",
+ "year": 2025,
+ "title": "Riding the AI Crisis",
+ "speaker": "Hila Kraisler",
+ "youtube": "https://www.youtube.com/watch?v=sjEkLY2djKA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00244
+}

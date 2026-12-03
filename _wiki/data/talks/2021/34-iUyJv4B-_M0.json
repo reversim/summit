@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker explores how cultural differences between various R&D groups, such as product developers, infrastructure teams, and legal, often lead to friction and misunderstandings. By defining culture as what is considered 'normal' within a group, the speaker illustrates how mismatched expectations regarding speed, technical debt, and risk management cause conflicts. The audience learns practical frameworks to identify these cultural gaps, communicate effectively, and build stronger interpersonal relationships across organizational silos.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Product development groups and infrastructure groups often live in parallel worlds, leading to friction that can be understood as a cultural clash."
+  },
+  {
+   "sec": 350,
+   "point": "Culture can be simply defined as what is considered normal within a specific group, shaped by shared attitudes, values, and practices."
+  },
+  {
+   "sec": 501,
+   "point": "Different groups operate on different cultural dimensions, such as speed, where product teams want to move fast while infrastructure teams prioritize long-term stability."
+  },
+  {
+   "sec": 689,
+   "point": "Conflicts between designers and developers often stem from a blank-canvas design mindset clashing with existing technical debt."
+  },
+  {
+   "sec": 812,
+   "point": "Legal and security teams naturally act to protect the organization, which frequently puts them at odds with product teams trying to ship features quickly."
+  },
+  {
+   "sec": 998,
+   "point": "Engineering teams wanting to adopt new technologies must learn to communicate the long-term business value to product managers rather than just chasing trends."
+  },
+  {
+   "sec": 1200,
+   "point": "Solving cultural conflicts requires recognizing the gap, discussing it explicitly with empathy, and moving away from relying solely on issue-tracking tools."
+  }
+ ],
+ "takeaways": [
+  "Identify underlying cultural gaps instead of viewing cross-team conflicts as personal incompetence.",
+  "Frame requests for help or early involvement as collaborative efforts rather than top-down demands.",
+  "Avoid using ticketing systems for complex negotiations and instead talk directly via chat, video, or in person."
+ ],
+ "tags": [
+  "communication",
+  "company culture",
+  "conflict resolution",
+  "cross-functional teams",
+  "r&d management"
+ ],
+ "technologies": [
+  "React",
+  "Vue",
+  "Jira"
+ ],
+ "questions": [
+  "How can product and infrastructure teams align their different pacing expectations?",
+  "What is the best way to handle conflicts between engineering desires to rewrite code and product goals?",
+  "How do you bridge the gap between fast-moving product teams and risk-averse legal or security groups?"
+ ],
+ "id": "2021/34-iUyJv4B-_M0",
+ "year": 2021,
+ "title": "Silly Baboons, Stubborn Elephants: Navigating Culture Differences Across R&D groups",
+ "speaker": "Rina Artstain",
+ "youtube": "https://www.youtube.com/watch?v=iUyJv4B-_M0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00188
+}

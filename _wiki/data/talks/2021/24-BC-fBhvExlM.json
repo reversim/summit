@@ -1,0 +1,60 @@
+{
+ "summary": "The speaker shares a personal journey from software development to growth marketing and explains how developers can apply reverse engineering techniques to online advertising platforms like Facebook. By treating ad algorithms as classifiers and running clever experiments with small budgets, developers can uncover how algorithms work, test assumptions, and optimize user acquisition. The main argument is that technical skills and scientific thinking give engineers a superpower to solve complex marketing problems and make a massive impact. Audience members learn the mechanics of ad auctions, attribution, and how to debug black-box systems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 188,
+   "point": "Modern internet advertising relies on a massive collection of real-time auctions where advertisers bid on user attention."
+  },
+  {
+   "sec": 378,
+   "point": "Advertising platforms calculate bids by multiplying the probability of a user taking a specific action by how much the advertiser is willing to pay."
+  },
+  {
+   "sec": 566,
+   "point": "Attribution URLs contain rich query parameters that allow marketers to track exactly which ad, device, and campaign drove a user to the site."
+  },
+  {
+   "sec": 943,
+   "point": "Developers can reverse engineer whether an ad platform's classifier actually knows certain user attributes by applying train-test splits and audience overlap tools."
+  },
+  {
+   "sec": 1386,
+   "point": "To study how an online learning algorithm responds to different business values without spending a fortune, marketers can simulate events using low-cost proxy signals."
+  },
+  {
+   "sec": 1643,
+   "point": "By setting high bids and limiting frequency capping in retargeting experiments, developers can analyze user behavior histograms to see how often people open the app."
+  }
+ ],
+ "takeaways": [
+  "Treat advertising platforms as black-box machine learning classifiers and use experimental design to test what they actually know.",
+  "Use proxy events and low-cost actions to simulate expensive conversion scenarios when running marketing experiments.",
+  "Analyze ad attribution URLs to extract valuable metadata about campaigns, placements, and user targeting."
+ ],
+ "tags": [
+  "ad tech",
+  "algorithms",
+  "data analysis",
+  "experimentation",
+  "growth marketing",
+  "reverse engineering"
+ ],
+ "technologies": [
+  "Facebook"
+ ],
+ "questions": [
+  "How do online advertising auctions calculate the optimal bid for a specific user?",
+  "How can developers test what targeting attributes an ad platform's algorithm actually possesses?",
+  "How can you run low-cost experiments on ad platforms without wasting large advertising budgets?"
+ ],
+ "id": "2021/24-BC-fBhvExlM",
+ "year": 2021,
+ "title": "Growth Marketing - It’s all Reverse Engineering",
+ "speaker": "Nathaniel Yanky Yankelevich",
+ "youtube": "https://www.youtube.com/watch?v=BC-fBhvExlM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00264
+}

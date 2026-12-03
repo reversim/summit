@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker shares insights and a step-by-step guide on how to successfully rewrite a large legacy monolith system into modern microservices. The talk discusses the decision-making process for undertaking such a massive refactoring project, including resource allocation, handling data coexistence between old and new systems, and planning the architecture. The audience learns practical strategies for managing the migration gradually without disrupting ongoing business operations.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "The speaker introduces the challenge of rewriting a core legacy premium subscription monolith and outlines the discussion topics."
+  },
+  {
+   "sec": 259,
+   "point": "The distinction is made between dinosaur legacy systems that should be left alone and dragon systems that are actively growing and must be rewritten."
+  },
+  {
+   "sec": 447,
+   "point": "Securing resources for a long-term rewrite project requires demonstrating future velocity and new product opportunities."
+  },
+  {
+   "sec": 679,
+   "point": "During a rewrite, both the old and new systems must coexist and share data safely using specific architectural patterns."
+  },
+  {
+   "sec": 885,
+   "point": "New features should be written directly in the new system to prevent double work and involve the wider team in the migration."
+  },
+  {
+   "sec": 1148,
+   "point": "System constraints, such as security standards, should be thoroughly discussed to optimize the new microservices architecture."
+  },
+  {
+   "sec": 1339,
+   "point": "The migration process for each flow involves understanding the existing code, writing comprehensive tests, refactoring, and gradually shifting traffic."
+  },
+  {
+   "sec": 2095,
+   "point": "Celebrating milestones along the way is crucial for maintaining team morale during long-term rewrite projects."
+  }
+ ],
+ "takeaways": [
+  "Differentiate between stagnant legacy systems and growing systems before deciding to rewrite.",
+  "Migrate functionality gradually flow by flow rather than attempting a big-bang release.",
+  "Write new features directly into the new system to avoid maintaining code twice.",
+  "Celebrate small milestones to keep the team motivated during long-term migration projects."
+ ],
+ "tags": [
+  "legacy code",
+  "migration",
+  "monolith to microservices",
+  "project management",
+  "refactoring",
+  "system architecture"
+ ],
+ "technologies": [
+  "Hibernate",
+  "SQL",
+  "New Relic"
+ ],
+ "questions": [
+  "How do you decide whether a legacy system is worth rewriting or if it should be left as-is?",
+  "What are the best strategies for managing data synchronization between an old monolith and a new microservices architecture during a gradual migration?",
+  "How do you handle new feature requests while a major system rewrite is already underway?"
+ ],
+ "id": "2017/10-k16gXpiQNjc",
+ "year": 2017,
+ "title": "Slaying the dragon - How to re-write a monolith into micro services and stay alive",
+ "speaker": "Dalia Simons",
+ "youtube": "https://www.youtube.com/watch?v=k16gXpiQNjc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00257
+}

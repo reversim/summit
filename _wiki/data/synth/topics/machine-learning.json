@@ -1,0 +1,126 @@
+{
+ "overview": "Machine Learning and Artificial Intelligence have been a core pillar of the Reversim community since the early days of deep learning in 2014, evolving from an academic curiosity into an indispensable component of production software engineering. Throughout the years, speakers have emphasized that while algorithms and models are powerful, successful implementation depends heavily on rigorous data engineering, thoughtful system architecture, robust monitoring, and handling extreme edge cases. A recurring theme across multiple domains—such as computer vision, natural language processing, fraud detection, and autonomous systems—is the reality that real-world data is inherently messy, noisy, and scarce, requiring hybrid approaches that combine statistical methods, domain heuristics, and machine learning models.",
+ "evolution": "In 2014 and 2015, talks focused on foundational concepts like deep learning, genetic algorithms, early natural language processing, and basic startup prototypes using tools like Apache Storm. By 2016 through 2018, the community shifted toward solving domain-specific challenges, deploying anomaly detection at scale, tackling data labeling bottlenecks, and applying machine learning to cybersecurity, content recommendations, and material science. Between 2019 and 2022, discussions matured into MLOps, explainable AI, active learning, data drift monitoring, and hardware-software co-design. From 2024 to 2025, the conversation was heavily dominated by large language models, generative AI architectures like Stable Diffusion, multimodal agentic systems, cost-efficiency optimization, prompt security, and the integration of AI tools into daily developer and DevOps workflows.",
+ "themes": [
+  {
+   "name": "Generative AI and Large Language Models",
+   "description": "Explores how large language models and generative tools are designed, fine-tuned, and optimized for tasks ranging from text generation and code classification to clinical research and security guardrails.",
+   "talks": [
+    "2020/09-1GxdGHinpwk",
+    "2021/32-SdSqQMwgw_4",
+    "2024/01-gbcaCFO65Bo",
+    "2024/05-2duNtWZogRg",
+    "2024/11-Jfy5qNshp18",
+    "2024/12-LU4nMmgBoCc",
+    "2024/23-gJW9HRe2Ayc",
+    "2024/38-OB6cih-UDI8",
+    "2024/47-kpqYcjoVmoI",
+    "2024/56-km3lh7VCpAA",
+    "2025/09-BgJsdS9bLTg",
+    "2025/11-Uf3d6oA2zOk",
+    "2025/12-WfWBwWPY4c0",
+    "2025/14-DyS09rcCGls",
+    "2025/17-Ltf7OH-01kA",
+    "2025/18-RoRjItepmSo",
+    "2025/26-eKydsQc6UbM",
+    "2025/47-vzzb1GpAWrI",
+    "2025/48-iclyuci2P4A",
+    "2025/49-JBXFg0QAQuc",
+    "2025/51-Bk4Z_bthGV0",
+    "2025/52-hkd0NBNJsDY",
+    "2025/56-YJRn2jr2hiY"
+   ]
+  },
+  {
+   "name": "Foundations of Machine Learning and Deep Learning",
+   "description": "Covers the fundamental principles of neural networks, feature extraction, genetic algorithms, and reinforcement learning that underpin modern AI systems.",
+   "talks": [
+    "2014/28-Hf-CVeFG1J0",
+    "2014/42-qNY7QNJEM6U",
+    "2016/42-KbTFBhy0Aq8",
+    "2017/30-RATSlFznPwI",
+    "2018/22-c_oAlYJ6k4s",
+    "2018/42-YKtErsgCG40",
+    "2018/43-JhBA-NhV1Eo",
+    "2022/45-Q4zC7TqBS_w"
+   ]
+  },
+  {
+   "name": "Natural Language Processing and Search",
+   "description": "Examines techniques for processing unstructured text, morphological analysis, sentiment classification, entity embedding, and building conversational chatbots and search engines.",
+   "talks": [
+    "2015/18-hujAPFtrZ2o",
+    "2016/13-H0hiqWJYw8c",
+    "2016/27-gB_1mJ58aDk",
+    "2016/33-v8w32wC6ppI",
+    "2016/41-hqfJ48KVi-0",
+    "2019/70-L6PnNAmT-4Q",
+    "2022/03-XXmTXMPD7j4",
+    "2025/25-eQRWhX4ou2U"
+   ]
+  },
+  {
+   "name": "Data Management, Labeling, and Anomaly Detection",
+   "description": "Discusses methodologies for overcoming data scarcity, handling missing ground truth, detecting anomalies in large datasets, active learning, and data validation.",
+   "talks": [
+    "2015/06-zcqcZ_0d5Lk",
+    "2016/57-dedGFA5WGNE",
+    "2018/23-rk9IJHsovkw",
+    "2018/25-w9WzUijy4h0",
+    "2018/56-qj8xl_itwkg",
+    "2019/43-YxRNT_8yeFc",
+    "2019/61-kMI5TXJ-AwQ",
+    "2019/72-lSrFh4vOno4",
+    "2019/73-FOoLZwN-wMQ",
+    "2021/33-wlRLI1J-nFs",
+    "2022/43-TQ5UuIphdSg",
+    "2022/50-S2NmneEGq_0",
+    "2024/55-wlP-e-GMCCw"
+   ]
+  },
+  {
+   "name": "Applied Computer Vision and Edge Intelligence",
+   "description": "Showcases practical implementations of computer vision, mobile augmented reality, GPU acceleration, and specialized hardware-software co-design for real-world operations.",
+   "talks": [
+    "2017/48-Okh9vlxPnbU",
+    "2021/07-EX-cYcThGK4",
+    "2021/49-uKJ1O5iRyRc",
+    "2021/56-BgfRs3oG2nw",
+    "2022/24-gPBwtckdHL4",
+    "2022/44-GoyqeE-jHT4",
+    "2025/41-yr1iVeDyEBw",
+    "2025/43-uJy4Z7LAQmo"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some speakers advocate for fine-tuning massive pre-trained language models for specialized domains, whereas others argue for using auxiliary tuning, encoder-based task reframing, or smaller task-specific models to reduce costs, avoid catastrophic forgetting, and maintain high latency performance.",
+   "talks": [
+    "2020/09-1GxdGHinpwk",
+    "2021/32-SdSqQMwgw_4",
+    "2024/38-OB6cih-UDI8",
+    "2024/47-kpqYcjoVmoI",
+    "2025/14-DyS09rcCGls"
+   ]
+  },
+  {
+   "description": "While some talks emphasize that traditional machine learning techniques and decision trees remain robust and efficient for structured and tabular data, others present new hybrid architectures and tabular foundation models designed to surpass them.",
+   "talks": [
+    "2025/43-uJy4Z7LAQmo"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/28-Hf-CVeFG1J0",
+  "2016/42-KbTFBhy0Aq8",
+  "2017/27-qge79roph_E"
+ ],
+ "related": [
+  "generative-ai",
+  "data-science",
+  "mlops",
+  "software-engineering"
+ ],
+ "n_talks": 95
+}

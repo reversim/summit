@@ -1,0 +1,58 @@
+{
+ "summary": "This talk explores the critical role of feedback in daily software engineering routines, extending far beyond annual performance reviews. The speaker discusses the framework of radical candor to balance personal care with direct challenges, avoiding pitfalls like ruinous empathy and obnoxious aggression. The audience learns how to deliver specific, constructive, and actionable feedback respectfully, as well as how to receive unexpected or harsh feedback gracefully. Ultimately, viewing feedback as a gift helps teams improve continuously and build stronger relationships.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "Feedback is a daily occurrence in software engineering, happening during code reviews, design discussions, and ticket comments, not just annual reviews."
+  },
+  {
+   "sec": 94,
+   "point": "Radical candor relies on balancing personal care with the willingness to challenge directly, leading to respectful and direct feedback."
+  },
+  {
+   "sec": 160,
+   "point": "Ruinous empathy occurs when people care personally but fail to challenge, which ultimately harms the recipient and prevents growth."
+  },
+  {
+   "sec": 160,
+   "point": "Effective feedback must be specific, constructive, actionable, and delivered respectfully."
+  },
+  {
+   "sec": 243,
+   "point": "Receiving feedback can be difficult and trigger defensive emotions, but it should be viewed as a gift showing that the giver cares."
+  },
+  {
+   "sec": 322,
+   "point": "It is important to remember to give positive feedback as well as constructive criticism in daily work."
+  }
+ ],
+ "takeaways": [
+  "Balance personal care with direct challenges when giving feedback to avoid ruinous empathy.",
+  "Ensure feedback is specific, actionable, and delivered with respect.",
+  "Pause and breathe when receiving unexpected feedback instead of reacting defensively."
+ ],
+ "tags": [
+  "career growth",
+  "code review",
+  "communication",
+  "feedback",
+  "management",
+  "teamwork"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I give constructive feedback to a teammate without offending them?",
+  "What is the difference between ruinous empathy and radical candor?",
+  "How should I professionally handle receiving harsh or unexpected feedback?"
+ ],
+ "id": "2024/30-9t8UOiKb3fk",
+ "year": 2024,
+ "title": "Feedback is a Gift",
+ "speaker": "Leah Vogel",
+ "youtube": "https://www.youtube.com/watch?v=9t8UOiKb3fk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

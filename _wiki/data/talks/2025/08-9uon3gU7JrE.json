@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker demonstrates how to build custom CSS features that are not yet natively supported in browsers by using the Houdini technology set. The presentation focuses on the CSS Object Model (CSSOM) for defining typed custom properties and paint worklets for rendering complex visuals off the main thread. Through live coding, the speaker shows how to create a high-performance procedural starfield animation driven entirely by CSS variables. Ultimately, developers learn how to offload heavy rendering tasks and improve reactivity and performance for visual components.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 210,
+   "point": "The speaker introduces CSS Houdini as a collection of browser APIs that expose parts of the CSS engine to allow developers to extend it."
+  },
+  {
+   "sec": 336,
+   "point": "Animating CSS gradients directly is challenging because the browser treats them as strings rather than values it can interpolate."
+  },
+  {
+   "sec": 397,
+   "point": "Using the CSSOM property API allows developers to define types for custom properties so the browser knows how to interpolate them for animations."
+  },
+  {
+   "sec": 582,
+   "point": "Paint worklets enable reactive drawing using CSS and canvas APIs on a separate thread, preventing performance degradation on the main thread."
+  },
+  {
+   "sec": 1362,
+   "point": "A paint worklet is implemented as a class with a paint function that receives the canvas context, container dimensions, and custom properties."
+  },
+  {
+   "sec": 3114,
+   "point": "Procedural drawing inside a paint worklet executes at 60 frames per second without blocking the main browser thread."
+  },
+  {
+   "sec": 3257,
+   "point": "Using a seeded pseudo-random number generator ensures that procedural renders remain consistent when container dimensions change."
+  }
+ ],
+ "takeaways": [
+  "Use CSSOM typed properties to enable smooth animations on custom CSS variables.",
+  "Offload heavy visual rendering and procedural graphics to paint worklets running on a separate thread to maintain 60 FPS performance.",
+  "Leverage CSS reactivity to automatically trigger redraws in paint worklets when container sizes or custom properties change."
+ ],
+ "tags": [
+  "animations",
+  "canvas",
+  "css houdini",
+  "cssom",
+  "frontend",
+  "performance",
+  "web apis"
+ ],
+ "technologies": [
+  "CSS",
+  "HTML5 Canvas",
+  "JavaScript"
+ ],
+ "questions": [
+  "How can I animate CSS gradients smoothly without relying on heavy JavaScript canvas loops?",
+  "What is the difference between standard web workers and paint worklets in the browser?",
+  "How do I pass typed CSS custom properties into a paint worklet?"
+ ],
+ "id": "2025/08-9uon3gU7JrE",
+ "year": 2025,
+ "title": "Building CSS Features your Browser Doesn’t Have Yet",
+ "speaker": "Shay Davidson",
+ "youtube": "https://www.youtube.com/watch?v=9uon3gU7JrE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00233
+}

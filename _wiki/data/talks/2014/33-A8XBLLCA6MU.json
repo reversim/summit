@@ -1,0 +1,75 @@
+{
+ "summary": "The speaker discusses how a software development team was successfully transformed into a marketing force without traditional marketers or large budgets. By treating marketing as a technical problem and leveraging data mining, GitHub analytics, and API integrations, the team generated massive organic traffic. The audience learns practical methods to apply programming skills to content marketing, market research, and product prototyping. Ultimately, this approach proves that developers can drive user acquisition effectively through code rather than traditional writing.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker explains the transition from product marketing focused on emotions to teaching developers how to do marketing purely through coding."
+  },
+  {
+   "sec": 276,
+   "point": "Content marketing has shifted from company-centric blogging to creating high-value data-driven content that attracts users to the product naturally."
+  },
+  {
+   "sec": 425,
+   "point": "The speaker shares an accidental first marketing success by analyzing AWS region data and publishing it as a simple data post."
+  },
+  {
+   "sec": 552,
+   "point": "The team scaled their strategy by downloading thousands of GitHub projects to analyze library usage trends and publish popular reports."
+  },
+  {
+   "sec": 738,
+   "point": "Market research was conducted by running scripts across competitor and technical blogs to determine which content formats and titles perform best."
+  },
+  {
+   "sec": 1198,
+   "point": "The speaker discusses recycling code to build small, standalone secondary products that easily attract public relations and new user sign-ups."
+  },
+  {
+   "sec": 1570,
+   "point": "Existing APIs can be utilized within hours by developers to launch independent utility sites like tech calendars that continuously drive high-quality traffic."
+  }
+ ],
+ "takeaways": [
+  "Leverage data mining and your existing codebase to generate unique technical insights that naturally attract developer audiences.",
+  "Perform automated research on competitor blogs to identify high-performing content topics, comparison formats, and title structures.",
+  "Build small, focused standalone utility tools or spin-off products to easily capture press attention and drive user acquisition."
+ ],
+ "tags": [
+  "content marketing",
+  "data mining",
+  "developer marketing",
+  "github",
+  "growth hacking",
+  "seo",
+  "startups"
+ ],
+ "technologies": [
+  "Java",
+  "Scala",
+  "Ruby",
+  "AWS",
+  "S3",
+  "EC2",
+  "GitHub",
+  "Stack Overflow",
+  "SQL",
+  "Mapbox",
+  "Google Analytics"
+ ],
+ "questions": [
+  "How can a development team with no marketing background or budget drive user acquisition?",
+  "What kind of data-driven content resonates best with technical audiences on platforms like Hacker News and Reddit?",
+  "How can developers repurpose internal tools or data into standalone acquisition channels?"
+ ],
+ "id": "2014/33-A8XBLLCA6MU",
+ "year": 2014,
+ "title": "Coding marketing- How I converted our dev team into marketers",
+ "speaker": "Iris Shoor",
+ "youtube": "https://www.youtube.com/watch?v=A8XBLLCA6MU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0026
+}

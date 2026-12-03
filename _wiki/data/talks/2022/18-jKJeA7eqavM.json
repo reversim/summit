@@ -1,0 +1,58 @@
+{
+ "summary": "This talk explores the phenomenon of burnout among software professionals, detailing personal experiences of emotional exhaustion and lack of motivation during job hunting and employment. The speaker explains how high, unmanaged stress leads to this state and shares the warning signs to help audience members identify it in themselves. Finally, practical strategies such as identifying stressors, finding energy sources, resting, and building a support network are presented to help keep the professional fire burning.",
+ "language": "mixed",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker shares a personal story about experiencing profound exhaustion and lack of motivation while searching for a job and later in a new role, identifying it as burnout."
+  },
+  {
+   "sec": 80,
+   "point": "Burnout is defined as a feeling of emptiness, mental exhaustion, and apathy driven by prolonged, unmanaged stress."
+  },
+  {
+   "sec": 80,
+   "point": "The speaker suggests asking oneself specific diagnostic questions regarding constant fatigue, lack of motivation, and feeling incapable of handling tasks to determine if it is burnout."
+  },
+  {
+   "sec": 154,
+   "point": "The first coping strategy is to identify your stressors in order to recognize and minimize the situations and events that cause high stress."
+  },
+  {
+   "sec": 154,
+   "point": "Finding activities that restore your energy, such as physical exercise, meditation, and taking proper rest, helps maintain your inner fire."
+  },
+  {
+   "sec": 222,
+   "point": "Building a support network and having open communication with colleagues and managers helps relieve stress and prevents sinking into isolation."
+  }
+ ],
+ "takeaways": [
+  "Learn to recognize the early warning signs of burnout, such as persistent fatigue and apathy toward work.",
+  "Identify specific triggers and stressors in your daily routine and take steps to avoid or reduce them.",
+  "Prioritize physical activity, meditation, and adequate rest to replenish your energy levels.",
+  "Build a support network and maintain open communication with your manager and peers about your well-being."
+ ],
+ "tags": [
+  "burnout",
+  "career growth",
+  "mental health",
+  "stress management",
+  "work life balance"
+ ],
+ "technologies": [],
+ "questions": [
+  "What are the key signs that distinguish normal work fatigue from professional burnout?",
+  "How can a software developer identify and mitigate daily workplace stressors?",
+  "What practical steps can someone take to rebuild motivation and energy after experiencing burnout?"
+ ],
+ "id": "2022/18-jKJeA7eqavM",
+ "year": 2022,
+ "title": "How to keep the fire going when you start to feel Burnout",
+ "speaker": "Revital Sirotkin",
+ "youtube": "https://www.youtube.com/watch?v=jKJeA7eqavM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0011
+}

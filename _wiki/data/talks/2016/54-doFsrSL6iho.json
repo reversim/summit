@@ -1,0 +1,59 @@
+{
+ "summary": "This talk explores the cultural and communication gap between non-technical HR professionals and software developers, likening it to bridging different worlds. The speaker shares personal anecdotes about realizing how differently developers think—favoring data, efficiency, and logical humor—and how she learned to adapt. Ultimately, the talk encourages both HR and engineering teams to embrace their differences, collaborate closely, and view each other as true partners.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker shares her initial feeling of cultural disconnect when starting to work closely with software developers."
+  },
+  {
+   "sec": 69,
+   "point": "Developers are highly analytical and practical, requiring HR to back arguments with concrete data and numbers rather than intuition."
+  },
+  {
+   "sec": 69,
+   "point": "Developers deeply value efficiency, often building clever automation tools like a Raspberry Pi-driven car to announce happy hours."
+  },
+  {
+   "sec": 133,
+   "point": "Engineering culture comes with a unique, highly logical sense of humor, exemplified by literal cake interpretations like a 'debug cake'."
+  },
+  {
+   "sec": 204,
+   "point": "To bridge the gap, the speaker immersed herself in the developers' world by sitting in open spaces, attending hackathons and demos, and even starting to code."
+  },
+  {
+   "sec": 204,
+   "point": "The speaker calls on developers to bridge the gap from their side by involving HR in demos, bug bashes, and daily work."
+  }
+ ],
+ "takeaways": [
+  "Communicate with developers using data and metrics rather than relying solely on gut feelings.",
+  "Appreciate and leverage the differences between HR and engineering departments to foster better collaboration.",
+  "Actively involve non-technical team members in technical demos and everyday processes to build mutual understanding."
+ ],
+ "tags": [
+  "communication",
+  "company culture",
+  "developer mindset",
+  "hr and engineering",
+  "team collaboration"
+ ],
+ "technologies": [
+  "Raspberry Pi"
+ ],
+ "questions": [
+  "How can HR professionals build better communication channels with software developers?",
+  "Why is data-driven communication so important when working with engineering teams?",
+  "How can developers better integrate HR and non-technical staff into their daily workflow?"
+ ],
+ "id": "2016/54-doFsrSL6iho",
+ "year": 2016,
+ "title": "How I learned to speak Vulcan",
+ "speaker": "Michal Tirosh",
+ "youtube": "https://www.youtube.com/watch?v=doFsrSL6iho",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

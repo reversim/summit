@@ -1,0 +1,56 @@
+{
+ "summary": "The speaker discusses how a growing technology group reimagined their candidate evaluation process to assess culture fit and teamwork effectively. Facing the challenge of interviewing numerous candidates without a dedicated recruiter, they initially experimented with escape rooms before adopting a cooperative puzzle video game. By observing candidates under mild pressure while they attempt to defuse virtual bombs together, the team evaluates communication skills and collaboration. The audience learns practical ways to innovate their hiring funnels and make the interview process more engaging for candidates.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the scaling challenges of hiring over 1,500 candidates and highlights culture fit as the hardest part to evaluate."
+  },
+  {
+   "sec": 79,
+   "point": "After realizing traditional lunch interviews did not fit local culture habits, the team tried taking a strong candidate to an escape room to assess teamwork."
+  },
+  {
+   "sec": 149,
+   "point": "Inspired by the escape room, the team integrated the cooperative video game Keep Talking and Nobody Explodes into the interview pipeline."
+  },
+  {
+   "sec": 213,
+   "point": "The focus of the gaming session is not whether the bomb is defused, but how candidates communicate and collaborate under pressure."
+  },
+  {
+   "sec": 286,
+   "point": "The speaker encourages engineering teams to challenge rigid interview processes and experiment with creative evaluation methods."
+  }
+ ],
+ "takeaways": [
+  "Design unique and engaging interview steps to help your company stand out in a competitive job market.",
+  "Evaluate essential soft skills like teamwork and continuous communication rather than relying solely on technical tests.",
+  "Be willing to question rigid recruitment templates and experiment with unconventional interview formats."
+ ],
+ "tags": [
+  "culture fit",
+  "hiring",
+  "interviewing",
+  "recruitment",
+  "soft skills",
+  "teamwork"
+ ],
+ "technologies": [
+  "React"
+ ],
+ "questions": [
+  "How can you effectively evaluate culture fit and teamwork during a technical interview process?",
+  "What are some creative alternatives to traditional HR interviews and lunch meetings?",
+  "How do you introduce gamification into recruitment without intimidating candidates?"
+ ],
+ "id": "2018/47-SXe4Ryf3SFo",
+ "year": 2018,
+ "title": "Keep interviewing and nobody explodes: How WeWork uses games as part of our hiring",
+ "speaker": "Yonatan Bergman",
+ "youtube": "https://www.youtube.com/watch?v=SXe4Ryf3SFo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00102
+}

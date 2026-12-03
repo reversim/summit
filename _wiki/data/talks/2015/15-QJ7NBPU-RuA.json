@@ -1,0 +1,58 @@
+{
+ "summary": "The speaker introduces an open-source HTTP performance and load testing tool called GoBench, designed to overcome the limitations of existing solutions. The main argument is that traditional tools either fail to scale to hundreds of thousands of concurrent connections efficiently or suffer from complex asynchronous programming models and deployment issues. By leveraging Go, the tool provides high scalability, simple single-binary deployment, and an extremely small, easy-to-modify codebase. The audience learns why Go is well-suited for building high-concurrency network tools and how simple it can be to customize load testing logic.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces GoBench, an open-source HTTP performance and load testing tool."
+  },
+  {
+   "sec": 85,
+   "point": "Existing tools like ApacheBench or JMeter either struggle with high concurrency due to thread-per-connection models or require complex code modifications for custom business logic."
+  },
+  {
+   "sec": 148,
+   "point": "Alternative tools written in Java or Node.js require complex asynchronous programming models with steep learning curves, while Python suffers from dependency and versioning issues."
+  },
+  {
+   "sec": 213,
+   "point": "GoBench solves these issues by offering high scalability, simple compilation into a single static binary, and easy deployment across various Linux distributions."
+  },
+  {
+   "sec": 278,
+   "point": "The codebase is extremely small, consisting of only about 350 lines of code in a single file, making it very easy to modify and contribute to."
+  }
+ ],
+ "takeaways": [
+  "Use Go for building high-concurrency network tools to avoid complex asynchronous programming models found in other languages.",
+  "Compile load testing tools into a single static binary to simplify deployment across different environments and cloud servers.",
+  "Keep critical testing utilities lightweight and concise so they can be easily modified for custom business logic and payload generation."
+ ],
+ "tags": [
+  "concurrency",
+  "http",
+  "load testing",
+  "open source",
+  "performance testing"
+ ],
+ "technologies": [
+  "Go",
+  "Java",
+  "Node.js",
+  "Python"
+ ],
+ "questions": [
+  "How does GoBench achieve high concurrency compared to traditional thread-per-connection load testing tools?",
+  "What are the advantages of using Go for network-heavy and concurrency-focused utilities?",
+  "How can developers customize request payloads and business logic in GoBench?"
+ ],
+ "id": "2015/15-QJ7NBPU-RuA",
+ "year": 2015,
+ "title": "open source, gobench :: ApacheBench (ab) on steroids",
+ "speaker": "Uri Shamay",
+ "youtube": "https://www.youtube.com/watch?v=QJ7NBPU-RuA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00114
+}

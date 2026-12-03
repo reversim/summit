@@ -1,0 +1,70 @@
+{
+ "summary": "This panel discussion explores the challenges and strategies of moving fast and innovating within large software companies. The speakers, representing various tech corporations, share personal experiences regarding organizational bureaucracy, the impact of acquisitions, and the friction between legacy systems and rapid development. The audience learns about the mechanisms large enterprises use to foster innovation while managing risk, alignment, and scale.",
+ "language": "he",
+ "talk_type": "panel",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 344,
+   "point": "Large companies possess vast resources yet struggle to move fast due to existing business risks, politics, and the need to maintain large products."
+  },
+  {
+   "sec": 471,
+   "point": "Acquired startups often face a culture shock when transitioning from an isolated environment to becoming part of a massive corporate puzzle."
+  },
+  {
+   "sec": 676,
+   "point": "Unlike startups where failure is embraced, large corporations typically exhibit very low tolerance for failure and extensive risk aversion."
+  },
+  {
+   "sec": 811,
+   "point": "The three main drivers slowing down large companies are culture and conduct, go-to-market strategies, and heavy release processes."
+  },
+  {
+   "sec": 1126,
+   "point": "Large corporations are increasingly adopting cloud delivery models, breaking down monolithic products, and shifting toward agile practices."
+  },
+  {
+   "sec": 1310,
+   "point": "Structured innovation programs in large companies use crowdsourced ideas, incubation, and lean startup methodologies to test hypotheses cheaply."
+  },
+  {
+   "sec": 1812,
+   "point": "Moving fast without proper risk management can cause teams to destroy established engineering standards or ship the wrong features quickly."
+  },
+  {
+   "sec": 2765,
+   "point": "To get management buy-in for new ideas, innovators must clearly articulate the business value, user impact, and revenue potential."
+  }
+ ],
+ "takeaways": [
+  "Align your internal innovation initiatives and feature proposals with the strategic business goals of company leadership.",
+  "Break down large projects into smaller, incremental parts to reduce risk and enable faster delivery.",
+  "Understand the target audience, user cases, and monetization potential before pitching technical projects in a corporate environment."
+ ],
+ "tags": [
+  "agile delivery",
+  "corporate innovation",
+  "enterprise software",
+  "product management",
+  "software engineering",
+  "startup acquisition"
+ ],
+ "technologies": [
+  "Azure",
+  "Hadoop",
+  "SQL Server Integration Services"
+ ],
+ "questions": [
+  "How can engineers innovate and move fast within a large, bureaucratic enterprise?",
+  "What strategies can help align small agile development teams with high-level corporate stakeholders?",
+  "How do large companies handle the tension between maintaining existing legacy products and launching new cloud services?"
+ ],
+ "id": "2014/15-z9UjaNQl7mE",
+ "year": 2014,
+ "title": "Panel- Moving fast in big companies",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=z9UjaNQl7mE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00335
+}

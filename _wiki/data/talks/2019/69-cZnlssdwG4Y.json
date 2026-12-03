@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker shares how their company evolved its architecture from a monolith to microservices and addressed the data-scaling challenges that arose along the way. They explain the concept of the data dichotomy, where services encapsulate data while databases empower complex querying. To solve performance and coupling issues, the speaker introduces state change events and read-optimized views. Ultimately, the audience learns practical patterns for decoupling services and handling data distribution in a microservices environment.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 145,
+   "point": "Moving everything into a single monolithic codebase created a weak sense of ownership and difficult deployment bottlenecks."
+  },
+  {
+   "sec": 213,
+   "point": "Splitting the monolith into microservices based strictly on MVC models eventually led to a distributed monolith with complex cross-service dependencies."
+  },
+  {
+   "sec": 341,
+   "point": "Encapsulating data within microservices forced complex REST API queries, memory joins, and heavy caching."
+  },
+  {
+   "sec": 605,
+   "point": "The speaker defines the data dichotomy between service encapsulation and database query power."
+  },
+  {
+   "sec": 672,
+   "point": "The company introduced state change events called ravens to represent fine-grained state changes agnostic to business flows."
+  },
+  {
+   "sec": 792,
+   "point": "Kafka was chosen over RabbitMQ to transport ravens because of its persistence, partitioning, and compaction features."
+  },
+  {
+   "sec": 918,
+   "point": "Projections consume ravens to build read-optimized views tailored to specific microservice query patterns without caching."
+  },
+  {
+   "sec": 1303,
+   "point": "Domain events are introduced alongside state change events to drive specific business flows and choreography."
+  }
+ ],
+ "takeaways": [
+  "Adopt an evolutionary architecture rather than jumping straight into overly complex solutions too early.",
+  "Use state change events combined with read-optimized views to decouple microservice queries.",
+  "Choose Kafka for event streaming when you need persistent, partition-ordered message buffering."
+ ],
+ "tags": [
+  "architecture",
+  "databases",
+  "domain-driven design",
+  "event-driven",
+  "kafka",
+  "microservices",
+  "scaling"
+ ],
+ "technologies": [
+  "Ruby on Rails",
+  "MySQL",
+  "RabbitMQ",
+  "Nginx",
+  "Google Protocol Buffers",
+  "Kafka",
+  "Elasticsearch",
+  "MongoDB"
+ ],
+ "questions": [
+  "How can you avoid distributed monolith anti-patterns when breaking down a large monolithic codebase?",
+  "What is the best way to handle data joining across multiple microservices without heavy in-memory caching?",
+  "When should you use state change events versus domain events in an event-driven architecture?"
+ ],
+ "id": "2019/69-cZnlssdwG4Y",
+ "year": 2019,
+ "title": "Scaling Production data across Microservices @ Fiverr",
+ "speaker": "Erik Ashepa",
+ "youtube": "https://www.youtube.com/watch?v=cZnlssdwG4Y",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00201
+}

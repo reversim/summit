@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares how an infrastructure team improved the efficiency, performance, and cost-effectiveness of an event-driven microservices architecture under extreme load. By replacing standard queue-depth metrics with a combined metric of queued and in-progress messages, and by measuring and scaling more frequently, the team eliminated latency peaks. They also introduced worker locking during message processing to prevent dead-letter loops and maintained a cloud provider fallback for high availability. Ultimately, the audience learns practical strategies for optimizing cloud costs and auto-scaling reliability in event-sourcing systems.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The infrastructure team balances simplicity, customer SLAs, and financial costs across a microservices architecture."
+  },
+  {
+   "sec": 317,
+   "point": "The system relies on an asynchronous, event-based backend where services communicate entirely through published messages and queues."
+  },
+  {
+   "sec": 690,
+   "point": "Standard cloud provider auto-scaling based solely on queue depth is reactive and leads to delayed responses and wasted compute instances."
+  },
+  {
+   "sec": 813,
+   "point": "A better scaling metric combines the number of queued messages with messages currently in progress plus idle compute spares."
+  },
+  {
+   "sec": 1117,
+   "point": "Scaling in workers randomly can terminate instances that are actively processing messages, returning them to the queue and artificially inflating demand."
+  },
+  {
+   "sec": 1177,
+   "point": "Implementing a worker-locking mechanism ensures that only idle instances are terminated during scale-in operations."
+  },
+  {
+   "sec": 1479,
+   "point": "Retaining the cloud provider's native auto-scaling mechanism as a fallback ensures system resilience if the custom scaling service fails."
+  }
+ ],
+ "takeaways": [
+  "Base auto-scaling decisions on a combination of queue depth and active in-progress tasks rather than queue depth alone.",
+  "Lock workers that are actively processing messages to prevent them from being terminated and re-queuing unfinished work.",
+  "Maintain a simpler out-of-the-box cloud scaling mechanism as a reliable fallback for your custom scaling logic."
+ ],
+ "tags": [
+  "auto scaling",
+  "cloud costs",
+  "distributed systems",
+  "event sourcing",
+  "infrastructure",
+  "microservices",
+  "monitoring"
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "EC2",
+  "PagerDuty"
+ ],
+ "questions": [
+  "How can you avoid the latency and cost penalties of reactive queue-based auto-scaling?",
+  "What causes phantom demand spikes when scaling in an event-driven worker pool?",
+  "How do you build a safe fallback mechanism when implementing custom auto-scaling logic?"
+ ],
+ "id": "2018/31-p0oe2BPl6zw",
+ "year": 2018,
+ "title": "Event Sourcing Scaling - Pay Less, Do More",
+ "speaker": "Michael Feinstein",
+ "youtube": "https://www.youtube.com/watch?v=p0oe2BPl6zw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00193
+}

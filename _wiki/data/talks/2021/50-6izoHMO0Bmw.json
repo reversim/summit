@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores how data science can bridge the gap between urban planning and everyday community life by transforming complex geographic data and legal texts into actionable insights. The speaker discusses a volunteer project that uses spatial data to measure urban walkability and land-use diversity, alongside natural language processing techniques to analyze municipal building plans. Through iterative problem scoping and collaboration with domain experts, the team built metrics to help citizens understand how future developments might impact their neighborhoods. Ultimately, the audience learns about the challenges of working with messy real-world data and the importance of deep domain understanding in data science projects.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "The speaker introduces the project background, focusing on bridging urban planning and the community using data science."
+  },
+  {
+   "sec": 218,
+   "point": "The project originated from a short-term community initiative addressing the real-world friction between urban plans and residents' daily lives."
+  },
+  {
+   "sec": 347,
+   "point": "Problem scoping required collaborating with domain experts and activists to understand the basic building blocks of urban planning data."
+  },
+  {
+   "sec": 489,
+   "point": "The data is split into spatial GIS map layers and dense legal PDF documents that require completely different processing approaches."
+  },
+  {
+   "sec": 555,
+   "point": "Spatial data was processed using Python to calculate entropy-based metrics like land-use mix and neighborhood walkability."
+  },
+  {
+   "sec": 999,
+   "point": "The second part of the project tackled natural language processing on legal texts to identify conditions that could delay or prevent building permits."
+  },
+  {
+   "sec": 1458,
+   "point": "Repeated reframing, handling class imbalance, and addressing noisy data were crucial lessons learned throughout the modeling process."
+  }
+ ],
+ "takeaways": [
+  "Invest significant time in understanding the problem domain and working closely with domain experts before building models.",
+  "Convert complex spatial and textual data into structured numerical vectors to make them interpretable for non-experts.",
+  "Real-world data science projects rarely follow a clean, linear path and often require continuous re-scoping and iterative refinement."
+ ],
+ "tags": [
+  "community tech",
+  "data science",
+  "gis",
+  "nlp",
+  "spatial data",
+  "urban planning"
+ ],
+ "technologies": [
+  "Python",
+  "Pandas",
+  "GeoPandas"
+ ],
+ "questions": [
+  "How can spatial GIS data be transformed into numerical features that represent neighborhood quality of life?",
+  "What are the best practices for applying natural language processing to complex, bureaucratic legal documents?",
+  "How do you handle severe class imbalance and noisy labels when lacking a pre-labeled dataset?"
+ ],
+ "id": "2021/50-6izoHMO0Bmw",
+ "year": 2021,
+ "title": "Data Science as a Bridge Between Urban Planning and the Comm...",
+ "speaker": "Keren Ben Tov Sher & Nataly Kuritz",
+ "youtube": "https://www.youtube.com/watch?v=6izoHMO0Bmw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00219
+}

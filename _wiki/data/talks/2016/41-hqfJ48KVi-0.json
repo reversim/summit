@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker describes the journey of replacing multiple traditional native and web applications with a conversational chatbot. After struggling with low adoption rates across iOS, Android, and desktop platforms, the team pivoted to building a meeting-scheduling bot for messaging platforms. This shift drastically reduced the time required to schedule meetings and provided direct, invaluable user feedback. The audience learns about the unique UX challenges of conversational interfaces, the importance of onboarding, and how to handle user frustration and sentiment.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "The team initially built an iOS app for scheduling meetings, but it suffered from extremely low adoption and retention rates."
+  },
+  {
+   "sec": 137,
+   "point": "Expanding to Android, desktop web versions, and different calendar systems created an unsustainable fragmentation of code and effort with zero active users."
+  },
+  {
+   "sec": 324,
+   "point": "The team decided to build a chatbot integrated into team messaging platforms like Slack, utilizing only text input and output channels."
+  },
+  {
+   "sec": 389,
+   "point": "Moving to a chatbot reduced the median meeting scheduling time from four and a half hours down to just 53 seconds."
+  },
+  {
+   "sec": 1004,
+   "point": "Conversational interfaces lack visual affordances, making onboarding and clear introductory examples crucial for new users."
+  },
+  {
+   "sec": 1295,
+   "point": "Giving the bot a distinct personality and handling insults or unexpected inputs with humor greatly increased user engagement and social sharing."
+  },
+  {
+   "sec": 1493,
+   "point": "Monitoring user complaints and adding a simple shut-up command successfully reduced user anger and improved overall sentiment."
+  }
+ ],
+ "takeaways": [
+  "Consider conversational interfaces as a lightweight alternative to building complex multi-platform native applications.",
+  "Design concise onboarding flows that use clear examples to teach users how to interact with text-based bots.",
+  "Monitor user frustration and feedback closely to quickly adapt features and improve user sentiment."
+ ],
+ "tags": [
+  "chatbots",
+  "natural language processing",
+  "product management",
+  "startup pivot",
+  "user engagement",
+  "ux design"
+ ],
+ "technologies": [
+  "Slack",
+  "iOS",
+  "Android",
+  "Python",
+  "IBM Watson"
+ ],
+ "questions": [
+  "How do you design a good onboarding experience for a chatbot that lacks visual user interface elements?",
+  "What are the best strategies for handling user errors and unexpected inputs in natural language interfaces?",
+  "How can you effectively measure user engagement and sentiment when building a text-based conversational product?"
+ ],
+ "id": "2016/41-hqfJ48KVi-0",
+ "year": 2016,
+ "title": "How we ditched our apps for a chatbot",
+ "speaker": "Eyal Yavor",
+ "youtube": "https://www.youtube.com/watch?v=hqfJ48KVi-0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00234
+}

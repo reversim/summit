@@ -1,0 +1,64 @@
+{
+ "summary": "This talk explores the challenges of automating hardware maintenance tasks, specifically replacing hard drives in large clusters. The speaker shares a humorous personal frustration with physical storage failures and explains how automation falls short when physical APIs are missing. Through practical examples, the audience learns how to treat human support workflows and physical infrastructure as missing API endpoints that can be bridged. Ultimately, the talk demonstrates how creative engineering solutions can bypass infrastructure limitations to achieve seamless automation.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces a humorous dislike for hard drives and the scaling issues of big data storage."
+  },
+  {
+   "sec": 9,
+   "point": "Hard drive failures become statistically frequent and painful at scale, especially in large Hadoop clusters."
+  },
+  {
+   "sec": 9,
+   "point": "Automating the repetitive hard drive replacement process requires two missing API endpoints."
+  },
+  {
+   "sec": 9,
+   "point": "The speaker solves the verification problem by tracking serial numbers in a database to detect replacements."
+  },
+  {
+   "sec": 9,
+   "point": "To solve the physical replacement problem, the speaker attempts to craft the ultimate email to data center support."
+  },
+  {
+   "sec": 9,
+   "point": "Initial naive support requests fail because technicians do not know the exact physical location of a logical drive."
+  },
+  {
+   "sec": 9,
+   "point": "Blinking indicator lights on the server help bridge the gap between logical identification and physical location."
+  }
+ ],
+ "takeaways": [
+  "Identify missing API endpoints in operational workflows and find creative ways to simulate them.",
+  "Track physical hardware inventory with serial numbers in a database to enable automated validation.",
+  "Bridge the gap between software automation and physical human processes using visual indicators like server lights."
+ ],
+ "tags": [
+  "automation",
+  "datacenter",
+  "hardware",
+  "infrastructure",
+  "operations",
+  "reverse engineering"
+ ],
+ "technologies": [
+  "Hadoop"
+ ],
+ "questions": [
+  "How can you automate infrastructure tasks when the hardware lacks native APIs?",
+  "What is the best way to track physical hardware state changes programmatically?",
+  "How do you handle communication with human support teams inside an automated pipeline?"
+ ],
+ "id": "2016/47-gzLFDc65VEY",
+ "year": 2016,
+ "title": "Reverse Engineering the \"Human API\" for Automation and Profit",
+ "speaker": "Nati Cohen",
+ "youtube": "https://www.youtube.com/watch?v=gzLFDc65VEY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00097
+}

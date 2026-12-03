@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker presents a hobbyist project where small quadcopters are programmed to dance synchronously to sound beats. The talk describes the hardware kits used, the software stack including a Python API, and the challenges of wireless interference and live demonstrations. The audience learns about the intersection of hardware tinkering and software control for autonomous flight.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces a hobby project involving small quadcopters that dance in the air."
+  },
+  {
+   "sec": 7,
+   "point": "The project was originally developed for a convention showcasing useless geek projects."
+  },
+  {
+   "sec": 7,
+   "point": "The quadcopters are built from assembly kits containing sensors like gyroscopes and accelerometers."
+  },
+  {
+   "sec": 7,
+   "point": "The manufacturer provides an open API in Python and custom firmware for programming."
+  },
+  {
+   "sec": 90,
+   "point": "The system is designed to detect sound beats via a microphone and transmit commands wirelessly to the quadcopters."
+  },
+  {
+   "sec": 150,
+   "point": "The speaker attempts a live demonstration of the drones connecting and responding to commands."
+  },
+  {
+   "sec": 221,
+   "point": "The short ignite presentation concludes after attempting the live demo."
+  }
+ ],
+ "takeaways": [
+  "Hardware kits with open APIs allow developers to easily program small drones using languages like Python.",
+  "Live hardware demonstrations are prone to environmental interference such as cellular radiation and ambient noise.",
+  "Hobby projects can combine physical assembly with software engineering for creative applications."
+ ],
+ "tags": [
+  "drones",
+  "hardware",
+  "iot",
+  "python",
+  "robotics",
+  "tinkering"
+ ],
+ "technologies": [
+  "Python"
+ ],
+ "questions": [
+  "How can you program small quadcopters using Python?",
+  "What are the main challenges when performing live drone demonstrations with wireless communication?"
+ ],
+ "id": "2014/03-dzN88byWM-0",
+ "year": 2014,
+ "title": "Ignites - Making Drones Dance",
+ "speaker": "Aviv Cnaan",
+ "youtube": "https://www.youtube.com/watch?v=dzN88byWM-0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00088
+}

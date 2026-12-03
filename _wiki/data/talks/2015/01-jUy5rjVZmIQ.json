@@ -1,0 +1,36 @@
+{
+ "summary": "The speaker discusses the massive amount of existing code in the world, referencing statistics from GitHub and Stack Overflow. The talk explores how publishers of content websites can leverage this vast resource to create engaging experiences and improve user metrics. The speaker addresses the dual goals of content publishers: increasing user engagement and generating revenue.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 36,
+   "point": "There are massive amounts of code in the world, with over 20 million repositories on GitHub and millions of questions and answers on Stack Overflow containing valuable code snippets."
+  }
+ ],
+ "takeaways": [
+  "Recognize the immense volume of public code available in online repositories.",
+  "Consider how user engagement and revenue can be balanced on content websites."
+ ],
+ "tags": [
+  "code reuse",
+  "content publishing",
+  "github",
+  "web engagement"
+ ],
+ "technologies": [
+  "GitHub"
+ ],
+ "questions": [
+  "How can content publishers leverage existing code to increase user engagement?",
+  "What role do platforms like GitHub and Stack Overflow play in the broader software ecosystem?"
+ ],
+ "id": "2015/01-jUy5rjVZmIQ",
+ "year": 2015,
+ "title": "Reversim 2015 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=jUy5rjVZmIQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00048
+}

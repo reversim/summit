@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares insights on how their team built a reusable and scalable AI infrastructure within a tight six-week deadline to support both chat and non-chat features across multiple platforms. By establishing clear architectural boundaries and a layer-based structure, the team successfully decoupled AI core logic from React and platform-specific implementations. The talk emphasizes adopting a generalization mindset and thinking in capabilities rather than isolated features to drive long-term development velocity. Ultimately, the audience learns practical strategies for designing robust AI infrastructure that can adapt to rapidly evolving product requirements.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 167,
+   "point": "The team faced a major challenge of developing a multi-platform AI chat and onboarding infrastructure within a strict six-week deadline."
+  },
+  {
+   "sec": 323,
+   "point": "The architecture was divided into three distinct layers: AI Core, React bindings, and AI Chat to separate concerns and maintain clean boundaries."
+  },
+  {
+   "sec": 449,
+   "point": "AI interactions are modeled as tasks with streaming support, allowing the backend to push data chunks to the frontend component state seamlessly."
+  },
+  {
+   "sec": 696,
+   "point": "The first two weeks were spent exclusively on communication, research, and defining architectural boundaries rather than writing code."
+  },
+  {
+   "sec": 821,
+   "point": "Platform-agnostic infrastructure defines common interfaces, while platform-specific infrastructure handles the concrete implementations for web, mobile, and node."
+  },
+  {
+   "sec": 1289,
+   "point": "Adopting a generalization mindset creates a snowball effect, enabling developers to reuse existing functionality for new features effortlessly."
+  },
+  {
+   "sec": 1349,
+   "point": "Distinguishing between capabilities and features ensures that core logic remains reusable across multiple use cases instead of being tied to a single user story."
+  }
+ ],
+ "takeaways": [
+  "Invest time upfront in defining strict architectural boundaries and a shared vocabulary before writing code.",
+  "Separate platform-agnostic core logic from platform-specific implementations to enable seamless cross-platform reuse.",
+  "Think in terms of generalized capabilities rather than siloed features to build a scalable and maintainable AI infrastructure."
+ ],
+ "tags": [
+  "ai infrastructure",
+  "architecture",
+  "cross-platform",
+  "react",
+  "scalability",
+  "software design",
+  "typescript"
+ ],
+ "technologies": [
+  "React",
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "OpenAI"
+ ],
+ "questions": [
+  "How can you architect a frontend application to share AI core logic seamlessly across web and mobile platforms?",
+  "What is the difference between designing for features versus designing for capabilities when building AI infrastructure?",
+  "How do you structure layer-based architectures to handle real-time streaming responses from language models effectively?"
+ ],
+ "id": "2025/19-Lwu_KVuOktU",
+ "year": 2025,
+ "title": "From Chat to Everything: Building Reusable AI Infrastructure Across All Platforms",
+ "speaker": "Jenia Barabanov",
+ "youtube": "https://www.youtube.com/watch?v=Lwu_KVuOktU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00235
+}

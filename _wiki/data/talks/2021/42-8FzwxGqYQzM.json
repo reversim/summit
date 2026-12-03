@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker delivers a creative and humorous talk that blends poetry, data, and existential reflections. Using SQL as a metaphor for faith and seeking ultimate truths, the speaker explores the limits of querying data to answer deep life questions. Ultimately, the talk concludes with a personal realization about the limits of data-driven worldviews and the importance of accepting that not everything can be solved through code. This was presented as a short ignite talk.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces SQL as one of the primary languages they speak, treating data queries almost like a religious ritual."
+  },
+  {
+   "sec": 71,
+   "point": "The speaker recites a poem that equates writing database queries to offering prayers to a higher power."
+  },
+  {
+   "sec": 142,
+   "point": "A pseudo-code query is presented attempting to use conditional logic to resolve questions of faith and nihilism."
+  },
+  {
+   "sec": 208,
+   "point": "The query fails with an out-of-memory error, symbolizing the inability of data systems to compute the vast complexities of human history and existence."
+  },
+  {
+   "sec": 287,
+   "point": "Reflecting on the passage of time, the speaker notes that life circumstances and career paths have changed significantly over three years."
+  },
+  {
+   "sec": 352,
+   "point": "The speaker shares a personal journey of learning Python and ultimately losing faith in the idea that data holds all absolute answers."
+  },
+  {
+   "sec": 431,
+   "point": "The speaker concludes that in a world without absolute deities or data-driven certainties, one must accept that not everything can be expressed or solved through code."
+  }
+ ],
+ "takeaways": [
+  "Acknowledge the limitations of data and code when attempting to answer complex human and philosophical questions.",
+  "Embrace the evolution of your career and personal beliefs over time.",
+  "Combine creative expression with technical themes to deliver engaging presentations."
+ ],
+ "tags": [
+  "career growth",
+  "data",
+  "philosophy",
+  "reflection",
+  "sql",
+  "storytelling"
+ ],
+ "technologies": [
+  "SQL",
+  "Python"
+ ],
+ "questions": [
+  "Can relational databases and queries truly answer fundamental existential questions?",
+  "What are the limitations of relying purely on data and code to model human reality?"
+ ],
+ "id": "2021/42-8FzwxGqYQzM",
+ "year": 2021,
+ "title": "דת האנליסט",
+ "speaker": "Efrat Garber Aran",
+ "youtube": "https://www.youtube.com/watch?v=8FzwxGqYQzM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00101
+}

@@ -1,0 +1,78 @@
+{
+ "summary": "The speaker shares a human-centric approach to integrating AI development tools into an R&D organization, shifting focus from a tool-first mentality to developer enablement. The talk outlines a structured rollout process including POCs, security approvals, paired programming sessions, and continuous feedback loops. The speaker discusses the challenges of measuring engineering velocity improvements and shares practical guidelines for effective AI-assisted coding.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces a human-first approach to adopting AI development tools in R&D rather than a strict AI-first methodology."
+  },
+  {
+   "sec": 204,
+   "point": "The organization's tech stack consists mainly of Kotlin in a large monorepo alongside React, Angular, and Python."
+  },
+  {
+   "sec": 400,
+   "point": "A proof of concept was initiated after security approvals, focusing on agentic coding tools like Cursor rather than simple code completion."
+  },
+  {
+   "sec": 710,
+   "point": "Peer programming sessions and internal advocates were used to overcome developer skepticism and resistance to new tools."
+  },
+  {
+   "sec": 840,
+   "point": "A phased rollout to 120+ developers was executed, supported by onboarding sessions, champions, and office hours."
+  },
+  {
+   "sec": 1091,
+   "point": "While developers report feeling more empowered and productive, measuring actual improvements in organizational velocity remains difficult."
+  },
+  {
+   "sec": 1221,
+   "point": "The speaker shares eight practical workflows, emphasizing planning before execution, maintaining context, and utilizing feedback loops."
+  },
+  {
+   "sec": 1541,
+   "point": "Future plans include exploring AI-powered code reviews and building internal tools to connect tribal knowledge to AI workflows."
+  }
+ ],
+ "takeaways": [
+  "Run structured proof of concepts with real codebase tasks rather than tutorials before scaling AI tool adoption.",
+  "Pair skeptical developers with AI advocates in collaborative programming sessions to ease resistance.",
+  "Enforce strong feedback loops where AI tools can run tests, compile code, and verify their own output.",
+  "Manage expectations with management regarding the difficulty of directly measuring AI-driven velocity gains."
+ ],
+ "tags": [
+  "artificial intelligence",
+  "developer productivity",
+  "engineering management",
+  "software engineering",
+  "tool adoption",
+  "workflow optimization"
+ ],
+ "technologies": [
+  "Kotlin",
+  "React",
+  "Angular",
+  "Python",
+  "Terraform",
+  "GitHub Copilot",
+  "ChatGPT",
+  "Cursor",
+  "Visual Studio Code",
+  "IntelliJ IDEA"
+ ],
+ "questions": [
+  "How can an organization successfully roll out AI coding assistants while maintaining strict security compliance?",
+  "What strategies work best for overcoming developer skepticism and resistance toward AI tools?",
+  "How do you effectively measure the impact and productivity gains of AI-assisted software development?"
+ ],
+ "id": "2025/20-N2kqMbAB0io",
+ "year": 2025,
+ "title": "Bringing AI into R&D, Taking a Human-Centric Approach",
+ "speaker": "Haim Yadid",
+ "youtube": "https://www.youtube.com/watch?v=N2kqMbAB0io",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00238
+}

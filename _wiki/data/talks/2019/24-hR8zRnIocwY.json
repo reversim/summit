@@ -1,0 +1,73 @@
+{
+ "summary": "The speaker shares insights and best practices on building a scalable end-to-end architecture for real-world machine learning systems. The presentation covers challenges in managing multiple production models, establishing stable data sets for reproducible research, and ensuring robust data security and isolation. Additionally, the speaker details a containerized deployment strategy using Java runners and Python Docker images to bridge the gap between research and engineering. The audience learns practical frameworks for bridging ML research with enterprise-grade production infrastructure.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 266,
+   "point": "Managing multiple machine learning models in production requires a systematic approach rather than ad-hoc deployments."
+  },
+  {
+   "sec": 453,
+   "point": "Using stable, frozen data sets is essential for reproducible machine learning research and accurate performance comparison."
+  },
+  {
+   "sec": 588,
+   "point": "Strict security and network isolation between research and production environments are critical to protecting sensitive customer data."
+  },
+  {
+   "sec": 715,
+   "point": "A dedicated cloud account and bastion hosts help prevent data leakage and enforce strict access control."
+  },
+  {
+   "sec": 910,
+   "point": "The organization differentiates between static models and dynamic models that learn continuously from fresh production data."
+  },
+  {
+   "sec": 979,
+   "point": "Python-based machine learning code is packaged into Docker containers using a custom YAML-based domain-specific language."
+  },
+  {
+   "sec": 1165,
+   "point": "A Java-based runner executes Docker containers sequentially as command-line executables to handle heavy workloads and avoid microservice complexity."
+  },
+  {
+   "sec": 1368,
+   "point": "Operations research and input validation ensure that models are only executed on data meeting specific quality thresholds."
+  }
+ ],
+ "takeaways": [
+  "Isolate research data from production using separate cloud accounts and secure bastion hosts.",
+  "Freeze specific data sets to ensure machine learning experiments are reproducible.",
+  "Package Python-based machine learning models inside Docker containers to streamline deployments.",
+  "Define clear operating boundaries and quality thresholds for when machine learning models should execute."
+ ],
+ "tags": [
+  "data security",
+  "docker",
+  "machine learning",
+  "mlops",
+  "reproducible research",
+  "scalable architecture"
+ ],
+ "technologies": [
+  "Python",
+  "Java",
+  "Docker",
+  "TensorFlow",
+  "AWS"
+ ],
+ "questions": [
+  "How can you manage and deploy multiple machine learning models to production without relying on complex microservices?",
+  "What is the best way to maintain data security and privacy while giving researchers access to production data?",
+  "How do you handle reproducible experiments when your production data changes constantly?"
+ ],
+ "id": "2019/24-hR8zRnIocwY",
+ "year": 2019,
+ "title": "How we built a scalable end-to-end architecture for real-life machine learning",
+ "speaker": "Eilon Reshef",
+ "youtube": "https://www.youtube.com/watch?v=hR8zRnIocwY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00246
+}

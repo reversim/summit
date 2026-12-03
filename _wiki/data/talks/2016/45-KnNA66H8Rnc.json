@@ -1,0 +1,59 @@
+{
+ "summary": "This talk explores the subtle dynamics of leading without authority as a senior technical engineer within development teams. The speaker argues that many brilliant technical ideas fail to reach production because engineers struggle to build sufficient trust with their peers and managers. The audience learns practical strategies for improving communication, managing time, understanding business needs, and shifting from prescribing absolute solutions to thinking collaboratively about problems.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 223,
+   "point": "Building trust is the single most important factor in successfully bringing new ideas and technologies into an organization."
+  },
+  {
+   "sec": 488,
+   "point": "Engineers must consciously wear the correct hat during interactions: owner, consultant, or preacher."
+  },
+  {
+   "sec": 738,
+   "point": "Senior engineers must remain accessible to their teams instead of hiding behind busy schedules and creating communication barriers."
+  },
+  {
+   "sec": 927,
+   "point": "The goal of technical discussions should be to teach others how to think about problems rather than just dictating the final solution."
+  },
+  {
+   "sec": 1432,
+   "point": "Technical leads must align their proposals with what the business and direct managers are trying to solve."
+  },
+  {
+   "sec": 1881,
+   "point": "Engineers need to actively communicate status updates proactively rather than operating under a fire-and-forget mindset."
+  }
+ ],
+ "takeaways": [
+  "Always be available when team members ask for help, even if it means scheduling the deep dive for later in the day.",
+  "Understand whether you are acting as a project owner or an external consultant, and adjust your communication style accordingly.",
+  "Align your technical proposals with current business challenges and explain the step-by-step journey rather than just the end goal.",
+  "Practice writing regularly to improve your ability to communicate requirements and tell a compelling story."
+ ],
+ "tags": [
+  "communication",
+  "engineering culture",
+  "leadership",
+  "mentorship",
+  "team collaboration",
+  "technical debt"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can senior engineers get their architectural ideas approved when facing resistance from management?",
+  "What is the difference between acting as an owner versus a consultant in technical design reviews?",
+  "How can I stop being the bottleneck in my team while still maintaining high code quality?"
+ ],
+ "id": "2016/45-KnNA66H8Rnc",
+ "year": 2016,
+ "title": "The Subtle Dynamics Of Leading Without Authority As A Technical Lead",
+ "speaker": "OREN ELLENBOGEN",
+ "youtube": "https://www.youtube.com/watch?v=KnNA66H8Rnc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00313
+}

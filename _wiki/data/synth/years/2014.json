@@ -1,0 +1,95 @@
+{
+ "overview": "The 2014 Reversim Summit program focused on the intersection of technical depth, modern systems architecture, open-source community building, and organizational culture. Compared to a typical software conference of that era, it stands out for its strong emphasis on community-driven initiatives, open-source projects originating in Israel, and candid discussions about human factors, such as engineering happiness, diversity in tech, and learning habits.",
+ "themes": [
+  {
+   "name": "Open Source and Community Projects",
+   "description": "Sessions highlighting local and international open-source tools, civic technology movements, and the journeys of developers contributing to or creating open-source ecosystems.",
+   "talks": [
+    "2014/02-PN1QACoC1Ng",
+    "2014/16-BoTP_EruJHE",
+    "2014/18-UEcs_Ih3qlI",
+    "2014/20-9JNPixvF_T8",
+    "2014/21-4I4O4n0jOg8",
+    "2014/22-hiKA9ZnH62w",
+    "2014/23-oOQ0XQZK0WY",
+    "2014/24-41TgPVkmJqA",
+    "2014/25-QwSdMw8HTD8",
+    "2014/26-oz8_k2aMpOE"
+   ]
+  },
+  {
+   "name": "Distributed Systems, Scaling, and Architecture",
+   "description": "Explorations of large-scale data processing, data stores, architectural patterns, reactive programming, and infrastructure performance under heavy loads.",
+   "talks": [
+    "2014/08-vtNecC94nb8",
+    "2014/09-HoiLV_6b_qg",
+    "2014/10-78PApLdvOQo",
+    "2014/11-XCI_-PRJIM4",
+    "2014/12-VPaKFBQxIBI",
+    "2014/13-hi1pz0IPkr0",
+    "2014/14-WUhM13j2aCk",
+    "2014/50-qvbBSpjbf7o",
+    "2014/51-DtspTq7yFPk",
+    "2014/52-JgEXPmkL5pg"
+   ]
+  },
+  {
+   "name": "Culture, Organization, and Product",
+   "description": "Discussions on scaling engineering organizations, bridging gaps between developers and product managers, defining company culture, and maintaining quality.",
+   "talks": [
+    "2014/05-SgjKT42tgOU",
+    "2014/15-z9UjaNQl7mE",
+    "2014/27-lELLLbXjJWM",
+    "2014/32-cpK1VN3A8xY",
+    "2014/34-bBZz-a_wwoI",
+    "2014/38-UtQS2vsFClM",
+    "2014/43-pfru6Oflx5I",
+    "2014/44-35Cz-dTcgTY",
+    "2014/48-K-Qku6J49ok",
+    "2014/53-lcyCX2Hzdnk"
+   ]
+  },
+  {
+   "name": "Engineering Practices and Software Craftsmanship",
+   "description": "Practical methods for improving daily development workflows, testing, code reviews, web performance, and functional programming.",
+   "talks": [
+    "2014/04-vAltVK7aMEw",
+    "2014/06-7bi7Khov8Zs",
+    "2014/29-C8iS7X1rilk",
+    "2014/31--GJq0sAqOOY",
+    "2014/41-bU_apDqC5fM",
+    "2014/46-haJp9GxLzOE",
+    "2014/47-z8dYrdD2uB0",
+    "2014/49-ABxbam-C99c",
+    "2014/54-kl0BOJ8xu3U",
+    "2014/55-pBRK578RVeM"
+   ]
+  },
+  {
+   "name": "Data Science, Machine Learning, and Algorithms",
+   "description": "Presentations covering deep learning, genetic algorithms, and the engineering challenges of moving machine learning models into production.",
+   "talks": [
+    "2014/28-Hf-CVeFG1J0",
+    "2014/42-qNY7QNJEM6U",
+    "2014/56-nySEJG0ojYE"
+   ]
+  },
+  {
+   "name": "Hardware, DevOps, and Creative Hacks",
+   "description": "Lightning talks and deep dives into hardware tinkering, containerization, remote-friendly workflows, and unconventional technical applications.",
+   "talks": [
+    "2014/01-OlRphH1RgDw",
+    "2014/03-dzN88byWM-0",
+    "2014/07-QCVkA3BI_UI",
+    "2014/30-TNpQzMX30yQ",
+    "2014/33-A8XBLLCA6MU",
+    "2014/36-CuBmC5IfOy4",
+    "2014/37-thdowZQuwV8",
+    "2014/39-iLrw_c4tXx0",
+    "2014/40-39TwZhR0V_A",
+    "2014/45-WFl7hQjkHf4"
+   ]
+  }
+ ],
+ "start_here": []
+}

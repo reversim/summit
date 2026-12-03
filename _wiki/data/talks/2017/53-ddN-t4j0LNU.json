@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares a personal journey of struggling with a new development manager role and failing to maintain team engagement during the first year. After receiving poor employee survey results and facing high staff turnover, the speaker researched the core concept of employee engagement and discovered its crucial impact on business success. To address the issues, the speaker conducted team workshops and one-on-one sessions based on a pragmatic framework focusing on communication, growth, recognition, and trust. The audience learns how improving team engagement through personal connection and targeted management changes can drastically improve morale and business results.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker shares the initial struggles and failures experienced during the first year as a new development manager."
+  },
+  {
+   "sec": 84,
+   "point": "A terrible annual employee survey and high developer turnover made the speaker realize urgent changes were necessary."
+  },
+  {
+   "sec": 219,
+   "point": "Research revealed that low employee engagement was the root cause of the team's poor atmosphere and performance."
+  },
+  {
+   "sec": 348,
+   "point": "Global statistics from sources like Gallup show that low engagement is a widespread challenge directly tied to company productivity and revenue."
+  },
+  {
+   "sec": 471,
+   "point": "The speaker introduced a framework focusing on four main engagement drivers: communication, growth, recognition, and trust."
+  },
+  {
+   "sec": 663,
+   "point": "One-on-one sessions and workshops helped identify individual gaps, leading to personalized solutions for team members."
+  },
+  {
+   "sec": 998,
+   "point": "Focusing on daily appreciation and celebrating successes transformed the team dynamic and drastically improved survey scores over the years."
+  },
+  {
+   "sec": 1145,
+   "point": "Team leaders played a crucial role as change agents, supporting the shift toward higher engagement."
+  }
+ ],
+ "takeaways": [
+  "Distinguish between mere happiness or satisfaction and true emotional engagement with organizational goals.",
+  "Use a structured model focusing on communication, growth, recognition, and trust to identify and bridge employee gaps.",
+  "Acknowledge management mistakes openly and build trust through honest, regular one-on-one conversations.",
+  "Align daily tasks with employee strengths to help individuals feel valued and foster a sense of personal achievement."
+ ],
+ "tags": [
+  "career growth",
+  "communication",
+  "employee engagement",
+  "leadership",
+  "management",
+  "retention",
+  "team building"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can a manager diagnose low employee engagement within a software development team?",
+  "What practical steps can be taken to improve employee engagement using the drivers of communication, growth, recognition, and trust?",
+  "How should a manager handle team members who are cynical or resistant to engagement initiatives?"
+ ],
+ "id": "2017/53-ddN-t4j0LNU",
+ "year": 2017,
+ "title": "Managing people? Lead them to engagement. One manager’s journey...",
+ "speaker": "Lior Lavi",
+ "youtube": "https://www.youtube.com/watch?v=ddN-t4j0LNU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00211
+}

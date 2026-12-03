@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the \"Make A Lisp\" project, an educational initiative centered around implementing a Lisp dialect across dozens of programming languages. The speaker discusses the core components required to build a functional interpreter, ranging from basic I/O and parsing to advanced features like tail call optimization and macros. The audience learns how language interpreters can be built in unusual or even non-traditional environments, demonstrating the universal principles of programming language design.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the \"Make A Lisp\" project, an educational framework created by Joel Martin for implementing a simple Lisp dialect in various languages."
+  },
+  {
+   "sec": 0,
+   "point": "Building the base interpreter requires reading input, printing output, parsing data into an abstract syntax tree, and serializing it back."
+  },
+  {
+   "sec": 81,
+   "point": "To handle loops without stack overflow, the project relies on tail call optimization to transform recursive calls into jumps."
+  },
+  {
+   "sec": 81,
+   "point": "Macros allow extending the language by writing Lisp functions that process other Lisp code as input and output."
+  },
+  {
+   "sec": 189,
+   "point": "The Lisp dialect is powerful enough to implement an interpreter of itself, known as self-hosting."
+  },
+  {
+   "sec": 189,
+   "point": "A compiler was also developed to translate the Lisp dialect into LLVM intermediate representation, generating native binaries."
+  }
+ ],
+ "takeaways": [
+  "Understand the core components needed to build a simple interpreter, including parsers and evaluators.",
+  "Learn how tail call optimization enables recursion without exhausting memory.",
+  "Explore the concept of self-hosting by implementing an interpreter in its own language."
+ ],
+ "tags": [
+  "compilers",
+  "interpreters",
+  "lisp",
+  "programming languages",
+  "recursion"
+ ],
+ "technologies": [
+  "Python",
+  "Make",
+  "Tcl",
+  "PostgreSQL",
+  "Visual Basic",
+  "JavaScript",
+  "Java",
+  "PostScript",
+  "LLVM",
+  "COBOL"
+ ],
+ "questions": [
+  "How do you implement an interpreter for a Lisp dialect from scratch?",
+  "What is tail call optimization and how does it replace traditional loops?",
+  "How can you achieve self-hosting in a custom programming language?"
+ ],
+ "id": "2016/17-VzI0CIqT6s8",
+ "year": 2016,
+ "title": "How to make a Lisp interpreter in 56 languages",
+ "speaker": "Dov Murik",
+ "youtube": "https://www.youtube.com/watch?v=VzI0CIqT6s8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

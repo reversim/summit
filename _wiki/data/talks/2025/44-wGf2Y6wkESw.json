@@ -1,0 +1,76 @@
+{
+ "summary": "This talk explores how the speaker and their team overcame catastrophic system failures while building a large-scale data system by properly managing queues, timeouts, and retries. The speaker explains that every asynchronous operation in a system is essentially a queue that can spiral out of control during traffic spikes. By implementing smart timeouts based on P99 metrics, exponential backoff with jitter, and retry budgets, developers can dramatically improve system resilience. Ultimately, these practical patterns transform fragile architectures into robust, high-scale systems capable of withstanding heavy loads.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker shares a personal story of how their high-scale weather data system completely collapsed during traffic spikes, regardless of how many computing resources were added."
+  },
+  {
+   "sec": 397,
+   "point": "Every asynchronous action in software architecture, from task pools to database locks and disk IO, behaves as a queue that scales exponentially in latency as utilization increases."
+  },
+  {
+   "sec": 748,
+   "point": "To manage queues effectively, developers must apply limits, carefully select timeouts, and implement proper retry mechanisms."
+  },
+  {
+   "sec": 877,
+   "point": "Timeouts should not be chosen at random; they should be derived from observational data, specifically placed just after the P99 latency threshold."
+  },
+  {
+   "sec": 1061,
+   "point": "Exponential backoff alone is insufficient because it creates synchronized traffic waves, which can still overwhelm a server."
+  },
+  {
+   "sec": 1124,
+   "point": "Adding jitter (randomization) to backoff intervals breaks synchronization and flattens the request curve into a manageable linear pattern."
+  },
+  {
+   "sec": 1316,
+   "point": "Implementing retry budgets prevents clients from overwhelming a struggling server with endless retry attempts."
+  },
+  {
+   "sec": 1378,
+   "point": "Context propagation and deadlines allow servers to instantly drop requests that have already exceeded their time budget, saving valuable resources during high load."
+  }
+ ],
+ "takeaways": [
+  "Always set explicit limits and timeouts on queues to prevent them from growing infinitely.",
+  "Base your timeout values on actual telemetry data like P99 latency rather than guessing.",
+  "Always combine exponential backoff with jitter to prevent synchronized retry storms on servers.",
+  "Use retry budgets and context propagation to protect downstream services from dying under heavy load."
+ ],
+ "tags": [
+  "observability",
+  "queueing theory",
+  "resilience",
+  "retries",
+  "scalability",
+  "system architecture",
+  "timeouts"
+ ],
+ "technologies": [
+  "Redis",
+  "PostgreSQL",
+  "Java",
+  "Node.js",
+  "AWS",
+  "Datadog",
+  "Grafana"
+ ],
+ "questions": [
+  "How do I determine the optimal timeout value for my API requests?",
+  "Why does exponential backoff fail without jitter, and how does randomization fix it?",
+  "How can I prevent my retry logic from accidentally taking down a recovering server?"
+ ],
+ "id": "2025/44-wGf2Y6wkESw",
+ "year": 2025,
+ "title": "Timeouts, Retries and the Devil",
+ "speaker": "Alon Nativ",
+ "youtube": "https://www.youtube.com/watch?v=wGf2Y6wkESw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00239
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "This talk tells the story of an open-source community effort to build a state-of-the-art Hebrew speech-to-text model. The speaker outlines the challenges of gathering and legally clearing thousands of hours of audio data, crowdsourcing its transcription, and fine-tuning an open model. The audience learns about the technical process of improving automatic speech recognition and the impact of community collaboration. Ultimately, the project led to free public tools like a WhatsApp transcription bot and a Python library.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces a community-driven project that created a Hebrew speech-to-text WhatsApp bot named Eliezer to handle voice messages."
+  },
+  {
+   "sec": 127,
+   "point": "The project was built on two core principles: maximizing community impact through a non-profit approach, and keeping all models, data, and code open for research and commercial use."
+  },
+  {
+   "sec": 333,
+   "point": "The primary bottleneck for Hebrew speech recognition was a severe lack of open, diverse training data."
+  },
+  {
+   "sec": 404,
+   "point": "Partnering with a legal expert allowed the creation of a custom license that protects content creators' copyrights while permitting commercial and research model training."
+  },
+  {
+   "sec": 527,
+   "point": "A crowdsourcing web interface enabled thousands of volunteers to correct automatic transcripts, resulting in hundreds of hours of labeled audio."
+  },
+  {
+   "sec": 667,
+   "point": "With the help of academic compute resources, the team fine-tuned an open-source speech model using their newly collected Hebrew datasets."
+  },
+  {
+   "sec": 1072,
+   "point": "To make the technology accessible to non-technical users, the team launched open web interfaces and a Python package for developers."
+  }
+ ],
+ "takeaways": [
+  "High-quality open-source datasets can be successfully built through community crowdsourcing and proper legal licensing.",
+  "Hebrew speech-to-text can now be run locally and privately using open models without relying on costly proprietary cloud services.",
+  "Grassroots community initiatives can solve complex engineering challenges that large corporations ignore."
+ ],
+ "tags": [
+  "community project",
+  "dataset creation",
+  "hebrew language",
+  "machine learning",
+  "nlp",
+  "open source",
+  "speech recognition"
+ ],
+ "technologies": [
+  "Python",
+  "Whisper",
+  "Hugging Face",
+  "PyTorch",
+  "GPU"
+ ],
+ "questions": [
+  "How can you legally collect and license audio data for training machine learning models?",
+  "What strategies can be used to crowdsource the transcription and labeling of audio datasets?",
+  "How do you fine-tune an open-source speech-to-text model for a low-resource language like Hebrew?"
+ ],
+ "id": "2025/56-YJRn2jr2hiY",
+ "year": 2025,
+ "title": "It Takes a Village to Build a Good Hebrew Speech-to-Text Model",
+ "speaker": "Yanir Marmor",
+ "youtube": "https://www.youtube.com/watch?v=YJRn2jr2hiY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

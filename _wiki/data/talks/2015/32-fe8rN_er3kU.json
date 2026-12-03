@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker discusses how the company uses A-B testing as a core software development philosophy for nearly every change introduced in production. The talk details the internal third-generation experimentation platform, highlighting how product managers can independently control experiment rollouts, monitor conversions, and handle failures gracefully. The speaker shares real-world case studies of failed experiments, best practices for maintaining user experience consistency, and how the organization deals with the complexity of running hundreds of simultaneous experiments. Ultimately, the audience learns how to embed experimentation into the development lifecycle while avoiding common pitfalls.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "The company uses A-B testing as a fundamental development philosophy, running a massive number of production changes and experiments."
+  },
+  {
+   "sec": 202,
+   "point": "Every A-B test must conclude with clear data and metrics to determine whether a feature succeeded or failed based on user conversion."
+  },
+  {
+   "sec": 337,
+   "point": "An internal experimentation platform allows product managers to independently manage experiment percentages, start dates, and rollouts after initial code deployment."
+  },
+  {
+   "sec": 480,
+   "point": "A real-world case study demonstrates that even well-intentioned changes can fail drastically if they disrupt the natural user flow."
+  },
+  {
+   "sec": 988,
+   "point": "The pause feature allows halting new users from entering a failing experiment while ensuring existing users maintain their current experience."
+  },
+  {
+   "sec": 1252,
+   "point": "Consistent user experiences are maintained across sessions by using persistent identifiers for logged-in users while acknowledging the limitations of anonymous users."
+  },
+  {
+   "sec": 1462,
+   "point": "Running hundreds of concurrent experiments introduces organizational and debugging complexity, requiring specialized override and tracking tools."
+  },
+  {
+   "sec": 1843,
+   "point": "Feature flags and experiments greatly facilitate safe deployments, internal testing with employees, and dynamic configuration."
+  }
+ ],
+ "takeaways": [
+  "Treat A-B testing as a development philosophy rather than a mere UI check to validate every new feature before full release.",
+  "Implement a mechanism to pause experiments safely so that struggling features can be halted without disrupting active users.",
+  "Rely on persistent user identifiers to ensure consistent experiment buckets across multiple devices and sessions."
+ ],
+ "tags": [
+  "a/b testing",
+  "data-driven development",
+  "experiment-driven development",
+  "feature flags",
+  "product management",
+  "production deployments"
+ ],
+ "technologies": [
+  "GitHub"
+ ],
+ "questions": [
+  "How can a development team build an internal A-B testing and feature flagging platform that empowers product managers?",
+  "What strategies can be used to maintain a consistent user experience when a user accesses an application from multiple devices during an active experiment?",
+  "How do you handle the architectural and debugging complexities of running hundreds of simultaneous experiments in production?"
+ ],
+ "id": "2015/32-fe8rN_er3kU",
+ "year": 2015,
+ "title": "Experimenting on Humans - Advanced A-B Testing",
+ "speaker": "Talya Gendler",
+ "youtube": "https://www.youtube.com/watch?v=fe8rN_er3kU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00299
+}

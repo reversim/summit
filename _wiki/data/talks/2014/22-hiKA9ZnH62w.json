@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares the story of creating a community-driven open source alternative to a government-funded health clinic application during a public health scare. By collaborating with volunteers, gathering scraped data, and utilizing lightweight web technologies, the team built a functional map-based web app in just a few days. The talk highlights how open data and community action can enable rapid software development without expensive budgets. Ultimately, the project emphasizes the importance of open public information rather than just competing with government spending.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker noticed a government-funded health application announcement and conceived a simpler alternative approach."
+  },
+  {
+   "sec": 79,
+   "point": "The idea was shared with a civic technology volunteer organization dedicated to releasing public knowledge."
+  },
+  {
+   "sec": 142,
+   "point": "An anonymous contributor provided the necessary health clinic data, and other volunteers joined to process it."
+  },
+  {
+   "sec": 202,
+   "point": "The team converted the data into GeoJSON and built a serverless frontend hosted on GitHub Pages."
+  },
+  {
+   "sec": 266,
+   "point": "The application leveraged OpenStreetMap and Leaflet JS along with HTML5 geolocation to display nearby clinics."
+  },
+  {
+   "sec": 341,
+   "point": "The project was completed in three days by volunteers, contrasting sharply with the government application cost."
+  },
+  {
+   "sec": 403,
+   "point": "The true goal of open source civic tech is advocating for open public data formats rather than criticizing government budgets."
+  }
+ ],
+ "takeaways": [
+  "To drive open source collaboration, share working code and take the first implementation step yourself.",
+  "Utilize serverless hosting and static files like GeoJSON to build scalable web applications with zero infrastructure cost.",
+  "Advocate for open public data formats so communities can build their own solutions to local problems."
+ ],
+ "tags": [
+  "civic tech",
+  "community",
+  "geolocation",
+  "maps",
+  "open source",
+  "serverless"
+ ],
+ "technologies": [
+  "GitHub Pages",
+  "GeoJSON",
+  "OpenStreetMap",
+  "Leaflet"
+ ],
+ "questions": [
+  "How can you build a map-based web application without a dedicated backend server?",
+  "What are the benefits of using OpenStreetMap over proprietary mapping APIs in open source projects?",
+  "How does civic technology volunteering work in practice to solve public sector gaps?"
+ ],
+ "id": "2014/22-hiKA9ZnH62w",
+ "year": 2014,
+ "title": "Open Source in Israel - Tipa.li",
+ "speaker": "Nir Yariv",
+ "youtube": "https://www.youtube.com/watch?v=hiKA9ZnH62w",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00126
+}

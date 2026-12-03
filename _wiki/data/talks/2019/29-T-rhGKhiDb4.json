@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares insights on how to maintain engineering excellence and culture while scaling a rapidly growing development organization. The talk emphasizes the importance of end-to-end team ownership, continuous measurement, and establishing shared standards to combat organizational entropy. The audience learns practical frameworks like a team capability maturity model and a technology radar to align teams and manage tech stacks effectively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 147,
+   "point": "As organizations grow, entropy increases, and failing to address below-standard practices effectively sets a lower new standard."
+  },
+  {
+   "sec": 216,
+   "point": "High-performing engineering teams push code to production significantly faster, fail less often, and recover from failures much quicker than low-performing teams."
+  },
+  {
+   "sec": 349,
+   "point": "Code maintenance consumes a large percentage of developer time due to system complexity, highlighting the need for true code ownership."
+  },
+  {
+   "sec": 504,
+   "point": "Small, cross-functional, full-stack teams with end-to-end responsibility work best following principles like the two-pizza rule."
+  },
+  {
+   "sec": 764,
+   "point": "The speaker's organization built the level-up model across six axes to guide and measure team maturity in architecture, testing, deployment, operations, and data."
+  },
+  {
+   "sec": 2330,
+   "point": "To manage technology choices in polyglot organizations, the speaker introduced an internal technology radar inspired by ThoughtWorks."
+  },
+  {
+   "sec": 2639,
+   "point": "The technology radar categorizes tools and frameworks into maturity rings such as pilot, adopt, hold, and retire."
+  }
+ ],
+ "takeaways": [
+  "Foster end-to-end ownership where the team writing the code is also responsible for its deployment, testing, and operations in production.",
+  "Use a maturity matrix to let teams self-assess their engineering practices while providing leadership guidance on expected standards.",
+  "Implement a technology radar to track, share visibility, and govern technology choices across growing engineering groups."
+ ],
+ "tags": [
+  "agile teams",
+  "engineering culture",
+  "metrics",
+  "ownership",
+  "team scaling",
+  "tech radar"
+ ],
+ "technologies": [
+  "Docker",
+  "PHP",
+  "Java",
+  "JavaScript",
+  "Elixir"
+ ],
+ "questions": [
+  "How can an engineering organization maintain high standards and prevent technical debt as it scales from tens to hundreds of developers?",
+  "What model can teams use to self-assess their engineering maturity across practices like testing, deployment, and architecture?",
+  "How do you manage technology choices and avoid fragmentation in a large polyglot development organization?"
+ ],
+ "id": "2019/29-T-rhGKhiDb4",
+ "year": 2019,
+ "title": "Level Up - Building High performing team culture",
+ "speaker": "Yonatan Bergman",
+ "youtube": "https://www.youtube.com/watch?v=T-rhGKhiDb4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00221
+}

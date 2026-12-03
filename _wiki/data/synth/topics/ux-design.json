@@ -1,0 +1,65 @@
+{
+ "overview": "The Reversim community views UX design not just as visual styling, but as a holistic product requirement encompassing user psychology, accessibility, data storytelling, and the emotional resonance of software. Talks emphasize that creators and developers are rarely typical users, making direct observation, rigorous user research, and early prototyping essential. A recurring theme is that small micro-features, thoughtful onboarding, and emotional connections drive long-term user retention and engagement far more than bloated feature sets.",
+ "evolution": "In 2013, early talks focused on data visualization, lightweight products, and designing for user emotion and net promoter scores. By 2015 and 2016, discussions shifted toward investigating churned users, conducting structured user research interviews, and exploring conversational chatbots as an alternative to apps. Between 2017 and 2021, the community examined micro-interactions, neurobiology and trust, design systems with component-driven development, accessibility for visual impairments, and frontend ergonomics. In 2024 and 2025, the focus evolved toward modern browser APIs, headless components to survive redesigns, rapid prototyping with fake doors, and leveraging AI agents to simulate user personas and conversational timing.",
+ "themes": [
+  {
+   "name": "User Research and Feedback",
+   "description": "Techniques for uncovering genuine user opinions, observing actual behavior, and understanding why users churn.",
+   "talks": [
+    "2014/07-QCVkA3BI_UI",
+    "2015/08-rRLkEfPsJYQ",
+    "2016/39-11LH06WpqwA"
+   ]
+  },
+  {
+   "name": "Design Systems and Frontend Architecture",
+   "description": "Building and testing robust UI components, design systems, and headless architectures to streamline development and adapt to redesigns.",
+   "talks": [
+    "2019/36-zjmo3u7-Gig",
+    "2020/08-5xfKDrmCL4k",
+    "2024/19-V2W_D2s_0bw",
+    "2024/25-uHj5e7Hmfeo"
+   ]
+  },
+  {
+   "name": "Accessibility and Inclusive Design",
+   "description": "Ensuring digital products are accessible to users with visual impairments and disabilities through proper semantic markup and text readability tools.",
+   "talks": [
+    "2019/38-Cz_0Dfg2KvA",
+    "2021/49-uKJ1O5iRyRc"
+   ]
+  },
+  {
+   "name": "Emotional Design and Prototyping",
+   "description": "Crafting products that evoke positive emotions, trust, and engagement, and validating ideas quickly using prototypes and fake doors.",
+   "talks": [
+    "2013/27-EBCDGVzg2H4",
+    "2018/10--dJRcPtgNbs",
+    "2024/14-QSZb576i5RI"
+   ]
+  },
+  {
+   "name": "AI and Conversational Interfaces",
+   "description": "Exploring conversational chatbots, natural language interfaces, and AI agents to simulate user personas and handle asynchronous group chats.",
+   "talks": [
+    "2016/41-hqfJ48KVi-0",
+    "2025/16-OhxRa3MI6WY",
+    "2025/49-JBXFg0QAQuc"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/07-QCVkA3BI_UI",
+  "2016/39-11LH06WpqwA",
+  "2018/10--dJRcPtgNbs"
+ ],
+ "related": [
+  "frontend",
+  "product-management",
+  "developer-experience",
+  "engineering-culture",
+  "soft-skills"
+ ],
+ "n_talks": 32
+}

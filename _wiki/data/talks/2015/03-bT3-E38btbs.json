@@ -1,0 +1,55 @@
+{
+ "summary": "This talk explores the importance of contributing to open source communities and how local Israeli developers can put themselves on the international map. The speaker shares personal experiences from the WordPress ecosystem, detailing methods such as creating valuable content, developing plugins, and organizing local conferences. Ultimately, the audience learns that active participation and face-to-face networking on the global stage build authority, recognition, and reciprocal value for the local community.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces their background in the WordPress domain and emphasizes the importance of giving back to open source communities."
+  },
+  {
+   "sec": 79,
+   "point": "Creating content about the journey and lessons learned helps establish a global presence for local developers."
+  },
+  {
+   "sec": 148,
+   "point": "Building plugins and earning community achievements serve as forms of contribution and gamified authority within the ecosystem."
+  },
+  {
+   "sec": 213,
+   "point": "Traveling abroad to speak at conferences transforms virtual connections into powerful face-to-face relationships."
+  },
+  {
+   "sec": 276,
+   "point": "Engaging with key global figures and online shows helps elevate the entire local community onto the international map."
+  }
+ ],
+ "takeaways": [
+  "Contribute back to open source ecosystems by sharing your learning journey through blogging and content creation.",
+  "Build community authority by developing plugins and participating in local or international events.",
+  "Prioritize face-to-face networking by attending overseas conferences to strengthen professional relationships made online."
+ ],
+ "tags": [
+  "community building",
+  "content creation",
+  "developer branding",
+  "networking",
+  "open source"
+ ],
+ "technologies": [
+  "WordPress"
+ ],
+ "questions": [
+  "How can a small local developer community gain international recognition?",
+  "What are effective ways to contribute to an open source project beyond writing core code?",
+  "Why is face-to-face interaction still crucial in a globally connected virtual world?"
+ ],
+ "id": "2015/03-bT3-E38btbs",
+ "year": 2015,
+ "title": "Putting your local Israeli Open Source community on the international map",
+ "speaker": "Miriam Schwab",
+ "youtube": "https://www.youtube.com/watch?v=bT3-E38btbs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00092
+}

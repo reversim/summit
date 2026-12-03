@@ -16,6 +16,12 @@ You need only HTTP GET. No API key.
 | https://summit.reversim.com/llms.txt | Index of the whole site. Start here. |
 | https://summit.reversim.com/llms-full.txt | All site pages in one file (no transcripts). |
 | https://summit.reversim.com/<year>.md | One year: website, photos, YouTube playlist, team, sponsors, agenda (as text). |
+| https://summit.reversim.com/wiki/index.md | **Talk wiki.** Topics, years, speakers, technologies. Start here for questions about content. |
+| https://summit.reversim.com/wiki/topics/<slug>.md | One topic: overview, themes, how it changed over the years, different views, all talks. |
+| https://summit.reversim.com/wiki/talks/<year>/<NN>-<video_id>.md | One talk: summary, key points with video links, takeaways, technologies. |
+| https://summit.reversim.com/wiki/speakers/index.md | All speakers. Each speaker page lists their talks. |
+| https://summit.reversim.com/wiki/technologies.md | Technologies and the talks that discuss them. |
+| https://summit.reversim.com/wiki/talks.jsonl | One JSON record per talk (year, topics, tags, technologies, language, type, summary). Use it for counts and charts. |
 | https://summit.reversim.com/transcripts/index.md | Years that have talk transcripts, with counts. |
 | https://summit.reversim.com/transcripts/<year>/index.md | Talks of one year: title, speaker, transcript link, video link. |
 | https://summit.reversim.com/transcripts/<year>/<NN>-<video_id>.md | Transcript of one talk. |
@@ -24,12 +30,19 @@ Not all talks have a transcript yet. Read `transcripts/index.md` to see what exi
 
 ## Find a talk
 
-1. By topic or title: read `transcripts/<year>/index.md` for each year and match the titles.
-   If you do not know the year, read all year indexes (they are small).
-2. By speaker: the year indexes list the speaker after "by".
-3. By agenda (time slot, track, day): read `<year>.md`. It has the agenda as text.
-4. By what was said: the titles are not enough. Download the transcripts of the candidate talks and search their text.
-   Most talks are in Hebrew. Search in Hebrew and in English, because English terms stay in Latin script.
+Use the wiki first, then the transcript. The wiki is in English, even for Hebrew talks.
+
+1. By subject ("what did Reversim say about X"): read `wiki/index.md`, open the topic pages that match,
+   then open the talk pages they link to. A topic page already compares the talks and lists "Start here" talks.
+2. By technology: read `wiki/technologies.md`.
+3. By speaker: read `wiki/speakers/index.md`, then the speaker page.
+4. By year: read `wiki/years/<year>.md` for the themes of the year.
+5. For counts, trends, and charts: download `wiki/talks.jsonl` and compute. Do not count by hand from pages.
+6. By agenda (time slot, track, day): read `<year>.md`. It has the agenda as text.
+7. By exact words: the wiki does not have them. Search the transcripts. The site has a full-text search at
+   https://summit.reversim.com/transcripts/ for people. Agents download the transcripts of candidate talks
+   and search the text. Most talks are in Hebrew. Search in Hebrew and in English, because English terms stay
+   in Latin script.
 
 ## Read a transcript
 
@@ -58,6 +71,8 @@ A transcript file has a header and a body:
 
 ## Use and cite
 
+- The wiki pages are LLM summaries of machine transcripts. Use them to find and compare talks.
+  Before you quote or state a detail as fact, read the transcript paragraph at that time.
 - The transcripts are machine-made. Names, numbers, and rare terms can be wrong.
   Do not present a quote as exact. Check important claims in the video.
 - Cite the talk title, the speaker, the year, and the video link at the time of the quote.

@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker explores the next major AI revolution: foundation models for tabular data. Despite the dominance of Large Language Models in text and image domains, tabular data largely relies on traditional decision trees like XGBoost. The speaker introduces a novel hybrid architecture that combines language models with tabular transformers to create target-aware representations. This approach outperforms traditional decision trees, especially on datasets containing significant textual features. The audience learns about the limitations of current models and the potential of tabular foundation models.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Tabular data is fundamental in machine learning, yet the dominant models remain traditional decision trees."
+  },
+  {
+   "sec": 71,
+   "point": "The speaker introduces the research behind a new tabular foundation model designed to handle datasets with significant textual features."
+  },
+  {
+   "sec": 268,
+   "point": "While deep learning historically struggled to beat decision trees on single datasets due to lack of pre-training, decision trees also have inherent weaknesses."
+  },
+  {
+   "sec": 578,
+   "point": "Although Large Language Models can process tabular data, they face fundamental limitations with numbers and directional context."
+  },
+  {
+   "sec": 832,
+   "point": "The speaker presents the architecture of a new model, featuring target-aware representations and a hybrid structure combining language models and tabular transformers."
+  },
+  {
+   "sec": 1208,
+   "point": "Evaluation results show that this new hybrid model successfully outperforms traditional tree-based models on benchmark datasets."
+  },
+  {
+   "sec": 1330,
+   "point": "Future iterations aim to incorporate multi-modal data such as images and temporal effects into tabular foundation models."
+  }
+ ],
+ "takeaways": [
+  "Traditional decision trees like XGBoost still dominate tabular data, but they struggle with pre-training and rich textual features.",
+  "Using static, pre-computed embedding vectors for text in tabular tasks is suboptimal compared to end-to-end target-aware training.",
+  "Hybrid architectures combining language models and transformers can significantly improve predictive performance on structured data."
+ ],
+ "tags": [
+  "deep learning",
+  "embeddings",
+  "foundation models",
+  "machine learning",
+  "nlp",
+  "tabular data",
+  "transformers"
+ ],
+ "technologies": [
+  "XGBoost",
+  "PyTorch",
+  "Python",
+  "GPT",
+  "E5"
+ ],
+ "questions": [
+  "Why do traditional decision trees still outperform many deep learning approaches on standard tabular datasets?",
+  "How can we effectively incorporate textual and numeric features into a unified deep learning architecture for tables?",
+  "What are the main architectural limitations of using off-the-shelf Large Language Models for tabular prediction tasks?"
+ ],
+ "id": "2025/43-uJy4Z7LAQmo",
+ "year": 2025,
+ "title": "When Tables Start Talking: The Next Big AI Revolution",
+ "speaker": "Alan Arazi",
+ "youtube": "https://www.youtube.com/watch?v=uJy4Z7LAQmo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

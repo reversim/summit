@@ -1,0 +1,54 @@
+{
+ "summary": "This talk explores the fascinating relationship between global news events and web traffic patterns observed through a major content recommendation network. The speaker analyzes how events like terrorist attacks, elections, and celebrity deaths drive sudden spikes in user engagement across different geographies. By examining data center migrations and regional traffic shifts, the speaker demonstrates how factors such as timing, geographic proximity, and visual media availability heavily influence online consumption habits. Ultimately, the audience learns how human behavior and attention span manifest globally through large-scale web traffic metrics.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Breaking news events cause people to immediately drop what they are doing and check the internet for updates."
+  },
+  {
+   "sec": 77,
+   "point": "Analyzing data center traffic during European terrorist attacks reveals that news interest remains mostly localized to the affected country and its immediate neighbors."
+  },
+  {
+   "sec": 154,
+   "point": "Americans show little interest in major international events like Brexit, focusing almost entirely on news originating within the United States."
+  },
+  {
+   "sec": 226,
+   "point": "US election night doubled normal daily traffic, generating a massive fivefold relative spike during a typically quiet nighttime hour."
+  },
+  {
+   "sec": 301,
+   "point": "Traffic spikes are heavily driven by geography, precise timing, and the immediate availability of dramatic visual media."
+  }
+ ],
+ "takeaways": [
+  "Global web traffic patterns are heavily dictated by the geographic and cultural relevance of breaking news to specific user bases.",
+  "The timing of an event relative to local waking hours significantly impacts the scale and delay of traffic spikes.",
+  "Dramatic visual content and real-time media availability act as major catalysts for online user engagement."
+ ],
+ "tags": [
+  "data analytics",
+  "human behavior",
+  "news media",
+  "scale",
+  "traffic analysis",
+  "user engagement"
+ ],
+ "technologies": [],
+ "questions": [
+  "How do breaking news events impact web traffic and server loads at a global scale?",
+  "What factors determine whether a major international event will generate a significant traffic spike?",
+  "How does the timing and localization of content affect user engagement patterns?"
+ ],
+ "id": "2017/21-u_eX8vW5mM4",
+ "year": 2017,
+ "title": "What do we care about?",
+ "speaker": "Nir Kriss",
+ "youtube": "https://www.youtube.com/watch?v=u_eX8vW5mM4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00102
+}

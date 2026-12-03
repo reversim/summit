@@ -1,0 +1,72 @@
+{
+ "overview": "The Reversim community approaches open source not only as a technical vehicle for sharing code and building tools—ranging from proxy libraries and background processors to workflow engines and operating systems—but as a vital cultural foundation for the local software ecosystem. Discussions highlight that while open source accelerates time-to-market and fosters global reach, transitioning from a closed-source mindset to active contribution involves overcoming strict gatekeeping, understanding complex licensing, and managing significant psychological and maintenance burdens. Furthermore, community-driven open source and civic technology initiatives demonstrate how volunteers can successfully tackle public challenges, build transparency tools, and drive social impact without expensive commercial budgets.",
+ "evolution": "Open source talks evolved from early grassroots advocacy and local community building in 2013 and 2014—focusing on whether an Israeli tech ecosystem could sustain open-source practices and civic tech projects—to deeper operational and legal considerations in later years, such as maintaining open-source libraries, securing the software supply chain against malware and vulnerabilities, and open-sourcing large internal enterprise codebases by 2024 and 2025.",
+ "themes": [
+  {
+   "name": "Community and Civic Tech",
+   "description": "Projects and initiatives where developers use open source, open data, and grassroots collaboration to drive social impact, transparency, and public welfare.",
+   "talks": [
+    "2014/02-PN1QACoC1Ng",
+    "2014/22-hiKA9ZnH62w",
+    "2016/09-2LdUi6RlJvU",
+    "2022/28-7L_xe5Ze5EI",
+    "2025/56-YJRn2jr2hiY"
+   ]
+  },
+  {
+   "name": "Maintainership and Sustainability",
+   "description": "The emotional, practical, and organizational realities of managing open-source projects, handling user requests, and scaling communities.",
+   "talks": [
+    "2014/25-QwSdMw8HTD8",
+    "2015/13-T1ocj2NL_m8",
+    "2017/11-bwP1_lIlHPg",
+    "2018/20-ZvP0uLjy8dQ",
+    "2021/10-q_tBjaKlDPI"
+   ]
+  },
+  {
+   "name": "Tooling and Infrastructure",
+   "description": "Building and open-sourcing technical libraries, workflow engines, deployment tools, and developer utilities.",
+   "talks": [
+    "2014/18-UEcs_Ih3qlI",
+    "2014/20-9JNPixvF_T8",
+    "2014/21-4I4O4n0jOg8",
+    "2015/05-KT1blvwXzL8",
+    "2017/29-tgDpQUiykjg",
+    "2018/27-ZhDUEHww3t4",
+    "2022/26-oqAEPbi_bCc"
+   ]
+  },
+  {
+   "name": "Supply Chain Security",
+   "description": "Risks associated with open-source dependencies, malicious package injection, vulnerabilities, and securing development environments.",
+   "talks": [
+    "2018/38-rx_zK-MIkvA",
+    "2019/35-PH5C-oDvZyw",
+    "2024/06-8XysLIq-e3s"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some speakers emphasize open source as a natural, liberating medium for developer empowerment and global collaboration, while others highlight the strict gatekeeping, bureaucracy, and heavy psychological burnout associated with maintaining popular projects.",
+   "talks": [
+    "2014/23-oOQ0XQZK0WY",
+    "2014/25-QwSdMw8HTD8",
+    "2017/11-bwP1_lIlHPg"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/25-QwSdMw8HTD8",
+  "2015/13-T1ocj2NL_m8",
+  "2018/20-ZvP0uLjy8dQ"
+ ],
+ "related": [
+  "developer-experience",
+  "engineering-culture",
+  "software-engineering",
+  "security"
+ ],
+ "n_talks": 71
+}

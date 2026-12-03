@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker presents an introductory guide to event sourcing as an architectural alternative to traditional CRUD models. Using a real-world web builder product example, the talk explores how event sourcing stores immutable facts rather than mutable state, enabling better auditing, scalability, and historical tracking. The audience learns the core principles of event sourcing, CQRS separation of reads and writes, and the trade-offs involved in adopting these patterns. Ultimately, listeners discover how shifting from immediate consistency to tunable consistency can solve complex production challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 269,
+   "point": "Traditional CRUD applications rely on mutable state and a single authoritative database source of truth, which easily leads to data loss and invalid states."
+  },
+  {
+   "sec": 524,
+   "point": "Event sourcing is based on CQRS and the principle that performing database updates should not involve destroying historical data."
+  },
+  {
+   "sec": 961,
+   "point": "Event sourcing treats business entities not as a static snapshot, but as a sequence of immutable events from which the current state can be calculated."
+  },
+  {
+   "sec": 1207,
+   "point": "Events are immutable facts that never change, meaning errors are corrected by appending new compensating events rather than modifying past data."
+  },
+  {
+   "sec": 1275,
+   "point": "CQRS separates read and write operations, allowing reads and writes to scale independently and utilize different data schemas or stores."
+  },
+  {
+   "sec": 1662,
+   "point": "Implementing event-sourced storage requires structuring events with a business identifier, a sequential version, metadata, and a payload blob."
+  },
+  {
+   "sec": 2038,
+   "point": "Optimistic locking and smart resolution strategies are essential for handling conflicting updates when multiple concurrent edits occur."
+  },
+  {
+   "sec": 2165,
+   "point": "Performance optimization in event sourcing often requires using snapshots to avoid loading the entire history of events on every read."
+  }
+ ],
+ "takeaways": [
+  "Preserve historical data instead of overwriting it to gain built-in auditing and easier debugging.",
+  "Decouple read and write models using CQRS to optimize performance and scalability for each use case.",
+  "Embrace eventual consistency and evaluate if full consistency is actually a strict business requirement."
+ ],
+ "tags": [
+  "architecture",
+  "cqrs",
+  "database design",
+  "domain driven design",
+  "event sourcing",
+  "scalability"
+ ],
+ "technologies": [
+  "PostgreSQL",
+  "MySQL",
+  "SQL Server",
+  "JavaScript",
+  "JSON"
+ ],
+ "questions": [
+  "How does event sourcing differ from traditional CRUD architectures in terms of data storage?",
+  "When should a developer choose eventual consistency over full consistency?",
+  "How do you handle performance issues when an entity has accumulated thousands of events?"
+ ],
+ "id": "2017/57-AvRnY9pDmSw",
+ "year": 2017,
+ "title": "An Abridged Guide to Event Sourcing",
+ "speaker": "Tomer Gabel",
+ "youtube": "https://www.youtube.com/watch?v=AvRnY9pDmSw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00286
+}

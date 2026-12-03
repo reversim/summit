@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker explains how to model and manage uncertainty in neural networks for content recommendation systems. The talk covers three main types of uncertainty: data uncertainty, measurement uncertainty, and model uncertainty. By addressing these uncertainties, the recommendation engine can significantly improve prediction accuracy. Finally, the speaker demonstrates how uncertainty can be leveraged to balance exploration and exploitation in recommendations.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "Recommendation systems aim to predict the Click-Through Rate (CTR) to determine which items will interest users."
+  },
+  {
+   "sec": 148,
+   "point": "Model uncertainty arises from training parameters with limited historical data."
+  },
+  {
+   "sec": 210,
+   "point": "Data uncertainty stems from unobserved hidden factors in the data, such as a user's current mood."
+  },
+  {
+   "sec": 283,
+   "point": "Measurement uncertainty is caused by noisy feedback loops when an item is shown a finite number of times."
+  },
+  {
+   "sec": 712,
+   "point": "Adding a sigma node to the neural network graph allows the model to learn and capture data uncertainty."
+  },
+  {
+   "sec": 1089,
+   "point": "Dropout techniques applied during inference time can be used to estimate model uncertainty by calculating prediction variance."
+  },
+  {
+   "sec": 1511,
+   "point": "Uncertainty metrics can actively drive intelligent exploration of new items by boosting scores for items with high epistemic uncertainty."
+  }
+ ],
+ "takeaways": [
+  "Incorporate explicit uncertainty modeling into neural networks to handle noisy data and limited training samples.",
+  "Use test-time dropout to measure model uncertainty and determine how confident the network is in its predictions.",
+  "Leverage uncertainty scores to optimize the exploration-exploitation tradeoff in recommendation engines."
+ ],
+ "tags": [
+  "ctr prediction",
+  "deep learning",
+  "exploration exploitation",
+  "neural networks",
+  "recommendation systems",
+  "uncertainty estimation"
+ ],
+ "technologies": [
+  "Python",
+  "Word2Vec",
+  "LSTM"
+ ],
+ "questions": [
+  "How can a neural network model capture and quantify data uncertainty alongside standard predictions?",
+  "How does test-time dropout help estimate model uncertainty?",
+  "How can uncertainty be used to improve the exploration of new and unfamiliar items in a recommendation system?"
+ ],
+ "id": "2018/23-rk9IJHsovkw",
+ "year": 2018,
+ "title": "Beyond the point estimate: uncertainty in neural networks for recommendations",
+ "speaker": "Yoel Zeldes",
+ "youtube": "https://www.youtube.com/watch?v=rk9IJHsovkw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00241
+}

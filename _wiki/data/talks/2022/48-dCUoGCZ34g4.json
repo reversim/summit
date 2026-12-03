@@ -1,0 +1,65 @@
+{
+ "summary": "The talk addresses the underrepresentation of women in the technology industry by examining historical shifts, psychological biases, and actionable organizational strategies. The speaker argues that the gender gap is not a natural phenomenon but a result of historical marketing shifts and social stereotypes that emerged in the 1980s. Through psychological insights and practical advice, the audience learns how to identify subconscious biases, adjust hiring practices, and actively support women throughout their tech careers.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "Stereotypes act as mental schemas that generalize characteristics across entire groups, such as the stereotype of a computer geek."
+  },
+  {
+   "sec": 264,
+   "point": "Diversity brings proven economic and decision-making benefits to companies, significantly outperforming homogenous teams."
+  },
+  {
+   "sec": 652,
+   "point": "In the early days of computing, programming was widely considered women's work due to its patience and detail-oriented nature."
+  },
+  {
+   "sec": 843,
+   "point": "The introduction of personal computers in the 1980s shifted marketing towards young boys and established the male geek stereotype in media."
+  },
+  {
+   "sec": 1300,
+   "point": "The confidence gap causes many qualified women to underestimate their skills and hesitate during technical interviews."
+  },
+  {
+   "sec": 1426,
+   "point": "Job descriptions should focus on essential requirements and neutral language to encourage diverse applicant pools."
+  },
+  {
+   "sec": 1630,
+   "point": "Providing accessible role models helps women envision themselves in technical leadership and speaking positions."
+  }
+ ],
+ "takeaways": [
+  "Review job descriptions to separate absolute requirements from nice-to-haves and use neutral language.",
+  "Recognize the confidence gap in interviews by looking beyond hesitation and evaluating actual problem-solving processes.",
+  "Promote a genuine work-life balance and measure success by output rather than office hours.",
+  "Actively encourage talented peers to step into leadership and technical lead roles."
+ ],
+ "tags": [
+  "career growth",
+  "diversity and inclusion",
+  "gender gap",
+  "hiring",
+  "unconscious bias",
+  "work-life balance"
+ ],
+ "technologies": [
+  "WordPress"
+ ],
+ "questions": [
+  "How can engineering teams mitigate the confidence gap during technical interviews?",
+  "What changes should be made to job postings to attract more female applicants?",
+  "How do subconscious biases affect recruitment and promotion decisions in tech companies?"
+ ],
+ "id": "2022/48-dCUoGCZ34g4",
+ "year": 2022,
+ "title": "Code Like a Girl. Breaking the Gender Stereotype",
+ "speaker": "Moran Weber",
+ "youtube": "https://www.youtube.com/watch?v=dCUoGCZ34g4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

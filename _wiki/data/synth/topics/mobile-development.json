@@ -1,0 +1,56 @@
+{
+ "overview": "The Reversim community has actively explored mobile development across native platforms, cross-platform frameworks, and the mobile web, emphasizing performance, battery efficiency, and robust user experience. Key lessons highlight the importance of understanding underlying hardware constraints, such as mobile radio states and GPU rendering limits, as well as choosing the right abstractions for data persistence and internationalization. Developers are encouraged to avoid anti-patterns like asking for unnecessary permissions or ignoring screen state preservation, and to leverage modern web capabilities and open-source ecosystems to build responsive applications.",
+ "evolution": "Over the years, talks on mobile development evolved from early 2013-2015 struggles with native profiling, memory management, and transitions from Objective-C to Swift, to exploring cross-platform paradigms like React Native and Progressive Web Apps by 2016-2019. More recent sessions in 2021-2025 shifted toward advanced device integrations, such as augmented reality using LiDAR and RealityKit, and scaling cross-platform AI infrastructure.",
+ "themes": [
+  {
+   "name": "Performance and Resource Optimization",
+   "description": "Techniques for analyzing and optimizing mobile application performance, UI rendering, network efficiency, and battery life.",
+   "talks": [
+    "2013/12-f-C9BJtkfbU",
+    "2013/16-EHgtBq2zz4Q",
+    "2015/33-aFL33q2U7eM",
+    "2016/05-VOBHQCQ9Xs4"
+   ]
+  },
+  {
+   "name": "Cross-Platform and Web Alternatives",
+   "description": "Strategies and architectural considerations for building mobile applications using cross-platform frameworks and progressive web technologies.",
+   "talks": [
+    "2016/09-2LdUi6RlJvU",
+    "2018/12-6JEjnxlwNuM",
+    "2019/76-2eZ4G-loZkY",
+    "2024/09-EIj8WwqHgFU"
+   ]
+  },
+  {
+   "name": "UX Design and Anti-Patterns",
+   "description": "Product-oriented design principles, usability guidelines, and common mistakes to avoid when building mobile experiences.",
+   "talks": [
+    "2014/07-QCVkA3BI_UI",
+    "2016/28-N65__L1rTm0"
+   ]
+  },
+  {
+   "name": "Augmented Reality and Advanced Sensors",
+   "description": "Leveraging modern mobile hardware capabilities like LiDAR and native AR frameworks to build spatial applications.",
+   "talks": [
+    "2017/48-Okh9vlxPnbU",
+    "2021/08-If_544UO3fw"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2013/16-EHgtBq2zz4Q",
+  "2014/07-QCVkA3BI_UI",
+  "2016/05-VOBHQCQ9Xs4"
+ ],
+ "related": [
+  "software-engineering",
+  "performance",
+  "frontend",
+  "developer-experience",
+  "ux-design"
+ ],
+ "n_talks": 27
+}

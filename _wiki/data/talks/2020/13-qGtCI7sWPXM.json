@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores how introverted software engineers and tech professionals can build a personal brand and network without traditional social networking. The speaker shares personal experiences of starting out late in public speaking and struggling with large networking events. Instead, the speaker demonstrates how creating independent projects like niche groups, newsletters, personal blogs, or podcasts can naturally attract the right people. Ultimately, the audience learns that authenticity and sharing personal perspectives matter far more than having decades of experience or being the ultimate expert.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the challenge of building a network and personal brand as someone who struggles with traditional networking and large social events."
+  },
+  {
+   "sec": 244,
+   "point": "The speaker warns against the common mental trap of believing one must be the ultimate expert or have massive experience before sharing their voice."
+  },
+  {
+   "sec": 375,
+   "point": "Rather than trying to guest-post or speak at high-profile venues right away, it is often more effective to build your own independent platform like a personal blog."
+  },
+  {
+   "sec": 562,
+   "point": "The speaker shares an example of creating a small mastermind group for marketing peers when transitioning into a technical domain."
+  },
+  {
+   "sec": 664,
+   "point": "Another project example involved running a weekly newsletter highlighting startup job openings to connect directly with company founders."
+  },
+  {
+   "sec": 784,
+   "point": "Writing a personal blog without aggressive marketing helps filter out bad fits and creates an authentic channel for attracting like-minded employees and peers."
+  },
+  {
+   "sec": 1160,
+   "point": "Perfection in writing or speaking is unnecessary, as audiences respond much better to genuine intent and shared personal experience than polished eloquence."
+  }
+ ],
+ "takeaways": [
+  "Stop waiting until you feel like the top expert in your field before writing or speaking publicly.",
+  "Build your own small community, newsletter, or blog rather than trying to break into existing large networks.",
+  "Use your personal projects and authentic writing to naturally filter and attract the right people to your professional life."
+ ],
+ "tags": [
+  "career growth",
+  "content creation",
+  "introverts",
+  "networking",
+  "personal branding",
+  "startups"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can introverts build a professional network without attending large, uncomfortable networking events?",
+  "What should I do if I feel I do not have enough experience or unique knowledge to start writing a blog?",
+  "How can creating side projects like newsletters or small groups help advance my career?"
+ ],
+ "id": "2020/13-qGtCI7sWPXM",
+ "year": 2020,
+ "title": "Building a self-brand, for introverts as well",
+ "speaker": "Iris Shoor",
+ "youtube": "https://www.youtube.com/watch?v=qGtCI7sWPXM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00388
+}

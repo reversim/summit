@@ -1,0 +1,59 @@
+{
+ "overview": "The Reversim community frequently explores agile methodologies, cross-functional organizational structures, and the delicate dynamics between engineering and product teams. A recurring lesson across the years is that excessive bureaucracy, rigid release gates, and traditional roles like QA or rigid Scrum sprints often slow down delivery and create friction. Instead, speakers advocate for high autonomy, small decentralized teams or pods, continuous deployment, and a culture of shared ownership where developers take full responsibility for product quality and operations.",
+ "evolution": "Early talks in 2013 through 2015 focused heavily on foundational shifts toward continuous deployment, removing dedicated QA gatekeepers, and adopting lean startup principles in growing teams. By 2017 to 2019, the discourse expanded into scaling R&D organizations, breaking down legacy monoliths into microservices, redefining time estimation, and structuring teams around business impact rather than technical silos. In the 2021 to 2025 talks, the conversation evolved further to critique traditional two-week sprints in favor of cycle-based planning, explore metrics and KPIs more critically, and integrate generative AI agents into the product development lifecycle.",
+ "themes": [
+  {
+   "name": "Agile and Lean Methodologies",
+   "description": "Explorations of alternative development frameworks, moving away from rigid waterfall or traditional Scrum sprints toward iterative cycles, lean startup validation, and rapid prototyping.",
+   "talks": [
+    "2013/17-5XfjKHrPxkE",
+    "2014/27-lELLLbXjJWM",
+    "2016/14-qq_vQgweVRU",
+    "2024/08-AupRgDNGavw",
+    "2025/03-6bbgqHrFTYc"
+   ]
+  },
+  {
+   "name": "Organizational Structure and Scaling",
+   "description": "Strategies for structuring R&D departments, utilizing small autonomous pods or squads inspired by Spotify or natural models, and maintaining velocity as companies grow.",
+   "talks": [
+    "2013/07-rH7foZ2WiwY",
+    "2014/11-XCI_-PRJIM4",
+    "2014/15-z9UjaNQl7mE",
+    "2019/41-AmZT-zr_gMM",
+    "2024/02-UewAtdxY4-Y"
+   ]
+  },
+  {
+   "name": "Quality Ownership and Continuous Deployment",
+   "description": "Shifting the responsibility of quality and testing away from isolated QA organizations directly onto developers to enable high-frequency releases.",
+   "talks": [
+    "2013/14-1l4bKhoPnjs",
+    "2013/15-phFcnLfB2fY",
+    "2016/43-pRBrQW_Slo8"
+   ]
+  },
+  {
+   "name": "Developer-Product Collaboration",
+   "description": "Addressing the tension and building mutual trust between software developers and product managers through shared data, transparent estimations, and aligned goals.",
+   "talks": [
+    "2014/38-UtQS2vsFClM",
+    "2019/17-UMZnZBJ28ew",
+    "2019/28-hYDCgDJEX8o"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/38-UtQS2vsFClM",
+  "2016/14-qq_vQgweVRU",
+  "2024/08-AupRgDNGavw"
+ ],
+ "related": [
+  "engineering-management",
+  "product-management",
+  "engineering-culture",
+  "startups"
+ ],
+ "n_talks": 41
+}

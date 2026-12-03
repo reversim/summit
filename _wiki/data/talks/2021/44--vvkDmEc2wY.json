@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker discusses the common engineering problem of discovering a bug just before a release when dealing with a large history of commits. The talk introduces a built-in version control tool that performs a binary search through commit history to locate the exact commit that introduced a regression. The audience learns how to initiate and use this command-line utility to efficiently debug issues without manually inspecting hundreds of changes. Through a practical explanation, the speaker demonstrates how this tool saves time and reduces stress during critical release cycles.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces a scenario where code that previously worked suddenly fails right before a release."
+  },
+  {
+   "sec": 11,
+   "point": "Developers often rely on version control history, but manual inspection becomes overwhelming when faced with hundreds of commits."
+  },
+  {
+   "sec": 11,
+   "point": "There is an underutilized built-in tool that acts like a car jack, ready to help when you are stuck."
+  },
+  {
+   "sec": 11,
+   "point": "The speaker introduces the tool as a binary search method for code history."
+  },
+  {
+   "sec": 11,
+   "point": "The tool is already installed on your machine within the command line and requires no additional downloads."
+  },
+  {
+   "sec": 11,
+   "point": "To use the tool, you start a session using a simple command."
+  },
+  {
+   "sec": 11,
+   "point": "The process requires defining a known bad commit and a known good commit to begin the search."
+  }
+ ],
+ "takeaways": [
+  "Use binary search algorithms built into version control to find regressions instead of checking commits manually.",
+  "Save time during pre-release debugging by leveraging existing command-line tools.",
+  "Define a clear known good state and a known bad state before starting a search for a bug."
+ ],
+ "tags": [
+  "debugging",
+  "developer tools",
+  "git",
+  "troubleshooting",
+  "version control"
+ ],
+ "technologies": [
+  "Git"
+ ],
+ "questions": [
+  "How can I find which commit introduced a bug in a large repository?",
+  "What is the command to start a binary search in Git history?"
+ ],
+ "id": "2021/44--vvkDmEc2wY",
+ "year": 2021,
+ "title": "Finding that Needle in the Haystack - Git Bisect/ Leah Vogel",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=-vvkDmEc2wY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00094
+}

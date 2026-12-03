@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker explores how large language models can participate naturally in group conversations by playing the game of Mafia. While standard language models are synchronous and respond immediately to every input, the speaker introduces an asynchronous agent architecture comprising a scheduler and a generator. This design enables the AI to decide when to speak and when to listen, mimicking human conversational timing. The speaker shares insights from a published dataset and experiment where human players interacted with these agents.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 211,
+   "point": "Previous research showed that language models can be trained to detect mafia members from chat logs."
+  },
+  {
+   "sec": 536,
+   "point": "Standard language models are synchronous, responding instantly to every message, which feels unnatural in group chats."
+  },
+  {
+   "sec": 596,
+   "point": "The speaker proposes an asynchronous agent that internally decides when it is appropriate to speak or remain silent."
+  },
+  {
+   "sec": 662,
+   "point": "The agent architecture consists of two models: a scheduler that decides timing and a generator that produces the message."
+  },
+  {
+   "sec": 978,
+   "point": "A typing simulation delay is added before sending messages to prevent the agent from instantly flooding the chat."
+  },
+  {
+   "sec": 1171,
+   "point": "The speaker collected a dataset named LLMfia containing 33 games of humans playing alongside AI agents."
+  },
+  {
+   "sec": 1412,
+   "point": "Experimental results showed that 85 percent of players failed to identify the stronger 70-billion parameter model agent."
+  }
+ ],
+ "takeaways": [
+  "Design conversational AI agents to be asynchronous so they can choose when to contribute to group chats instead of responding to every trigger.",
+  "Incorporate simulated typing delays to make bot communication timing feel more human-like and prevent message flooding.",
+  "Use complex interactive games like Mafia as an effective evaluation benchmark for measuring how naturally an AI integrates into human discussions."
+ ],
+ "tags": [
+  "ai agents",
+  "conversational ai",
+  "dataset",
+  "human computer interaction",
+  "llm",
+  "nlp"
+ ],
+ "technologies": [
+  "Python",
+  "T5",
+  "LLaMA",
+  "Gemini",
+  "Claude",
+  "GPT"
+ ],
+ "questions": [
+  "How can you prevent a language model from responding to every single message in a group chat?",
+  "What is the difference between synchronous and asynchronous agent architectures in conversational systems?",
+  "How can game environments be used to evaluate the natural conversational abilities of AI agents?"
+ ],
+ "id": "2025/49-JBXFg0QAQuc",
+ "year": 2025,
+ "title": "One of Us Is an Agent!",
+ "speaker": "Niv Eckhaus",
+ "youtube": "https://www.youtube.com/watch?v=JBXFg0QAQuc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00229
+}

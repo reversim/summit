@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores how attackers can compromise continuous integration and deployment (CI/CD) environments to reach production systems. The speakers present real-world attack vectors, demonstrating how compromising a single developer's repository access can lead to remote code execution within build pipelines. Additionally, the presentation covers a novel research angle where security scanners and code analysis tools themselves are weaponized to bypass defenses and exfiltrate cloud credentials. The audience learns about pipeline security risks and practical techniques to harden their software supply chains.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speakers introduce the concept of breaking out of CI/CD environments as a primary attack path for moving from development pipelines into production."
+  },
+  {
+   "sec": 284,
+   "point": "Common attack surfaces targeting production include direct perimeter breaches, cloud misconfigurations, and targeting developer workstations or CI/CD pipelines."
+  },
+  {
+   "sec": 417,
+   "point": "High-profile supply chain attacks like SolarWinds, Codecov, and compromised JavaScript libraries show that traditional perimeter defenses are insufficient against pipeline attacks."
+  },
+  {
+   "sec": 818,
+   "point": "The speakers introduce Poison Pipeline Execution (PPE) as a method where an attacker with source control write access manipulates build or configuration files to execute malicious code."
+  },
+  {
+   "sec": 998,
+   "point": "Direct PPE demonstrates how editing configuration files that run during pull request validation allows attackers to steal credentials without direct access to the CI system."
+  },
+  {
+   "sec": 1418,
+   "point": "Security scanners and infrastructure-as-code analysis tools integrated into pipelines can sometimes be subverted through malicious configuration files to bypass security checks."
+  },
+  {
+   "sec": 1668,
+   "point": "Linters and security tools that execute code via their configuration files, such as Robocop, can be leveraged to run arbitrary commands and extract cloud secrets."
+  }
+ ],
+ "takeaways": [
+  "Source control write access is a critical asset that must be heavily protected, as it can be leveraged to compromise entire build pipelines.",
+  "Pipeline configuration files should be treated with the same security rigor as production deployment code.",
+  "Security scanners and linters running inside CI should be isolated and configured securely to prevent them from becoming attack vectors."
+ ],
+ "tags": [
+  "application security",
+  "ci/cd",
+  "cloud security",
+  "devsecops",
+  "infrastructure as code",
+  "supply chain security"
+ ],
+ "technologies": [
+  "Jenkins",
+  "GitHub",
+  "AWS",
+  "Node.js",
+  "Python",
+  "Ruby"
+ ],
+ "questions": [
+  "How can an attacker with only source control write access execute code in a CI/CD pipeline?",
+  "What is Poison Pipeline Execution (PPE) and how does it bypass branch protection rules?",
+  "How can security tools and linters running in a pipeline be exploited by malicious repository configurations?"
+ ],
+ "id": "2021/27-Y-LCKNytF1k",
+ "year": 2021,
+ "title": "Breaking Out of CI Environments",
+ "speaker": "Rotem Bar & Omer Gil",
+ "youtube": "https://www.youtube.com/watch?v=Y-LCKNytF1k",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00241
+}

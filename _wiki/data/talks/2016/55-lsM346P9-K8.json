@@ -1,0 +1,57 @@
+{
+ "summary": "This talk describes how a development team successfully resolved 400 bugs in just two weeks using static code analysis. The speaker explains how they integrated the tool into their CI pipeline and established team ownership to drive the bug count down to zero. Through practical code examples, the audience learns about common and hidden programming pitfalls that compilers and standard IDEs miss. Ultimately, the talk demonstrates the high value of automated static analysis in improving overall software quality.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces static code analysis as a missing link in their automated quality assurance ecosystem."
+  },
+  {
+   "sec": 69,
+   "point": "Team ownership and continuous integration monitoring were established to track progress and eliminate 400 bugs."
+  },
+  {
+   "sec": 138,
+   "point": "The speaker presents a series of code examples showcasing real bugs detected by the static analysis tool."
+  },
+  {
+   "sec": 203,
+   "point": "Common mistakes include copy-paste errors and the misuse of legacy APIs that IDEs often fail to catch."
+  },
+  {
+   "sec": 266,
+   "point": "Thread-safety issues with utilities like SimpleDateFormat are highlighted as critical production hazards."
+  }
+ ],
+ "takeaways": [
+  "Integrate static code analysis tools into your CI pipeline to catch hidden patterns and bugs early.",
+  "Assign clear ownership across teams to systematically tackle and resolve technical debt.",
+  "Be cautious with legacy APIs and thread-unsafe utilities like SimpleDateFormat in concurrent code."
+ ],
+ "tags": [
+  "bug fixing",
+  "ci/cd",
+  "code quality",
+  "java",
+  "static analysis"
+ ],
+ "technologies": [
+  "FindBugs",
+  "IntelliJ IDEA",
+  "Java"
+ ],
+ "questions": [
+  "How can static code analysis complement existing unit and integration tests?",
+  "What strategy can be used to quickly resolve hundreds of legacy bugs in a large codebase?",
+  "What are some common programming pitfalls that static analyzers detect better than standard IDEs?"
+ ],
+ "id": "2016/55-lsM346P9-K8",
+ "year": 2016,
+ "title": "From 400 bugs to 0 in 2 weeks - What we found below the \"Static Analysis hood\" ...",
+ "speaker": "Yonatan Maman",
+ "youtube": "https://www.youtube.com/watch?v=lsM346P9-K8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00095
+}

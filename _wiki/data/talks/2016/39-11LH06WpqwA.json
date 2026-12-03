@@ -1,0 +1,59 @@
+{
+ "summary": "This talk explores the principles and practical techniques of conducting effective user research. The speaker argues that standard interview questions often lead to polite lies or unhelpful opinions, and that teams must instead focus on observing actual user behavior. Through a structured four-part framework, the audience learns how to prepare research questions, disarm interviewees, read micro-expressions, and validate findings with data. Ultimately, attendees discover how to uncover true user motivations to build better products.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "The speaker introduces user research and presents the 4Ds framework for conducting client interviews."
+  },
+  {
+   "sec": 705,
+   "point": "The first D, define, emphasizes rigorous preparation including target personas, success metrics, and assumptions mapping."
+  },
+  {
+   "sec": 1046,
+   "point": "When crafting research questions, researchers must avoid leading questions, hypotheticals, and binary queries in favor of task-based questions."
+  },
+  {
+   "sec": 1362,
+   "point": "The second D, disarm, focuses on building a safe and polite environment that puts interviewees at ease and treats them like experts."
+  },
+  {
+   "sec": 1687,
+   "point": "The third D, decipher, involves reading body language, micro-expressions, and eye movements to detect unspoken truths and hesitations."
+  },
+  {
+   "sec": 2077,
+   "point": "The fourth D, data, stresses the importance of backing up qualitative user research with quantitative product analytics and post-interview surveys."
+  }
+ ],
+ "takeaways": [
+  "Map and test your riskiest assumptions on a matrix before starting a new feature or product.",
+  "Ask task-based and open-ended questions about current behavior rather than hypothetical future preferences.",
+  "Observe non-verbal cues and micro-expressions during interviews to catch when users are uncomfortable or being untruthful.",
+  "Complement qualitative user interviews with quantitative data such as server logs, web analytics, or follow-up surveys."
+ ],
+ "tags": [
+  "behavioral analysis",
+  "data-driven",
+  "interviews",
+  "product management",
+  "user research",
+  "ux design"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I prevent interview bias when asking users about new product features?",
+  "What is the best way to prioritize a feature backlog using user feedback?",
+  "How do I read micro-expressions and body language to tell if an interviewee is lying?"
+ ],
+ "id": "2016/39-11LH06WpqwA",
+ "year": 2016,
+ "title": "User Research: Digging for Gold",
+ "speaker": "Kaleb Loosbrock",
+ "youtube": "https://www.youtube.com/watch?v=11LH06WpqwA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0024
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker explores the deep conceptual and practical connections between the culture of the Midburn community and open-source software development. Drawing parallels between building a temporary desert city from scratch and launching a software project, the speaker emphasizes values like radical self-reliance, community participation, and decentralization. The audience learns how unconventional community-driven principles can successfully translate into technical project management, event organization, and open-source contribution ecosystems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the topic of open-source communities within the context of Midburn, examining both the event's parallels to open source and the technology it utilizes and produces."
+  },
+  {
+   "sec": 200,
+   "point": "The speaker compares the vast desert landscape of Midburn, which requires building a city of thousands from absolute nothingness, to initiating a new software project using git init."
+  },
+  {
+   "sec": 291,
+   "point": "Midburn is defined not as a passive festival, but as an active community-driven event where participants bring their own content, infrastructure support, and shared responsibilities."
+  },
+  {
+   "sec": 932,
+   "point": "The core principles of the event, such as leaving no trace and radical self-reliance, are mapped to code of conduct rules and operational standards in software development."
+  },
+  {
+   "sec": 2090,
+   "point": "When a major ticketing system failure occurs before the event, the community steps up to help and collaboratively rebuilds the architecture, mirroring how open-source communities handle critical software bugs."
+  },
+  {
+   "sec": 2212,
+   "point": "The technical infrastructure of Midburn relies heavily on open-source technologies, cloud services, and custom-built open-source tools like internal crowdfunding and interactive trivia platforms."
+  }
+ ],
+ "takeaways": [
+  "Apply open-source collaboration models and community principles to non-software organizational challenges.",
+  "Foster active participation and shared responsibility rather than passive consumption in community projects.",
+  "Embrace transparency and community-driven crisis management when software or infrastructure systems fail."
+ ],
+ "tags": [
+  "collaboration",
+  "community building",
+  "culture",
+  "infrastructure",
+  "open source",
+  "project management"
+ ],
+ "technologies": [
+  "Git",
+  "Linux",
+  "WordPress",
+  "Drupal",
+  "JavaScript",
+  "Node.js",
+  "Ruby",
+  "Apache"
+ ],
+ "questions": [
+  "How can open-source principles and community governance models be applied to physical event organization?",
+  "How do communities successfully handle critical technical failures and mobilize volunteers to solve them?",
+  "What are the best practices for choosing software licenses and managing open-source contributions in collaborative projects?"
+ ],
+ "id": "2017/58-e6U51IGWTM8",
+ "year": 2017,
+ "title": "Midburn: How we created an open source community",
+ "speaker": "Lior Kaplan",
+ "youtube": "https://www.youtube.com/watch?v=e6U51IGWTM8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00306
+}

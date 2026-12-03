@@ -1,0 +1,49 @@
+{
+ "summary": "This talk explores the psychological barriers that prevent software developers and team leads from having difficult workplace conversations and offers practical strategies to overcome them. The speaker argues that avoiding these conversations carries a high hidden cost and presents actionable techniques such as explicitly naming the problem, framing issues around cause and effect rather than personal attacks, and securing mental buy-in before diving into feedback. Ultimately, the audience learns how to transform confrontational situations into collaborative problem-solving exercises. The speaker draws on personal experiences as a development team leader to make these communication tools accessible and effective.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "People often avoid difficult conversations to prevent social friction, discomfort, or negative career consequences."
+  },
+  {
+   "sec": 76,
+   "point": "Naming the problem and putting it on the table shifts the dynamic from two sides in conflict to two people looking at a shared challenge."
+  },
+  {
+   "sec": 136,
+   "point": "Framing issues through cause and effect helps separate objective facts from personal narratives and reduces defensiveness."
+  },
+  {
+   "sec": 200,
+   "point": "Securing explicit mental buy-in from the other person ensures they are mentally present and ready to receive feedback."
+  }
+ ],
+ "takeaways": [
+  "Name the elephant in the room clearly at the beginning of a difficult conversation to align both parties.",
+  "Use cause-and-effect statements instead of emotional accusations to keep the focus on objective facts.",
+  "Ask for explicit consent and buy-in before delivering critical feedback so the recipient is mentally prepared."
+ ],
+ "tags": [
+  "communication",
+  "conflict resolution",
+  "feedback",
+  "soft skills",
+  "team management"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I bring up a sensitive issue with a colleague without making them defensive?",
+  "What is a structured way to phrase constructive feedback?",
+  "How do I ensure the other person is actually ready to listen when I initiate a hard conversation?"
+ ],
+ "id": "2024/43-XbmAXxTRTTY",
+ "year": 2024,
+ "title": "That tough conversation you're not having",
+ "speaker": "Lea Cohen Tannoudji",
+ "youtube": "https://www.youtube.com/watch?v=XbmAXxTRTTY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00099
+}

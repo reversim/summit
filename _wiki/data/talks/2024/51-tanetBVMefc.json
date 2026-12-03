@@ -1,0 +1,61 @@
+{
+ "summary": "This talk explores how to optimize CI/CD pipelines and reduce build times by properly managing Git history. The speaker argues that standard merge commits and platform-generated merge buttons often invalidate build caches by altering commit hashes, forcing pipelines to re-run tests unnecessarily. By utilizing git rebase and fast-forward merges, developers can preserve exact commit hashes from feature branches to the main branch, thus reusing previously built artifacts. Ultimately, the audience learns practical Git workflows to clean up their commit logs and speed up their CI/CD cycles.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the topic of using git rebase to improve CI/CD workflows."
+  },
+  {
+   "sec": 60,
+   "point": "Long CI/CD build times and unnecessary duplicate test runs are common pain points in software development."
+  },
+  {
+   "sec": 121,
+   "point": "Standard merge commits and platform UI merge buttons alter commit metadata and hashes, breaking the ability to reuse build artifacts."
+  },
+  {
+   "sec": 185,
+   "point": "Avoiding merge commits and keeping a clean linear history allows the exact same commit hash to travel from the feature branch to main."
+  },
+  {
+   "sec": 245,
+   "point": "Using git rebase enables developers to squash messy commit messages, pull main changes cleanly, and push updates safely with lease options."
+  },
+  {
+   "sec": 311,
+   "point": "Merging into the main branch with a fast-forward strategy prevents CI/CD pipelines from redundantly rebuilding unchanged code."
+  }
+ ],
+ "takeaways": [
+  "Use git rebase instead of merge commits to maintain identical commit hashes between feature branches and main.",
+  "Leverage interactive rebasing to clean up and squash redundant commit messages before pushing.",
+  "Use fast-forward merges when merging to main to preserve build artifacts and prevent redundant CI/CD runs."
+ ],
+ "tags": [
+  "build optimization",
+  "ci/cd",
+  "developer productivity",
+  "git",
+  "version control"
+ ],
+ "technologies": [
+  "Git",
+  "GitHub",
+  "Docker"
+ ],
+ "questions": [
+  "How does git rebase help save CI/CD build time?",
+  "Why do standard merge commits cause CI/CD pipelines to rebuild code?",
+  "How can I keep a clean commit history while working on a feature branch?"
+ ],
+ "id": "2024/51-tanetBVMefc",
+ "year": 2024,
+ "title": "DRYing up your CI/CD with Git Rebase",
+ "speaker": "Erik Zaadi",
+ "youtube": "https://www.youtube.com/watch?v=tanetBVMefc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00114
+}

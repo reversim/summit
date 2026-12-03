@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores how data science and analytics are structured and applied at Waze to tackle complex urban transportation challenges. The speaker discusses the shift from treating transportation as a purely physical problem to viewing it as an economic issue driven by supply and demand. Furthermore, the speaker and a colleague present practical applications of sequential models, such as ETA prediction, user routine modeling, and accident forecasting. Finally, they highlight organizational principles and MLOps practices that bridge research and production to improve user experience.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the scale of Waze, handling over 150 million monthly active users and vast amounts of real-time incident and GPS data."
+  },
+  {
+   "sec": 202,
+   "point": "Waze organizes data scientists, product analysts, and engineers into cross-functional domain teams rather than isolated silos."
+  },
+  {
+   "sec": 323,
+   "point": "Transportation is framed as an economic supply and demand problem rather than just a physical one, requiring dynamic models."
+  },
+  {
+   "sec": 520,
+   "point": "The speaker outlines three guiding principles for the data guild: product-oriented data science, data mesh architectures, and treating sequential models as first-class citizens."
+  },
+  {
+   "sec": 2454,
+   "point": "The second speaker presents Smart Sum, a deep learning model for ETA prediction that significantly reduces optimistic routing errors."
+  },
+  {
+   "sec": 4374,
+   "point": "A custom user-centric metric called bad ETA session measures prediction errors based on user patience regarding optimistic versus pessimistic arrival times."
+  },
+  {
+   "sec": 5334,
+   "point": "Routine modeling leverages sequential architectures to learn user commuting habits and power proactive notifications before trips begin."
+  },
+  {
+   "sec": 6114,
+   "point": "The MLOps infrastructure standardizes deployment processes, allowing various domain teams to scale and update models efficiently."
+  }
+ ],
+ "takeaways": [
+  "Structure data science teams around product domains rather than functional silos to improve agility.",
+  "Treat sequential data and recurrent neural networks as primary tools when modeling time-series and behavioral paths.",
+  "Align data metrics directly with product user experience and business goals to minimize user frustration."
+ ],
+ "tags": [
+  "data science",
+  "deep learning",
+  "mlops",
+  "product analytics",
+  "routing",
+  "sequential models",
+  "transportation"
+ ],
+ "technologies": [
+  "GCP",
+  "Vertex AI",
+  "TensorFlow"
+ ],
+ "questions": [
+  "How can you structure a data science organization to bridge the gap between research and production?",
+  "Why are sequential models effective for solving navigation and traffic prediction problems?",
+  "How do you design custom evaluation metrics that accurately reflect real-world user satisfaction?"
+ ],
+ "id": "2022/04-h7x2nyOuAkk",
+ "year": 2022,
+ "title": "Data Science of the Road @Waze",
+ "speaker": "Roy Sasson & Philippe Adjiman",
+ "youtube": "https://www.youtube.com/watch?v=h7x2nyOuAkk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00254
+}

@@ -1,0 +1,107 @@
+{
+ "overview": "The 2018 Reversim Summit program focused heavily on deeply technical engineering challenges, developer workflows, open-source strategies, modern system architecture, and the intersection of software development with cognitive psychology and human factors. What stands out compared to a typical software conference of that time is its strong emphasis on community-driven spirit, candid discussions about failures and technical debt, career growth, and an explicit lack of marketing fluff.",
+ "themes": [
+  {
+   "name": "Software Architecture and Modern Systems",
+   "description": "Explores the complexities, failure modes, and architectural trade-offs of building distributed systems, data pipelines, modern APIs, and front-end applications.",
+   "talks": [
+    "2018/03-iLZo2G_3C_Q",
+    "2018/11-OlYURxvOReI",
+    "2018/12-6JEjnxlwNuM",
+    "2018/13-wRiIXm-Z2ck",
+    "2018/17-4a8CM1vzjIs",
+    "2018/19-1rD--ADwX3I",
+    "2018/21-cAiK8GZdz3s",
+    "2018/31-p0oe2BPl6zw",
+    "2018/39-Lf4WULRsUQI",
+    "2018/57-DpSUGhPPswA"
+   ]
+  },
+  {
+   "name": "Artificial Intelligence and Data Science",
+   "description": "Covers deep learning applications, reinforcement learning, recommendation systems, self-supervised learning, and methods for materials and data modeling.",
+   "talks": [
+    "2018/22-c_oAlYJ6k4s",
+    "2018/23-rk9IJHsovkw",
+    "2018/24-rZSdHKyp55M",
+    "2018/25-w9WzUijy4h0",
+    "2018/42-YKtErsgCG40",
+    "2018/43-JhBA-NhV1Eo",
+    "2018/45-958313v1CfY",
+    "2018/56-qj8xl_itwkg"
+   ]
+  },
+  {
+   "name": "Development Practices, Tooling, and Refactoring",
+   "description": "Examines strategies for code maintenance, automated refactoring using syntax trees, database query optimization, security, and safe system rewrites.",
+   "talks": [
+    "2018/07-p8j0_BYB4Ng",
+    "2018/14-UXhsOoma4ss",
+    "2018/18-4TeRRxxAhUI",
+    "2018/26-AUqQdzWc2Yc",
+    "2018/34-kCoaNTayKEE",
+    "2018/36-TK_u496ZE4Q",
+    "2018/37-iL8GUwvUqqw",
+    "2018/38-rx_zK-MIkvA",
+    "2018/46-65yjjYfUPVE",
+    "2018/59-Tolv2Za-MyY"
+   ]
+  },
+  {
+   "name": "Human Factors and Psychology in Engineering",
+   "description": "Investigates how cognitive science, human memory limits, and neurobiology influence code readability, user experience, trust, and team communication.",
+   "talks": [
+    "2018/10--dJRcPtgNbs",
+    "2018/50-UedXU0RA_k8",
+    "2018/54-OXFqzzqImLg"
+   ]
+  },
+  {
+   "name": "Product Strategy, Startups, and Management",
+   "description": "Discusses lean startup methodologies, A/B testing systems, feature deprecation, salary negotiations, and aligning engineering with business value.",
+   "talks": [
+    "2018/04-z7O1DMzncLE",
+    "2018/05-St3PbiTc5fM",
+    "2018/06-WgbX7vWCOPA",
+    "2018/08--aDoLgEfJJE",
+    "2018/35-DtsaKDSbVoc",
+    "2018/52-RNKzf2-GZb8",
+    "2018/53-BYLI4nYvWWY"
+   ]
+  },
+  {
+   "name": "Open Source and Community Culture",
+   "description": "Explores the benefits and risks of open-source adoption, building component platforms, personal branding, and fostering healthy industry culture.",
+   "talks": [
+    "2018/01-65muE6zmWPU",
+    "2018/02-Lckris5U5iw",
+    "2018/20-ZvP0uLjy8dQ",
+    "2018/27-ZhDUEHww3t4",
+    "2018/29-SklIgwU-umI",
+    "2018/32-R03hGovUvpw"
+   ]
+  },
+  {
+   "name": "Career Growth, Learning, and Personal Stories",
+   "description": "Shares personal journeys, unconventional onboarding tasks, decision-making frameworks, hiring practices, and strategies for accelerating professional development.",
+   "talks": [
+    "2018/09-T-vJvtGnC6k",
+    "2018/15-tCkAvel4QFo",
+    "2018/16-X8AgwnoYWmw",
+    "2018/28-Pr9ZHZvcAFY",
+    "2018/30-hNYvEYA5Zx4",
+    "2018/33-ai-q50AB-9M",
+    "2018/40-UfvrBBLLmUQ",
+    "2018/41-PuA-1DvQ6qU",
+    "2018/44-1NUZGrzYBM8",
+    "2018/47-SXe4Ryf3SFo",
+    "2018/48-Lft5c_76170",
+    "2018/49-Dqx2vlcJKK8",
+    "2018/51-sOZrHtHPCpU",
+    "2018/55-lsJUQuGngVw",
+    "2018/56-qj8xl_itwkg"
+   ]
+  }
+ ],
+ "start_here": []
+}

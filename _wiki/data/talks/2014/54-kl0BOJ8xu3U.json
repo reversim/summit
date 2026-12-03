@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker argues that software developers often write unit tests mechanically without enough thought, leading to low return on investment and high duplication. To address this, the speaker proposes a systematic, five-step approach that guides developers through goal articulation, subject selection, test classification, dependency isolation, and chronological structuring. The audience learns practical heuristics to choose the right test subjects, avoid common anti-patterns like testing through side effects, and design more maintainable tests. Ultimately, the talk encourages a mindful approach to testing rather than relying on an automated routine.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 203,
+   "point": "The speaker notes that developers often run on autopilot when writing unit tests, focusing on code aesthetics for production while treating tests mechanically."
+  },
+  {
+   "sec": 584,
+   "point": "The speaker introduces a five-step framework for unit testing, beginning with articulating the goal of the test out loud."
+  },
+  {
+   "sec": 780,
+   "point": "The second step focuses on correctly identifying the test subject to avoid verifying behavior in the wrong place or poking inside hidden abstractions."
+  },
+  {
+   "sec": 1424,
+   "point": "The third step involves classifying the test as either a state test or an interaction test, noting that state tests dominate."
+  },
+  {
+   "sec": 1994,
+   "point": "The fourth step covers isolating dependencies, distinguishing between good and bad dependencies, and using stubs versus mocks appropriately."
+  },
+  {
+   "sec": 2391,
+   "point": "The fifth step emphasizes structuring the test chronologically like a story using a clear setup, action, and verification flow."
+  }
+ ],
+ "takeaways": [
+  "State your test goal clearly before writing code to maintain focus on the system behavior.",
+  "Classify your tests as either state or interaction checks, ensuring state tests verify outputs or direct public side effects.",
+  "Isolate bad dependencies such as threads, while letting effective and easily verifiable dependencies remain.",
+  "Structure tests chronologically as a readable story and do not be afraid of minor code duplication across tests."
+ ],
+ "tags": [
+  "best practices",
+  "refactoring",
+  "software design",
+  "tdd",
+  "unit testing"
+ ],
+ "technologies": [
+  "Ruby",
+  "C#",
+  "Java"
+ ],
+ "questions": [
+  "How do I choose the correct test subject when a method involves multiple components?",
+  "When should I use a mock instead of a stub in my unit tests?",
+  "How can I refactor tests that rely on private methods or internal state?"
+ ],
+ "id": "2014/54-kl0BOJ8xu3U",
+ "year": 2014,
+ "title": "Proper Unit Tests",
+ "speaker": "Omer Lachish-Rauchwerger",
+ "youtube": "https://www.youtube.com/watch?v=kl0BOJ8xu3U",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.003
+}

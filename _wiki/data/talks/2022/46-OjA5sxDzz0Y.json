@@ -1,0 +1,49 @@
+{
+ "summary": "This talk is a musical performance and humorous critique of common anti-patterns and bad habits in software development. Through song, the speaker addresses issues such as excessive code duplication, bad copy-pasting, over-clever one-liners that break functionality, and poor naming conventions. The audience learns to recognize these everyday coding mistakes and is encouraged to write cleaner, more maintainable code.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker highlights the frustration of seeing duplicate code, excessive copy-pasting, and messy codebases."
+  },
+  {
+   "sec": 87,
+   "point": "The speaker points out the danger of trying to be too clever with overly condensed one-liner refactors that ultimately break functionality."
+  },
+  {
+   "sec": 159,
+   "point": "The song continues with a humorous chant emphasizing the core theme that this is not how code should be written."
+  },
+  {
+   "sec": 244,
+   "point": "The performance concludes with interactive calls involving different seniority levels in the audience chanting the main chorus."
+  }
+ ],
+ "takeaways": [
+  "Avoid excessive copy-pasting and code duplication across your codebase.",
+  "Do not sacrifice code readability and correctness just to write a shorter one-liner.",
+  "Use meaningful names instead of generic placeholders like strings."
+ ],
+ "tags": [
+  "anti-patterns",
+  "clean code",
+  "code quality",
+  "humor",
+  "refactoring"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can developers identify and eliminate code duplication effectively?",
+  "Why do overly clever one-liners often cause production bugs?",
+  "What are some best practices for maintaining readable variable and function names?"
+ ],
+ "id": "2022/46-OjA5sxDzz0Y",
+ "year": 2022,
+ "title": "יוני ויפתח - ככה לא כותבים קוד",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=OjA5sxDzz0Y",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00079
+}

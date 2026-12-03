@@ -1,0 +1,72 @@
+{
+ "overview": "The Reversim community views networking and web protocols as foundational layers that directly impact application scale, security, and user experience. Across multiple talks, engineers emphasize that understanding network primitives—ranging from browser caching and HTTP/2 multiplexing to low-level packet tracing and zero-trust architectures—is vital for building reliable, responsive distributed systems.",
+ "evolution": "In 2013 and 2015, talks focused on foundational web optimization and scaling challenges, such as mobile radio battery efficiency, HTTP/2 adoption, and server-side caching vs. browser caching. By 2016 to 2021, the focus shifted toward advanced kernel-level observability via eBPF, zero-trust security for untrusted and IoT edge environments, and WebRTC streaming. In 2024 and 2025, discussions evolved to handle extreme traffic surges via automated load shedding and explored the emerging fragmented web driven by AI agents and protocols like MCP.",
+ "themes": [
+  {
+   "name": "Web Performance and Caching",
+   "description": "Techniques for accelerating web applications through efficient browser caching, content delivery networks, HTTP/2, and progressive HTML chunk streaming.",
+   "talks": [
+    "2013/02-b-Lt5SI72cM",
+    "2015/09-fJ0C4zN5uOQ",
+    "2016/50-f2u0w0n64Z8"
+   ]
+  },
+  {
+   "name": "Network Proxies and Testing Tools",
+   "description": "Building and using lightweight proxies, load-testing tools, and performance monitors to simulate network latency, inspect traffic, and diagnose application issues.",
+   "talks": [
+    "2014/18-UEcs_Ih3qlI",
+    "2015/15-QJ7NBPU-RuA",
+    "2021/54-abyNOiFsKro"
+   ]
+  },
+  {
+   "name": "Security and Zero Trust at the Edge",
+   "description": "Securing resource-constrained IoT and edge environments using Zero Trust principles, dynamic short-lived certificates, and robust network segmentation.",
+   "talks": [
+    "2021/28-ItmGvSG3juc",
+    "2022/33-YSC6mVUx25w",
+    "2024/44-b2w26PUy3HA"
+   ]
+  },
+  {
+   "name": "Kernel Tracing and Infrastructure Observability",
+   "description": "Leveraging advanced Linux technologies like eBPF for high-performance event tracing, packet filtering, and deep server insights without recompiling code.",
+   "talks": [
+    "2016/06-2_ueSCacllY",
+    "2025/06-3szsVuuMrFw"
+   ]
+  },
+  {
+   "name": "Resilience and Real-Time Communication",
+   "description": "Architecting systems to handle high concurrency, WebRTC streaming, and extreme traffic spikes through automated throttling and graceful degradation.",
+   "talks": [
+    "2013/19-hVyHwU1gfjg",
+    "2021/03-ym_U2Nm6qXM",
+    "2024/24-teloyUxPAyc"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some talks advocate for client-side caching and browser controls as primary optimization layers, while others emphasize managing server-side proxies and batching pipelines to protect downstream databases.",
+   "talks": [
+    "2013/02-b-Lt5SI72cM",
+    "2015/20-IPPoyxSwgC4"
+   ]
+  }
+ ],
+ "start_here": [
+  "2013/02-b-Lt5SI72cM",
+  "2015/09-fJ0C4zN5uOQ",
+  "2025/06-3szsVuuMrFw"
+ ],
+ "related": [
+  "infrastructure",
+  "cloud",
+  "performance",
+  "security",
+  "distributed-systems"
+ ],
+ "n_talks": 30
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores the inherent engineering challenges of relying on real-time clocks and timestamps in distributed software systems. The speaker uses a case study of a website builder utilizing event sourcing to illustrate how out-of-order events and clock drift cause severe production bugs. The audience learns why traditional timestamp ordering fails and how shifting from timestamps to logical versioning and monotonic sequences solves these concurrency issues.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 170,
+   "point": "Event sourcing models application state as a sequence of immutable facts rather than updatable rows in a table."
+  },
+  {
+   "sec": 867,
+   "point": "Systems in production inevitably encounter out-of-order events that violate domain invariants."
+  },
+  {
+   "sec": 1267,
+   "point": "Handling time in software engineering is exceptionally difficult due to underlying system dependencies."
+  },
+  {
+   "sec": 2387,
+   "point": "Computer clocks operate on a limited resolution, creating potential conflicts when multiple events occur within the same tick window."
+  },
+  {
+   "sec": 2727,
+   "point": "Clock drift causes hardware clocks to slowly desynchronize over time, making absolute time unreliable across distributed nodes."
+  },
+  {
+   "sec": 2727,
+   "point": "Using network time protocols like NTP still leaves milliseconds of error, which is insufficient for high-frequency microsecond event ordering."
+  },
+  {
+   "sec": 2727,
+   "point": "Instead of relying on real-time timestamps for ordering, systems should use logical sequence numbers and causality."
+  },
+  {
+   "sec": 2727,
+   "point": "Optimistic locking and atomic batch writes help handle race conditions safely in event-sourced architectures."
+  }
+ ],
+ "takeaways": [
+  "Never use real-time timestamps as a primary key or ordering mechanism for critical domain events.",
+  "Recognize that server clocks naturally drift and cannot be perfectly synchronized across distributed infrastructure.",
+  "Implement logical versioning and monotonic sequence numbers to guarantee correct event ordering."
+ ],
+ "tags": [
+  "architecture",
+  "concurrency",
+  "databases",
+  "distributed systems",
+  "event sourcing"
+ ],
+ "technologies": [
+  "MySQL",
+  "PostgreSQL",
+  "Java"
+ ],
+ "questions": [
+  "Why do event-sourced systems suffer from out-of-order events when using timestamps?",
+  "How can you accurately order events in a distributed system without relying on real-time clocks?",
+  "What is the role of optimistic locking in resolving event concurrency conflicts?"
+ ],
+ "id": "2018/19-1rD--ADwX3I",
+ "year": 2018,
+ "title": "How shit works: Time",
+ "speaker": "Tomer Gabel",
+ "youtube": "https://www.youtube.com/watch?v=1rD--ADwX3I",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

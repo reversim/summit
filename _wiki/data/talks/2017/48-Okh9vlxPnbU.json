@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares how augmented reality was integrated into a mobile app to solve a daily operational challenge in retail data collection. By utilizing native mobile AR frameworks, the app provides real-time visual feedback on multi-perspective panoramic photos taken in supermarkets. This prevents data errors like missed overlaps before images are sent to server-side algorithms. The audience learns about bridging the gap between advanced computer vision capabilities and practical business needs using existing mobile hardware.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces the company's domain in retail data collection and the challenge of capturing wide shelves using mobile devices."
+  },
+  {
+   "sec": 202,
+   "point": "Standard panoramic photos fail to capture enough detail at the edges, necessitating a multi-perspective photo stitching approach."
+  },
+  {
+   "sec": 522,
+   "point": "Augmented reality is introduced as an operational tool to display real-time visual feedback of captured photos directly onto physical store shelves."
+  },
+  {
+   "sec": 654,
+   "point": "The mechanics of mobile AR are explained, highlighting device tracking and point clouds to understand physical topography."
+  },
+  {
+   "sec": 853,
+   "point": "Basic surface detection is utilized out-of-the-box, while custom algorithms are built to detect vertical planes like walls."
+  },
+  {
+   "sec": 1043,
+   "point": "An alternative high-end platform with dedicated depth-sensing hardware is discussed and compared against standard mobile AR frameworks."
+  },
+  {
+   "sec": 1255,
+   "point": "The speaker concludes that modern mobile AR has reached a level of maturity that allows developers to successfully ship production-ready features to millions of users."
+  }
+ ],
+ "takeaways": [
+  "Use augmented reality to provide real-time visual feedback and prevent data collection errors in mobile field applications.",
+  "Combine built-in surface detection with custom heuristics when standard SDKs lack domain-specific geometry recognition like wall detection.",
+  "Weigh the superior scanning capabilities of specialized depth-sensing hardware against the mass market availability of standard mobile AR frameworks."
+ ],
+ "tags": [
+  "augmented reality",
+  "computer vision",
+  "image processing",
+  "mobile development",
+  "retail",
+  "user experience"
+ ],
+ "technologies": [
+  "iOS",
+  "Android",
+  "ARKit",
+  "ARCore"
+ ],
+ "questions": [
+  "How can mobile augmented reality improve data collection accuracy in the field?",
+  "What are the practical limitations of using standard monocular camera AR frameworks compared to dedicated depth-sensing hardware?",
+  "How do you process point cloud data to detect vertical planes like walls for spatial interaction?"
+ ],
+ "id": "2017/48-Okh9vlxPnbU",
+ "year": 2017,
+ "title": "Augmented Reality in Reality",
+ "speaker": "Bar Fingerman",
+ "youtube": "https://www.youtube.com/watch?v=Okh9vlxPnbU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00251
+}

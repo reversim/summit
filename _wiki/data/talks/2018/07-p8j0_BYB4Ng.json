@@ -1,0 +1,77 @@
+{
+ "summary": "The speaker shares strategies on how to achieve development velocity and high confidence by building a robust safety net for software delivery. The talk covers the use of typed systems to catch bugs during development, decoupled frontend development using mock tools, resilient automated testing approaches, and gradual releases. Attendees learn how to minimize regression risks and speed up deployments without sacrificing quality.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 79,
+   "point": "The team successfully performed a zero-downtime, zero-issue framework migration from AngularJS to Angular."
+  },
+  {
+   "sec": 381,
+   "point": "Using a type system helps catch bugs early during development and significantly reduces production issues."
+  },
+  {
+   "sec": 810,
+   "point": "An open-source mocking tool is used to simulate backend responses and decouple frontend development from complex microservices."
+  },
+  {
+   "sec": 870,
+   "point": "Mock states can be easily configured to test different UI scenarios like empty data, errors, or single items."
+  },
+  {
+   "sec": 1164,
+   "point": "End-to-end tests focus on golden paths and implement automated retries to drastically reduce false negatives."
+  },
+  {
+   "sec": 1311,
+   "point": "UI tests run against mocked states to verify visual regressions without depending on a live backend."
+  },
+  {
+   "sec": 1385,
+   "point": "Containerized Selenium execution distributes test workloads and reduces test suite run times from hours to minutes."
+  },
+  {
+   "sec": 1459,
+   "point": "Gradual releases using feature flags allow safe exposure of new features to production users incrementally."
+  }
+ ],
+ "takeaways": [
+  "Adopt a type system to catch errors at compile time rather than in production.",
+  "Decouple frontend development from backend microservices by using robust mocking tools.",
+  "Implement automated test retries for flaky end-to-end tests to maintain team trust in the CI/CD pipeline.",
+  "Use gradual releases and feature flags to safely roll out new features and minimize blast radius."
+ ],
+ "tags": [
+  "automation",
+  "ci cd",
+  "developer velocity",
+  "feature flags",
+  "frontend",
+  "microservices",
+  "testing"
+ ],
+ "technologies": [
+  "TypeScript",
+  "Java",
+  "Kotlin",
+  "Node.js",
+  "Angular",
+  "Selenium",
+  "Protractor",
+  "Jenkins"
+ ],
+ "questions": [
+  "How can frontend developers work efficiently without spinning up a complex environment of backend microservices?",
+  "What strategies can be used to handle flaky end-to-end browser tests in a CI pipeline?",
+  "How can you scale UI regression testing without making test execution times prohibitively long?"
+ ],
+ "id": "2018/07-p8j0_BYB4Ng",
+ "year": 2018,
+ "title": "Gain velocity by switching to Safe Mode",
+ "speaker": "Vlad Ioffe",
+ "youtube": "https://www.youtube.com/watch?v=p8j0_BYB4Ng",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00207
+}

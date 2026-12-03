@@ -1,0 +1,64 @@
+{
+ "summary": "This talk explores the challenges of managing fraud, abuse, and trust and safety for a service that provides backend infrastructure and web application generation via natural language. The speaker shares practical strategies from industry experience on how to prioritize detection mechanisms, leverage social logins for security, and handle content moderation using large language models. The main argument is that platform builders must proactively detect and mitigate malicious activity to protect their reputation and prevent infrastructure providers from shutting down their accounts. The audience learns actionable patterns for starting small with risk management, using abuse mailboxes, and implementing AI-driven content moderation.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 427,
+   "point": "Building a comprehensive risk system from scratch is difficult, so companies must figure out where to start by understanding their specific risk surface."
+  },
+  {
+   "sec": 1182,
+   "point": "The speaker advises focusing first on detection capabilities rather than immediate blocking, allowing teams to measure abuse and properly prioritize future defenses."
+  },
+  {
+   "sec": 1900,
+   "point": "Using social login providers like Google and Apple as the primary authentication gateway significantly lowers the risk of scalable automated attacks."
+  },
+  {
+   "sec": 2255,
+   "point": "Separating critical assets and domains, such as email sending domains, protects the main brand and core domain from being blacklisted due to user-generated spam."
+  },
+  {
+   "sec": 2255,
+   "point": "Content moderation can be effectively supercharged using large language models and specialized safety models to understand context and cross-language abuse."
+  },
+  {
+   "sec": 2255,
+   "point": "Platform builders must worry about infrastructure providers shutting down their accounts if the volume of malicious user activity passing through their service becomes too high."
+  }
+ ],
+ "takeaways": [
+  "Set up simple detection mechanisms early, such as dedicated abuse mailboxes and search console security alerts.",
+  "Isolate sensitive operational assets, like email delivery domains, to prevent user spam from damaging your primary brand.",
+  "Leverage large language models or specialized safety classifiers to automate content moderation and scale context-aware review processes."
+ ],
+ "tags": [
+  "abuse prevention",
+  "backend services",
+  "content moderation",
+  "fraud detection",
+  "llm security",
+  "risk management",
+  "trust and safety"
+ ],
+ "technologies": [
+  "GPT",
+  "Llama",
+  "SendGrid",
+  "Supabase"
+ ],
+ "questions": [
+  "How can early-stage startups implement effective fraud and abuse detection with minimal resources?",
+  "What are the best strategies for using large language models in content moderation pipelines?",
+  "How can you protect your main company domain and infrastructure accounts from being banned due to malicious end-user behavior?"
+ ],
+ "id": "2025/47-vzzb1GpAWrI",
+ "year": 2025,
+ "title": "Protecting your LLM Based Service from Fraud & Abuse - the Base44 Story",
+ "speaker": "Oren Karmi",
+ "youtube": "https://www.youtube.com/watch?v=vzzb1GpAWrI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.002
+}

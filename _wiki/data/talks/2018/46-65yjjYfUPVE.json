@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker shares insights from analyzing 30,000 SQL queries across thousands of companies to identify common performance mistakes. The main argument is that creating indexes is not enough; developers must also write queries in a way that allows the database to actually use those indexes. Through specific examples, the audience learns how practices like wrapping columns in functions, using OR operators, mixing sort directions, and comparing mismatched data types can hurt performance. Listeners leave with actionable strategies to optimize their queries and avoid common database bottlenecks.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces a study analyzing 30,000 SQL queries from 5,000 companies to find recurring optimization patterns."
+  },
+  {
+   "sec": 76,
+   "point": "The primary takeaway is that simply creating good indexes is insufficient; queries must be written to avoid preventing the database from using them."
+  },
+  {
+   "sec": 142,
+   "point": "Using functions on indexed columns prevents databases from utilizing the index, which can be solved with generated columns or alternative range checks."
+  },
+  {
+   "sec": 142,
+   "point": "The OR operator can hinder index usage, making it beneficial to split queries using UNION statements."
+  },
+  {
+   "sec": 204,
+   "point": "Combining ascending and descending sort directions prevents index usage for sorting, requiring descending indexes or virtual columns."
+  },
+  {
+   "sec": 265,
+   "point": "Comparing different data types in queries disables indexes, highlighting the importance of proper type matching."
+  },
+  {
+   "sec": 265,
+   "point": "ORM frameworks do not exempt developers from database performance challenges since the underlying database behavior remains the same."
+  }
+ ],
+ "takeaways": [
+  "Avoid applying functions to indexed columns in your WHERE clauses.",
+  "Be cautious with OR operators and consider using UNION to optimize index utilization.",
+  "Ensure data types match in comparisons to prevent full table scans.",
+  "Do not rely solely on ORMs to write optimized SQL queries."
+ ],
+ "tags": [
+  "backend development",
+  "database indexing",
+  "databases",
+  "query optimization",
+  "sql performance"
+ ],
+ "technologies": [
+  "SQL",
+  "MySQL"
+ ],
+ "questions": [
+  "Why does wrapping a column in a function prevent the database from using an index?",
+  "How can I optimize queries that use mixed sort directions in the ORDER BY clause?",
+  "Do ORMs protect developers from writing inefficient SQL queries?"
+ ],
+ "id": "2018/46-65yjjYfUPVE",
+ "year": 2018,
+ "title": "After analyzing 30,000 SQL queries, these are the top mistakes developers make",
+ "speaker": "Tomer Shay Shimshi",
+ "youtube": "https://www.youtube.com/watch?v=65yjjYfUPVE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00116
+}

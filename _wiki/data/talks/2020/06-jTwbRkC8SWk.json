@@ -1,0 +1,60 @@
+{
+ "summary": "This is the welcome session for the second day of a virtual software engineering conference, outlining the schedule and tracks. The speaker thanks the organizers, moderation team, and sponsors for making the online event possible despite challenges. Attendees are introduced to the day's two main tracks: Visuals focusing on front-end topics and Skynet focusing on data science. Finally, track moderators briefly present the upcoming sessions and encourage participants to join the Q and A zooms.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The conference successfully pivoted to a virtual format to deliver high-quality content despite holidays and social distancing constraints."
+  },
+  {
+   "sec": 75,
+   "point": "The speaker thanks the extensive team of organizers, content creators, and moderators behind the scenes."
+  },
+  {
+   "sec": 137,
+   "point": "Gratitude is expressed to the event sponsors and the hosting platform provider."
+  },
+  {
+   "sec": 137,
+   "point": "The schedule for day two includes the Visuals front-end track in the morning and the Skynet data science track in the afternoon."
+  },
+  {
+   "sec": 204,
+   "point": "Track moderators introduce the upcoming talks covering front-end technologies, Deno, Node.js, and design systems."
+  },
+  {
+   "sec": 264,
+   "point": "Afternoon moderators introduce the data science sessions focusing on language models and computer vision pipelines."
+  }
+ ],
+ "takeaways": [
+  "Stay informed about conference schedules and make use of live Q and A sessions with speakers.",
+  "Contribute feedback via the provided forms to help organizers improve future events."
+ ],
+ "tags": [
+  "announcements",
+  "community",
+  "conference opening",
+  "data science",
+  "front-end"
+ ],
+ "technologies": [
+  "Zoom",
+  "Node.js",
+  "Python",
+  "Storybook"
+ ],
+ "questions": [
+  "What are the main tracks and schedules for the second day of the conference?",
+  "Where can attendees find the links to participate in speaker Q and A sessions?"
+ ],
+ "id": "2020/06-jTwbRkC8SWk",
+ "year": 2020,
+ "title": "Welcome Session - Day 2 and Introduction - Visuals & Skynet Tracks",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=jTwbRkC8SWk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00198
+}

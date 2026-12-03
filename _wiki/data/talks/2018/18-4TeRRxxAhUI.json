@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker explores the concept of Abstract Syntax Trees (ASTs) and how understanding them empowers JavaScript developers to take control of their tools. By looking at how parsers, linters, transpilers, and codemods work under the hood, developers can write custom rules and automate large-scale refactoring. The talk demonstrates practical applications using popular ecosystem tools to extend functionality and solve complex code maintenance problems. Ultimately, learning about ASTs transforms frustrating tool limitations into opportunities for custom extensions.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "Learning the concept of Abstract Syntax Trees in JavaScript empowers developers to solve tool limitations and extend their development environment."
+  },
+  {
+   "sec": 207,
+   "point": "An AST represents source code as a tree data structure, a standard first step in the compilation process for many programming languages."
+  },
+  {
+   "sec": 406,
+   "point": "Online playgrounds like AST Explorer allow developers to visualize code structure interactively without memorizing node types."
+  },
+  {
+   "sec": 478,
+   "point": "Code traversal patterns allow tools to walk the AST and automatically visit specific node types without manual tree navigation."
+  },
+  {
+   "sec": 604,
+   "point": "Developers can extend linters by writing custom rules that target specific AST node types to catch unwanted coding patterns."
+  },
+  {
+   "sec": 873,
+   "point": "Transpilers like Babel use plugin architectures built on ASTs to transform modern syntax into backward-compatible code."
+  },
+  {
+   "sec": 1016,
+   "point": "Codemod tools enable automated, large-scale code refactoring across massive codebases by manipulating AST nodes directly."
+  }
+ ],
+ "takeaways": [
+  "Use online AST explorer tools to inspect and understand the tree structure of any JavaScript snippet on the fly.",
+  "Leverage visitor patterns in existing ecosystem tools to write custom linter rules and automate repetitive refactoring tasks.",
+  "Exercise caution when applying automated codemods to ensure semantic meaning and scope behavior are preserved correctly."
+ ],
+ "tags": [
+  "ast",
+  "code quality",
+  "developer tools",
+  "javascript",
+  "refactoring",
+  "static analysis"
+ ],
+ "technologies": [
+  "JavaScript",
+  "ESLint",
+  "Babel",
+  "JS Code Shift"
+ ],
+ "questions": [
+  "How can I write a custom ESLint rule to enforce specific coding conventions?",
+  "What is the difference between parsing, traversing, and generating code using an AST?",
+  "How do codemod tools safely refactor large JavaScript codebases without breaking semantics?"
+ ],
+ "id": "2018/18-4TeRRxxAhUI",
+ "year": 2018,
+ "title": "Master the Art of the AST (and Take Control of Your JS!)",
+ "speaker": "Yonatan Mevorach",
+ "youtube": "https://www.youtube.com/watch?v=4TeRRxxAhUI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0021
+}

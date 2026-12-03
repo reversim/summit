@@ -1,0 +1,76 @@
+{
+ "summary": "This talk shares a personal journey of breaking into open-source contribution after years of failed attempts. The speaker highlights common pitfalls such as choosing projects that are too large or complex, and dealing with abandoned forks or unresponsive maintainers. By starting small with familiar tools and learning project norms, the speaker eventually became a contributor to major Apache projects. The audience learns practical strategies for overcoming initial hurdles and successfully engaging with open-source communities.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces their background and the initial struggle of wanting to contribute to open source for years without success."
+  },
+  {
+   "sec": 73,
+   "point": "Common barriers to contribution include lack of time, energy, and difficulties in setting up project dependencies."
+  },
+  {
+   "sec": 134,
+   "point": "The first serious attempt to contribute to a complex C++ game failed because the scope was simply too large."
+  },
+  {
+   "sec": 208,
+   "point": "A second attempt during a hackathon failed due to working with an outdated, modified fork of a database library."
+  },
+  {
+   "sec": 275,
+   "point": "Success finally came by starting small, such as creating a syntax highlighting file for a text editor during an innovation day."
+  },
+  {
+   "sec": 340,
+   "point": "Dealing with maintainers requires patience, understanding their norms, and sometimes politely nudging them when pull requests stall."
+  },
+  {
+   "sec": 469,
+   "point": "Contributing to Apache projects became easier by looking for beginner-friendly tags and always writing tests for the code."
+  },
+  {
+   "sec": 597,
+   "point": "The main lessons are to start small and familiar, respect project norms, and be patient yet persistent."
+  }
+ ],
+ "takeaways": [
+  "Start with small contributions to familiar tools rather than tackling massive codebases immediately.",
+  "Always write tests for your contributions, as open-source maintainers rely on them for project maintenance.",
+  "Be patient with maintainers, but do not hesitate to politely nudge them if your pull request is ignored."
+ ],
+ "tags": [
+  "best practices",
+  "community contribution",
+  "developer journey",
+  "git",
+  "open source"
+ ],
+ "technologies": [
+  "Java",
+  "JavaScript",
+  "C++",
+  "Maven",
+  "Gradle",
+  "SBT",
+  "MongoDB",
+  "Apache Hadoop",
+  "Git",
+  "Eclipse"
+ ],
+ "questions": [
+  "How can I choose a suitable first project for open-source contribution?",
+  "What should I do if open-source maintainers are unresponsive to my pull request?",
+  "Why are tests so critical when submitting code to open-source projects?"
+ ],
+ "id": "2016/34-v3mRfkLKYNw",
+ "year": 2016,
+ "title": "Open Source / Open Source Newbie: An Amazing Story of Overcoming Very Minor Obstacles",
+ "speaker": "Eyal Allweil",
+ "youtube": "https://www.youtube.com/watch?v=v3mRfkLKYNw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00143
+}

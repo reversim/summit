@@ -1,0 +1,58 @@
+{
+ "summary": "This talk explores the concept of the Minimum Viable Product (MVP) in modern agile software development versus traditional waterfall methods. The speaker explains how to break down massive features into small, valuable increments instead of building a complete vision all at once. The audience learns how to deliver continuous value, gather user feedback effectively, and determine when a product is good enough to release.",
+ "language": "mixed",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces the challenge of defining an MVP when faced with massive projects that would take months or years to build in a traditional waterfall model."
+  },
+  {
+   "sec": 85,
+   "point": "The first guiding question when scoping an MVP is considering how the customer will feel, ensuring they experience it as missing functionality rather than a frustrating bug."
+  },
+  {
+   "sec": 85,
+   "point": "An MVP must deliver enough value to encourage the customer to provide useful feedback."
+  },
+  {
+   "sec": 149,
+   "point": "Market standards change over time, meaning features that were once acceptable to omit may now feel broken if left out of an initial release."
+  },
+  {
+   "sec": 149,
+   "point": "Features should be broken down into small functional increments that deliver continuous value rather than being built layer by layer."
+  },
+  {
+   "sec": 218,
+   "point": "Priorities may shift after releasing an MVP, and moving on to the next most important task is a natural part of working in an agile environment."
+  }
+ ],
+ "takeaways": [
+  "Break large features into small, functional increments that provide immediate value to users.",
+  "Ensure early releases are polished enough not to frustrate users, allowing you to gather meaningful feedback.",
+  "Evaluate your MVP against current market standards to avoid releasing a product that feels broken."
+ ],
+ "tags": [
+  "agile",
+  "feature prioritization",
+  "mvp",
+  "product management",
+  "software delivery",
+  "user feedback"
+ ],
+ "technologies": [],
+ "questions": [
+  "How do you define the boundaries of a Minimum Viable Product for a large feature?",
+  "How can you distinguish between a missing feature and a bug when releasing early increments?",
+  "When should you stop iterating on an MVP and move on to higher priorities?"
+ ],
+ "id": "2016/14-qq_vQgweVRU",
+ "year": 2016,
+ "title": "Is it good enough? or - what is MVP?",
+ "speaker": "Moran Shimron",
+ "youtube": "https://www.youtube.com/watch?v=qq_vQgweVRU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

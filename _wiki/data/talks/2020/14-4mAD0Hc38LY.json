@@ -1,0 +1,57 @@
+{
+ "summary": "This talk explores the ideation process for building a new startup, moving from the initial concept to validation and finding the right co-founder. The speaker shares personal experiences and insights on assessing market fit, distinguishing between a need and a real demand, and conducting external research. Ultimately, the audience learns how to systematically approach the early stages of entrepreneurship and decide when to take the leap.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 219,
+   "point": "The speaker prioritized finding the right co-founder before settling on a specific business idea."
+  },
+  {
+   "sec": 409,
+   "point": "It is crucial to align with potential co-founders on personal values, timelines, and long-term commitment."
+  },
+  {
+   "sec": 1033,
+   "point": "Evaluating founder-market fit is essential to ensure passion and relevant skills for the chosen domain."
+  },
+  {
+   "sec": 1513,
+   "point": "External validation through conversations with industry experts and potential customers provides critical insights."
+  },
+  {
+   "sec": 1896,
+   "point": "Entrepreneurs must differentiate between a mere customer need and actual market demand with a willingness to pay."
+  },
+  {
+   "sec": 2486,
+   "point": "The final decision to jump into a venture relies heavily on intuition combined with validated market signals."
+  }
+ ],
+ "takeaways": [
+  "Take time to vet potential co-founders and ensure shared values and timelines before launching a startup.",
+  "Validate ideas early by speaking directly with target users and industry experts rather than relying solely on internal research.",
+  "Distinguish between a general need and genuine market demand with budget allocation."
+ ],
+ "tags": [
+  "co-founder",
+  "entrepreneurship",
+  "market validation",
+  "product market fit",
+  "startup ideation"
+ ],
+ "technologies": [],
+ "questions": [
+  "How should I choose between starting a venture with a co-founder versus going solo?",
+  "What is the best way to validate a startup idea before writing any code?",
+  "How do I know if there is true market demand for my product rather than just a casual interest?"
+ ],
+ "id": "2020/14-4mAD0Hc38LY",
+ "year": 2020,
+ "title": "Ideation Process for Building your Venture - Lessons Learned",
+ "speaker": "Ido Wiesenberg & Liad Rubin",
+ "youtube": "https://www.youtube.com/watch?v=4mAD0Hc38LY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00651
+}

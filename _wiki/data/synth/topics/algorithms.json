@@ -1,0 +1,56 @@
+{
+ "overview": "The Reversim community has explored algorithms and data structures through the lens of fundamental computer science, creative optimization, and unusual implementations. Speakers demonstrate that a deep understanding of mathematical principles and data structures enables engineers to solve complex problems efficiently, whether they are building custom memory-efficient queues, accelerating graph databases with linear algebra, or leveraging evolutionary algorithms to navigate massive search spaces. A recurring lesson is that approximation, probabilistic data structures, and cross-disciplinary inspiration often outperform brute-force exact solutions when scaling systems.",
+ "evolution": "Discussions on algorithms have evolved from foundational implementations and classical optimization problems in 2014 and 2018—such as genetic algorithms, graph databases, and Lisp interpreters—toward specialized domains, extreme compression, and modern hardware-software interfaces in the 2020s, including quantum computing, specialized data structures for cloud storage, and source code analysis.",
+ "themes": [
+  {
+   "name": "Evolutionary and Genetic Algorithms",
+   "description": "Applying principles of natural selection, populations, fitness functions, and mutation to solve complex optimization and reinforcement learning problems.",
+   "talks": [
+    "2014/42-qNY7QNJEM6U",
+    "2018/22-c_oAlYJ6k4s",
+    "2018/30-hNYvEYA5Zx4"
+   ]
+  },
+  {
+   "name": "Probabilistic Data Structures and Scalable Estimation",
+   "description": "Leveraging approximations, hashing, and specialized data structures to handle massive datasets with sub-linear space and time complexity.",
+   "talks": [
+    "2017/59-NSNmwETCCh0",
+    "2019/05-uokr9WbYm10",
+    "2021/15-ZeE-JxMZDLk"
+   ]
+  },
+  {
+   "name": "Unconventional Computing and Interpreters",
+   "description": "Exploring language interpreters, procedural generation, and alternative computing paradigms like quantum hardware and text compression.",
+   "talks": [
+    "2016/17-VzI0CIqT6s8",
+    "2019/54-yuKDBN490oQ",
+    "2022/17-7rz_MfAIJnY",
+    "2022/25-D15eKbqqmDc"
+   ]
+  },
+  {
+   "name": "Memory and Storage Optimization",
+   "description": "Analyzing internal database architectures and custom memory-efficient data structures to overcome hardware and performance constraints.",
+   "talks": [
+    "2018/21-cAiK8GZdz3s",
+    "2022/13-PuyuDvWhH4E",
+    "2024/32-Gd3NJef7aS0"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/42-qNY7QNJEM6U",
+  "2017/59-NSNmwETCCh0",
+  "2019/05-uokr9WbYm10"
+ ],
+ "related": [
+  "performance",
+  "scalability",
+  "distributed-systems",
+  "software-engineering"
+ ],
+ "n_talks": 30
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "This talk explores the historical evolution of how curved shapes are represented mathematically and digitally, connecting ancient geometry to modern web graphics. The speaker explains the underlying math of SVG paths and Bézier curves, demonstrating how different eras approached curve representation driven by distinct practical and philosophical needs. Ultimately, the audience learns that web developers are part of a rich, centuries-long heritage of engineers and mathematicians solving complex graphical problems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "Web developers often encounter complex and seemingly cryptic coordinate sequences when inspecting SVG files in developer tools."
+  },
+  {
+   "sec": 336,
+   "point": "Ancient Greeks defined geometric shapes using ideal tools like a straightedge and compass, which had limitations when attempting to draw certain spirals and conics."
+  },
+  {
+   "sec": 585,
+   "point": "During the Renaissance, artists and craftsmen like Albrecht Dürer focused on practical, algorithmic geometric instructions rather than purely theoretical precision."
+  },
+  {
+   "sec": 971,
+   "point": "René Descartes revolutionized mathematics by connecting geometric loci with algebraic equations, bridging visual shapes and numerical formulas."
+  },
+  {
+   "sec": 1319,
+   "point": "Automotive engineers in the 1950s needed computer-readable curve representations for manufacturing, moving away from physical splines and weights."
+  },
+  {
+   "sec": 1445,
+   "point": "Polynomial approximations and the mathematical developments by early researchers formed the foundation for modern parametric curves."
+  },
+  {
+   "sec": 1711,
+   "point": "Bézier curves became the standard for vector graphics, allowing precise control of complex curves using just a few control points."
+  }
+ ],
+ "takeaways": [
+  "Understand the underlying mathematical principles of SVG path data and control points.",
+  "Appreciate that there are many valid historical and technical approaches to solving the same computational geometry problem.",
+  "Recognize that software engineering and web development are part of a long lineage of engineering and mathematics."
+ ],
+ "tags": [
+  "geometry",
+  "history of computing",
+  "math",
+  "svg",
+  "vector graphics"
+ ],
+ "technologies": [
+  "SVG"
+ ],
+ "questions": [
+  "How do SVG path commands and control points actually instruct a browser to render curves?",
+  "What are the historical origins of Bézier curves and parametric equations used in modern graphics?",
+  "Why do vector graphics use mathematical formulas instead of pixel grids?"
+ ],
+ "id": "2025/13-LBL77DIEoLE",
+ "year": 2025,
+ "title": "Flattening the Curve: Rediscovering Web UI Through Historic Geometric..",
+ "speaker": "Liri Sokol & Mia Joskowicz",
+ "youtube": "https://www.youtube.com/watch?v=LBL77DIEoLE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00228
+}

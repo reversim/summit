@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker introduces Chaos Drills, a practice aimed at improving system resilience and monitoring by intentionally introducing random failures during work hours. The main argument is that organizations can proactively test their systems and identify hidden weaknesses before unexpected outages occur in the middle of the night. The audience learns how to design controlled chaos drills, overcome fear through preparation, and use an open-source tool called GomJabbar to automate the process.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces Chaos Drills as a method to improve system resilience, infrastructure reliability, and monitoring capabilities."
+  },
+  {
+   "sec": 10,
+   "point": "An open-source tool called GomJabbar was created to help teams run these failure injection drills smoothly and safely."
+  },
+  {
+   "sec": 10,
+   "point": "A chaos drill involves selecting random targets and failures during convenient work hours to test self-healing mechanisms and team response."
+  },
+  {
+   "sec": 10,
+   "point": "Post-drill retrospectives are essential for analyzing how the system and metrics behaved compared to expectations."
+  },
+  {
+   "sec": 10,
+   "point": "To reduce organizational fear, teams must be informed and prepared in advance, and sensitive areas can be protected with filters."
+  },
+  {
+   "sec": 10,
+   "point": "GomJabbar automates the process by integrating with service discovery and remote execution tools like Ansible and Rundeck."
+  },
+  {
+   "sec": 10,
+   "point": "Real-world drills at the speaker's company revealed broken alerts, unowned legacy services, and missing timeout implementations leading to cascading failures."
+  },
+  {
+   "sec": 10,
+   "point": "The speaker encourages the audience to start running chaos drills in their own companies, with or without the specialized automation tool."
+  }
+ ],
+ "takeaways": [
+  "Run scheduled chaos drills during normal working hours to test system resilience and team preparedness.",
+  "Start small with simple failure injections and gradually increase complexity while protecting sensitive production zones.",
+  "Conduct thorough post-drill reviews to uncover blind spots in monitoring, alerts, and error handling."
+ ],
+ "tags": [
+  "automation",
+  "chaos engineering",
+  "incident response",
+  "monitoring",
+  "reliability",
+  "resilience"
+ ],
+ "technologies": [
+  "Ansible",
+  "Rundeck"
+ ],
+ "questions": [
+  "How can we introduce chaos engineering practices into production safely without risking customer downtime?",
+  "What kind of tooling is needed to automate failure injection and rollback in a microservices environment?",
+  "What common failure modes and monitoring gaps are typically uncovered during the first few chaos drills?"
+ ],
+ "id": "2017/28-Jecwwd_xoiI",
+ "year": 2017,
+ "title": "Chaos Drills FTW - Introducing GomJabbar",
+ "speaker": "Eran Harel",
+ "youtube": "https://www.youtube.com/watch?v=Jecwwd_xoiI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00139
+}

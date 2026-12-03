@@ -1,0 +1,53 @@
+{
+ "summary": "The speaker shares a personal project about creating a commemorative poster made entirely out of source code after a major refactoring effort. This endeavor led to exploring the mathematical relationship between physical print sizes, printer resolutions measured in dots per inch, and the biological limits of the human eye. By consulting with optometrists and applying geometric formulas, the speaker calculated the minimum pixel size perceptible at various distances. Ultimately, the talk explains how to bridge digital dimensions and human visual perception to design crisp prints and displays.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker wanted to create a poster made of tiny source code characters to commemorate a major refactoring project with colleagues."
+  },
+  {
+   "sec": 78,
+   "point": "Translating physical poster sizes to digital pixels requires understanding printer resolution, typically measured in dots per inch."
+  },
+  {
+   "sec": 141,
+   "point": "To figure out if tiny text is legible, the speaker consulted optometrists to understand how the human eye perceives pixels and visual angles."
+  },
+  {
+   "sec": 207,
+   "point": "Human visual acuity is measured at about 60 pixels per degree of the field of view, scaling with viewing distance."
+  },
+  {
+   "sec": 276,
+   "point": "A simple geometric formula using distance, circumference, and angular resolution allows calculating the smallest perceptible pixel size."
+  }
+ ],
+ "takeaways": [
+  "Calculate print pixel dimensions by multiplying physical dimensions in inches by the printer's dots per inch.",
+  "Human visual acuity changes with distance, meaning higher resolution displays are unnecessary for objects viewed from afar.",
+  "Match your digital media's pixel density to the intended viewing distance for optimal clarity and efficiency."
+ ],
+ "tags": [
+  "design",
+  "hardware",
+  "human vision",
+  "math",
+  "printing"
+ ],
+ "technologies": [],
+ "questions": [
+  "How do you calculate the required pixel resolution for a physical print?",
+  "What is the relationship between viewing distance and perceived pixel density?",
+  "How do modern high-density displays like Retina screens account for human visual limits?"
+ ],
+ "id": "2022/36-9og0WmsEXW8",
+ "year": 2022,
+ "title": "The Size of a Pixel /Akiva Schiff-Blass",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=9og0WmsEXW8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

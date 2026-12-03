@@ -1,0 +1,57 @@
+{
+ "summary": "This talk tells the story of creating Open Knesset and how it evolved into a broader civic technology movement in Israel. The speaker explains the challenges of scraping and cleaning unstructured government data to make political information accessible to the public. The talk highlights how open source tools can drive government transparency and empower citizens, journalists, and educators. Ultimately, the audience learns about the importance of community building and institutionalizing open source projects to achieve lasting social impact.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker wanted to make informed voting decisions based on actual data rather than unreliable news reports."
+  },
+  {
+   "sec": 77,
+   "point": "Scraping data from the Knesset website was difficult due to the lack of a proper API and consistent entity identifiers."
+  },
+  {
+   "sec": 137,
+   "point": "The Open Knesset project launched as an open-source platform, becoming a popular resource for citizens, journalists, and educators."
+  },
+  {
+   "sec": 137,
+   "point": "Inspired by Open Knesset, developers created the Open Budget project to make state budget data transparent."
+  },
+  {
+   "sec": 244,
+   "point": "To handle organizational challenges and public relations, the founders established a non-profit organization to support civic tech projects."
+  },
+  {
+   "sec": 306,
+   "point": "Social protests in Israel brought a surge of new volunteers and ideas to the community's weekly meetup sessions."
+  }
+ ],
+ "takeaways": [
+  "Open-source projects can effectively drive civic transparency by transforming messy public data into accessible tools.",
+  "Building a successful open-source community requires more than writing code; it demands outreach, public relations, and regular in-person meetups.",
+  "Institutionalizing a grassroots initiative into a non-profit helps build trust and manage non-technical responsibilities."
+ ],
+ "tags": [
+  "civic tech",
+  "community building",
+  "data scraping",
+  "government transparency",
+  "open source"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can developers extract and structure data from legacy government websites that lack APIs?",
+  "What strategies can be used to grow an open-source community and retain non-technical contributors?",
+  "How do civic technology initiatives transition from a loose group of volunteers to a formal non-profit organization?"
+ ],
+ "id": "2014/02-PN1QACoC1Ng",
+ "year": 2014,
+ "title": "Open Source in Israel - Open Knesset",
+ "speaker": "Ofri Raviv",
+ "youtube": "https://www.youtube.com/watch?v=PN1QACoC1Ng",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00116
+}

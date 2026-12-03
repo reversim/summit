@@ -1,0 +1,75 @@
+{
+ "summary": "The speaker shares insights and personal experiences from maintaining popular open-source libraries over several years. The talk covers the challenges of product decision-making, such as handling multi-platform support and maintaining backward compatibility. Additionally, the speaker discusses the hidden burdens of infrastructure maintenance, the reality of open-source funding, and the broader industry implications of critical vulnerabilities like Log4j. Ultimately, the audience learns what it truly takes to sustain an open-source project and why community and corporate support are vital.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "Open source has grown massively over the years, transforming how developers share and build software."
+  },
+  {
+   "sec": 143,
+   "point": "As a maintainer, the speaker acts as the primary product manager, making difficult feature decisions."
+  },
+  {
+   "sec": 207,
+   "point": "Adding multi-platform support to Kotlin Logging increased complexity and was ultimately considered a mistake."
+  },
+  {
+   "sec": 274,
+   "point": "Preserving backward compatibility is important, but sometimes introducing breaking changes after years of delay is necessary."
+  },
+  {
+   "sec": 398,
+   "point": "Open-source maintenance rarely brings direct financial profit, so developers should not rely on it for income."
+  },
+  {
+   "sec": 466,
+   "point": "A large portion of a maintainer's time is spent on infrastructure, CI/CD, and support rather than writing core code."
+  },
+  {
+   "sec": 530,
+   "point": "Changes in free services provided by companies like JFrog and Travis CI create unexpected hurdles for maintainers."
+  },
+  {
+   "sec": 591,
+   "point": "High-impact vulnerabilities like Log4Shell highlight the urgent need for large tech companies to support critical open-source infrastructure."
+  }
+ ],
+ "takeaways": [
+  "Think carefully before expanding a library's scope or adding multi-platform support, as it increases maintenance overhead.",
+  "Do not expect to monetize open-source libraries easily; treat them as passion projects or learning opportunities.",
+  "Large tech companies should actively contribute resources and funding to the critical open-source projects they rely on."
+ ],
+ "tags": [
+  "ci/cd",
+  "community",
+  "library design",
+  "maintainers",
+  "open source",
+  "software engineering"
+ ],
+ "technologies": [
+  "Kotlin",
+  "Java",
+  "MySQL",
+  "PostgreSQL",
+  "Maven Central",
+  "JFrog",
+  "Travis CI",
+  "GitHub"
+ ],
+ "questions": [
+  "How do you decide whether to add a requested feature or keep a library lightweight?",
+  "What are the hidden operational costs of maintaining an open-source library?",
+  "How can developers balance backward compatibility with modernizing their codebase?"
+ ],
+ "id": "2021/10-q_tBjaKlDPI",
+ "year": 2021,
+ "title": "Maintaining an Open Source - The Good, Bad & Ugly",
+ "speaker": "Ohad Shai",
+ "youtube": "https://www.youtube.com/watch?v=q_tBjaKlDPI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00154
+}

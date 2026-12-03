@@ -1,0 +1,53 @@
+{
+ "summary": "This talk explores how to use programming skills to playfully prank developer friends in a lighthearted and friendly manner. The speaker demonstrates various harmless ways to surprise a colleague, ranging from simple terminal scripts displaying emojis and dad jokes to more elaborate setups involving automated audio triggers. By integrating text-to-speech tools, web servers, and webhook integrations on code merges, developers can add a touch of humor to their daily office routine. Ultimately, the talk encourages programmers to use their creativity to brighten the workplace while keeping pranks good-natured.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "The speaker introduces the concept of friendly office pranks and demonstrates a simple Python script in the terminal that displays running emojis."
+  },
+  {
+   "sec": 100,
+   "point": "Pranks should be tailored to the colleague's personality, suggesting alternatives like fetching dad jokes from the web using curl and cowsay."
+  },
+  {
+   "sec": 161,
+   "point": "The speaker proposes moving from visual pranks to audio pranks by generating speech from text and playing it back using Python libraries."
+  },
+  {
+   "sec": 248,
+   "point": "An automated prank can be triggered upon code merges by wrapping the script in a Flask web server and exposing it publicly via ngrok."
+  }
+ ],
+ "takeaways": [
+  "Use lightweight terminal animations and scripts to surprise colleagues playfully.",
+  "Leverage text-to-speech tools and audio libraries to create customized audio pranks.",
+  "Connect internal scripts to external webhooks like GitHub events to automate triggers."
+ ],
+ "tags": [
+  "automation",
+  "developer culture",
+  "fun",
+  "python",
+  "webhooks"
+ ],
+ "technologies": [
+  "Python",
+  "Flask",
+  "ngrok",
+  "GitHub"
+ ],
+ "questions": [
+  "How can I use a webhook to trigger local scripts based on repository events?",
+  "What are some fun ways to use Python for office automation and pranks?"
+ ],
+ "id": "2024/40-Rsbqb_zvZw8",
+ "year": 2024,
+ "title": "Playful Programming: Trolling Friends with Hilarious Code",
+ "speaker": "Eyal Trabelsi",
+ "youtube": "https://www.youtube.com/watch?v=Rsbqb_zvZw8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00093
+}

@@ -1,0 +1,75 @@
+{
+ "summary": "This talk explores the critical ethical questions and social responsibilities that software engineers face today. The speaker highlights how technology permeates modern life and argues that technical education often lacks necessary foundations in humanities and critical thinking. Through examples ranging from autonomous vehicles and AI judicial tools to social media algorithms, the speaker demonstrates how small technical decisions carry significant moral weight. Ultimately, the audience learns to ask deeper questions about their work, consider the societal impact of their software, and strive to be good people alongside being good programmers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "An opening analogy illustrates how software engineers often focus entirely on technical implementation while ignoring the foundational 'why' and ethical implications behind what they build."
+  },
+  {
+   "sec": 79,
+   "point": "Ethics in software is becoming increasingly urgent because software now drives the world while technical education largely neglects humanities, philosophy, and critical cultural critique."
+  },
+  {
+   "sec": 270,
+   "point": "Autonomous driving dilemmas highlight how hard-coding ethical decisions into algorithms forces society to confront questions with no clear computational answers."
+  },
+  {
+   "sec": 558,
+   "point": "Real-world cases, such as risk-assessment software used in courts or automated translation errors leading to wrongful arrests, show that algorithmic bias and black-box decisions have severe real-world consequences."
+  },
+  {
+   "sec": 876,
+   "point": "Seemingly minor feature choices, like default auto-play settings or opt-out mechanisms, embed ethical stances regarding user attention and autonomy."
+  },
+  {
+   "sec": 1008,
+   "point": "The attention economy and social media platforms inadvertently prioritize viral outrage over thoughtful discourse, reshaping society in unplanned ways."
+  },
+  {
+   "sec": 1287,
+   "point": "The industry's 'move fast and break things' ethos and the scaling power of technology do not exempt companies or developers from social responsibility."
+  },
+  {
+   "sec": 1357,
+   "point": "Developers can practice ethics by asking critical questions, choosing employers carefully, and advocating for ethical training as a core part of technical education."
+  }
+ ],
+ "takeaways": [
+  "Always question the broader societal impact and purpose of the features and systems you are building.",
+  "Be mindful of how small design choices, such as default settings and opt-in mechanisms, affect user autonomy.",
+  "Exercise agency in your career by choosing to work for companies that do not actively harm society.",
+  "Recognize that technology is not a neutral tool and that technical capability does not automatically justify moral action."
+ ],
+ "tags": [
+  "algorithmic bias",
+  "artificial intelligence",
+  "career growth",
+  "ethics",
+  "social media",
+  "society",
+  "software engineering"
+ ],
+ "technologies": [
+  "YouTube",
+  "Facebook",
+  "Google Photos",
+  "Twitter",
+  "Airbnb",
+  "Uber"
+ ],
+ "questions": [
+  "How can software engineers identify and address ethical blind spots in the products they build?",
+  "What are the societal consequences of relying on deterministic algorithms for high-stakes human decisions?",
+  "How should development teams approach ethical dilemmas when designing AI and machine learning systems?"
+ ],
+ "id": "2019/56-8W3vdbuldmg",
+ "year": 2019,
+ "title": "Ethical questions in software engineering",
+ "speaker": "Rotem Hermon",
+ "youtube": "https://www.youtube.com/watch?v=8W3vdbuldmg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00214
+}

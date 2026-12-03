@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker explores the concept of computational creativity and demonstrates how to build an automated recipe generator that overcomes the inherent limitations of standard language models. By observing human creativity, the speaker establishes three core principles: combining existing ideas, using the balloon model of generating many ideas and filtering the best ones, and ensuring novelty paired with value. The resulting algorithm translates recipes into tree structures, computes edit distances to combine them meaningfully, and filters results using chemical and food datasets. Ultimately, the audience learns how to apply these design patterns to build creative generators across various domains.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 155,
+   "point": "Standard language models often fail at true creativity because they rely heavily on statistical probabilities and tend to repeat common, cliché outputs."
+  },
+  {
+   "sec": 393,
+   "point": "Adjusting temperature parameters in language models only controls randomness rather than true creativity or novelty."
+  },
+  {
+   "sec": 605,
+   "point": "The first core principle of creativity is that it fundamentally stems from combining existing ideas and concepts that are distant from each other in memory."
+  },
+  {
+   "sec": 786,
+   "point": "The balloon model describes the human creative process in two steps: generating a large quantity and variety of ideas, and then filtering them down to the best ones."
+  },
+  {
+   "sec": 936,
+   "point": "The third principle states that a creative output must satisfy two conditions: novelty and value."
+  },
+  {
+   "sec": 1265,
+   "point": "The proposed recipe generator uses language models to translate natural language recipes into tree structures representing ingredients and cooking actions."
+  },
+  {
+   "sec": 1394,
+   "point": "Tree edit distance algorithms are applied to combine different recipe trees while preserving the analogous roles of ingredients."
+  },
+  {
+   "sec": 1457,
+   "point": "The filtering component evaluates novelty by identifying outlier ingredients and assesses value using external chemical flavor databases and food datasets."
+  }
+ ],
+ "takeaways": [
+  "Break down human creative processes into algorithmic design patterns consisting of broad generation followed by strict filtering.",
+  "Use language models for tasks they excel at, such as translating unstructured text into structured representations rather than relying on them directly for raw creativity.",
+  "Represent complex domains as tree structures to enable meaningful programmatic manipulations like tree edit distance."
+ ],
+ "tags": [
+  "algorithms",
+  "computational creativity",
+  "data science",
+  "llm limitations",
+  "natural language processing",
+  "system architecture"
+ ],
+ "technologies": [
+  "ChatGPT",
+  "OpenAI",
+  "Stable Diffusion",
+  "DALL-E"
+ ],
+ "questions": [
+  "How can we make large language models produce more creative and less repetitive outputs?",
+  "What is the balloon model in computational creativity and how do we implement its generation and filtering phases?",
+  "How can tree representations and edit distance algorithms be used to combine disparate concepts programmatically?"
+ ],
+ "id": "2024/21-_pQNJ6LecGI",
+ "year": 2024,
+ "title": "Cooking Up Creativity: Harnessing AI and ChatGPT to Whip Up Delicious Recipes!",
+ "speaker": "Moran Mizrahi",
+ "youtube": "https://www.youtube.com/watch?v=_pQNJ6LecGI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00238
+}

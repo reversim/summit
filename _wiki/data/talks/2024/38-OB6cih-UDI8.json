@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores how to solve text editing and grammar correction problems efficiently without relying solely on slow, resource-intensive generative language models. The speaker shares a real-world project where the team needed a solution that was fast, high-quality, and cost-effective to handle millions of user requests in the background. By reformulating text generation as a sequence editing task using encoder-based architectures, they achieved a ten-fold speedup in runtime. The audience learns how to rethink task definitions and balance expressivity and cost in machine learning projects.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the topic of generating text without generation based on a real machine learning project."
+  },
+  {
+   "sec": 522,
+   "point": "The baseline approach of using large language models is too slow and expensive for high-volume background features."
+  },
+  {
+   "sec": 595,
+   "point": "Analyzing why generative decoder models are slow reveals that they generate text token by token without parallelization."
+  },
+  {
+   "sec": 861,
+   "point": "Tasks like summarization, paraphrasing, and grammar correction can be reframed as editing tasks rather than pure generation."
+  },
+  {
+   "sec": 986,
+   "point": "Method 1 uses a classification approach with encoder models to predict keep, delete, or insert actions in a single forward pass."
+  },
+  {
+   "sec": 1109,
+   "point": "Method 2 introduces predefined functions to handle more complex transformations without exploding the label space."
+  },
+  {
+   "sec": 1299,
+   "point": "Method 4 splits the problem into a detect-and-fill strategy using encoder models and masked language modeling."
+  },
+  {
+   "sec": 1483,
+   "point": "Re-framing the task definition allowed the team to improve runtime performance by ten times without sacrificing quality."
+  }
+ ],
+ "takeaways": [
+  "Reframe machine learning problems based on the relationship between input and output to unlock more efficient architectures.",
+  "Use encoder-based models for tasks like text correction to benefit from GPU parallelization instead of relying purely on generative decoders.",
+  "Balance expressivity and computational cost by breaking complex generation tasks into simpler classification and editing steps."
+ ],
+ "tags": [
+  "cost optimization",
+  "machine learning",
+  "nlp",
+  "performance",
+  "text generation",
+  "transformers"
+ ],
+ "technologies": [
+  "Python",
+  "PyTorch",
+  "GPT",
+  "Transformer"
+ ],
+ "questions": [
+  "How can I replace a slow generative large language model with a faster encoder-based model for text editing tasks?",
+  "What is the difference in computational efficiency between encoder and decoder models for sequence processing?",
+  "How do I formulate grammar correction as a classification problem instead of text generation?"
+ ],
+ "id": "2024/38-OB6cih-UDI8",
+ "year": 2024,
+ "title": "How to generate text without generation?",
+ "speaker": "Nitzan Cohen",
+ "youtube": "https://www.youtube.com/watch?v=OB6cih-UDI8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00227
+}

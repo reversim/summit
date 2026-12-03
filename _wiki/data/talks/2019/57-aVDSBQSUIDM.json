@@ -1,0 +1,52 @@
+{
+ "summary": "This talk explores the challenges and strategies of managing exceptionally smart software engineers who often know more than their managers. The speaker discusses how smart employees can easily become frustrated by poor management, bureaucracy, or technical roadblocks. The audience learns that a technical manager does not need to be the smartest person in the room, but should instead focus on buffering distractions, building a healthy team culture, and asking the right contextual questions. Ultimately, the talk provides practical advice on how to embrace humility and empower talented team members to succeed.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "Managing smart people is great for a company, but smart employees tend to get easily frustrated by poor management."
+  },
+  {
+   "sec": 88,
+   "point": "A technical manager cannot possibly know everything their smart team members know, which can trigger imposter syndrome."
+  },
+  {
+   "sec": 164,
+   "point": "Managers need to know enough about the project context and technologies to ask the right questions without trying to be the ultimate expert."
+  },
+  {
+   "sec": 235,
+   "point": "One-on-one meetings are the most powerful tool for listening, giving feedback, and building a supportive environment."
+  }
+ ],
+ "takeaways": [
+  "Accept that your team members will be smarter than you in specific technical domains.",
+  "Act as a buffer for your team to protect them from unnecessary noise and distractions.",
+  "Focus on building a good team culture and helping employees navigate their career paths."
+ ],
+ "tags": [
+  "career growth",
+  "culture",
+  "engineering management",
+  "management",
+  "team leadership"
+ ],
+ "technologies": [
+  "Kubernetes",
+  "JavaScript"
+ ],
+ "questions": [
+  "How can a technical manager survive and add value when managing engineers who are smarter than them?",
+  "What is the role of a manager in preventing burnout and frustration among high-performing developers?",
+  "How should a manager handle imposter syndrome when leading experienced technical teams?"
+ ],
+ "id": "2019/57-aVDSBQSUIDM",
+ "year": 2019,
+ "title": "Managing for dummies: Managing people smarter than you",
+ "speaker": "Erik Zaadi",
+ "youtube": "https://www.youtube.com/watch?v=aVDSBQSUIDM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00097
+}

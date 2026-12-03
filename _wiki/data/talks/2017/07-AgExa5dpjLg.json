@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker explores the frustrations and friction in the working relationship between frontend and backend developers through a creative musical parody. The talk highlights common API design issues, such as poor error handling, lack of asynchronous feedback, missing batch operations, and breaking changes. Ultimately, the speaker emphasizes the importance of empathy, collaboration, and considering client needs early in the backend development process to improve user experience.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces common pain points in the frontend-backend relationship using a parody song about things she dislikes."
+  },
+  {
+   "sec": 96,
+   "point": "Long waiting times and synchronous operations negatively impact user experience and can be mitigated with asynchronous patterns."
+  },
+  {
+   "sec": 96,
+   "point": "Background execution processes need to provide clear progress status updates to the client rather than leaving users in the dark."
+  },
+  {
+   "sec": 96,
+   "point": "APIs should support partial updates using methods like PATCH instead of requiring full object replacements for minor changes."
+  },
+  {
+   "sec": 172,
+   "point": "APIs should support batch operations to handle multiple items simultaneously instead of forcing single-item interactions."
+  },
+  {
+   "sec": 172,
+   "point": "Breaking API changes without prior warning or communication frustrate frontend developers and break environments."
+  },
+  {
+   "sec": 172,
+   "point": "Undersending data leads to N+1 query problems where the client has to make multiple round-trips to gather related information."
+  },
+  {
+   "sec": 240,
+   "point": "Involving frontend developers during the API planning stage ensures that client needs are not ignored."
+  }
+ ],
+ "takeaways": [
+  "Design APIs with client needs in mind, providing sufficient related data to avoid excessive round-trips.",
+  "Communicate breaking changes and API modifications clearly to prevent breaking downstream applications.",
+  "Implement asynchronous operations and batch endpoints to improve performance and user experience."
+ ],
+ "tags": [
+  "api design",
+  "backend",
+  "best practices",
+  "collaboration",
+  "developer experience",
+  "frontend"
+ ],
+ "technologies": [
+  "HTTP"
+ ],
+ "questions": [
+  "How can backend developers design APIs that better serve frontend requirements?",
+  "What are the best practices for handling long-running backend processes and communicating their status to the client?",
+  "How can teams prevent breaking changes and improve communication between backend and frontend developers?"
+ ],
+ "id": "2017/07-AgExa5dpjLg",
+ "year": 2017,
+ "title": "10 Things I hate about you BE developers (with love, FE)",
+ "speaker": "Noam Antebi",
+ "youtube": "https://www.youtube.com/watch?v=AgExa5dpjLg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00111
+}

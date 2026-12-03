@@ -1,0 +1,77 @@
+{
+ "summary": "This talk explores the engineering challenges of taking machine learning systems from a lab environment to production at web scale. The speaker argues that algorithmic math is only a small fraction of the effort, while the surrounding infrastructure, data integrity, and online-offline architecture demand the majority of engineering work. The audience learns practical lessons on avoiding common pitfalls such as tight coupling, insufficient data logging, and untestable ML models.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "Developing the machine learning algorithm is only a small fraction of the work compared to building the robust system around it."
+  },
+  {
+   "sec": 67,
+   "point": "Production prediction systems generally fall into classification or regression tasks, operating under high-scale constraints where positive events are rare."
+  },
+  {
+   "sec": 317,
+   "point": "Unlike traditional software development where lab tests closely match production, machine learning systems often behave unpredictably in the real world."
+  },
+  {
+   "sec": 563,
+   "point": "Online and offline components must be decoupled completely, sharing only the model itself rather than common business logic code."
+  },
+  {
+   "sec": 757,
+   "point": "Data that is not available in real-time during online inference is useless, regardless of how predictive it is offline."
+  },
+  {
+   "sec": 1218,
+   "point": "Data integrity is critical; failing to version everything and interpolate properly leads to massive debugging efforts."
+  },
+  {
+   "sec": 1729,
+   "point": "Rigorous A/B testing with completely randomized and fair traffic splits is essential to measure real-world performance accurately."
+  },
+  {
+   "sec": 2412,
+   "point": "Bridging the cultural gap between data scientists and software engineers is crucial for fast iteration and system stability."
+  }
+ ],
+ "takeaways": [
+  "Separate online and offline codebases completely, keeping only the final model shared between them.",
+  "Never interpolate raw data or save on bytes if it compromises traceability and debugging.",
+  "Implement comprehensive versioning for configurations, models, and data to replicate past decisions.",
+  "Rely heavily on robust real-time monitoring and A/B testing because unit testing machine learning code is extremely difficult."
+ ],
+ "tags": [
+  "a/b testing",
+  "architecture",
+  "data engineering",
+  "data integrity",
+  "machine learning",
+  "production systems",
+  "web scale"
+ ],
+ "technologies": [
+  "Java",
+  "R",
+  "MatLab",
+  "NumPy",
+  "SciPy",
+  "Cassandra",
+  "Hadoop",
+  "MongoDB"
+ ],
+ "questions": [
+  "How can you effectively separate online and offline architectures in a machine learning pipeline?",
+  "What strategies can be used to test machine learning models when traditional unit testing falls short?",
+  "How do you handle data consistency and availability between offline training and real-time online inference?"
+ ],
+ "id": "2014/56-nySEJG0ojYE",
+ "year": 2014,
+ "title": "Automating Machine Learning from Lab to Production",
+ "speaker": "Ofer Ron",
+ "youtube": "https://www.youtube.com/watch?v=nySEJG0ojYE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00375
+}

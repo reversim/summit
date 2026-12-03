@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker explores how psychological biases influence software engineers during production incident response. Through personal anecdotes, the speaker explains concepts like the curse of knowledge, simulation bias, and confirmation bias during high-pressure troubleshooting. The talk demonstrates how these cognitive traps lead engineers to misinterpret data, chase false leads, and struggle with debugging. Ultimately, the audience learns strategies to design better alerts, simplify dashboards, and structure team collaboration to mitigate these psychological pitfalls.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 699,
+   "point": "The curse of knowledge causes experts to assume everyone shares their deep understanding, making it difficult to write clear runbooks or train others."
+  },
+  {
+   "sec": 759,
+   "point": "To combat the curse of knowledge, systems and monitoring should be designed for the average engineer rather than just the experts."
+  },
+  {
+   "sec": 823,
+   "point": "A major production incident involving microservices and a central database configuration triggered the speaker's encounter with severe cognitive biases."
+  },
+  {
+   "sec": 955,
+   "point": "Simulation bias occurs when decision-making is distorted by what an engineer can easily imagine, leading the speaker to mistakenly fixate on a broken database store."
+  },
+  {
+   "sec": 1017,
+   "point": "Having a wide blast radius between alerts and the actual root cause increases the time spent imagining incorrect theories."
+  },
+  {
+   "sec": 1147,
+   "point": "Confirmation bias causes engineers to search for data that reinforces their existing hypothesis while ignoring conflicting evidence, such as misinterpreting minor CPU metric fluctuations."
+  },
+  {
+   "sec": 1208,
+   "point": "Presenting simple data with static scales, clear colors, and minimal dimensions helps prevent misinterpretation during stress."
+  },
+  {
+   "sec": 1271,
+   "point": "Production troubleshooting must be a team effort where engineers present concrete data to colleagues to validate their hypotheses."
+  }
+ ],
+ "takeaways": [
+  "Design alerts and monitoring for the average engineer on the team to reduce onboarding friction and confusion.",
+  "Keep monitoring dashboards simple with static scales and minimal dimensions to prevent misinterpreting data under stress.",
+  "Never troubleshoot complex production incidents alone; always validate hypotheses and data with colleagues."
+ ],
+ "tags": [
+  "debugging",
+  "engineering culture",
+  "incident response",
+  "monitoring",
+  "observability",
+  "production",
+  "psychology"
+ ],
+ "technologies": [
+  "CloudWatch"
+ ],
+ "questions": [
+  "How can we design alerts to minimize simulation bias and quickly point engineers to the root cause?",
+  "What strategies can prevent confirmation bias when analyzing metrics during a high-pressure production outage?",
+  "How do we write effective runbooks and monitoring for engineers who are not domain experts?"
+ ],
+ "id": "2021/26-mrYfZVsjXFs",
+ "year": 2021,
+ "title": "The (ir)rational Incident Response: How Psychological Biases Affects Incident...",
+ "speaker": "Boris Cherkasky",
+ "youtube": "https://www.youtube.com/watch?v=mrYfZVsjXFs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00155
+}

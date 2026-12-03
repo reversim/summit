@@ -1,0 +1,53 @@
+{
+ "summary": "The speaker argues that writing code is often the easy part of software engineering, while reaching consensus and handling meetings is much harder. Drawing parallels between personal relationships and workplace dynamics using psychological models, the talk explains how automatic behavioral triggers lead to unproductive arguments. The audience learns practical techniques to pause, understand the other person's perspective and interpretation, and reframe technical proposals to align with stakeholders' true concerns.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "Writing code is easy, but getting people to agree on what the code should do is much harder."
+  },
+  {
+   "sec": 84,
+   "point": "Human interactions often trigger automatic emotional reactions that repeat in both personal life and work."
+  },
+  {
+   "sec": 147,
+   "point": "People form subconscious behavioral patterns in childhood that dictate how they respond to inputs."
+  },
+  {
+   "sec": 216,
+   "point": "To break a negative cycle in a meeting, stop focusing on the reaction and instead focus on interpretation."
+  },
+  {
+   "sec": 282,
+   "point": "With practice, developers can learn to defuse bad conversations in real-time and make technical discussions much more productive."
+  }
+ ],
+ "takeaways": [
+  "Pause and take a break when a meeting or discussion goes in a negative direction.",
+  "Analyze what the other person's interpretation and hidden motivations might be before responding.",
+  "Tailor your technical proposals to address what your manager or colleagues actually care about, such as performance or delivery time."
+ ],
+ "tags": [
+  "career growth",
+  "communication",
+  "meetings",
+  "psychology",
+  "teamwork"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers handle disagreements on technical decisions during meetings?",
+  "What strategies can prevent unproductive arguments and endless follow-up meetings?",
+  "How do psychological patterns affect communication in the workplace?"
+ ],
+ "id": "2024/28-1p8K3aqZJhA",
+ "year": 2024,
+ "title": "Programming is The Easy Part - Fix Your Meetings First!",
+ "speaker": "Boris Kushnir",
+ "youtube": "https://www.youtube.com/watch?v=1p8K3aqZJhA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00091
+}

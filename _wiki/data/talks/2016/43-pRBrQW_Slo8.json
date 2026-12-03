@@ -1,0 +1,74 @@
+{
+ "summary": "This talk explores the evolution of software quality assurance into quality enablement to meet the demands of rapid innovation and increasing technological complexity. The speaker presents eight core principles that help teams deliver continuous value while maintaining high quality standards. Attendees learn actionable strategies ranging from deep customer understanding and early testing to continuous feedback loops and production monitoring.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 81,
+   "point": "Traditional quality assurance is no longer scalable for modern development challenges."
+  },
+  {
+   "sec": 218,
+   "point": "Fast-paced innovation and total user reliance on technology are two major forces raising the stakes for software quality."
+  },
+  {
+   "sec": 1088,
+   "point": "The first principle of quality enablement is to deeply know your customer and their real needs."
+  },
+  {
+   "sec": 1154,
+   "point": "Testing early in the development lifecycle, even before writing code, helps prevent costly defects."
+  },
+  {
+   "sec": 1284,
+   "point": "Exploratory testing uncovers unexpected usage patterns and provides valuable insights that scripted tests miss."
+  },
+  {
+   "sec": 1466,
+   "point": "Quality responsibility must be shared across the entire team, breaking down silos between developers and testers."
+  },
+  {
+   "sec": 1651,
+   "point": "Teams must perform non-functional testing and validate software against real production data."
+  },
+  {
+   "sec": 1846,
+   "point": "Continuous monitoring of application performance, availability, and product usage in production completes the quality cycle."
+  }
+ ],
+ "takeaways": [
+  "Embed quality practices early in the design and requirement phases rather than leaving testing to the end.",
+  "Share quality responsibility across the entire cross-functional team instead of isolating it within a QA department.",
+  "Monitor application performance, availability, and actual user behavior directly in production."
+ ],
+ "tags": [
+  "agile development",
+  "continuous integration",
+  "monitoring",
+  "quality assurance",
+  "software engineering",
+  "testing strategy"
+ ],
+ "technologies": [
+  "Docker",
+  "Jenkins",
+  "New Relic",
+  "Zabbix",
+  "Jira",
+  "PHP",
+  "JMeter"
+ ],
+ "questions": [
+  "How can development teams shift from a reactive QA mindset to proactive quality enablement?",
+  "What are the best ways to implement continuous integration and feedback loops that fit a specific organization?",
+  "How do you share quality ownership among developers, product owners, and operations?"
+ ],
+ "id": "2016/43-pRBrQW_Slo8",
+ "year": 2016,
+ "title": "From Quality Assurance to Quality Enablement",
+ "speaker": "Amit Roseberger",
+ "youtube": "https://www.youtube.com/watch?v=pRBrQW_Slo8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00256
+}

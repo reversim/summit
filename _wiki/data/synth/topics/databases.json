@@ -1,0 +1,95 @@
+{
+ "overview": "The Reversim community has extensively explored databases, data persistence, and architecture across more than a decade of talks. A central theme is that choosing and managing data stores requires balancing performance, consistency, and operational complexity. Engineers frequently highlight the trade-offs between traditional relational databases, NoSQL stores, and distributed systems, noting that no single database solves every use case and that premature abstractions often lead to production incidents.",
+ "evolution": "In 2013, talks focused on foundational scaling challenges, monolithic architectures, and transitioning to relational key-value storage or massively parallel processing data warehouses. By 2014 and 2017, the discourse expanded into the CAP theorem, PostgreSQL JSON capabilities, event sourcing, and custom database modules like Redis extensions. The 2019 to 2021 period emphasized microservices data distribution, streaming algorithms, data meshes, and object-storage version control. By 2024 and 2025, discussions matured into declarative database schema management, open table formats like Iceberg, advanced vector search, and consensus systems.",
+ "themes": [
+  {
+   "name": "Relational Databases & Schema Management",
+   "description": "Explores scaling, optimizing, and managing schema changes in relational databases like PostgreSQL and MySQL.",
+   "talks": [
+    "2013/18-C5XRptocF90",
+    "2014/14-WUhM13j2aCk",
+    "2016/26-kuJ--_yWKYM",
+    "2017/25-dd4p8V8C1Ak",
+    "2018/46-65yjjYfUPVE",
+    "2022/31-4alePSc9DVg",
+    "2024/13-PezOrCKBYEM"
+   ]
+  },
+  {
+   "name": "Distributed Systems & NoSQL Data Stores",
+   "description": "Covers the complexities of distributed databases, CAP theorem trade-offs, consistency models, and alternative data stores.",
+   "talks": [
+    "2014/10-78PApLdvOQo",
+    "2017/12-6q2nZq8mEfE",
+    "2018/37-iL8GUwvUqqw",
+    "2019/53-_KQCLIwa5qM",
+    "2025/02-DWC1tqvPNJQ"
+   ]
+  },
+  {
+   "name": "Event Sourcing & Event-Driven Architecture",
+   "description": "Examines storing immutable facts, CQRS patterns, and handling state synchronization across microservices.",
+   "talks": [
+    "2017/57-AvRnY9pDmSw",
+    "2018/19-1rD--ADwX3I",
+    "2018/31-p0oe2BPl6zw",
+    "2019/69-cZnlssdwG4Y",
+    "2020/16-xcI06LHG1k4",
+    "2022/21-MqRL2vwRlJg"
+   ]
+  },
+  {
+   "name": "Big Data, Lakehouses & Analytics",
+   "description": "Discusses massively parallel processing databases, streaming algorithms, Spark ETL pipelines, and modern cloud data lakes.",
+   "talks": [
+    "2013/24-hGF-Y1uFZyE",
+    "2019/03-0HNr_cB8GEs",
+    "2019/05-uokr9WbYm10",
+    "2019/46-GicM1h9KVl4",
+    "2021/15-ZeE-JxMZDLk",
+    "2025/34-psiqrVjyurM"
+   ]
+  },
+  {
+   "name": "Search, Indexing & Caching",
+   "description": "Focuses on extending key-value stores with custom search modules, text morphology, and vector retrieval.",
+   "talks": [
+    "2016/27-gB_1mJ58aDk",
+    "2016/33-v8w32wC6ppI",
+    "2017/06-_EUMawqEfyc",
+    "2017/29-tgDpQUiykjg",
+    "2025/26-eKydsQc6UbM"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some talks recommend using relational databases as high-performance key-value stores or document stores using JSON, while others advocate for specialized NoSQL distributed databases like Cassandra for scale.",
+   "talks": [
+    "2013/18-C5XRptocF90",
+    "2014/14-WUhM13j2aCk",
+    "2019/53-_KQCLIwa5qM"
+   ]
+  },
+  {
+   "description": "Certain speakers warn against using ORMs to manage database schemas and recommend separate declarative infrastructure tooling, whereas others discuss integrating ORMs into data access layers.",
+   "talks": [
+    "2024/13-PezOrCKBYEM",
+    "2025/55-_yV5t-lLlmU"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/14-WUhM13j2aCk",
+  "2017/57-AvRnY9pDmSw",
+  "2021/46-Tz9pbW8E4PE"
+ ],
+ "related": [
+  "architecture",
+  "distributed-systems",
+  "scalability",
+  "microservices",
+  "data-engineering"
+ ],
+ "n_talks": 53
+}

@@ -1,0 +1,74 @@
+{
+ "overview": "Cloud computing discussions in the Reversim community center around balancing scalability, architecture, and total cost of ownership. Speakers emphasize that while cloud adoption offers elastic resources and managed services, it also introduces hidden expenses like cross-availability-zone data transfers, expensive GPU hardware, and complex multi-region disaster recovery. To manage these systems effectively, teams rely on automation, open object storage, and specialized infrastructure patterns.",
+ "evolution": "Discussions on cloud computing have matured significantly from early adoption concerns to advanced operational optimization. In 2013 and 2014, talks focused on foundational cloud shifts, containerization, and the economics of big data in the cloud. By 2017 to 2019, the focus expanded to serverless architectures, multi-cloud platforms, and managing data lakes and GPU workloads at scale. Between 2021 and 2025, talks increasingly addressed cloud security, multi-architecture container optimization, infrastructure resilience, and the severe hidden financial costs of microservices.",
+ "themes": [
+  {
+   "name": "Cloud Storage and Data Lakes",
+   "description": "Architectural patterns for storing, versioning, and processing massive datasets efficiently using cloud object storage and open table formats.",
+   "talks": [
+    "2018/39-Lf4WULRsUQI",
+    "2021/15-ZeE-JxMZDLk",
+    "2025/34-psiqrVjyurM"
+   ]
+  },
+  {
+   "name": "Serverless and Data Orchestration",
+   "description": "Leveraging fully managed serverless infrastructure and event-driven patterns to run workflows without provisioning virtual machines.",
+   "talks": [
+    "2017/09-GWQbnpFpSJc",
+    "2017/50-aBnIeAk5Ua8",
+    "2019/02-T7x4fC-9H9c"
+   ]
+  },
+  {
+   "name": "Cost Optimization and Architectural Economics",
+   "description": "Evaluating the hidden financial price tags of distributed microservices, data transfer fees, and infrastructure scaling strategies.",
+   "talks": [
+    "2016/26-kuJ--_yWKYM",
+    "2018/31-p0oe2BPl6zw",
+    "2025/54-n53OrKRjHUI"
+   ]
+  },
+  {
+   "name": "Cloud Resilience and Disaster Recovery",
+   "description": "Designing high-availability systems, handling hardware unreliability, and building validated disaster recovery plans across regions.",
+   "talks": [
+    "2019/50-ap5QD9yeqss",
+    "2022/23-zX8kXNW0Vn0",
+    "2024/54-wY3GHppd4l0"
+   ]
+  },
+  {
+   "name": "Containerization and Multi-Architecture Builds",
+   "description": "Optimizing containers, hypervisors, and multi-architecture builds to leverage cost-effective ARM instances and cloud platforms.",
+   "talks": [
+    "2014/51-DtspTq7yFPk",
+    "2024/15-QjYo8eJj0tg",
+    "2024/48-kwACp1K_yrQ"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "While some talks advocate for breaking applications into distributed microservices across multiple clouds or availability zones for flexibility, others warn that this approach introduces severe hidden costs such as cross-AZ network traffic and complex infrastructure management.",
+   "talks": [
+    "2013/10-JyyBuDN6Qn0",
+    "2013/01-p12xEOD4d5w",
+    "2025/54-n53OrKRjHUI"
+   ]
+  }
+ ],
+ "start_here": [
+  "2018/39-Lf4WULRsUQI",
+  "2017/09-GWQbnpFpSJc",
+  "2025/54-n53OrKRjHUI"
+ ],
+ "related": [
+  "architecture",
+  "devops",
+  "scalability",
+  "distributed-systems",
+  "infrastructure"
+ ],
+ "n_talks": 36
+}

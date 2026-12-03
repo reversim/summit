@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores how software engineering leaders can drive meaningful organizational change and personal growth through the power of small, consistent habits. The speaker explains that tackling vague challenges like culture or mindset requires routines rather than forced behavioral changes. Through various examples from the tech industry, the audience learns how to design trigger-based habits, make them small, and maintain consistency. Ultimately, listeners discover a framework for breaking down large, overwhelming engineering problems into manageable daily or weekly actions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "Managers often face vague, non-technical challenges such as shifting mindsets and building trust, which require tools beyond standard engineering solutions."
+  },
+  {
+   "sec": 138,
+   "point": "Developing a personal habit of writing down action items immediately eliminates mental load and ensures important tasks are not forgotten."
+  },
+  {
+   "sec": 516,
+   "point": "A habit is an automatic action or behavior triggered by time or specific events, running largely in the subconscious."
+  },
+  {
+   "sec": 577,
+   "point": "Successfully building new habits requires starting very small, ensuring consistency, and connecting the new action to existing routines."
+  },
+  {
+   "sec": 706,
+   "point": "Research shows that precisely defining when and how you will execute a habit drastically increases the likelihood of sticking to it."
+  },
+  {
+   "sec": 900,
+   "point": "Engineering teams can leverage systematic habits to solve large architectural or cultural challenges, such as driving automated test reviews or continuous learning."
+  },
+  {
+   "sec": 1284,
+   "point": "Leaders must practice self-empathy when attempting to build new habits, recognizing that failed attempts simply mean an approach needs adjustment."
+  }
+ ],
+ "takeaways": [
+  "Identify a large, recurring team problem and break down the solution into a tiny, repeatable daily or weekly habit.",
+  "Pair a new habit you want to build with an existing enjoyable routine to increase adherence.",
+  "Be extremely specific about the trigger and timing when attempting to introduce a new engineering or management process."
+ ],
+ "tags": [
+  "engineering management",
+  "habits",
+  "leadership",
+  "process improvement",
+  "productivity",
+  "team culture"
+ ],
+ "technologies": [
+  "Slack",
+  "AI",
+  "Netflix"
+ ],
+ "questions": [
+  "How can engineering leaders instill a culture of code quality and testing without constantly nagging developers?",
+  "What strategies can managers use to carve out strategic thinking time amidst daily operational firefighting?",
+  "How do you successfully build and maintain new personal and professional routines when dealing with high-stress engineering environments?"
+ ],
+ "id": "2025/32-sBc13ajeW-A",
+ "year": 2025,
+ "title": "Small Habits, Big Impact: Rethinking How We Lead",
+ "speaker": "Yael Oshri Balla",
+ "youtube": "https://www.youtube.com/watch?v=sBc13ajeW-A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00196
+}

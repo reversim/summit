@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker shares a case study on how a company scaled its R&D group from a small team of ten to over sixty engineers while transitioning its product from a hybrid solution to native platforms. The talk explores various organizational structures, highlighting the challenges of scaling by discipline and the transition to a squad-and-guild model based on autonomous feature teams. Through architectural modularization and process improvements like release trains and guild days, the organization achieved better time-to-market and developer ownership. The audience learns how to evaluate structural models and implement agile scaling patterns tailored to their company's culture.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 240,
+   "point": "As the organization grew under a discipline-based structure, five major scaling challenges emerged, including slow time-to-market and heavy dependencies between teams."
+  },
+  {
+   "sec": 523,
+   "point": "The speaker evaluated existing organizational models such as component teams, feature groups, and feature teams against goals like developer productivity and product ownership."
+  },
+  {
+   "sec": 900,
+   "point": "The company adopted the squad and guild model, organizing cross-functional squads as autonomous startups and establishing guilds for professional alignment."
+  },
+  {
+   "sec": 1164,
+   "point": "To implement the new structure, the monolithic product was broken down into modular sub-products and distinct domain squads."
+  },
+  {
+   "sec": 1596,
+   "point": "Technical and operational processes were adapted, introducing release trains for mobile clients and dedicated guild days for cross-team collaboration."
+  },
+  {
+   "sec": 1942,
+   "point": "Remaining challenges include managing matrix reporting lines, handling cross-squad architectural changes, and adapting the 10 percent of developers who struggled with autonomy."
+  }
+ ],
+ "takeaways": [
+  "Align organizational structure with product domains rather than technical disciplines to improve time-to-market and end-to-end ownership.",
+  "Use guilds to maintain technological standards, share knowledge, and support professional growth in a matrixed environment.",
+  "Modularize both the product architecture and the codebase to enable true autonomy and independent deployments for different feature squads."
+ ],
+ "tags": [
+  "cross-functional teams",
+  "engineering management",
+  "microservices",
+  "organizational structure",
+  "scaling r&d",
+  "squads and guilds"
+ ],
+ "technologies": [
+  "iOS",
+  "Android",
+  "HTML5",
+  "Apple Pay",
+  "Google Pay",
+  "Shopify",
+  "Slack"
+ ],
+ "questions": [
+  "How do you transition an R&D organization from discipline-based teams to product-oriented squads?",
+  "How can you maintain developer utilization and handle infrastructure tasks in a squad-based structure?",
+  "What architectural changes are necessary to support autonomous cross-functional squads?"
+ ],
+ "id": "2015/22-sHOPesMeAiU",
+ "year": 2015,
+ "title": "Scaling up your R&D group",
+ "speaker": "Avi Wortzel",
+ "youtube": "https://www.youtube.com/watch?v=sHOPesMeAiU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00281
+}

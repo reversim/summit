@@ -1,0 +1,66 @@
+{
+ "summary": "This talk presents a live coding session demonstrating how to build an augmented reality application from scratch in just 30 minutes using Apple's RealityKit. The speaker explains the impact of the LiDAR sensor in modern mobile devices for precise 3D environment mapping and spatial tracking. Through a step-by-step example involving a game, the audience learns how to load 3D models, handle tap gestures via ray casting, and add basic animations and physics. The speaker encourages developers to enter the AR space now as hardware technology continues to evolve rapidly.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "The speaker introduces LiDAR sensors, explaining how they bounce laser beams to calculate exact distances and generate 3D point clouds."
+  },
+  {
+   "sec": 599,
+   "point": "The speaker reviews an Xcode project setup, explaining the core components like the app delegate, view controller, and the Reality Composer file."
+  },
+  {
+   "sec": 729,
+   "point": "The speaker demonstrates how to load a 3D model in USDZ format and attach it to a horizontal plane anchor in the scene."
+  },
+  {
+   "sec": 856,
+   "point": "The speaker explains ray casting as a method to convert 2D screen touch coordinates into 3D world space coordinates."
+  },
+  {
+   "sec": 1168,
+   "point": "The speaker optimizes the application by preloading models and adding custom scaling and movement animations."
+  },
+  {
+   "sec": 1809,
+   "point": "The speaker explains collision shapes and how to add physical volume to virtual 3D entities so they can interact with taps."
+  },
+  {
+   "sec": 1935,
+   "point": "The speaker enables environment understanding and physics bodies to allow virtual objects to fall and interact dynamically with real-world surfaces."
+  }
+ ],
+ "takeaways": [
+  "Use LiDAR-enabled mobile devices to easily scan environments and place virtual 3D content accurately.",
+  "Preload 3D assets and reuse them via cloning to prevent UI stutters and performance lags during runtime.",
+  "Implement ray casting to successfully map 2D touch events from the screen into 3D space coordinates."
+ ],
+ "tags": [
+  "3d graphics",
+  "augmented reality",
+  "game development",
+  "ios",
+  "mobile development",
+  "sensors"
+ ],
+ "technologies": [
+  "RealityKit",
+  "Swift",
+  "Xcode"
+ ],
+ "questions": [
+  "How do you convert 2D screen coordinates into 3D world space positions in an AR application?",
+  "What is the best way to avoid performance lags when repeatedly spawning 3D models in an AR scene?",
+  "How do you enable collision detection and physics for virtual objects in RealityKit?"
+ ],
+ "id": "2021/08-If_544UO3fw",
+ "year": 2021,
+ "title": "From developer to AR developer in 30 minutes - RealityKit live coding session",
+ "speaker": "Arad Seroussi",
+ "youtube": "https://www.youtube.com/watch?v=If_544UO3fw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

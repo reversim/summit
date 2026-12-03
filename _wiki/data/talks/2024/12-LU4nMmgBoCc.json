@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares the journey of developing a generative AI tool for a fertility tech startup, allowing medical staff to query patient data using natural language. After evaluating direct database queries with SQL and REST APIs, the development team discovered that combining large language models with GraphQL provides the ideal balance of flexibility, security, and precision. The talk details how GraphQL schemas and resolvers empower the AI safely while maintaining strict control over medical data and privacy. Ultimately, the audience learns how to design secure and reliable LLM-driven architectures for domain-specific applications.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 250,
+   "point": "The primary challenge in fertility clinics is enabling doctors to query scattered medical data easily."
+  },
+  {
+   "sec": 490,
+   "point": "The development team faced requirements for a flexible, natural language tool that ensures strict data security."
+  },
+  {
+   "sec": 780,
+   "point": "Large language models are introduced to bridge the gap between free-form medical questions and database queries."
+  },
+  {
+   "sec": 1165,
+   "point": "Using direct SQL generation with LLMs was rejected due to severe risks of system crashes and security violations."
+  },
+  {
+   "sec": 1165,
+   "point": "REST APIs were also dismissed because of extreme over-fetching and under-fetching issues."
+  },
+  {
+   "sec": 1165,
+   "point": "GraphQL was chosen because its schema, exact fetching, and resolvers provide the necessary security, routing, and flexibility."
+  },
+  {
+   "sec": 1227,
+   "point": "Prompt engineering techniques, such as few-shot examples and schema injection, help the LLM generate accurate GraphQL queries."
+  },
+  {
+   "sec": 1350,
+   "point": "Robust validations on both the generated queries and final outputs ensure safety and data integrity."
+  }
+ ],
+ "takeaways": [
+  "Combine large language models with GraphQL instead of direct SQL or REST to ensure secure and flexible data retrieval.",
+  "Use resolvers to handle complex cross-database joins, permissions, and data filtering away from the LLM.",
+  "Implement multi-layer validation, including syntax checks and output comparisons, to maintain trust in AI-generated responses."
+ ],
+ "tags": [
+  "backend architecture",
+  "generative ai",
+  "graphql",
+  "healthcare tech",
+  "llm",
+  "security"
+ ],
+ "technologies": [
+  "GraphQL",
+  "SQL"
+ ],
+ "questions": [
+  "How can you safely allow an LLM to query internal databases without risking system stability or exposing sensitive data?",
+  "Why is GraphQL a better fit than REST APIs for LLM-driven query generation?",
+  "How do you implement resolvers to handle data privacy and permissions in a medical application?"
+ ],
+ "id": "2024/12-LU4nMmgBoCc",
+ "year": 2024,
+ "title": "AI, SQL, and GraphQL Walk into a Fertility Clinic… LLM-based development",
+ "speaker": "Shirli Di Castro Shashua",
+ "youtube": "https://www.youtube.com/watch?v=LU4nMmgBoCc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

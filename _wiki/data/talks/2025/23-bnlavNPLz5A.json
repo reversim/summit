@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores how internal developer platforms drive business outcomes and accelerate development in the AI era. The speaker explains that internal platforms reduce cognitive load, simplify environment provisioning, and help engineering teams deliver features faster. Additionally, the integration of artificial intelligence into these platforms transforms troubleshooting, incident management, and internal support. Ultimately, treating the internal platform as a product with clear metrics enables organizations to optimize costs, enhance security, and align engineering speed with business goals.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Internal developer platforms act as strong roots that help the business grow by defining standards and improving engineering experiences."
+  },
+  {
+   "sec": 60,
+   "point": "Platforms reduce cognitive load and complexity by providing service skeletons and self-service environment provisioning."
+  },
+  {
+   "sec": 127,
+   "point": "Artificial intelligence acts as a game changer in platforms by introducing troubleshooting agents and internal chatbots for developers."
+  },
+  {
+   "sec": 197,
+   "point": "Platforms should also incorporate FinOps for cost tracking and security policy enforcement throughout the development lifecycle."
+  },
+  {
+   "sec": 197,
+   "point": "An internal platform must be treated as a product with its own backlog, user adoption, and key performance metrics like DORA."
+  },
+  {
+   "sec": 261,
+   "point": "Measuring metrics such as deployment frequency and time to recovery helps organizations evaluate engineering efficiency and platform adoption."
+  }
+ ],
+ "takeaways": [
+  "Treat your internal developer platform as a product with a dedicated backlog and user adoption metrics.",
+  "Leverage AI agents and internal knowledge bots to minimize downtime and assist developers with integration.",
+  "Incorporate cost tracking and security policies directly into the platform workflow."
+ ],
+ "tags": [
+  "ai in software development",
+  "developer experience",
+  "devops",
+  "dora metrics",
+  "internal developer platforms",
+  "platform engineering"
+ ],
+ "technologies": [
+  "AI",
+  "CI/CD",
+  "PagerDuty",
+  "Zoom",
+  "Jira",
+  "Confluence",
+  "Git"
+ ],
+ "questions": [
+  "How can internal developer platforms reduce cognitive load for engineering teams?",
+  "What role does AI play in improving incident management and developer workflows?",
+  "How should organizations measure the success and adoption of their internal platforms?"
+ ],
+ "id": "2025/23-bnlavNPLz5A",
+ "year": 2025,
+ "title": "How Internal Platforms Drive Business Outcomes in the AI Era",
+ "speaker": "Yifat Yaacov Matatof",
+ "youtube": "https://www.youtube.com/watch?v=bnlavNPLz5A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

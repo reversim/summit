@@ -1,0 +1,70 @@
+{
+ "summary": "This talk addresses the common challenge engineering managers face in maintaining their technical skills while balancing demanding management responsibilities. The speaker argues that staying technical is not solely about writing code, but rather about gaining deep insights into the team, the company, and the underlying technology stack. Through practical frameworks such as becoming a technology 'archaeologist' and balancing daily operations with future planning, the audience learns how to remain technically credible without burning out. Ultimately, the talk provides strategies to assess whether one's technical involvement is adding genuine value to the team.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 149,
+   "point": "Engineering managers often struggle with the fear of missing out and the pressure to stay technically relevant."
+  },
+  {
+   "sec": 217,
+   "point": "Writing code as a manager should be purposeful and aimed at gaining insights into team dynamics, company challenges, or tooling bottlenecks rather than just delivering features."
+  },
+  {
+   "sec": 409,
+   "point": "Redefine technical capability beyond writing code to include understanding how systems work under the hood by acting like a technology archaeologist."
+  },
+  {
+   "sec": 679,
+   "point": "Proactively block calendar time weeks in advance to dive deep into architectural concepts, read technical content, and synthesize learnings."
+  },
+  {
+   "sec": 1159,
+   "point": "Maintain a conscious time ratio, such as 70-30 or 80-20, between immediate operational tasks and long-term planning like hiring and architecture."
+  },
+  {
+   "sec": 1819,
+   "point": "Engage in proactive simulations such as reviewing other teams' designs or analyzing production alerts to keep technical problem-solving skills sharp."
+  },
+  {
+   "sec": 2899,
+   "point": "Use a mental framework of self-assessment questions to determine if your technical leadership is genuinely attracting strong talent and mentoring the team effectively."
+  }
+ ],
+ "takeaways": [
+  "Choose coding and technical tasks based on the insights they provide about your team and systems, not just output.",
+  "Adopt the 'archaeologist' mindset to deeply understand the history, design choices, and trade-offs of the technologies in your stack.",
+  "Schedule dedicated deep-work time weeks in advance to study complex technical topics and prevent calendar fragmentation.",
+  "Evaluate your management impact by assessing whether you attract strong talent, remove bottlenecks, and serve as a valuable sounding board for your team."
+ ],
+ "tags": [
+  "career growth",
+  "engineering management",
+  "leadership",
+  "system architecture",
+  "technical skills",
+  "time management"
+ ],
+ "technologies": [
+  "Node.js",
+  "V8",
+  "Kafka",
+  "SQL",
+  "Spark",
+  "Hadoop"
+ ],
+ "questions": [
+  "How can an engineering manager stay technically relevant without writing code full-time?",
+  "What is the best way to structure your calendar to balance daily management fires with deep technical learning?",
+  "How do you evaluate if your technical involvement as a manager is actually helping your team grow?"
+ ],
+ "id": "2022/34-3Kz5YgXmRjQ",
+ "year": 2022,
+ "title": "How to keep solid engineering skills as an Engineering Manager?",
+ "speaker": "Oren Ellenbogen",
+ "youtube": "https://www.youtube.com/watch?v=3Kz5YgXmRjQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00279
+}

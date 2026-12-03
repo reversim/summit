@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker discusses how to handle edge cases in massive computer vision datasets by building a multimodal agentic AI system. When production models fail to detect subtle car damages like minor scratches, manual searching becomes unscalable. To solve this, the speaker's team developed an agentic workflow that translates text prompts into SQL queries, extracts specific car parts from high-resolution images, and uses multimodal LLMs combined with historical RAG data to mine rare failure cases. This automated approach reduces the time needed to gather edge case data from weeks to seconds, enabling effective fine-tuning and significantly improving production model performance.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 63,
+   "point": "Low-confidence predictions and missed vehicle damages lead to systematic blindness when dealing with petabyte-scale image datasets."
+  },
+  {
+   "sec": 132,
+   "point": "The company operates vehicle scanning arches that process millions of cars monthly, capturing massive amounts of multi-modal historical data."
+  },
+  {
+   "sec": 384,
+   "point": "The speaker introduces an agentic system architecture orchestrated via MCP to autonomously mine rare edge cases from massive datasets."
+  },
+  {
+   "sec": 447,
+   "point": "The pipeline utilizes SQL generation, S3 image retrieval, part extraction, and multimodal LLMs, supplemented by a RAG mechanism using historical vehicle data."
+  },
+  {
+   "sec": 696,
+   "point": "An ensemble approach combining multiple expert models and confidence-based hierarchy ensures higher reliability despite the lack of fine-tuning on the LLM itself."
+  },
+  {
+   "sec": 1131,
+   "point": "Fine-tuning production detectors with the mined edge cases successfully reduced the false negative rate and increased recall significantly."
+  },
+  {
+   "sec": 1316,
+   "point": "Future iterations aim to shift the system from a reactive workflow triggered by customer complaints to a proactive agentic discovery loop."
+  }
+ ],
+ "takeaways": [
+  "Identify and target long-tail edge cases in your datasets, as they have a disproportionate impact on production performance.",
+  "Leverage existing metadata and historical context using RAG-like patterns to boost the confidence and accuracy of vision models.",
+  "Design agentic workflows that can autonomously orchestrate multiple specialized tools instead of relying on rigid, hardcoded pipelines."
+ ],
+ "tags": [
+  "agentic ai",
+  "computer vision",
+  "data mining",
+  "fine-tuning",
+  "machine learning",
+  "multimodal ai",
+  "rag"
+ ],
+ "technologies": [
+  "SQL",
+  "S3",
+  "LLM"
+ ],
+ "questions": [
+  "How can you efficiently mine edge cases from petabyte-scale image datasets without manual labeling?",
+  "How do you integrate historical metadata and RAG into a vision-based agentic pipeline?",
+  "What are the trade-offs between using heavy multimodal LLMs in real-time production versus dedicated smaller detectors?"
+ ],
+ "id": "2025/17-Ltf7OH-01kA",
+ "year": 2025,
+ "title": "Who Bumped My Car? Multimodal Agentic AI for Edge Case Mining in Massive Datasets",
+ "speaker": "Shira Navot",
+ "youtube": "https://www.youtube.com/watch?v=Ltf7OH-01kA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00211
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker argues that relational databases are currently broken for developers because they treat schema changes as operations rather than deployments. This mismatch creates friction, fear, and adversarial relationships between development and operations teams. The audience learns how modern tooling and concepts like declarative schema updates and rollback mechanisms can solve these pain points. Ultimately, the speaker calls for a shift in mindset to make relational databases focus on developers.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 100,
+   "point": "Schema changes and DDLs are the primary source of friction and pain for developers working with relational databases."
+  },
+  {
+   "sec": 888,
+   "point": "Relational databases view developers as operations personnel rather than software developers, treating schema changes as operations."
+  },
+  {
+   "sec": 961,
+   "point": "To fix the developer experience, schema changes must be treated as deployments rather than operational events."
+  },
+  {
+   "sec": 1534,
+   "point": "Emulation algorithms copy data to a new table while capturing the change log to perform schema changes safely on large tables."
+  },
+  {
+   "sec": 1897,
+   "point": "By supporting undo deployments, databases could provide a safety net similar to blue-green deployments in stateless applications."
+  },
+  {
+   "sec": 1897,
+   "point": "Relational databases force developers to write imperative migration scripts instead of supporting declarative schema definitions."
+  }
+ ],
+ "takeaways": [
+  "Treat database schema updates as code deployments to better align development and operational workflows.",
+  "Adopt emulation-based migration strategies to handle large table schema changes safely without downtime.",
+  "Push for declarative schema definitions to avoid maintaining complex, error-prone migration logs."
+ ],
+ "tags": [
+  "architecture",
+  "databases",
+  "developer experience",
+  "devops",
+  "schema migration",
+  "sql"
+ ],
+ "technologies": [
+  "MySQL",
+  "Vitess",
+  "Kubernetes",
+  "Prometheus",
+  "Redis",
+  "Liquidbase",
+  "Flyway"
+ ],
+ "questions": [
+  "How can developers safely perform schema changes on large database tables without causing downtime?",
+  "Why do relational databases treat schema changes as operational tasks instead of software deployments?",
+  "What are the benefits of moving from imperative migration scripts to declarative schema definitions?"
+ ],
+ "id": "2022/31-4alePSc9DVg",
+ "year": 2022,
+ "title": "It’s time for relational databases to focus on developers",
+ "speaker": "Shlomi Noach",
+ "youtube": "https://www.youtube.com/watch?v=4alePSc9DVg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker discusses how Word2Vec algorithms can be adapted beyond natural language processing to create entity embeddings for e-commerce platforms. The talk explains how to construct item and entity vectors from user behavior streams, such as click sequences leading to purchases. Furthermore, the speaker explores evaluation methods like hit rate, NDCG, and manual dimensional reduction to validate the embedding space. Finally, the audience learns how these embeddings can generate business insights and be tuned using hyperparameter optimization.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "Word embedding algorithms like Word2Vec map words to a continuous vector space while preserving linguistic relationships."
+  },
+  {
+   "sec": 143,
+   "point": "Entity embeddings apply Word2Vec concepts to non-NLP domains by treating system entities as words and behavioral contexts as sentences."
+  },
+  {
+   "sec": 265,
+   "point": "User click streams ending in a purchase are used as input sentences to train product embeddings with a specific window size."
+  },
+  {
+   "sec": 404,
+   "point": "Evaluating embeddings is crucial using recommendation metrics like Hit Rate at K and NDCG to ensure logical groupings."
+  },
+  {
+   "sec": 526,
+   "point": "Dimensionality reduction techniques such as PCA and t-SNE allow for manual visual inspection of the embedding space and edge cases."
+  },
+  {
+   "sec": 848,
+   "point": "Behavioral embeddings can also be applied to categorical entities like countries, revealing unexpected cultural and regional similarities without using explicit features."
+  },
+  {
+   "sec": 1037,
+   "point": "Addressing the out-of-vocabulary problem requires temporary fallback strategies until sufficient behavioral data accumulates for new items."
+  }
+ ],
+ "takeaways": [
+  "Adapt NLP embedding algorithms like Word2Vec for non-text entities by treating user behavioral sequences as sentences.",
+  "Always validate and evaluate embedding spaces using a combination of automated metrics like Hit Rate and manual inspections.",
+  "Use behavioral data instead of explicit feature engineering to capture true entity relationships and similarities."
+ ],
+ "tags": [
+  "data science",
+  "embeddings",
+  "machine learning",
+  "nlp",
+  "personalization",
+  "recommendation systems"
+ ],
+ "technologies": [
+  "Word2Vec"
+ ],
+ "questions": [
+  "How can Word2Vec be applied to non-textual entities like products or countries?",
+  "What are effective evaluation methods for validating custom embedding spaces?",
+  "How do you handle the out-of-vocabulary problem for new items in embedding models?"
+ ],
+ "id": "2019/70-L6PnNAmT-4Q",
+ "year": 2019,
+ "title": "Entity and Word Embbeding: Evaluation and Out-Of-Box Thinking",
+ "speaker": "Dor Amir",
+ "youtube": "https://www.youtube.com/watch?v=L6PnNAmT-4Q",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00208
+}

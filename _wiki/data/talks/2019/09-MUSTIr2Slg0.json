@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker discusses how product management can move away from luck and rely on predictable, scientific methodologies inspired by engineering. The main argument is that products succeed by focusing on customer needs rather than features, using the 'Jobs to be Done' framework to understand why customers make choices. Through this approach, companies can identify universal needs, expand their market opportunities, and quantitatively measure success against customer outcomes.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "Traditional product management relies too much on luck and lacks a systematic, predictable process."
+  },
+  {
+   "sec": 139,
+   "point": "The 'Jobs to be Done' framework helps remove the element of luck by turning product management into a repeatable, scientific method."
+  },
+  {
+   "sec": 471,
+   "point": "Personas only provide correlation rather than causation, whereas focusing on universal customer needs transcends demographics."
+  },
+  {
+   "sec": 692,
+   "point": "Customers do not want products like a drill, but rather the underlying functional and emotional result, such as a hole or home decoration."
+  },
+  {
+   "sec": 1352,
+   "point": "Every job has desired outcomes that serve as the user's KPIs for measuring success."
+  },
+  {
+   "sec": 1795,
+   "point": "Products win in the market by being either cheaper or better, and companies can quantitatively score market opportunities using customer surveys."
+  },
+  {
+   "sec": 1795,
+   "point": "Asking users how to improve the product directly often leads to false positives, so teams should focus on asking about daily challenges instead."
+  }
+ ],
+ "takeaways": [
+  "Focus on the timeless needs of customers rather than temporary solutions or features.",
+  "Adopt the 'Jobs to be Done' methodology to align your team around measurable user outcomes.",
+  "Avoid asking users directly what features they want; instead, investigate their daily challenges and resource waste."
+ ],
+ "tags": [
+  "customer development",
+  "innovation",
+  "jobs to be done",
+  "product management",
+  "product strategy"
+ ],
+ "technologies": [
+  "Jira",
+  "Trello",
+  "Google Docs"
+ ],
+ "questions": [
+  "How can I transition my product team from a feature-driven roadmap to a needs-driven strategy?",
+  "What is the difference between customer personas and the Jobs to be Done framework?",
+  "How do I quantitatively measure and score customer outcomes to prioritize product development?"
+ ],
+ "id": "2019/09-MUSTIr2Slg0",
+ "year": 2019,
+ "title": "Predictive Innovation - Understand why customer make choices...",
+ "speaker": "Effie Arditi",
+ "youtube": "https://www.youtube.com/watch?v=MUSTIr2Slg0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00216
+}

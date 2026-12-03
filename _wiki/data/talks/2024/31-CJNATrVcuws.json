@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares a journey of transforming troubleshooting from an ad-hoc art into a science and automated process. Confronting long incident resolution times, the organization discovered through mapping that eighty percent of troubleshooting practices were shared across different engineering groups despite architectural differences. By introducing targeted monitoring distributions, hands-on training simulators, automated alert enrichment, and production debugging tools, the team significantly reduced troubleshooting duration. The talk demonstrates that tackling complex operational challenges is possible through data-driven discovery, automation, and community mobilization.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 166,
+   "point": "Troubleshooting was identified as a major bottleneck with median resolution times exceeding an hour."
+  },
+  {
+   "sec": 602,
+   "point": "An initial assumption that every engineering group has completely unique troubleshooting practices was debunked through data mapping."
+  },
+  {
+   "sec": 667,
+   "point": "Mapping revealed that eighty percent of troubleshooting steps are actually shared across all company groups."
+  },
+  {
+   "sec": 857,
+   "point": "Improvement initiatives were categorized into four main areas: monitoring, training, automation, and external debugging tools."
+  },
+  {
+   "sec": 983,
+   "point": "A training simulator called something-to-troubleshoot was developed to help developers practice resolving production issues in a sterile environment."
+  },
+  {
+   "sec": 1046,
+   "point": "An automated alert enrichment tool was introduced to perform preliminary investigations and suggest immediate remediation steps directly in messaging channels."
+  },
+  {
+   "sec": 1363,
+   "point": "Integration with production debugging tools enabled setting non-restarting breakpoints in production without code redeploys."
+  },
+  {
+   "sec": 1426,
+   "point": "The systematic improvements ultimately resulted in a forty-seven percent reduction in troubleshooting times."
+  }
+ ],
+ "takeaways": [
+  "Challenge your assumptions by gathering actual data on your manual processes instead of relying on intuition.",
+  "Focus automation efforts on the eighty percent of troubleshooting steps that are shared across different teams.",
+  "Invest in safe, simulated environments and onboarding kits to build developer confidence for on-call duties."
+ ],
+ "tags": [
+  "automation",
+  "developer experience",
+  "incident management",
+  "observability",
+  "production debugging",
+  "troubleshooting"
+ ],
+ "technologies": [
+  "Grafana",
+  "Rox",
+  "Slack"
+ ],
+ "questions": [
+  "How can engineering teams identify common patterns in their production incidents?",
+  "What strategies can be used to automate the initial investigation phase of an alert?",
+  "How do you train developers to handle production issues effectively before they join the on-call rotation?"
+ ],
+ "id": "2024/31-CJNATrVcuws",
+ "year": 2024,
+ "title": "Troubleshooting: from Art, to Science to Automation",
+ "speaker": "Aviva Peisach",
+ "youtube": "https://www.youtube.com/watch?v=CJNATrVcuws",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00207
+}

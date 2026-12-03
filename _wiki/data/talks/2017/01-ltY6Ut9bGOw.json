@@ -1,0 +1,46 @@
+{
+ "summary": "This short promotional clip for Reversim Summit 2017 reflects on the exponential growth and omnipresence of mobile technology in modern society. The speaker argues that facing constraints in time and resources actually increases the necessity of building software systems correctly from the start. Listeners are reminded of the importance of robust engineering foundations when taking steps into new technological frontiers. The clip serves as a brief and engaging teaser for the conference themes.",
+ "language": "mixed",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker notes that mobile phones and cellular lines have become more numerous globally than toothbrushes and toilets."
+  },
+  {
+   "sec": 0,
+   "point": "The speaker poses a question about where this technological saturation is leading and what it will replace next."
+  },
+  {
+   "sec": 0,
+   "point": "The speaker introduces the counterintuitive idea that tighter constraints in time and resources demand building things right the first time."
+  },
+  {
+   "sec": 0,
+   "point": "The speaker emphasizes that a strong initial implementation prevents worrying about systems collapsing behind you as you progress."
+  }
+ ],
+ "takeaways": [
+  "Build software correctly from the beginning when facing strict time and resource constraints.",
+  "Ensure a strong foundation so that future technological advancements do not cause previous systems to collapse."
+ ],
+ "tags": [
+  "best practices",
+  "mobile technology",
+  "software engineering",
+  "system design"
+ ],
+ "technologies": [],
+ "questions": [
+  "Why is building software correctly the first time even more critical under tight constraints?",
+  "How can developers ensure their systems do not collapse as they take the next steps in development?"
+ ],
+ "id": "2017/01-ltY6Ut9bGOw",
+ "year": 2017,
+ "title": "Reversim Summit 2017 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=ltY6Ut9bGOw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00065
+}

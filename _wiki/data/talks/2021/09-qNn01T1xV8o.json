@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker introduces a library designed to help developers build modern front-end applications using GraphQL and web components. The presentation highlights the benefits of using web standards, custom elements, and the Apollo Elements library for creating framework-agnostic UI components. Attendees learn how to combine queries and mutations with HTML, enabling them to write rich applications with minimal JavaScript.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces web components as a standardized way to build advanced frontend components using HTML, CSS, and JavaScript."
+  },
+  {
+   "sec": 78,
+   "point": "Web components are reusable, encapsulated, and fully interoperable across different frameworks and plain HTML environments."
+  },
+  {
+   "sec": 159,
+   "point": "The speaker presents the Apollo Elements library, a TypeScript-based bridge between upstream Apollo GraphQL and web components."
+  },
+  {
+   "sec": 227,
+   "point": "Code examples show how components built with Apollo Elements can be used seamlessly inside Angular, React, Vue, and plain HTML."
+  },
+  {
+   "sec": 301,
+   "point": "The library also supports mutations, allowing developers to trigger data modifications directly from HTML inputs and buttons."
+  },
+  {
+   "sec": 387,
+   "point": "Apollo Elements core controllers allow for composable and dry code, minimizing the amount of JavaScript required to build applications."
+  },
+  {
+   "sec": 454,
+   "point": "The speaker concludes by suggesting that developers try Apollo Elements for building portals and dashboard single-page applications."
+  }
+ ],
+ "takeaways": [
+  "Use web components to build reusable UI elements that work across any frontend framework.",
+  "Leverage Apollo Elements to integrate GraphQL queries and mutations directly into HTML templates.",
+  "Reduce the amount of custom JavaScript in your frontend to improve application performance and maintainability."
+ ],
+ "tags": [
+  "framework agnostic",
+  "frontend",
+  "graphql",
+  "javascript",
+  "typescript",
+  "web components"
+ ],
+ "technologies": [
+  "GraphQL",
+  "TypeScript",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "React",
+  "Angular",
+  "Vue",
+  "NPM"
+ ],
+ "questions": [
+  "How can I use GraphQL without binding my frontend to a specific framework like React or Angular?",
+  "What is the best way to handle GraphQL queries and mutations inside standard HTML custom elements?",
+  "How do Apollo Elements help reduce the amount of JavaScript needed for data-driven applications?"
+ ],
+ "id": "2021/09-qNn01T1xV8o",
+ "year": 2021,
+ "title": "GraphQL in HTML with Apollo Elements",
+ "speaker": "Benny Powers",
+ "youtube": "https://www.youtube.com/watch?v=qNn01T1xV8o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0012
+}

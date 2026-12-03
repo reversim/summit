@@ -1,0 +1,79 @@
+{
+ "overview": "Talks on distributed systems at Reversim Summit explore the realities of multi-node architectures, concurrency, and network communication. The community emphasizes that while abstractions make it easy to start building scalable systems, they eventually leak and fail when distributed physics—such as CAP theorem, network latency, and clock drift—are ignored. A major recurring lesson is the need for mechanical sympathy: understanding low-level hardware, memory limits, and queuing theory rather than blindly trusting frameworks. Speakers highlight that resilience must be designed intentionally through patterns like backpressure, circuit breakers, proper timeouts, and event-driven architectures.",
+ "evolution": "Between 2013 and 2025, talks on distributed systems evolved from foundational introductions on single-node concurrency (like Node.js and Storm) and early big data streaming tools toward complex architectures involving thousands of microservices, global data replication, consensus algorithms, and cost-aware cloud design. While early sessions in 2013-2016 focused on getting asynchronous and event-driven systems running, later talks from 2017 to 2025 grappled with production failures, cloud expenses, disaster recovery, consensus optimizations, and advanced failure mitigation like distributed tracing and chaos engineering.",
+ "themes": [
+  {
+   "name": "Concurrency and Asynchronous Runtimes",
+   "description": "Explores non-blocking execution models, actor systems, and hardware-level multi-threading to handle high-performance workloads.",
+   "talks": [
+    "2013/19-hVyHwU1gfjg",
+    "2014/13-hi1pz0IPkr0",
+    "2014/20-9JNPixvF_T8",
+    "2014/46-haJp9GxLzOE",
+    "2015/40-uWg8Vuz_k94",
+    "2016/18-Tck4DQkL-Us",
+    "2016/44-gRUXJRTvjqM"
+   ]
+  },
+  {
+   "name": "Microservices and Event-Driven Architecture",
+   "description": "Focuses on breaking down monolithic applications using message queues, event sourcing, and distributed event logs.",
+   "talks": [
+    "2014/12-VPaKFBQxIBI",
+    "2015/16-fLLxGJNb8bY",
+    "2019/69-cZnlssdwG4Y",
+    "2020/04-3DzAqfUcp-4",
+    "2020/16-xcI06LHG1k4",
+    "2022/21-MqRL2vwRlJg"
+   ]
+  },
+  {
+   "name": "Streaming and Large-Scale Data Processing",
+   "description": "Examines real-time big data pipelines, distributed stream processors, and streaming algorithms for memory-efficient analytics.",
+   "talks": [
+    "2013/25-vutizEzkGFY",
+    "2013/29-Yo5EKwpGLto",
+    "2014/08-vtNecC94nb8",
+    "2015/06-zcqcZ_0d5Lk",
+    "2018/03-iLZo2G_3C_Q",
+    "2019/03-0HNr_cB8GEs"
+   ]
+  },
+  {
+   "name": "Resilience, Queues, and Failure Management",
+   "description": "Addresses how to handle traffic spikes, manage backpressure, configure timeouts, and recover from disaster scenarios.",
+   "talks": [
+    "2015/20-IPPoyxSwgC4",
+    "2017/28-Jecwwd_xoiI",
+    "2018/31-p0oe2BPl6zw",
+    "2024/36-MVkIplMDDSk",
+    "2024/54-wY3GHppd4l0",
+    "2025/44-wGf2Y6wkESw"
+   ]
+  },
+  {
+   "name": "Consensus, Replication, and Storage",
+   "description": "Analyzes distributed database consistency models, CAP theorem, cross-region replication, and leader election protocols.",
+   "talks": [
+    "2014/10-78PApLdvOQo",
+    "2017/12-6q2nZq8mEfE",
+    "2017/25-dd4p8V8C1Ak",
+    "2019/53-_KQCLIwa5qM",
+    "2025/02-DWC1tqvPNJQ"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/10-78PApLdvOQo",
+  "2019/19-cR0d0hIpkxI",
+  "2024/36-MVkIplMDDSk"
+ ],
+ "related": [
+  "architecture",
+  "microservices",
+  "scalability",
+  "infrastructure"
+ ],
+ "n_talks": 68
+}

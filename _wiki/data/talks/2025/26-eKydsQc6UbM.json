@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores how to upgrade basic vector similarity search into a smarter, more robust retrieval system. The speaker explains that relying purely on out-of-the-box vector search often falls short of meeting real user intent. By incorporating preprocessing steps like content extraction, query rewriting, reranking models, LLM-based judging, and metadata filtering, developers can dramatically improve search accuracy. Ultimately, the audience learns a comprehensive, multi-step search workflow that combines traditional database features with modern AI tools.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 209,
+   "point": "Basic vector search converts text into embeddings and retrieves similar items using vector distance, but it rarely works perfectly out of the box."
+  },
+  {
+   "sec": 332,
+   "point": "Evaluating search quality requires metrics like precision, recall, F1, or positive-only metrics when labeled datasets are unavailable."
+  },
+  {
+   "sec": 458,
+   "point": "The first improvement is using an LLM to extract only the relevant content from a messy, conversational user query."
+  },
+  {
+   "sec": 592,
+   "point": "Query rewriting translates colloquial phrasing into domain-specific terminology that actually matches database documents."
+  },
+  {
+   "sec": 977,
+   "point": "Cross-encoders and dedicated rerankers provide a more accurate relevance score by evaluating the query and document together."
+  },
+  {
+   "sec": 1558,
+   "point": "LLMs can extract evaluation criteria from a query to judge and filter retrieved candidates after the initial search."
+  },
+  {
+   "sec": 1985,
+   "point": "Combining vector search with tabular metadata using text-to-SQL allows the system to handle structured constraints effectively."
+  }
+ ],
+ "takeaways": [
+  "Separate user queries into core search content, evaluation criteria, and tabular metadata before hitting the database.",
+  "Use dedicated rerankers or cross-encoders to re-evaluate and filter initial candidate results for higher precision.",
+  "Always measure search performance using standard metrics or positive-only user feedback to continuously tune the pipeline."
+ ],
+ "tags": [
+  "embeddings",
+  "information retrieval",
+  "llm",
+  "rag",
+  "reranking",
+  "search",
+  "vector search"
+ ],
+ "technologies": [
+  "PostgreSQL",
+  "MySQL",
+  "Pincone",
+  "Hugging Face",
+  "Cohere"
+ ],
+ "questions": [
+  "How can I improve my vector search results when users enter vague or conversational queries?",
+  "What is the difference between simple cosine similarity and using cross-encoders for reranking?",
+  "How do I combine unstructured vector search with structured metadata filters in a single pipeline?"
+ ],
+ "id": "2025/26-eKydsQc6UbM",
+ "year": 2025,
+ "title": "Beyond Vector Similarity - Making Your Search Smarter",
+ "speaker": "Guy Wiener",
+ "youtube": "https://www.youtube.com/watch?v=eKydsQc6UbM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.002
+}

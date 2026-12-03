@@ -1,0 +1,73 @@
+{
+ "summary": "This talk explores the fundamentals of user experience design from a product perspective, encouraging software engineers and developers to think differently about how products are built. The speaker emphasizes that creators are not typical users and advocates for observing real users directly without interference. Additionally, the talk covers platform considerations between mobile and web, the importance of knowing and intentionally breaking UI conventions, and the value of gathering unfiltered feedback. Ultimately, the audience learns to prioritize core value and user simplicity while avoiding common UX pitfalls.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "Start product design by closing the computer, using paper and whiteboards, and distilling features down to their core purpose."
+  },
+  {
+   "sec": 146,
+   "point": "Recognize that developers and creators are rarely typical users, and mass market users often struggle with complex interactions."
+  },
+  {
+   "sec": 211,
+   "point": "Conduct UX testing by keeping your hands behind your back and silently observing how people actually interact with the product."
+  },
+  {
+   "sec": 349,
+   "point": "Compare mobile and web platforms carefully, noting that mobile enforces constraints and focus while web allows for easier iterations."
+  },
+  {
+   "sec": 556,
+   "point": "Learn platform-specific interface guidelines deeply so that you can understand when and how to break them effectively."
+  },
+  {
+   "sec": 771,
+   "point": "Accommodate power users with advanced hidden capabilities while keeping the main user journey clean and uncluttered."
+  },
+  {
+   "sec": 845,
+   "point": "Enhance user happiness by incorporating delightful micro-interactions and creative empty states or error pages."
+  },
+  {
+   "sec": 1040,
+   "point": "Be willing to discard your own design work and accept internal team feedback to build products that truly resonate with users."
+  }
+ ],
+ "takeaways": [
+  "Always test your product with real users by watching them silently without guiding their actions.",
+  "Do not rely solely on analytics data; observe actual user behavior to understand real friction points.",
+  "Keep navigation clear and explicit by avoiding mysterious icons or unlabelled clickable elements."
+ ],
+ "tags": [
+  "mobile development",
+  "product management",
+  "startup advice",
+  "user feedback",
+  "user testing",
+  "ux design"
+ ],
+ "technologies": [
+  "Android",
+  "iOS",
+  "Instagram",
+  "Dropbox",
+  "Gmail",
+  "Twitter"
+ ],
+ "questions": [
+  "How can I properly conduct user testing without biasing the results?",
+  "When should a development team choose to build for mobile first versus web first?",
+  "How do we balance the need for a simple MVP with delivering a high-quality user experience?"
+ ],
+ "id": "2014/07-QCVkA3BI_UI",
+ "year": 2014,
+ "title": "או בעיברית איך להקטין את שיחות התמיכה מאבא UX for my dad",
+ "speaker": "בועז קץ",
+ "youtube": "https://www.youtube.com/watch?v=QCVkA3BI_UI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00209
+}

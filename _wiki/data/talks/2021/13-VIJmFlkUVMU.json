@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker explores the concept of data mesh as an architectural and organizational solution to the scalability problems of traditional monolithic data architectures. The talk details the practical implementation of data domains, data as a product, self-serve data infrastructure, and federated governance based on the speaker's experience over the past year. The audience learns about the common challenges of data silos, the importance of aligning data ownership with domain teams, and strategies for overcoming organizational and financial friction during migration.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "Traditional centralized data organizations create monolithic data structures that slow down development and fail to scale like microservices."
+  },
+  {
+   "sec": 240,
+   "point": "The data mesh paradigm was introduced to address data ownership and scaling issues by decentralizing data management to domain teams."
+  },
+  {
+   "sec": 480,
+   "point": "The four core principles of a data mesh are domain ownership, data as a product, self-serve data infrastructure, and federated computational governance."
+  },
+  {
+   "sec": 742,
+   "point": "Unification of storage, query engines, and standards across different domains is necessary to achieve true data interoperability."
+  },
+  {
+   "sec": 802,
+   "point": "Implementing input and output validations acts as a circuit breaker to prevent publishing bad data and breaking the mesh."
+  },
+  {
+   "sec": 989,
+   "point": "A platform team acts as the government of the mesh, providing self-serve infrastructure and tooling to abstract away complexity for domain teams."
+  },
+  {
+   "sec": 1446,
+   "point": "Migrating to a data mesh should be done incrementally by starting small, picking high-value domains, and breaking down the monolith gradually."
+  },
+  {
+   "sec": 1851,
+   "point": "Conway's Law applies to data mesh, meaning that organizational structures and team communication patterns must eventually adapt to match the desired architecture."
+  }
+ ],
+ "takeaways": [
+  "Deconstruct monolithic data pipelines by assigning data ownership directly to the business domain teams closest to the source.",
+  "Treat data outputs as first-class products with defined consumers, quality metrics, and contracts.",
+  "Start your data mesh migration incrementally by targeting a small domain that delivers high business value.",
+  "Establish a platform team to provide self-service tools and guardrails, lowering the barrier of entry for domain teams."
+ ],
+ "tags": [
+  "data architecture",
+  "data engineering",
+  "data governance",
+  "data mesh",
+  "distributed systems",
+  "microservices"
+ ],
+ "technologies": [
+  "Snowflake",
+  "Airflow",
+  "Jenkins",
+  "Hadoop"
+ ],
+ "questions": [
+  "How do you transition from a centralized data lake architecture to a decentralized data mesh without disrupting ongoing business operations?",
+  "What is the role of the platform team in a data mesh, and how do you prevent them from becoming a bottleneck?",
+  "How can organizations handle the cost and effort imbalance where domain teams invest in data production while other teams reap the benefits?"
+ ],
+ "id": "2021/13-VIJmFlkUVMU",
+ "year": 2021,
+ "title": "Everything You Always Wanted to Know About Data Mesh* (*But Were Afraid to Ask)",
+ "speaker": "Erez Lotan",
+ "youtube": "https://www.youtube.com/watch?v=VIJmFlkUVMU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00246
+}

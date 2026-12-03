@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses the challenges of writing tests for machine learning systems, which differ significantly from traditional software testing due to the stochastic nature of models and the complexity of data. To address this, the speaker introduces expectation testing for data validation and demonstrates practical techniques for testing training processes and model behavior using regression and benchmarks. Ultimately, adopting these testing practices helps data scientists catch bugs early, automate pipelines, and meet professional engineering standards. Listeners learn how to apply structured testing frameworks to improve ML reliability and development speed.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 69,
+   "point": "The speaker shares a personal mistake where a flawed sampling method accidentally excluded risky merchants from the training data, leading to a wasted model."
+  },
+  {
+   "sec": 317,
+   "point": "Unlike traditional software with deterministic compilation, machine learning systems involve data, training processes, and stochastic models, making them much harder to test."
+  },
+  {
+   "sec": 444,
+   "point": "Expectation testing involves defining data expectations and constraints, allowing data scientists to validate static datasets and incoming production data automatically."
+  },
+  {
+   "sec": 796,
+   "point": "Practical data tests in internal pipelines include checking for duplicate records and ensuring smart filters properly limit over-represented repeat customers."
+  },
+  {
+   "sec": 935,
+   "point": "Statistical tests like the chi-squared test can verify that sampled data maintains proper proportions compared to the original dataset across different business categories."
+  },
+  {
+   "sec": 1140,
+   "point": "Training tests, such as overfitting a small model on a small dataset or monitoring epoch duration, act as smoke tests to catch fatal bugs early."
+  },
+  {
+   "sec": 1278,
+   "point": "Model regression testing compares new models against a trusted benchmark using statistical tests like the Kolmogorov-Smirnov test and specific edge-case examples."
+  },
+  {
+   "sec": 1480,
+   "point": "Integrating tests into a continuous integration system automates the validation process and establishes a shared language between developers and data scientists."
+  }
+ ],
+ "takeaways": [
+  "Apply expectation testing to validate data distributions, uniqueness, and feature constraints before training models.",
+  "Use smoke tests like small-scale overfitting and training time limits to catch fatal pipeline errors early.",
+  "Compare new models against established production benchmarks using statistical distribution tests and specific edge-case examples."
+ ],
+ "tags": [
+  "continuous integration",
+  "data science",
+  "data validation",
+  "machine learning testing",
+  "mlops",
+  "model reliability",
+  "python"
+ ],
+ "technologies": [
+  "Great Expectations"
+ ],
+ "questions": [
+  "How do you test machine learning data when data is non-deterministic and heavily imbalanced?",
+  "What are effective ways to catch bugs in the model training phase before wasting computing resources?",
+  "How can you perform regression testing on a newly trained machine learning model against a production benchmark?"
+ ],
+ "id": "2024/55-wlP-e-GMCCw",
+ "year": 2024,
+ "title": "Testing for Data Science: boosting ML reliability with Great Expectations",
+ "speaker": "Rachel Abo",
+ "youtube": "https://www.youtube.com/watch?v=wlP-e-GMCCw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

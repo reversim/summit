@@ -1,0 +1,98 @@
+{
+ "overview": "The 2025 Reversim Summit program focused heavily on the practical integration, optimization, and architectural challenges of artificial intelligence alongside deep-dive technical explorations into distributed systems, security, frontend engineering, and developer workflows. Compared to a typical software conference of that time, this program stands out for its strong emphasis on community-driven open-source projects, personal reflections on engineering history and mindset, and critical examinations of the societal, ethical, and operational realities of emerging technologies.",
+ "themes": [
+  {
+   "name": "Artificial Intelligence and Agentic Workflows",
+   "description": "Explores the deployment, optimization, and security of large language models and autonomous agents in production environments.",
+   "talks": [
+    "2025/04-B7t_yKNXBNs",
+    "2025/09-BgJsdS9bLTg",
+    "2025/11-Uf3d6oA2zOk",
+    "2025/12-WfWBwWPY4c0",
+    "2025/14-DyS09rcCGls",
+    "2025/16-OhxRa3MI6WY",
+    "2025/17-Ltf7OH-01kA",
+    "2025/19-Lwu_KVuOktU",
+    "2025/27-YIHAw85KVTA",
+    "2025/29-h-XVdJfXbhE",
+    "2025/40-tS7oXioM1CM",
+    "2025/41-yr1iVeDyEBw",
+    "2025/43-uJy4Z7LAQmo",
+    "2025/47-vzzb1GpAWrI",
+    "2025/48-iclyuci2P4A",
+    "2025/49-JBXFg0QAQuc",
+    "2025/51-Bk4Z_bthGV0",
+    "2025/52-hkd0NBNJsDY"
+   ]
+  },
+  {
+   "name": "Software Engineering, Architecture, and Scale",
+   "description": "Examines architectural design, distributed systems, data management, and the hidden costs of scaling complex systems.",
+   "talks": [
+    "2025/02-DWC1tqvPNJQ",
+    "2025/06-3szsVuuMrFw",
+    "2025/25-eQRWhX4ou2U",
+    "2025/26-eKydsQc6UbM",
+    "2025/33-nlrJoHdsrtM",
+    "2025/34-psiqrVjyurM",
+    "2025/35-njlcLQIm8t8",
+    "2025/44-wGf2Y6wkESw",
+    "2025/46-xLBB0utzYs0",
+    "2025/50-a2djnPt4gsY",
+    "2025/54-n53OrKRjHUI",
+    "2025/55-_yV5t-lLlmU"
+   ]
+  },
+  {
+   "name": "Developer Productivity, Tools, and AI Adoption",
+   "description": "Discusses how development teams integrate modern tools, internal platforms, and AI assistants into their daily workflows.",
+   "talks": [
+    "2025/03-6bbgqHrFTYc",
+    "2025/18-RoRjItepmSo",
+    "2025/20-N2kqMbAB0io",
+    "2025/23-bnlavNPLz5A",
+    "2025/30-ZyFmScTLLM0",
+    "2025/36-sjEkLY2djKA",
+    "2025/38-kusesp7q1KY",
+    "2025/53-l9Tez1wEkow"
+   ]
+  },
+  {
+   "name": "Frontend Engineering and User Experience",
+   "description": "Focuses on advanced browser technologies, generative user interfaces, and methods for measuring true frontend success.",
+   "talks": [
+    "2025/08-9uon3gU7JrE",
+    "2025/13-LBL77DIEoLE",
+    "2025/24-bKfjnMmcQzU",
+    "2025/39-lfCWbBoN_W8",
+    "2025/42-ud4TBzbMY6c"
+   ]
+  },
+  {
+   "name": "Metrics, Monitoring, and Process Optimization",
+   "description": "Explores strategies for tracking system health, analyzing business trends, and streamlining workflows through efficient processes.",
+   "talks": [
+    "2025/15-PpF3gOQoRiQ",
+    "2025/22-_Qgn3qRX6Hw",
+    "2025/28-fv7WNb1MzSs",
+    "2025/37-rOiINwgpdYs"
+   ]
+  },
+  {
+   "name": "Community, History, and Human Dynamics",
+   "description": "Reflects on the human side of software engineering, computer preservation, community-driven projects, and career growth.",
+   "talks": [
+    "2025/01-flni_8Ptqls",
+    "2025/05-5_bzC_WwEV8",
+    "2025/07-6olanhgSjAk",
+    "2025/10-1mFHqZDUlt4",
+    "2025/21-gBSwzsZuCFU",
+    "2025/31-igDDQOoGNdk",
+    "2025/32-sBc13ajeW-A",
+    "2025/45-yZr381RxHbg",
+    "2025/56-YJRn2jr2hiY"
+   ]
+  }
+ ],
+ "start_here": []
+}

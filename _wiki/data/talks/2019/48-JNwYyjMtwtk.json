@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker introduces Tweek, an open-source feature management and configuration system designed to handle feature flags, A/B testing, and dynamic user configurations. The talk demonstrates how the tool allows both developers and product managers to control application behavior in production using hierarchical, typed configurations. Additionally, the speaker highlights features such as targeting, Git-backed auditing, and support for multiple data stores.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces feature flags and basic use cases like remote control, kill switches, and simple targeting."
+  },
+  {
+   "sec": 80,
+   "point": "Expanding beyond booleans to strings enables A/B testing, dynamic configuration, and white labeling."
+  },
+  {
+   "sec": 140,
+   "point": "A comprehensive feature management solution requires an SDK, a backend, and a UI accessible to non-developers."
+  },
+  {
+   "sec": 207,
+   "point": "A live demo using a React application shows changing default values, setting up user targeting, and performing A/B testing."
+  },
+  {
+   "sec": 272,
+   "point": "The demo continues by showing generic alpha user groups and time-based rules evaluated through the UI and REST API."
+  },
+  {
+   "sec": 408,
+   "point": "The speaker shares production scale metrics and unique system characteristics like hierarchical, typed configurations and Git integration."
+  },
+  {
+   "sec": 469,
+   "point": "The architecture supports editable schemas, multiple databases, cloud-native deployments, and improves developer velocity and release safety."
+  }
+ ],
+ "takeaways": [
+  "Adopt feature flags to decouple deployment from feature release and reduce production crashes.",
+  "Use hierarchical and typed feature configurations to avoid complex conditional logic in application code.",
+  "Empower product managers and QA teams with a dedicated UI to manage targeting rules and A/B tests."
+ ],
+ "tags": [
+  "ab testing",
+  "configuration management",
+  "developer velocity",
+  "feature flags",
+  "open source"
+ ],
+ "technologies": [
+  "React",
+  "Redis",
+  "CouchBase",
+  "MongoDB",
+  "Kubernetes",
+  "Pulumi"
+ ],
+ "questions": [
+  "How does Tweek handle hierarchical and typed configurations compared to traditional boolean flag solutions?",
+  "What database options and scalability mechanisms are supported by the system?",
+  "How can non-developers safely update feature flags and targeting rules in production?"
+ ],
+ "id": "2019/48-JNwYyjMtwtk",
+ "year": 2019,
+ "title": "Tweek - Feature manager for the people",
+ "speaker": "Yshay Yaacobi",
+ "youtube": "https://www.youtube.com/watch?v=JNwYyjMtwtk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00133
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker discusses how to build products that users genuinely love by creating personalized experiences and wow moments. The main argument is that achieving this at scale requires segmenting users, gathering data responsibly, and delivering value with the right timing and context. The audience learns practical frameworks for collecting user input and leveraging telemetry without fatiguing their users.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The ultimate goal for product managers is to create products that users not only use but truly love through small wow moments."
+  },
+  {
+   "sec": 201,
+   "point": "To deliver personalized experiences at scale, any diverse user base must be divided into smaller segments with shared characteristics."
+  },
+  {
+   "sec": 265,
+   "point": "Data can be gathered from various sources such as onboarding habits, usage patterns, geolocation, and direct user input."
+  },
+  {
+   "sec": 388,
+   "point": "Successfully asking users for information relies on three core pillars: providing clear value, choosing the right timing, and maintaining proper context."
+  },
+  {
+   "sec": 573,
+   "point": "The best moments to collect data from users are during onboarding or immediately following a positive experience."
+  },
+  {
+   "sec": 635,
+   "point": "Context is crucial; questions must naturally align with what the user is currently experiencing to achieve high completion rates."
+  },
+  {
+   "sec": 831,
+   "point": "Product teams should avoid asking for information they already possess, requesting data they cannot act upon, or mishandling personally identifiable information."
+  },
+  {
+   "sec": 956,
+   "point": "Using collected data to personalize content significantly improves engagement metrics, such as open rates and click-through rates."
+  }
+ ],
+ "takeaways": [
+  "Segment your user base into distinct groups to move away from one-size-fits-all generic experiences.",
+  "Always ensure you provide clear value to the user immediately after asking them for information or data.",
+  "Collect data at strategic times, such as during onboarding or right after a positive interaction.",
+  "Align your prompts and questions with the immediate context of the user to maximize engagement."
+ ],
+ "tags": [
+  "data-driven",
+  "mvp",
+  "personalization",
+  "product management",
+  "user engagement",
+  "user experience"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I personalize my product experience for millions of users without manual overhead?",
+  "When is the best time to ask users for their preferences or data without annoying them?",
+  "How do I balance collecting data for machine learning and analytics with maintaining user trust?"
+ ],
+ "id": "2018/08--aDoLgEfJJE",
+ "year": 2018,
+ "title": "Creating a Product Your Users Will Love",
+ "speaker": "Reut Golan",
+ "youtube": "https://www.youtube.com/watch?v=-aDoLgEfJJE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00198
+}

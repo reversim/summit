@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker introduces the concept of egoprogramophobia, the persistent fear of modifying or touching one's own code due to the risk of breaking things. By sharing a personal journey from early programming to professional development, the speaker explains how writing automated tests can cure this anxiety. The audience learns practical approaches to adopting testing gradually without falling into fanaticism or perfectionism. Ultimately, the talk encourages developers to replace manual testing and fear with a sustainable testing mindset.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 365,
+   "point": "The speaker defines egoprogramophobia as the paralyzing fear of one's own code and making changes to it."
+  },
+  {
+   "sec": 722,
+   "point": "Writing your own tests as a developer is presented as the primary solution to overcome this fear."
+  },
+  {
+   "sec": 929,
+   "point": "Developers must take full responsibility for testing rather than relying entirely on a separate QA automation team."
+  },
+  {
+   "sec": 989,
+   "point": "Testing pyramids and strategies help balance unit, integration, and end-to-end tests."
+  },
+  {
+   "sec": 12451,
+   "point": "Striving for 100 percent test coverage is an unhelpful myth that leads to wasted time and over-testing."
+  },
+  {
+   "sec": 14441,
+   "point": "Tests are not meant to prevent all bugs; when a bug reaches production, you should write a test for it."
+  },
+  {
+   "sec": 20640,
+   "point": "Instead of running manual checks and using API clients like Postman, write tests to verify your code."
+  },
+  {
+   "sec": 23690,
+   "point": "Adopting testing is a marathon, not a sprint, and should be grown slowly over time."
+  }
+ ],
+ "takeaways": [
+  "Write tests as part of your development process instead of relying on manual verification.",
+  "Do not aim for 100 percent code coverage; focus on writing meaningful tests that reduce your fear.",
+  "When a bug escapes to production, add a test to ensure it does not happen again.",
+  "Start small and let your test suite grow organically over years rather than trying to test everything at once."
+ ],
+ "tags": [
+  "best practices",
+  "code quality",
+  "developer anxiety",
+  "mindset",
+  "testing",
+  "unit testing"
+ ],
+ "technologies": [
+  "Postman"
+ ],
+ "questions": [
+  "How can I overcome the fear of breaking existing code when adding new features?",
+  "What is the right balance between unit tests, integration tests, and end-to-end tests?",
+  "How should I start implementing automated testing in an existing legacy codebase?"
+ ],
+ "id": "2019/63-UpY3P1MmwMg",
+ "year": 2019,
+ "title": "Egoprogramophobia, or fear of one's own code: how testing can change your life",
+ "speaker": "Gil Tayar",
+ "youtube": "https://www.youtube.com/watch?v=UpY3P1MmwMg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00187
+}

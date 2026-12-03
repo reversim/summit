@@ -1,0 +1,93 @@
+{
+ "overview": "The 2015 Reversim Summit program focused heavily on modern architectural patterns, distributed systems, open-source community building, and practical engineering methodologies across diverse technologies such as Docker, Scala, and JavaScript. What stands out compared to a typical software conference of that time is the blend of deep technical explorations—ranging from real-time analytics and event-driven microservices to automated testing and continuous deployment—with candid discussions on product management, developer productivity, open-source strategy, and human-centric engineering challenges like team scaling and failure retrospectives.",
+ "themes": [
+  {
+   "name": "Distributed Systems and Real-Time Infrastructure",
+   "description": "Explores architectures, monitoring tools, and event-driven pipelines designed to handle massive scale, low latency, and high availability.",
+   "talks": [
+    "2015/02-9z8safOdyFE",
+    "2015/06-zcqcZ_0d5Lk",
+    "2015/16-fLLxGJNb8bY",
+    "2015/17-3yVEeIyTHHE",
+    "2015/20-IPPoyxSwgC4",
+    "2015/23-AKuCYI7pKt0",
+    "2015/45-S6QomjOdAC0"
+   ]
+  },
+  {
+   "name": "Open Source Strategy and Community Building",
+   "description": "Examines how companies and individual developers can successfully launch, maintain, and contribute to open-source projects while leveraging public code repositories.",
+   "talks": [
+    "2015/01-jUy5rjVZmIQ",
+    "2015/03-bT3-E38btbs",
+    "2015/04-aWnmB3QrYtw",
+    "2015/05-KT1blvwXzL8",
+    "2015/10-AyjrAfLQfBw",
+    "2015/11-AzM1U8NmGV0",
+    "2015/12-lNk-Kz_WqdY",
+    "2015/13-T1ocj2NL_m8",
+    "2015/14-QbJCpbvxds4",
+    "2015/09-fJ0C4zN5uOQ",
+    "2015/15-QJ7NBPU-RuA"
+   ]
+  },
+  {
+   "name": "Software Design, Testing, and Refactoring",
+   "description": "Highlights code organization, test-driven development, handling legacy code, and performance optimization techniques.",
+   "talks": [
+    "2015/19-kN7PglOtSC0",
+    "2015/24-GZzmFGFGVoo",
+    "2015/28-Sww6TSYRcgo",
+    "2015/41-h7tLy_7FZFs",
+    "2015/48-pN40_0waGVw"
+   ]
+  },
+  {
+   "name": "Web Development and Isomorphic Architecture",
+   "description": "Discusses modern web protocols, single-page application frameworks, performance optimization, and server-client code sharing.",
+   "talks": [
+    "2015/27-XGo-GjbaL9U",
+    "2015/33-aFL33q2U7eM",
+    "2015/40-uWg8Vuz_k94",
+    "2015/42-LBL1Zlnovk8"
+   ]
+  },
+  {
+   "name": "Product Management, Metrics, and Experimentation",
+   "description": "Focuses on gathering qualitative user feedback, running robust A/B tests, and aligning technical solutions with business goals.",
+   "talks": [
+    "2015/08-rRLkEfPsJYQ",
+    "2015/21-EgB5OTfF9Do",
+    "2015/26-klVngDBpceU",
+    "2015/32-fe8rN_er3kU",
+    "2015/38-hPfxuRsp3HI"
+   ]
+  },
+  {
+   "name": "Developer Productivity and Engineering Culture",
+   "description": "Explores team scaling, personal time management, hiring practices, gamification, and learning from production failures.",
+   "talks": [
+    "2015/07-Cu6YrySKX9U",
+    "2015/22-sHOPesMeAiU",
+    "2015/25-tZ3A81f89GI",
+    "2015/36-Qekpo0GJh-Y",
+    "2015/37-_V1T8-AS0EA",
+    "2015/46-MVacXi_ZUjM",
+    "2015/47-UdBwK1iRpa4"
+   ]
+  },
+  {
+   "name": "Language Ecosystems and Data Analytics",
+   "description": "Provides insights into adopting alternative JVM languages, performance monitoring, code analysis, and emerging technologies like AI.",
+   "talks": [
+    "2015/18-hujAPFtrZ2o",
+    "2015/34-Y6ZrSHmHatQ",
+    "2015/35-mc4UN_b-lZI",
+    "2015/39-ATj3lCpjrU8",
+    "2015/43-54RIgPijABw",
+    "2015/44-3pdFdbvaUyg"
+   ]
+  }
+ ],
+ "start_here": []
+}

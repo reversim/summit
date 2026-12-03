@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker explores the limitations of HTTP/1.1 and how round-trip time constraints led developers to adopt various hacks like domain sharding and asset concatenation. The talk introduces the new HTTP/2 standard, highlighting its binary framing, multiplexing, and server push capabilities. Ultimately, the audience learns how these new features solve network bottlenecks and will eventually replace outdated web optimization hacks.",
+ "language": "en",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces HTTP/2 as a newly standardized protocol designed to fix the inefficiencies of HTTP/1.1."
+  },
+  {
+   "sec": 79,
+   "point": "HTTP/1.1 is bottlenecked by round-trip times, leading developers to use hacks like connection sharding."
+  },
+  {
+   "sec": 143,
+   "point": "Asset concatenation is another common hack used to reduce requests, but it negatively impacts browser caching."
+  },
+  {
+   "sec": 143,
+   "point": "HTTP/2 introduces a binary format and multiplexing, allowing multiple files to be requested and received simultaneously."
+  },
+  {
+   "sec": 227,
+   "point": "Advanced HTTP/2 features like server push allow servers to proactively send required assets before the client requests them."
+  },
+  {
+   "sec": 287,
+   "point": "Web developers will need to abandon old HTTP/1.1 hacks and adopt new best practices tailored for HTTP/2."
+  }
+ ],
+ "takeaways": [
+  "Understand why round-trip time is a major bottleneck in web performance compared to bandwidth.",
+  "Recognize how HTTP/2 multiplexing eliminates the need for domain sharding and asset bundling hacks.",
+  "Explore advanced features like server push and header compression to further optimize web applications."
+ ],
+ "tags": [
+  "frontend optimization",
+  "http2",
+  "networking",
+  "protocols",
+  "web performance"
+ ],
+ "technologies": [
+  "HTTP",
+  "HTTP/2",
+  "TCP",
+  "CSS",
+  "JavaScript",
+  "HTML",
+  "Firefox",
+  "Chrome",
+  "Safari",
+  "Internet Explorer"
+ ],
+ "questions": [
+  "How does HTTP/2 multiplexing solve the head-of-line blocking problem present in HTTP/1.1?",
+  "When should developers use server push, and how does it affect browser caching strategies?",
+  "What traditional web performance optimization hacks should be phased out when adopting HTTP/2?"
+ ],
+ "id": "2015/09-fJ0C4zN5uOQ",
+ "year": 2015,
+ "title": "ignites, HTTP2 in 5 Minutes",
+ "speaker": "Ben Maraney",
+ "youtube": "https://www.youtube.com/watch?v=fJ0C4zN5uOQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00108
+}

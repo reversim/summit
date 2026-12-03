@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores the critical importance of web accessibility and how digital products often fail users with disabilities. The speaker demonstrates how screen readers and accessibility APIs interact with the DOM to render web pages for visually impaired users. Through practical examples covering headings, buttons, modals, and carousels, the audience learns how improper semantic markup breaks assistive technologies. Finally, the speaker emphasizes that web accessibility is not merely a technical fix, but a holistic product requirement that must be integrated early into design and development workflows.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 72,
+   "point": "The speaker introduces web accessibility and explains the scale of users who rely on assistive technologies."
+  },
+  {
+   "sec": 142,
+   "point": "A screen reader is demonstrated to show how visually impaired users navigate websites sequentially through audio output."
+  },
+  {
+   "sec": 268,
+   "point": "The underlying accessibility API and the accessibility tree are explained as the mechanism powering screen readers."
+  },
+  {
+   "sec": 587,
+   "point": "The speaker illustrates how incorrect heading hierarchy and missing semantic tags disrupt screen reader navigation."
+  },
+  {
+   "sec": 897,
+   "point": "Native HTML elements are compared to ARIA attributes, highlighting why native semantics provide free browser features like keyboard focus."
+  },
+  {
+   "sec": 1017,
+   "point": "Focus management during dynamic interactions like opening and closing modals is shown to be essential for user orientation."
+  },
+  {
+   "sec": 1147,
+   "point": "The dangers of misuse with dynamic live regions and carousels are demonstrated when they hijack user focus."
+  },
+  {
+   "sec": 1423,
+   "point": "Automated static analysis testing tools are reviewed, noting they only catch about thirty percent of accessibility issues."
+  }
+ ],
+ "takeaways": [
+  "Prioritize native HTML semantic tags over ARIA roles whenever possible to get built-in keyboard navigation and browser support for free.",
+  "Ensure proper focus management when building dynamic components like modals so assistive technology users do not lose their place.",
+  "Treat web accessibility as a product and design requirement rather than a post-development technical patch to save time and prevent rework."
+ ],
+ "tags": [
+  "accessibility",
+  "aria",
+  "frontend development",
+  "html semantics",
+  "screen readers",
+  "testing",
+  "ux"
+ ],
+ "technologies": [
+  "HTML",
+  "Chrome",
+  "Lighthouse"
+ ],
+ "questions": [
+  "How do screen readers interact with web pages behind the scenes?",
+  "When should I use ARIA attributes instead of native HTML tags?",
+  "Why do automated accessibility testing tools miss most user experience issues?"
+ ],
+ "id": "2019/38-Cz_0Dfg2KvA",
+ "year": 2019,
+ "title": "Can Your UX Be So Bad You Get Sued? Ask Domino's USA!",
+ "speaker": "Eynav Dagan",
+ "youtube": "https://www.youtube.com/watch?v=Cz_0Dfg2KvA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00238
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "The speakers address the gender gap in computer science through a humorous musical bedtime story dedicated to encouraging girls to enter software engineering. The performance touches on common development practices, technologies, and career choices while playfully steering young listeners away from product management and administration. Ultimately, the audience is reminded of the importance of influencing the next generation of women in tech through creative and lighthearted means. The listeners enjoy a parody song that weaves coding concepts into lullaby lyrics.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speakers introduce the problem of gender inequality in computer science and propose raising more girls and singing them a special tech-themed lullaby."
+  },
+  {
+   "sec": 77,
+   "point": "A musical lullaby begins, celebrating green tests, passing days, and transitioning from Java to Scala for resume building."
+  },
+  {
+   "sec": 153,
+   "point": "The song continues with imagery of good commits, machine learning models training quietly, and performing refactoring to keep functions short."
+  },
+  {
+   "sec": 215,
+   "point": "The lyrics humorously discourage the child from becoming a product manager who writes unread documents or entering management."
+  },
+  {
+   "sec": 279,
+   "point": "The lullaby emphasizes sticking to software development rather than QA or chat, aiming for high salaries and writing clean code."
+  },
+  {
+   "sec": 345,
+   "point": "The song concludes by wishing the child sweet dreams of working at top tech companies like major search engines or software giants."
+  }
+ ],
+ "takeaways": [
+  "Find creative and humorous ways to engage with serious industry challenges like diversity.",
+  "Encourage the next generation to pursue hands-on software development roles.",
+  "Keep codebases clean with good tests, concise functions, and successful builds."
+ ],
+ "tags": [
+  "career growth",
+  "diversity",
+  "humor",
+  "software craftsmanship",
+  "women in tech"
+ ],
+ "technologies": [
+  "Java",
+  "Scala"
+ ],
+ "questions": [
+  "How can the tech community actively encourage more women to enter computer science?",
+  "What are some lighthearted ways to introduce software engineering concepts to children?"
+ ],
+ "id": "2021/36-PX6vj6va7XA",
+ "year": 2021,
+ "title": "לילה קוד",
+ "speaker": "Yoni Tsafir & Iftach Bar",
+ "youtube": "https://www.youtube.com/watch?v=PX6vj6va7XA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00098
+}

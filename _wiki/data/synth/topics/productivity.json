@@ -1,0 +1,91 @@
+{
+ "overview": "The Reversim community has explored productivity not merely as writing code faster, but as managing cognitive load, streamlining developer workflows, and optimizing personal time and energy. Across the years, talks emphasized that true efficiency comes from reducing friction in development environments, automating repetitive tasks, designing better feedback loops, and protecting deep focus time. Speakers frequently argued that developers often struggle with mental fatigue and information overload due to the complex nature of their domain, making personal habits, tools, and mental frameworks essential for sustainable success.",
+ "evolution": "In the early years (2013-2016), talks on productivity focused heavily on framework adoption, local development tooling, and basic time-tracking or task logging. By 2017-2019, the conversation shifted toward deep work, personal side projects, and the psychological roots of procrastination and stress. In the 2020-2022 era, remote work and the explosion of complex toolchains brought developer experience (DX) and cognitive load to the forefront. Most recently (2024-2025), the community's focus has evolved toward leveraging AI coding agents, model-based automation, and advanced systems like Git and syntax tree integrations.",
+ "themes": [
+  {
+   "name": "Personal Efficiency and Time Management",
+   "description": "Strategies for mastering personal energy cycles, avoiding burnout, and using tools like spaced repetition to accelerate learning and focus.",
+   "talks": [
+    "2014/04-vAltVK7aMEw",
+    "2015/25-tZ3A81f89GI",
+    "2015/36-Qekpo0GJh-Y",
+    "2016/15-eQkH684Y994",
+    "2017/08-7YD2cK1SJ1o",
+    "2019/20-ABElGkXWrGk",
+    "2022/18-jKJeA7eqavM",
+    "2022/35-bTMVk22FCkA",
+    "2022/37-uNq2Inls1J4",
+    "2024/33-JMspmzFoXjw",
+    "2025/21-gBSwzsZuCFU"
+   ]
+  },
+  {
+   "name": "Developer Tools and Environment Hacking",
+   "description": "Building custom plugins, extensions, and automated workflows to eliminate daily annoyances and accelerate local development cycles.",
+   "talks": [
+    "2013/01-p12xEOD4d5w",
+    "2013/23-Y-IfitsRbqc",
+    "2015/41-h7tLy_7FZFs",
+    "2018/18-4TeRRxxAhUI",
+    "2019/31-4hhRDiWVOg0",
+    "2019/64-FlpXes7QVk4",
+    "2021/04-zcKnUhlyC2s",
+    "2022/26-oqAEPbi_bCc",
+    "2022/53-x8Fd5qpIogM",
+    "2024/07-Aq0GgPUUH90",
+    "2024/39-PmyBgLckW8A",
+    "2024/50-ruAbh31MePo",
+    "2024/51-tanetBVMefc"
+   ]
+  },
+  {
+   "name": "Developer Experience and Process Optimization",
+   "description": "Improving organizational velocity, refactoring internal workflows, and designing smooth developer experiences and testing frameworks.",
+   "talks": [
+    "2013/14-1l4bKhoPnjs",
+    "2021/17-81UAsPwhdO4",
+    "2022/10-QTg8ZBXNri8",
+    "2022/27-mlybXXeWZpw",
+    "2024/26-wVe19dQGbms",
+    "2024/42-WWbdSvEr-Tg",
+    "2025/22-_Qgn3qRX6Hw"
+   ]
+  },
+  {
+   "name": "Career Growth and Professional Impact",
+   "description": "Approaching career choices systematically, building personal repositories of achievements, and shifting from passive tasks to active leadership.",
+   "talks": [
+    "2013/21-ObVGae8w3Xc",
+    "2018/28-Pr9ZHZvcAFY",
+    "2018/41-PuA-1DvQ6qU",
+    "2019/59-dTBV3kCxklA",
+    "2021/19-s2g9Kz6-Vq4",
+    "2024/10-ImZ0dJVusms",
+    "2024/57-gkih0021ZN0"
+   ]
+  },
+  {
+   "name": "AI Integration and Modern Adoption",
+   "description": "Navigating the practical challenges of rolling out AI coding assistants and agentic workflows in complex enterprise environments.",
+   "talks": [
+    "2025/20-N2kqMbAB0io",
+    "2025/38-kusesp7q1KY",
+    "2025/40-tS7oXioM1CM"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2017/08-7YD2cK1SJ1o",
+  "2022/35-bTMVk22FCkA",
+  "2024/33-JMspmzFoXjw"
+ ],
+ "related": [
+  "developer-experience",
+  "engineering-culture",
+  "career-growth",
+  "generative-ai",
+  "technical-debt"
+ ],
+ "n_talks": 77
+}

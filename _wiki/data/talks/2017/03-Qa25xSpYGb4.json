@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker argues that software development speed and system stability are not in trade-off, and that high-performing organizations actually achieve both simultaneously. The presentation covers how to structure teams around Conway's law, focus on solving the right business problems, prioritize effectively, and apply practices like test-driven development and microservices. Attendees learn actionable strategies to reduce technical debt and build robust applications while moving fast.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 377,
+   "point": "Faster is actually better in software engineering, and high-performing organizations achieve both greater speed and higher stability than slower ones."
+  },
+  {
+   "sec": 810,
+   "point": "Conway's law states that software architecture reflects organizational structure, meaning modular systems require modular team designs."
+  },
+  {
+   "sec": 1311,
+   "point": "The biggest waste in software development is building the wrong thing, which can be avoided by asking what underlying business problem needs to be solved."
+  },
+  {
+   "sec": 1859,
+   "point": "Prioritization should be driven by return on investment, focusing resources on fewer projects to get them fully completed faster."
+  },
+  {
+   "sec": 1930,
+   "point": "Successful companies typically start with a monolith and evolve into a polyglot set of microservices as they scale."
+  },
+  {
+   "sec": 2053,
+   "point": "Treating quality and testing as priority zero enables developers to maintain high velocity and refactor code with confidence."
+  },
+  {
+   "sec": 2483,
+   "point": "The DevOps model of 'you build it, you run it' combined with continuous delivery and deep observability allows teams to deploy multiple times a day safely."
+  }
+ ],
+ "takeaways": [
+  "Always ask 'What problem are you trying to solve?' before writing code to ensure you address the core business need.",
+  "Implement test-driven development to build solid foundations, gain confidence, and reduce long-term technical debt.",
+  "Concentrate team resources on fewer concurrent projects to deliver value faster rather than spreading efforts thin across many parallel tasks."
+ ],
+ "tags": [
+  "agile",
+  "architecture",
+  "devops",
+  "engineering culture",
+  "microservices",
+  "productivity",
+  "scaling"
+ ],
+ "technologies": [
+  "Docker",
+  "Elasticsearch",
+  "Java",
+  "Kubernetes",
+  "MySQL",
+  "PostgreSQL",
+  "Python",
+  "Redis",
+  "Ruby on Rails",
+  "Scala"
+ ],
+ "questions": [
+  "How can our engineering team balance high delivery speed without sacrificing system stability and code quality?",
+  "At what point in a company's growth should we transition from a monolithic architecture to microservices?",
+  "How do we effectively structure engineering teams and communication paths using Conway's law?"
+ ],
+ "id": "2017/03-Qa25xSpYGb4",
+ "year": 2017,
+ "title": "Moving Fast At Scale",
+ "speaker": "Randy Shoup",
+ "youtube": "https://www.youtube.com/watch?v=Qa25xSpYGb4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00263
+}

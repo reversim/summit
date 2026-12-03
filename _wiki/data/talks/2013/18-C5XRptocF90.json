@@ -1,0 +1,77 @@
+{
+ "summary": "This talk explores the engineering journey of scaling a web platform to over 30 million users while transitioning from a monolithic architecture to a modular service-oriented system. The speaker shares hard-earned lessons on avoiding premature caching, implementing continuous delivery, and leveraging relational databases like MySQL for high-throughput key-value storage. Attendees learn practical strategies for managing state, utilizing CDNs effectively, and empowering development teams to ship code with high confidence.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "The platform initially started as a simple monolithic architecture using Java, Hibernate, and Tomcat, which allowed fast initial development but required a complete rewrite later."
+  },
+  {
+   "sec": 254,
+   "point": "The team discovered that application-level caching introduced massive complexity and invalidation issues, leading them to remove traditional caches entirely in favor of direct database lookups."
+  },
+  {
+   "sec": 381,
+   "point": "To eliminate downtime during releases, the architecture was split into two isolated systems: an editing environment and a public serving environment."
+  },
+  {
+   "sec": 571,
+   "point": "MySQL was successfully used as a high-performance NoSQL-style key-value store using GUIDs and append-only operations without transactions or locks."
+  },
+  {
+   "sec": 888,
+   "point": "Instead of utilizing public cloud elasticity, the infrastructure relies on managed physical hosting in multiple data centers to ensure predictability and control."
+  },
+  {
+   "sec": 1442,
+   "point": "A custom proxy and sharding architecture was built to handle massive media file storage, on-the-fly image manipulation, and global CDN distribution."
+  },
+  {
+   "sec": 2085,
+   "point": "Addressing development velocity required introducing continuous integration, continuous delivery, test-driven development, and a service-oriented architecture."
+  },
+  {
+   "sec": 2841,
+   "point": "Developers use custom deployment tooling and configuration management to safely push code to production within minutes while relying on automated monitoring."
+  }
+ ],
+ "takeaways": [
+  "Design your early architecture with the expectation that you will rewrite your core components within the first couple of years.",
+  "Question the necessity of application caches, as they can introduce hidden failure modes and severe invalidation challenges.",
+  "Separate your editing workflows from your public-facing serving infrastructure to protect the end-user SLA from deployment updates.",
+  "Invest heavily in automated testing and continuous delivery pipelines to maintain high deployment velocity without sacrificing system stability."
+ ],
+ "tags": [
+  "architecture",
+  "caching",
+  "continuous delivery",
+  "databases",
+  "devops",
+  "microservices",
+  "scaling"
+ ],
+ "technologies": [
+  "MySQL",
+  "Tomcat",
+  "Hibernate",
+  "Chef",
+  "Java",
+  "Memcached",
+  "Hadoop",
+  "HBase"
+ ],
+ "questions": [
+  "How can you scale a relational database to handle millions of requests without relying on complex caching layers?",
+  "What is the best way to separate editing workflows from public-facing web serving to eliminate downtime?",
+  "How do you implement continuous delivery and automated rollbacks safely in a large-scale engineering organization?"
+ ],
+ "id": "2013/18-C5XRptocF90",
+ "year": 2013,
+ "title": "Building a web infrastructure for 10M user",
+ "speaker": "Yoav Abrahami",
+ "youtube": "https://www.youtube.com/watch?v=C5XRptocF90",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00384
+}

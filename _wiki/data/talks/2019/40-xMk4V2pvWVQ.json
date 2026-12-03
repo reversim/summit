@@ -1,0 +1,67 @@
+{
+ "summary": "The speakers discuss the flaws in current technical coding interviews and propose a structured methodology to fix them. They argue that standard textbook questions and puzzle-solving fail to evaluate real engineering skills and are easily gamed by candidates. Instead, interviewers should use real-world problems, assess engineering practices, evaluate cultural values through decisions, and treat the interview as a two-way street. Ultimately, improving the interview process requires treating interviewing as an iterative skill rather than relying on a static list of questions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The talk focuses on fixing coding interviews rather than teaching candidates how to crack them or discussing code reviews."
+  },
+  {
+   "sec": 220,
+   "point": "Interviewing is a difficult skill that engineers are rarely trained in, leading them to rely on generic questions found online."
+  },
+  {
+   "sec": 479,
+   "point": "The first step of the proposed interview process is defining the exact job requirements and mapping out required skills."
+  },
+  {
+   "sec": 667,
+   "point": "The interview should start in the candidate's comfort zone by discussing systems they built in the past."
+  },
+  {
+   "sec": 958,
+   "point": "Coding interviews should focus on translating high-level design into working products rather than relying on abstract whiteboard puzzles."
+  },
+  {
+   "sec": 1090,
+   "point": "Cultural fit should be evaluated based on shared values and decision-making rather than superficial traits or personal likability."
+  },
+  {
+   "sec": 1344,
+   "point": "Interviewers must also sell the company to top candidates by showcasing real engineering challenges and values."
+  }
+ ],
+ "takeaways": [
+  "Define concrete job requirements and skill levels before starting the interview process.",
+  "Use real-world engineering problems instead of generic data structure puzzles or brainteasers.",
+  "Evaluate cultural fit by observing how candidates make technical decisions during problem-solving."
+ ],
+ "tags": [
+  "career",
+  "engineering culture",
+  "hiring",
+  "interviewing",
+  "recruitment",
+  "software engineering"
+ ],
+ "technologies": [
+  "JavaScript",
+  "React",
+  "Scala",
+  "Java"
+ ],
+ "questions": [
+  "How can engineering teams design better technical interview questions that reflect real-world work?",
+  "What is the best way to evaluate a candidate's cultural fit without falling into bias?",
+  "How can interviewers effectively sell their company and attract top engineering talent during the interview?"
+ ],
+ "id": "2019/40-xMk4V2pvWVQ",
+ "year": 2019,
+ "title": "C̶r̶a̶c̶k̶i̶n̶g̶ Fixing the coding interview",
+ "speaker": "Omri Fima & Yossi Shmueli",
+ "youtube": "https://www.youtube.com/watch?v=xMk4V2pvWVQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00196
+}

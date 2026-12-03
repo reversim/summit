@@ -1,0 +1,75 @@
+{
+ "summary": "This talk explores how software engineers can leverage Figma to design features end-to-end and bridge the gap between design and development. The speaker shares a personal journey of learning design out of necessity and explains why understanding design tools makes developers more effective. The audience learns core Figma concepts like auto layout, components, variants, and developer handoffs, including how to generate code from designs. Ultimately, the talk encourages developers to step out of their comfort zones and expand their technical capabilities.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 143,
+   "point": "The speaker discovered that the worlds of software design and development are very similar, allowing developers to apply their existing logic to design work."
+  },
+  {
+   "sec": 270,
+   "point": "The history of design software evolved from Photoshop and Illustrator to the rise of Figma as a cloud-based, collaborative design tool."
+  },
+  {
+   "sec": 516,
+   "point": "Developers should learn Figma to bring their own ideas to life, leverage their existing UX intuition, and collaborate more effectively with designers."
+  },
+  {
+   "sec": 850,
+   "point": "The design process consists of four main stages: wireframes, component design, handoff, and packaging."
+  },
+  {
+   "sec": 1041,
+   "point": "Auto layout in Figma functions similarly to CSS flexbox, ensuring designs remain robust and responsive when items are added or removed."
+  },
+  {
+   "sec": 1233,
+   "point": "Figma components, instances, and variants act like programming classes and variables, allowing for reusable and maintainable design systems."
+  },
+  {
+   "sec": 1483,
+   "point": "Prototypes in Figma allow developers to create interactive user flows between screens to simulate the final application behavior."
+  },
+  {
+   "sec": 1617,
+   "point": "Dev mode and external plugins can be used to inspect CSS properties and generate frontend code like React components directly from Figma designs."
+  }
+ ],
+ "takeaways": [
+  "Use auto layout in Figma to create robust and flexible UI designs that translate well into CSS flexbox.",
+  "Treat design elements like components and variants as you would code classes and properties to maintain scalability.",
+  "Build interactive prototypes to clearly communicate user flows and application behavior before writing code.",
+  "Utilize developer mode and code generation plugins to inspect styles and jumpstart frontend implementation."
+ ],
+ "tags": [
+  "css flexbox",
+  "design systems",
+  "developer workflow",
+  "figma",
+  "frontend development",
+  "ux design"
+ ],
+ "technologies": [
+  "Figma",
+  "JavaScript",
+  "WebGL",
+  "CSS",
+  "React",
+  "TypeScript",
+  "VS Code"
+ ],
+ "questions": [
+  "How can software engineers benefit from learning Figma?",
+  "How do Figma's auto layout and components map to frontend development concepts like flexbox and classes?",
+  "Can Figma automatically generate production-ready code from UI designs?"
+ ],
+ "id": "2024/25-uHj5e7Hmfeo",
+ "year": 2024,
+ "title": "Figma for Engineers",
+ "speaker": "Omer Shlifka Gurvitz",
+ "youtube": "https://www.youtube.com/watch?v=uHj5e7Hmfeo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00275
+}

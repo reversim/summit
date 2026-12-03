@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker presents a retrospective on a decade of microservices adoption in the software industry, exploring what teams got right and where they fell short. The main argument is that microservices are primarily a tool for organizational scaling and minimizing inter-team synchronization costs, rather than a purely technical silver bullet. The audience learns about the core principles of decoupled systems, the importance of respecting distributed systems physics, and the value of adopting event-driven architectures.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 153,
+   "point": "The primary reasons organizations adopt microservices are developer velocity, scaling capabilities, and system resilience."
+  },
+  {
+   "sec": 473,
+   "point": "The fundamental driver for microservices is actually organizational scaling and managing inter-team dependencies."
+  },
+  {
+   "sec": 787,
+   "point": "The industry successfully learned that small codebases, small interfaces, and low coupling are beneficial."
+  },
+  {
+   "sec": 911,
+   "point": "In practice, companies rarely use polyglot stacks extensively, usually consolidating into a small handful of backend languages."
+  },
+  {
+   "sec": 1221,
+   "point": "The software industry often fails to respect the physics of distributed systems, such as the CAP theorem and concurrency challenges."
+  },
+  {
+   "sec": 1348,
+   "point": "Observability is an absolute requirement for managing the complexity of distributed microservices."
+  },
+  {
+   "sec": 1534,
+   "point": "Adopting an event-driven architecture helps simplify service interactions, state management, and scalability."
+  },
+  {
+   "sec": 1789,
+   "point": "Engineers should focus on learning fundamental architectural principles rather than getting bogged down in implementation details."
+  }
+ ],
+ "takeaways": [
+  "Design system boundaries to match organizational scaling needs and reduce synchronization overhead.",
+  "Study distributed systems theory and the physics of concurrency before designing microservice architectures.",
+  "Embrace event-driven design, event sourcing, and eventual consistency instead of forcing traditional atomic transactions."
+ ],
+ "tags": [
+  "architecture",
+  "devops",
+  "distributed systems",
+  "event-driven",
+  "microservices",
+  "observability",
+  "organizational scale"
+ ],
+ "technologies": [
+  "Kafka",
+  "Kubernetes",
+  "gRPC",
+  "Thrift"
+ ],
+ "questions": [
+  "Why do organizations adopt microservices from an organizational perspective rather than a purely technical one?",
+  "How does event sourcing and eventual consistency replace traditional atomic database transactions in distributed systems?",
+  "What are the core principles developers should focus on instead of framework implementation details?"
+ ],
+ "id": "2019/19-cR0d0hIpkxI",
+ "year": 2019,
+ "title": "Microservices: A retrospective",
+ "speaker": "Tomer Gabel",
+ "youtube": "https://www.youtube.com/watch?v=cR0d0hIpkxI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0024
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "This lighthearted and humorous talk explores the ego and mindset of software developers through a musical performance. The speakers playfully examine the exaggerated self-confidence and perceived superiority that some programmers feel regarding their code, design patterns, and commits. Through a series of comedic vignettes, the audience learns to laugh at common developer archetypes and the delicate dynamics of code reviews and production bugs. Ultimately, the performance serves as a satirical mirror reflecting the humorous side of software engineering culture.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speakers introduce the premise of exploring the inner, overly confident programmer that lives inside many developers."
+  },
+  {
+   "sec": 67,
+   "point": "The speakers perform a song about a developer who believes their variable naming and design patterns make them infallible."
+  },
+  {
+   "sec": 129,
+   "point": "A humorous scenario is presented where a developer dismisses a production bug alert because of their supposedly superior commits."
+  },
+  {
+   "sec": 190,
+   "point": "The song continues with a satirical take on a developer opening their laptop during a conference keynote and coding instead of listening."
+  },
+  {
+   "sec": 250,
+   "point": "The speakers lead the audience in an interactive sing-along emphasizing the mantra that their commits are always good."
+  }
+ ],
+ "takeaways": [
+  "Maintain a sense of humor about developer ego and overconfidence.",
+  "Recognize the importance of accepting code reviews and feedback gracefully.",
+  "Enjoy the cultural and lighter side of software engineering community events."
+ ],
+ "tags": [
+  "code quality",
+  "developer culture",
+  "humor",
+  "software engineering",
+  "team dynamics"
+ ],
+ "technologies": [
+  "Xbox"
+ ],
+ "questions": [
+  "How should developers handle ego clashes during code reviews?",
+  "What is the impact of overconfidence on team collaboration in software engineering?"
+ ],
+ "id": "2018/44-1NUZGrzYBM8",
+ "year": 2018,
+ "title": "A ballad to a programmer (בלדה למתכנת)",
+ "speaker": "Yoni Tsafir & Iftach Bar",
+ "youtube": "https://www.youtube.com/watch?v=1NUZGrzYBM8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00084
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares practical advice and lessons learned from organizing an open-source conference, drawing from recent experiences. The talk highlights key challenges such as choosing an accessible venue, managing unexpected costs, and effectively securing sponsorships. Furthermore, the speaker emphasizes the importance of teamwork, relying on volunteers, and utilizing community engagement to make the event a success.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "The speaker joined the organizing team of an annual open-source conference to help grow and develop the event."
+  },
+  {
+   "sec": 150,
+   "point": "Choosing a venue in a city where no organizers are locally based creates logistical hurdles and requires excessive travel."
+  },
+  {
+   "sec": 350,
+   "point": "Hidden costs, such as cleaning fees and overtime charges from the venue, must be uncovered and budgeted early."
+  },
+  {
+   "sec": 410,
+   "point": "Conference budgets can be fully covered through ticket sales and corporate sponsorships."
+  },
+  {
+   "sec": 470,
+   "point": "Understanding what sponsors want, such as recruitment and brand visibility, is vital for successful fundraising."
+  },
+  {
+   "sec": 710,
+   "point": "Organizing a conference alone while working full-time is overwhelming and requires building a dedicated team."
+  },
+  {
+   "sec": 770,
+   "point": "Relying on volunteers means tasks may take longer, so diversifying team skills and outsourcing web design can save energy."
+  },
+  {
+   "sec": 890,
+   "point": "Conferences are essential for bringing open-source communities together and fostering cross-pollination between projects."
+  }
+ ],
+ "takeaways": [
+  "Always pick a venue that is physically close to at least some of the core organizers to simplify logistics.",
+  "Identify hidden venue costs, such as overtime and cleaning fees, well in advance of the event.",
+  "Align your sponsorship packages with the goals of the companies you are pitching, such as hiring or brand promotion.",
+  "Do not try to organize a conference alone; build a reliable team of volunteers and outsource specialized tasks like web design if necessary."
+ ],
+ "tags": [
+  "community building",
+  "event management",
+  "logistics",
+  "open source",
+  "sponsorships",
+  "volunteering"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can you secure and manage corporate sponsorships for a community-driven tech conference?",
+  "What are the main logistical pitfalls to avoid when choosing a venue for an open-source event?",
+  "How do you effectively manage volunteers and divide tasks when organizing a tech conference?"
+ ],
+ "id": "2016/32-upE95kiCg90",
+ "year": 2016,
+ "title": "Open Source / Organizing an open-source conference and living to tell the tale",
+ "speaker": "Tomer Brisker",
+ "youtube": "https://www.youtube.com/watch?v=upE95kiCg90",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00134
+}

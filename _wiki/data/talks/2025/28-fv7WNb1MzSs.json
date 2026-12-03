@@ -1,0 +1,58 @@
+{
+ "summary": "The speaker shares a humorous and reflective analysis of modern dating through the lens of data analytics. By treating dating apps as a funnel with metrics like conversion rates and response times, the talk explores whether love can truly be optimized. Ultimately, the speaker reveals that the data was fabricated, offering a deeper insight into the limitations of being purely data-driven in both business and personal life. The audience learns that having data does not automatically make it useful or meaningful for complex human experiences.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces a dataset derived from dating apps, analyzing swipe statistics and selectivity."
+  },
+  {
+   "sec": 62,
+   "point": "Conversion rates and response times on dating apps change drastically based on intent and message personalization."
+  },
+  {
+   "sec": 123,
+   "point": "Analyzing dating as a funnel requires defining clear key performance indicators, though love is notoriously difficult to measure."
+  },
+  {
+   "sec": 184,
+   "point": "A good KPI must be relevant, sensitive, and close to real-time action."
+  },
+  {
+   "sec": 184,
+   "point": "The speaker confesses that the entire dataset was made up, illustrating that not every problem should be solved with statistics."
+  },
+  {
+   "sec": 246,
+   "point": "Just because data is available does not mean it is important or that it should drive decision-making."
+  }
+ ],
+ "takeaways": [
+  "Define clear and relevant KPIs before attempting to optimize any process.",
+  "Recognize that having access to data does not mean the data is valuable or appropriate for the decision at hand.",
+  "Avoid over-relying on data analytics for complex human interactions and relationships."
+ ],
+ "tags": [
+  "analytics",
+  "data analysis",
+  "decision making",
+  "metrics",
+  "mindset"
+ ],
+ "technologies": [
+  "Excel"
+ ],
+ "questions": [
+  "How do you determine if a KPI is actually relevant and effective?",
+  "When should decision-makers choose intuition over data-driven approaches?"
+ ],
+ "id": "2025/28-fv7WNb1MzSs",
+ "year": 2025,
+ "title": "Dating Analysis",
+ "speaker": "Efrat Aran",
+ "youtube": "https://www.youtube.com/watch?v=fv7WNb1MzSs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

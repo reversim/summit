@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores the practical implementation of micro frontends and the architectural challenges of scaling frontend applications alongside backend systems. The speaker details how treating frontends as modular services rather than UI reflections allows teams to work autonomously and achieve continuous delivery. By adopting reactive microservice patterns and leveraging open-source tooling, organizations can establish clear API contracts and robust communication between independent modules. The audience learns how to design scalable frontend architectures that mirror backend microservice principles.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 88,
+   "point": "The organization decided to build a frontend development platform for micro frontends instead of rewriting their monolithic application from scratch."
+  },
+  {
+   "sec": 155,
+   "point": "Transitioning to vertical feature teams requires changing how systems are planned, moving away from designing based solely on the UI."
+  },
+  {
+   "sec": 341,
+   "point": "Micro frontends should be structured as independent modules containing internal logic and web components used strictly to interface with the DOM."
+  },
+  {
+   "sec": 465,
+   "point": "Relying on direct asynchronous function calls or event buses for inter-module communication creates tight coupling and messy code."
+  },
+  {
+   "sec": 671,
+   "point": "The team adopted an open-source reactive microservices framework to abstract communication and enable continuous delivery in the frontend."
+  },
+  {
+   "sec": 859,
+   "point": "Proxies allow micro frontends to communicate directly through clean JavaScript APIs without routing everything through the backend."
+  },
+  {
+   "sec": 1491,
+   "point": "A dedicated sandbox and tooling environment is essential for developers to interact with APIs and visualize UI components in isolation."
+  }
+ ],
+ "takeaways": [
+  "Design micro frontends around business domains and APIs rather than UI layouts to ensure loose coupling.",
+  "Establish clear service contracts and proxies to handle inter-module communication cleanly without shared state.",
+  "Leverage reactive microservice paradigms to achieve true autonomy and continuous delivery across frontend teams."
+ ],
+ "tags": [
+  "architecture",
+  "continuous delivery",
+  "javascript",
+  "micro frontends",
+  "microservices",
+  "scalability"
+ ],
+ "technologies": [
+  "JavaScript",
+  "TypeScript",
+  "Node.js",
+  "React",
+  "Angular",
+  "Vue.js",
+  "Docker",
+  "Kubernetes"
+ ],
+ "questions": [
+  "How can independent frontend teams communicate without creating tight coupling between modules?",
+  "What are the architectural benefits of treating frontend modules like backend microservices?",
+  "How do you manage continuous delivery and testing in a micro frontend ecosystem?"
+ ],
+ "id": "2018/13-wRiIXm-Z2ck",
+ "year": 2018,
+ "title": "Micro Frontends Architecture & in practice",
+ "speaker": "Idan Levin",
+ "youtube": "https://www.youtube.com/watch?v=wRiIXm-Z2ck",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00235
+}

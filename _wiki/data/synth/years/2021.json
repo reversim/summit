@@ -1,0 +1,98 @@
+{
+ "overview": "The 2021 Reversim Summit program focused on a wide spectrum of software engineering challenges, spanning frontend architecture, memory management, system resiliency, developer culture, and AI. What stands out compared to a typical software conference of that time is its heavy emphasis on community-driven topics, creative engineering side-projects like board games and digital art, deep dives into historical reverse engineering, and frank discussions on organizational psychology, team dynamics, and open-source maintenance.",
+ "themes": [
+  {
+   "name": "Architecture, Scaling, and Reliability",
+   "description": "Talks in this theme explore how to build resilient systems, handle complex migrations, and manage trade-offs when scaling architectures.",
+   "talks": [
+    "2021/02-dEjeS2avtis",
+    "2021/12-Fi-jIiI6IM0",
+    "2021/13-VIJmFlkUVMU",
+    "2021/15-ZeE-JxMZDLk",
+    "2021/16-OdcOH78KLaM",
+    "2021/22-1_MDwZVh99o",
+    "2021/35-0q74ehl0AXI"
+   ]
+  },
+  {
+   "name": "Frontend and Web Technologies",
+   "description": "These sessions focus on modern web development, browser-based IDEs, memory management in JavaScript, and novel UI rendering techniques.",
+   "talks": [
+    "2021/03-ym_U2Nm6qXM",
+    "2021/04-zcKnUhlyC2s",
+    "2021/05-QolZN1oxI3Q",
+    "2021/06-XwV9H3_m4lY",
+    "2021/09-qNn01T1xV8o",
+    "2021/21-FyUrfol7EMw",
+    "2021/49-uKJ1O5iRyRc",
+    "2021/53-NyKBy1suyWo"
+   ]
+  },
+  {
+   "name": "Low-Level Systems, Performance, and Security",
+   "description": "This theme covers hardware acceleration, memory management, reverse engineering, and securing pipelines and edge environments.",
+   "talks": [
+    "2021/07-EX-cYcThGK4",
+    "2021/08-If_544UO3fw",
+    "2021/14-0EgZrL7hxSM",
+    "2021/23-HQiCPwfBWwQ",
+    "2021/27-Y-LCKNytF1k",
+    "2021/28-ItmGvSG3juc",
+    "2021/29-98u9t2CC-UQ",
+    "2021/30-Qa-UfhkflIM",
+    "2021/41-nf63PkCeUjA",
+    "2021/54-abyNOiFsKro",
+    "2021/55-p9QDGERkyyo"
+   ]
+  },
+  {
+   "name": "Artificial Intelligence and Data Science",
+   "description": "Presentations detail machine learning optimization, active learning strategies, NLP, spatial data, and data visualization tools.",
+   "talks": [
+    "2021/32-SdSqQMwgw_4",
+    "2021/33-wlRLI1J-nFs",
+    "2021/37-eOxBcxiwAEE",
+    "2021/42-8FzwxGqYQzM",
+    "2021/50-6izoHMO0Bmw",
+    "2021/51-eq8TmKBLVAI",
+    "2021/56-BgfRs3oG2nw",
+    "2021/57-9K4ZulR_7Ew"
+   ]
+  },
+  {
+   "name": "Team Dynamics, Culture, and Leadership",
+   "description": "These talks highlight career progression, code reviews, organizational friction, open-source maintenance, and team building.",
+   "talks": [
+    "2021/01-Tks5rdJnAmM",
+    "2021/10-q_tBjaKlDPI",
+    "2021/11-VLojgjqSNnE",
+    "2021/17-81UAsPwhdO4",
+    "2021/18-jS6FxOteQdI",
+    "2021/19-s2g9Kz6-Vq4",
+    "2021/20-YReY_xpdo78",
+    "2021/31-WIOZDQY71AY",
+    "2021/34-iUyJv4B-_M0",
+    "2021/36-PX6vj6va7XA",
+    "2021/38-4cCluLk4Ni4",
+    "2021/39-FlCP2zWThpI",
+    "2021/40-Iwak9NA8tI8",
+    "2021/43-zlnwoaABKQ0",
+    "2021/45-ItkOWUF90bg",
+    "2021/58-To7w_jVOcLw"
+   ]
+  },
+  {
+   "name": "Developer Tools, Debugging, and Growth",
+   "description": "The theme focuses on practical developer utilities, observability, testing methodologies, and growth marketing strategies.",
+   "talks": [
+    "2021/24-BC-fBhvExlM",
+    "2021/25-tLc0OGrNRbI",
+    "2021/26-mrYfZVsjXFs",
+    "2021/44--vvkDmEc2wY",
+    "2021/48-ud4aKKRjoyw",
+    "2021/52-ahGLUdW3cqk"
+   ]
+  }
+ ],
+ "start_here": []
+}

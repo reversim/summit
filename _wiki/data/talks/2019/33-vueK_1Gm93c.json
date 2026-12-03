@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares a chaotic real-life story of a protracted production incident that stretched deep into the night due to complex permission and deployment issues. Throughout the ordeal, the team made several procedural missteps, such as bypassing the incident manager, performing risky manual database fixes while sleep-deprived, and making unverified commitments to stakeholders. The audience learns valuable lessons about incident response discipline, knowing when to call it a night, and sticking to established protocols. Ultimately, the experience led to improved team ownership and a refined post-mortem process.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 327,
+   "point": "A complex deployment involving a new access control service led to customer tickets regarding environment editing issues on Monday afternoon."
+  },
+  {
+   "sec": 388,
+   "point": "The team and support bypassed standard escalation procedures, creating Slack channels and managing status pages outside of their designated roles."
+  },
+  {
+   "sec": 524,
+   "point": "The team decided to push a code fix rather than a rollback, successfully closing the incident and leaving the office by 8:10 PM."
+  },
+  {
+   "sec": 591,
+   "point": "Past midnight, a similar UI permission bug surfaced, which was mistakenly treated as a critical outage rather than a standard bug."
+  },
+  {
+   "sec": 726,
+   "point": "Exhausted and lacking an incident manager, the speaker made the poor decision to manually edit permissions directly in the production database."
+  },
+  {
+   "sec": 791,
+   "point": "Pressured by customer success regarding a sensitive client, the speaker made a hasty commitment to fix the issue the following day after a sleepless night."
+  },
+  {
+   "sec": 868,
+   "point": "The team conducted thorough post-mortems with customer success and product management to update procedures and clarify responsibilities."
+  }
+ ],
+ "takeaways": [
+  "Stick strictly to established incident response plans and avoid making up new processes under pressure.",
+  "Always consider performing a rollback or revert first before attempting complex production fixes.",
+  "Recognize when you are too exhausted to continue and choose to stop for the night rather than risking manual database changes.",
+  "Never make concrete commitments to action items during a high-stress incident without consulting others."
+ ],
+ "tags": [
+  "deployment",
+  "engineering culture",
+  "incident response",
+  "on call",
+  "post mortem",
+  "production debugging"
+ ],
+ "technologies": [
+  "PagerDuty",
+  "Status Page",
+  "Slack",
+  "Grafana"
+ ],
+ "questions": [
+  "When should a development team choose a rollback over deploying a hotfix during an incident?",
+  "How can organizations prevent support and engineering teams from overstepping their defined incident management roles?",
+  "What are the best practices for handling critical production bugs late at night without compromising safety?"
+ ],
+ "id": "2019/33-vueK_1Gm93c",
+ "year": 2019,
+ "title": "Nothing Good Ever Happens After 2am",
+ "speaker": "Daniel Korn",
+ "youtube": "https://www.youtube.com/watch?v=vueK_1Gm93c",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00169
+}

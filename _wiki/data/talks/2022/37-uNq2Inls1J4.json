@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores the concept of cognitive load in software engineering and how it impacts developers' daily lives and productivity. The speaker breaks down cognitive load into intrinsic and extrinsic types, explaining how multitasking and constant interruptions drain mental capacity. Finally, the speaker provides practical strategies, such as eliminating distractions, planning ahead, and matching tasks to expertise levels, to protect code quality and mental well-being.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "Developers often experience high cognitive load when managing production bugs alongside personal distractions."
+  },
+  {
+   "sec": 71,
+   "point": "Trying to learn too many technologies at once during a project leads to total mental overload and constant context switching."
+  },
+  {
+   "sec": 132,
+   "point": "Cognitive load is divided into intrinsic load, which is the inherent difficulty of a task, and extrinsic load, which comes from trying to handle too much at once."
+  },
+  {
+   "sec": 194,
+   "point": "Step zero to reducing cognitive load is resolving architectural and design discussions in advance rather than leaving them to the last minute."
+  },
+  {
+   "sec": 194,
+   "point": "Eliminating interruptions by turning off notifications and blocking focus time is critical because every context switch takes 23 minutes to recover from."
+  },
+  {
+   "sec": 194,
+   "point": "Building a clear, detailed plan and breaking tasks down into appropriate difficulty levels prevents frustration and cognitive overload."
+  },
+  {
+   "sec": 194,
+   "point": "Multitasking is a myth; focusing on one task at a time is the only effective way to achieve deep work and flow."
+  }
+ ],
+ "takeaways": [
+  "Block dedicated focus time in your calendar and eliminate interruptions to avoid costly context switches.",
+  "Plan your projects thoroughly and handle design decisions and naming conventions ahead of time.",
+  "Use batch processing for administrative tasks like emails and messaging rather than doing them continuously.",
+  "Avoid multitasking and focus on completing one task at a time."
+ ],
+ "tags": [
+  "cognitive load",
+  "deep work",
+  "focus",
+  "productivity",
+  "software engineering",
+  "time management"
+ ],
+ "technologies": [
+  "Android",
+  "Java",
+  "Firebase"
+ ],
+ "questions": [
+  "How does cognitive load affect software development and productivity?",
+  "What is the difference between intrinsic and extrinsic cognitive load?",
+  "What are practical techniques to minimize distractions and avoid multitasking during the workday?"
+ ],
+ "id": "2022/37-uNq2Inls1J4",
+ "year": 2022,
+ "title": "Protect Your Code From Cognitive Load",
+ "speaker": "Guy Erez",
+ "youtube": "https://www.youtube.com/watch?v=uNq2Inls1J4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00119
+}

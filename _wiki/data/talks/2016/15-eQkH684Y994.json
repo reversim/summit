@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker argues that the traditional concept of work-life balance is outdated and creates a false, depressing dichotomy between work and life. Instead, work should be viewed simply as one component of a holistic life pie that includes personal, social, and spiritual dimensions. The audience learns to reject letting employers dictate their schedule and to actively map and invest time in all areas of life to prevent burnout and achieve long-term success.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The traditional separation between work hours and personal time has blurred due to modern mobile technology."
+  },
+  {
+   "sec": 90,
+   "point": "The term work-life balance implies that work is inherently bad and life is good, which creates a depressing rhetoric."
+  },
+  {
+   "sec": 90,
+   "point": "People should not leave the design of their life path entirely in the hands of corporations and employers."
+  },
+  {
+   "sec": 167,
+   "point": "Ignoring important non-work aspects of life leads directly to stress, burnout, and reduced career longevity."
+  },
+  {
+   "sec": 239,
+   "point": "Life should be viewed as a pie divided into multiple slices, including career, hobbies, family, and health."
+  },
+  {
+   "sec": 239,
+   "point": "Fulfilling all life slices does not require massive events or waiting until retirement, but rather intentional small steps starting today."
+  }
+ ],
+ "takeaways": [
+  "View work as an integrated part of life rather than an opposing force to it.",
+  "Map out the 4 to 5 most important areas of your life outside of work and actively dedicate time to them.",
+  "Take personal responsibility for your schedule and well-being instead of relying on corporate perks or employer boundaries."
+ ],
+ "tags": [
+  "burnout",
+  "career growth",
+  "lifestyle",
+  "mental health",
+  "productivity",
+  "work-life balance"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software developers maintain boundaries and personal lives when working in demanding tech environments?",
+  "What strategies help prevent burnout while sustaining high performance in a long-term tech career?"
+ ],
+ "id": "2016/15-eQkH684Y994",
+ "year": 2016,
+ "title": "Get a life - Rethinking work life balance",
+ "speaker": "Michal Brosh",
+ "youtube": "https://www.youtube.com/watch?v=eQkH684Y994",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00101
+}

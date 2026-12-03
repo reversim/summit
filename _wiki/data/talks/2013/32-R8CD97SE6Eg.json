@@ -1,0 +1,73 @@
+{
+ "summary": "The talk explores how to establish a rigorous, iterative development workflow for configuration management and infrastructure using Vagrant and Puppet. The speaker demonstrates how to build isolated sandboxes, manage complex software dependencies, and package software cleanly without polluting host machines. Through practical examples, the audience learns how to treat operations work as software development, making infrastructure repeatable and shareable.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 63,
+   "point": "Introduction to Vagrant as a command-line tool for managing lightweight virtual machine boxes."
+  },
+  {
+   "sec": 125,
+   "point": "Spinning up a Vagrant box and understanding shared folders between the host and guest machines."
+  },
+  {
+   "sec": 379,
+   "point": "Configuring Vagrant environments using the Vagrantfile and integrating Puppet for automated provisioning."
+  },
+  {
+   "sec": 648,
+   "point": "Introducing an open-source tool created to solve dependency management, standard layout, and development workflows for Ops."
+  },
+  {
+   "sec": 1298,
+   "point": "Advanced use cases such as managing local development environments and multi-node clusters like Storm."
+  },
+  {
+   "sec": 1558,
+   "point": "Building software packages using FPM and standardizing the build process inside the development sandbox."
+  },
+  {
+   "sec": 2342,
+   "point": "Writing custom Vagrant extensions using middleware to implement local DNS resolution for virtual machines."
+  }
+ ],
+ "takeaways": [
+  "Treat infrastructure code as software development by using proper dependency management and project structures.",
+  "Use lightweight virtual machine sandboxes to test configuration changes without polluting the host machine.",
+  "Automate the packaging and provisioning lifecycle to make local environments easily reproducible."
+ ],
+ "tags": [
+  "automation",
+  "dependency management",
+  "devops",
+  "infrastructure as code",
+  "puppet",
+  "vagrant",
+  "virtualization"
+ ],
+ "technologies": [
+  "Vagrant",
+  "Puppet",
+  "Ruby",
+  "VirtualBox",
+  "Ubuntu",
+  "CentOS",
+  "Storm",
+  "Zookeeper",
+  "Nginx"
+ ],
+ "questions": [
+  "How can I set up an iterative development workflow for Puppet or Chef instead of testing directly on staging servers?",
+  "How do I manage complex dependencies and multi-node clusters locally using Vagrant?",
+  "How can I write custom Vagrant extensions or plugins to handle custom networking and DNS?"
+ ],
+ "id": "2013/32-R8CD97SE6Eg",
+ "year": 2013,
+ "title": "Vagrant and Puppet, your ops sketching board",
+ "speaker": "Ronen Narkis",
+ "youtube": "https://www.youtube.com/watch?v=R8CD97SE6Eg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00293
+}

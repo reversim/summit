@@ -1,0 +1,53 @@
+{
+ "summary": "The speaker shares a personal quarantine project where they learned electronics to display live Grafana dashboards inside a vintage arcade cabinet. To achieve this, the speaker integrated a small single-board computer with a replacement screen and wired the original arcade buttons. The talk encourages developers to take on unconventional hardware projects to learn new skills outside their comfort zone. Overall, the audience learns how breaking down an intimidating physical computing project into smaller tasks makes it manageable.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces a quarantine project to display monitoring graphs inside a retro arcade machine."
+  },
+  {
+   "sec": 60,
+   "point": "The speaker decides to use a small, beginner-friendly single-board computer connected to the internet as the brain of the project."
+  },
+  {
+   "sec": 169,
+   "point": "To bypass complex original display protocols, the speaker purchases a compatible modern screen with vendor-provided documentation and a Python library."
+  },
+  {
+   "sec": 263,
+   "point": "After learning basic soldering via online tutorials and wiring all the components, the functional arcade machine successfully displays the monitoring graphs."
+  }
+ ],
+ "takeaways": [
+  "Break down large, intimidating projects into smaller, manageable tasks.",
+  "Do not hesitate to learn new physical skills like soldering through online tutorials.",
+  "Embrace working outside your professional comfort zone for fun and learning."
+ ],
+ "tags": [
+  "diy",
+  "hardware",
+  "hobby projects",
+  "learning",
+  "monitoring"
+ ],
+ "technologies": [
+  "Raspberry Pi",
+  "Grafana",
+  "Python"
+ ],
+ "questions": [
+  "How can I integrate physical hardware with software monitoring tools?",
+  "What is a good approach for tackling a hobby electronics project with no prior experience?",
+  "How do you interface modern displays with single-board computers?"
+ ],
+ "id": "2025/07-6olanhgSjAk",
+ "year": 2025,
+ "title": "Hacking the quarantine with a Raspberry Pi & Electronics",
+ "speaker": "Yonatan Mevorach",
+ "youtube": "https://www.youtube.com/watch?v=6olanhgSjAk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00082
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "This talk explores why great innovative ideas face initial rejection and how software engineers can overcome this resistance. The speaker illustrates through historical examples that even industry giants and experts frequently dismiss groundbreaking inventions due to inherent risks. The audience learns that persuasion is a gradual process requiring empathy towards stakeholders' fears and interests rather than viewing them as simply close-minded. Ultimately, the speaker argues that embracing organizational dynamics and politics is essential for driving impactful technical changes.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Even the most advanced technology companies and brilliant minds throughout history have historically rejected great ideas and inventions."
+  },
+  {
+   "sec": 74,
+   "point": "Rejection of new concepts is a natural human reaction to risk and is not limited to software engineering or science."
+  },
+  {
+   "sec": 141,
+   "point": "People do not necessarily oppose the idea itself, but rather the perceived financial, professional, or social risks associated with it."
+  },
+  {
+   "sec": 207,
+   "point": "Convincing others is a long process that involves understanding individual fears and interests and tailoring the message accordingly."
+  },
+  {
+   "sec": 274,
+   "point": "Engineers must embrace workplace dynamics and strategic communication as a legitimate part of their professional toolbox to achieve impact."
+  }
+ ],
+ "takeaways": [
+  "Acknowledge and validate the underlying fears and risks that stakeholders see in your proposals.",
+  "Tailor your pitch to address the specific interests and goals of each decision-maker individually before group meetings.",
+  "View organizational navigation and communication as a core professional skill rather than dirty politics."
+ ],
+ "tags": [
+  "career growth",
+  "communication",
+  "influence",
+  "innovation",
+  "stakeholder management"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers effectively pitch unconventional technical ideas to management?",
+  "Why do experienced managers often reject good architectural or product proposals?",
+  "How can developers navigate internal politics authentically without feeling manipulative?"
+ ],
+ "id": "2017/26-b2RbssB8L-I",
+ "year": 2017,
+ "title": "The Greatest Success Stories in History - are Inventions that Almost didn’t Exist",
+ "speaker": "Jenny Abramov",
+ "youtube": "https://www.youtube.com/watch?v=b2RbssB8L-I",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00096
+}

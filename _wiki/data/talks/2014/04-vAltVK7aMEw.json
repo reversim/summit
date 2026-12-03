@@ -1,0 +1,59 @@
+{
+ "summary": "This talk explores how software engineers can reduce costly context-switches and improve memory retention using spaced repetition. The speaker explains how the brain's cache works similarly to computer memory and how forgetting frequent commands or syntax breaks workflow. By adopting flashcard software like Anki for technical learning, developers can memorize shortcuts, syntax, and nuances efficiently. The audience learns a practical, daily habit of creating and reviewing personalized flashcards to boost productivity.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "Developers frequently forget common commands, syntax, or library names, leading to costly context-switches and broken workflows."
+  },
+  {
+   "sec": 81,
+   "point": "Spaced repetition algorithms and tools like Anki can optimize the intervals at which information is presented to improve long-term retention."
+  },
+  {
+   "sec": 153,
+   "point": "Developers can create custom flashcards for programming symbols, OS commands, and keyboard shortcuts to save time."
+  },
+  {
+   "sec": 216,
+   "point": "Building personal flashcards helps master subtle nuances and semantic differences between similar-looking code constructs."
+  },
+  {
+   "sec": 276,
+   "point": "Practicing with Anki for just five minutes a day can build a sustainable habit that significantly increases personal knowledge retention."
+  }
+ ],
+ "takeaways": [
+  "Use spaced repetition software to memorize programming syntax, keyboard shortcuts, and frequently used commands.",
+  "Build your own flashcards rather than using generic ones to ensure relevance to your daily work.",
+  "Dedicate a few minutes every day to review flashcards as a routine habit to maintain your mental cache."
+ ],
+ "tags": [
+  "best practices",
+  "learning",
+  "memory",
+  "productivity",
+  "tools",
+  "workflow"
+ ],
+ "technologies": [
+  "Anki",
+  "Google",
+  "Stack Overflow",
+  "Chrome"
+ ],
+ "questions": [
+  "How can software developers stop forgetting frequently used commands and syntax?",
+  "What is spaced repetition and how does it apply to technical learning?",
+  "How can tools like Anki be integrated into a daily developer workflow?"
+ ],
+ "id": "2014/04-vAltVK7aMEw",
+ "year": 2014,
+ "title": "Ignites - How to Increase Your Brain's Cache Hits?",
+ "speaker": "Yaron Wittenstein",
+ "youtube": "https://www.youtube.com/watch?v=vAltVK7aMEw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

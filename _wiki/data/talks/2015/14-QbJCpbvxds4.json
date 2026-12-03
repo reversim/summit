@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker presents JTLocalize, an open-source iOS localization framework developed to solve the cumbersome and fragmented nature of traditional app localization. Through a rhyming presentation, the speaker explains how the built-in iOS localization tools create excessive files and maintenance overhead. The talk highlights how the new framework simplifies translation tracking using a single file, diff scripts, and server-side updates. Ultimately, the audience learns how to streamline the internationalization workflow for mobile apps.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces a game development startup that suddenly gained international downloads and faced localization challenges."
+  },
+  {
+   "sec": 71,
+   "point": "The native iOS internationalization approach uses scattered files and macros like NSLocalizedString, which introduces infrastructure overhead."
+  },
+  {
+   "sec": 142,
+   "point": "Managing multiple localized files manually leads to heavy human error, messy diffs, and difficult iteration tracking."
+  },
+  {
+   "sec": 206,
+   "point": "The team decided to build and open-source their own framework to consolidate localization into a single, manageable file."
+  },
+  {
+   "sec": 206,
+   "point": "A custom preparation script generates a pending diff file containing only the strings that changed since the last version."
+  },
+  {
+   "sec": 275,
+   "point": "Translations can even be updated dynamically from a server, allowing for real-time fixes without pushing a new app version."
+  },
+  {
+   "sec": 275,
+   "point": "The framework is distributed via CocoaPods for easy installation."
+  }
+ ],
+ "takeaways": [
+  "Consolidate localization assets into a single file to reduce maintenance friction.",
+  "Use automated diff scripts to isolate only the newly changed strings that need translation.",
+  "Leverage server-side updates to fix translation errors quickly without releasing a new app version."
+ ],
+ "tags": [
+  "developer tools",
+  "ios",
+  "localization",
+  "mobile development",
+  "open source"
+ ],
+ "technologies": [
+  "iOS",
+  "CocoaPods"
+ ],
+ "questions": [
+  "How can I manage iOS localization files more efficiently without dealing with scattered strings files?",
+  "How does a diff-based approach simplify sending new text to translators?",
+  "Can mobile app translations be updated dynamically without an app store release?"
+ ],
+ "id": "2015/14-QbJCpbvxds4",
+ "year": 2015,
+ "title": "open source, JTLocalize - an iOS localization framework",
+ "speaker": "Matan Eilat",
+ "youtube": "https://www.youtube.com/watch?v=QbJCpbvxds4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00103
+}

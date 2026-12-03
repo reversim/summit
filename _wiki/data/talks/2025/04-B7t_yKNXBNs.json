@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker shares a personal side project where they used artificial intelligence to build an interactive chatbot based on Anne Frank's diary. Created on Holocaust Remembrance Day, the project aimed to preserve historical memory and give a voice to those who perished by allowing children to converse with the character in the first person. The speaker discusses the unexpected viral success of the application, generating thousands of conversations and deep emotional engagement from young users. Ultimately, the talk highlights how modern technology can serve as a bridge between the past and the present to foster empathy and remembrance.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces a personal connection to Holocaust remembrance and the initial idea of using AI to preserve historical memory as survivors pass away."
+  },
+  {
+   "sec": 81,
+   "point": "The speaker describes building an Anne Frank chatbot using her diary, a vector database, and modern web development tools."
+  },
+  {
+   "sec": 159,
+   "point": "The project launched overnight and quickly went viral, resulting in thousands of conversations and millions of tokens used within hours."
+  },
+  {
+   "sec": 220,
+   "point": "Children engaged in deeply emotional and personal dialogues with the chatbot, discussing fears, daily life, and hope."
+  },
+  {
+   "sec": 294,
+   "point": "The speaker concludes that technology should be used not only for efficiency and business, but also to preserve human memory, empathy, and hope."
+  }
+ ],
+ "takeaways": [
+  "AI can be leveraged in creative and emotional ways to preserve history and make educational content more engaging for younger generations.",
+  "Side projects built quickly over a single night can sometimes yield massive social impact and reach unexpected audiences.",
+  "Technology functions as a powerful bridge connecting historical archives directly to modern user experiences."
+ ],
+ "tags": [
+  "artificial intelligence",
+  "chatbot",
+  "empathy",
+  "historical preservation",
+  "side projects",
+  "social impact"
+ ],
+ "technologies": [
+  "Next.js",
+  "Vercel",
+  "OpenAI"
+ ],
+ "questions": [
+  "How can developers use vector databases and LLMs to create interactive historical archives?",
+  "What architectural considerations are needed when launching a viral AI side project with unexpected traffic spikes?"
+ ],
+ "id": "2025/04-B7t_yKNXBNs",
+ "year": 2025,
+ "title": "Building a Window to History: Talking to Anne Frank",
+ "speaker": "Alon Carmel",
+ "youtube": "https://www.youtube.com/watch?v=B7t_yKNXBNs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

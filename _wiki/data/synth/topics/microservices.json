@@ -1,0 +1,69 @@
+{
+ "overview": "The Reversim community approaches microservices and distributed systems as powerful tools for organizational scaling, developer autonomy, and continuous deployment, but warns that they are not a silver bullet. While breaking down bloated monolithic applications into independent services improves deployment velocity and minimizes inter-team synchronization costs, distributed systems introduce severe complexities such as network latency, data consistency challenges, and unexpected infrastructure costs. Success with microservices relies heavily on strong domain boundaries, robust automated testing, asynchronous event-driven communication, and a culture of trust and developer ownership.",
+ "evolution": "Talks on microservices evolved from early 2014 and 2015 discussions on breaking down monoliths using messaging queues and adopting cloud-native databases and Kafka, to 2016-2019 reflections on service boundaries, frontend micro-apps, and distributed systems physics. By 2020-2025, the community expanded its focus toward advanced patterns like distributed tracing and event sourcing, while increasingly critiquing the hidden infrastructure and financial costs associated with extreme service distribution.",
+ "themes": [
+  {
+   "name": "Breaking Down Monoliths",
+   "description": "Strategies and architectural patterns for migrating legacy monolithic applications into decoupled microservices or modular architectures without disrupting business operations.",
+   "talks": [
+    "2014/12-VPaKFBQxIBI",
+    "2015/23-AKuCYI7pKt0",
+    "2017/10-k16gXpiQNjc",
+    "2018/36-TK_u496ZE4Q"
+   ]
+  },
+  {
+   "name": "Event-Driven Architecture and Messaging",
+   "description": "Using asynchronous communication, message queues, and streaming platforms like Kafka to decouple services and handle high-scale data flows.",
+   "talks": [
+    "2015/16-fLLxGJNb8bY",
+    "2020/16-xcI06LHG1k4",
+    "2021/11-VLojgjqSNnE",
+    "2022/21-MqRL2vwRlJg"
+   ]
+  },
+  {
+   "name": "API Design and Integration",
+   "description": "Designing robust, developer-friendly APIs and integration layers while managing cross-cutting concerns, versioning, and alternative protocols.",
+   "talks": [
+    "2015/42-LBL1Zlnovk8",
+    "2018/17-4a8CM1vzjIs",
+    "2019/23-vnwovI3C3V8",
+    "2021/55-p9QDGERkyyo"
+   ]
+  },
+  {
+   "name": "Operational Complexities and Observability",
+   "description": "Addressing the challenges of distributed systems, such as debugging, telemetry, testing environments, and hidden infrastructure costs.",
+   "talks": [
+    "2016/19-R9CfZlbkd2g",
+    "2019/45-GXx2Fl2AtzA",
+    "2021/25-tLc0OGrNRbI",
+    "2025/54-n53OrKRjHUI"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some speakers emphasize building custom internal RPC frameworks and tooling for microservice communication, while others advocate for standardizing on event-driven streaming platforms or REST alternatives.",
+   "talks": [
+    "2015/16-fLLxGJNb8bY",
+    "2019/23-vnwovI3C3V8",
+    "2022/21-MqRL2vwRlJg"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/12-VPaKFBQxIBI",
+  "2019/19-cR0d0hIpkxI",
+  "2020/04-3DzAqfUcp-4"
+ ],
+ "related": [
+  "architecture",
+  "distributed-systems",
+  "scalability",
+  "devops",
+  "infrastructure"
+ ],
+ "n_talks": 49
+}

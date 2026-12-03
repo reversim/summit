@@ -1,0 +1,65 @@
+{
+ "overview": "Scalability at the Reversim Summit is approached not merely as a matter of adding hardware or following rigid theoretical rules like Big O notation, but as a holistic discipline encompassing architecture, caching, queuing theory, and operational resilience. The Reversim community consistently emphasizes that scaling requires careful management of trade-offs—such as consistency versus availability in distributed systems, or data freshness versus read speed in caching layers. Speakers repeatedly warn that quick fixes, over-engineered layers, and naive caching often mask underlying architectural flaws rather than solving them.",
+ "evolution": "Discussions on scalability evolved significantly from 2013, when early web infrastructure talks focused on basic monolith scaling, database indexing, and avoiding premature caching (2013/02-b-Lt5SI72cM, 2013/18-C5XRptocF90). By 2014 and 2015, the focus shifted heavily toward microservices, reactive programming, container orchestration with Docker, and distributed consensus (2014/10-78PApLdvOQo, 2014/12-VPaKFBQxIBI, 2015/02-9z8safOdyFE). In the late 2010s and early 2020s, talks matured into advanced operational practices, including chaos engineering, multi-tenant architectures, service mesh communication, and load-shedding mechanisms (2017/28-Jecwwd_xoiI, 2019/67-FEMf2prhZ-4, 2021/12-Fi-jIiI6IM0). By 2024 and 2025, engineering concerns had advanced to complex queuing dynamics, statistical percentile monitoring, fine-grained timeout and retry budgeting, and the application of foundational queuing theory over simple algorithmic complexity (2024/36-MVkIplMDDSk, 2025/15-PpF3gOQoRiQ, 2025/44-wGf2Y6wkESw).",
+ "themes": [
+  {
+   "name": "Caching and Data Optimization",
+   "description": "Explores strategies for effective caching, immutable assets, and managing storage bottlenecks across web applications and databases.",
+   "talks": [
+    "2013/02-b-Lt5SI72cM",
+    "2017/29-tgDpQUiykjg",
+    "2022/12-MKnc31NWIOs"
+   ]
+  },
+  {
+   "name": "Distributed Systems and Architecture",
+   "description": "Focuses on breaking down monolithic applications into microservices, managing distributed datastores, and navigating the CAP theorem.",
+   "talks": [
+    "2013/18-C5XRptocF90",
+    "2014/10-78PApLdvOQo",
+    "2014/12-VPaKFBQxIBI",
+    "2015/23-AKuCYI7pKt0"
+   ]
+  },
+  {
+   "name": "Resilience, Throttling, and Recovery",
+   "description": "Examines techniques for handling extreme traffic spikes, implementing automated throttling, managing timeouts, and recovering from failures.",
+   "talks": [
+    "2017/28-Jecwwd_xoiI",
+    "2024/24-teloyUxPAyc",
+    "2025/44-wGf2Y6wkESw"
+   ]
+  },
+  {
+   "name": "Queuing Theory and Real-World Performance",
+   "description": "Analyzes how real-world performance deviates from theoretical Big O bounds by applying queuing theory, statistical percentiles, and Little's law.",
+   "talks": [
+    "2019/04-aejjRzjGYOE",
+    "2024/36-MVkIplMDDSk",
+    "2025/15-PpF3gOQoRiQ"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "While some early scaling strategies advocate for removing application-level caches entirely to avoid complex invalidation and direct traffic straight to the database, other talks emphasize implementing sophisticated multi-tier caching and in-memory structures to reduce latency.",
+   "talks": [
+    "2013/02-b-Lt5SI72cM",
+    "2013/18-C5XRptocF90",
+    "2022/12-MKnc31NWIOs"
+   ]
+  }
+ ],
+ "start_here": [
+  "2013/18-C5XRptocF90",
+  "2014/10-78PApLdvOQo",
+  "2024/36-MVkIplMDDSk"
+ ],
+ "related": [
+  "architecture",
+  "microservices",
+  "distributed-systems",
+  "performance"
+ ],
+ "n_talks": 66
+}

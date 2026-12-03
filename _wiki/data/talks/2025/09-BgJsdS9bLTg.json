@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores strategies for optimizing the deployment costs of large language models and AI agents in production. The speaker shares a real-world case study of building a fraud detection agent to prevent account takeover attacks. By implementing techniques such as model cascading, semantic caching, history handling, and prompt compression, organizations can significantly reduce API and infrastructure expenses. The audience learns practical methodologies to maintain a positive return on investment when scaling generative AI projects.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 141,
+   "point": "The speaker introduces a generative AI agent project designed to simulate risk analysts and detect payment fraud."
+  },
+  {
+   "sec": 210,
+   "point": "Many generative AI projects fail to achieve a positive return on investment if cost management is ignored from the start."
+  },
+  {
+   "sec": 338,
+   "point": "Defining clear performance metrics such as precision, recall, latency, and throughput helps establish a good-enough threshold for model selection."
+  },
+  {
+   "sec": 477,
+   "point": "Implementing a model cascade or router allows simpler requests to be handled by cheaper models while routing complex tasks to advanced models."
+  },
+  {
+   "sec": 540,
+   "point": "Semantic caching stores previous questions and answers in a vector database to serve frequent queries without making external API calls."
+  },
+  {
+   "sec": 672,
+   "point": "Managing conversation history by trimming old turns or summarizing previous interactions prevents token counts from growing excessively."
+  },
+  {
+   "sec": 744,
+   "point": "Prompt compression libraries can shorten system prompts while preserving key instructions to reduce token volume."
+  },
+  {
+   "sec": 807,
+   "point": "Advanced techniques like model distillation and quantization can further optimize open-source models for production efficiency."
+  }
+ ],
+ "takeaways": [
+  "Establish clear performance metrics and cost constraints before starting any generative AI project.",
+  "Implement a model cascading strategy to route queries based on complexity and confidence levels.",
+  "Use semantic caching to intercept repetitive queries and eliminate redundant model calls.",
+  "Monitor token usage and application costs continuously to avoid unexpected budget overruns."
+ ],
+ "tags": [
+  "ai agents",
+  "fraud detection",
+  "llm cost optimization",
+  "model cascading",
+  "production ml",
+  "prompt engineering",
+  "semantic caching"
+ ],
+ "technologies": [
+  "Claude",
+  "GPT-4"
+ ],
+ "questions": [
+  "How can I reduce LLM inference costs without sacrificing response accuracy?",
+  "What is the difference between model cascading and semantic caching for LLM applications?",
+  "How do I manage growing chat history contexts in conversational AI agents?"
+ ],
+ "id": "2025/09-BgJsdS9bLTg",
+ "year": 2025,
+ "title": "Optimizing the Deployment of LLMs for Cost Efficiency",
+ "speaker": "Michael Levinger",
+ "youtube": "https://www.youtube.com/watch?v=BgJsdS9bLTg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00192
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares the journey of transforming a data science team's isolated code into a scalable platform architecture. After discovering that existing internal solutions were inaccessible, overly specific, and unsupported, the team decided to build a reusable service. They learned key lessons about starting small with an MVP, taking full ownership of production services, actively evangelizing adoption among other teams, and providing robust observability and correctness tools. Ultimately, treating internal code as a product with a service-oriented mindset enables consistency and faster development across the organization.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the transition from working in isolated silos to developing features that serve multiple parts of the company."
+  },
+  {
+   "sec": 211,
+   "point": "When tasked with building a shelf history data science service, the team searched for existing solutions within the company but found them unusable."
+  },
+  {
+   "sec": 355,
+   "point": "Existing solutions suffered from being inaccessible, too specific, and lacking any maintenance or SLA commitments from their creators."
+  },
+  {
+   "sec": 633,
+   "point": "The first lesson is to start small with an MVP, bringing value quickly while remaining adaptable to changing requirements."
+  },
+  {
+   "sec": 695,
+   "point": "Transitioning from a local SDK library to a dedicated API required infrastructure support and made the service available to wider company usage."
+  },
+  {
+   "sec": 818,
+   "point": "The second lesson highlights that the team running the code is responsible for its production health, scaling, and handling incidents."
+  },
+  {
+   "sec": 943,
+   "point": "The third lesson emphasizes the active effort required to evangelize the solution and convince other teams to migrate from duplicate implementations."
+  },
+  {
+   "sec": 1006,
+   "point": "The fourth lesson stresses the importance of monitoring, alerting, sandbox environments, and contract testing to prove service correctness."
+  }
+ ],
+ "takeaways": [
+  "Start internal platform development with a small MVP and iterate based on real feedback.",
+  "Treat internal code and services as real products with a strong service-oriented mindset and clear contracts.",
+  "Invest in early monitoring, debugging tools, and contract testing to prevent reliability friction with other teams."
+ ],
+ "tags": [
+  "api design",
+  "architecture",
+  "code reuse",
+  "data science",
+  "microservices",
+  "platform engineering",
+  "product mindset"
+ ],
+ "technologies": [
+  "API",
+  "SDK"
+ ],
+ "questions": [
+  "When is the right time for a growing company to transition from isolated feature development to platform architecture?",
+  "How can a development team successfully convince other internal teams to migrate away from duplicate solutions?",
+  "What operational challenges and responsibilities arise when shifting from a library approach to running a shared production API?"
+ ],
+ "id": "2022/11-3XK7JOLNomY",
+ "year": 2022,
+ "title": "One Platform to Serve Them All - From Service Duplication to Platform Architecture",
+ "speaker": "Daphna Regev",
+ "youtube": "https://www.youtube.com/watch?v=3XK7JOLNomY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

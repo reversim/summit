@@ -1,0 +1,73 @@
+{
+ "summary": "This talk is a humorous event where software engineers share their most embarrassing and catastrophic production blunders and operational mistakes. The speakers recount stories involving accidental data deletion, configuration errors, and major system outages caused by simple typos. Ultimately, the audience learns to laugh at failure, understand that mistakes happen to everyone, and appreciate the importance of robust safety measures.",
+ "language": "mixed",
+ "talk_type": "session",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 188,
+   "point": "The speaker accidentally released a whitelisted IP address in Amazon, causing a night of failed transactions and critical downtime for the company."
+  },
+  {
+   "sec": 515,
+   "point": "A developer attempting their first Git push included an accidental space in the command, which inadvertently deleted the main production branch."
+  },
+  {
+   "sec": 772,
+   "point": "While trying to clean malware off a family member's computer via TeamViewer, the speaker accidentally removed the wireless network driver and broke the connection."
+  },
+  {
+   "sec": 1157,
+   "point": "A young military recruit operating a heavy tractor drove too fast, raised the bucket, and slammed into the ground, shattering the windshield."
+  },
+  {
+   "sec": 1344,
+   "point": "Running a recursive delete command with sudo privileges led to the accidental deletion of critical files outside the intended target directory."
+  },
+  {
+   "sec": 1537,
+   "point": "An automated machine learning classification system suffered from positive feedback loops, causing categorization topics to drift completely off course."
+  },
+  {
+   "sec": 2056,
+   "point": "A performance optimization script inadvertently failed to clean a hidden form, causing multi-million dollar banking transactions to route randomly to incorrect accounts."
+  },
+  {
+   "sec": 2513,
+   "point": "A student learning cloud infrastructure accidentally committed AWS API keys to GitHub, spinning up hundreds of expensive instances and racking up huge costs."
+  }
+ ],
+ "takeaways": [
+  "Always double-check commands and parameters before running destructive operations like rm -rf or Git pushes.",
+  "Implement strict access controls, secrets management, and automated guardrails to prevent accidental credential leaks and production drops.",
+  "Foster a blameless culture that encourages transparency and learning from operational failures."
+ ],
+ "tags": [
+  "aws",
+  "devops",
+  "git",
+  "machine learning",
+  "postmortems",
+  "production incidents",
+  "security"
+ ],
+ "technologies": [
+  "Git",
+  "AWS",
+  "Python",
+  "Internet Explorer",
+  "Linux"
+ ],
+ "questions": [
+  "How can teams prevent accidental deletion of production branches and databases?",
+  "What are the best practices for handling cloud credentials to avoid public exposure on GitHub?",
+  "How do automated classification systems fail when feedback loops are introduced?"
+ ],
+ "id": "2018/40-UfvrBBLLmUQ",
+ "year": 2018,
+ "title": "The Hall of shame",
+ "speaker": "Sohar Sacks & Ido Viron",
+ "youtube": "https://www.youtube.com/watch?v=UfvrBBLLmUQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00294
+}

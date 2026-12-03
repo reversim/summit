@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the challenges of building a software application for a wildlife rescue organization that currently relies on manual tools like spreadsheets and messaging apps. The speaker shares insights from advising the rescue network, explaining why a seemingly obvious app idea is fraught with risks regarding human and animal safety. Key obstacles include dangerous wildlife encounters, illegal animal trafficking, high user stress during emergencies, and the ongoing maintenance burden for a volunteer-run non-profit. Ultimately, the talk reminds software developers that technology is a tool rather than a goal, and simpler solutions are often more effective.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "A volunteer-based wildlife rescue network saves thousands of animals annually using basic tools like spreadsheets and messaging groups."
+  },
+  {
+   "sec": 71,
+   "point": "When approached to build a matching app for animal transport, the speaker quickly discovered numerous critical challenges."
+  },
+  {
+   "sec": 71,
+   "point": "Volunteer safety is a top priority, as open platforms could expose rescuers to venomous, aggressive, or diseased animals."
+  },
+  {
+   "sec": 132,
+   "point": "Animal safety depends heavily on verbal instructions from experienced volunteers on how to safely capture and handle injured creatures."
+  },
+  {
+   "sec": 132,
+   "point": "Publicly exposing rescue cases on an app creates a serious risk of exploitation by illegal wildlife traffickers."
+  },
+  {
+   "sec": 193,
+   "point": "Users finding injured animals are under high stress and cannot be expected to navigate complex digital forms effectively."
+  },
+  {
+   "sec": 193,
+   "point": "Non-profit organizations lack the ongoing resources and technical manpower required to properly maintain software systems."
+  },
+  {
+   "sec": 253,
+   "point": "Technology is merely a tool, and developers should carefully evaluate whether an app creates more harm than good before building it."
+  }
+ ],
+ "takeaways": [
+  "Always evaluate edge cases concerning user and subject safety before proposing a technical solution.",
+  "Recognize that low-tech, human-centric processes can sometimes outperform complex software in high-stress domains.",
+  "Consider the long-term maintenance burden and organizational capacity before committing to building and supporting an application."
+ ],
+ "tags": [
+  "emergency response",
+  "non-profit",
+  "product management",
+  "safety",
+  "software architecture",
+  "ux design"
+ ],
+ "technologies": [],
+ "questions": [
+  "Why shouldn't every non-profit workflow be automated with a dedicated mobile application?",
+  "How do you handle security and privacy risks when public data can be exploited by malicious actors?",
+  "What factors should developers consider when deciding if a technical solution is appropriate for a social cause?"
+ ],
+ "id": "2025/10-1mFHqZDUlt4",
+ "year": 2025,
+ "title": "Wildlife S.O.S.: Why Isn't There an App for that?",
+ "speaker": "Daniella Karni-Harel",
+ "youtube": "https://www.youtube.com/watch?v=1mFHqZDUlt4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00121
+}

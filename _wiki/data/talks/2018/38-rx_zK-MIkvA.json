@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker discusses a security vulnerability known as Zip Slip, which allows malicious actors to overwrite files and achieve remote code execution through archive extraction functions. The speaker explains how this vulnerability was discovered in popular open-source projects like Jenkins and various plugins by examining how file paths are constructed from archive entries. Furthermore, the speaker demonstrates how developers often copy-paste vulnerable code snippets directly from online developer forums without realizing the security implications. Finally, the audience learns best practices for safely handling archive files, validating file paths, and avoiding common pitfalls associated with code reuse.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 85,
+   "point": "Researchers found a security vulnerability in the code of Jenkins and several plugins related to handling archive files."
+  },
+  {
+   "sec": 272,
+   "point": "The vulnerability occurs when extracting archive files because the file name entry from the archive is directly concatenated into the destination path without validation."
+  },
+  {
+   "sec": 348,
+   "point": "An attacker can manipulate the archive entry to include directory traversal sequences like dot-dot-slash, allowing files to be written outside the intended target directory."
+  },
+  {
+   "sec": 427,
+   "point": "Overwriting arbitrary files can lead to remote code execution, modified configuration files, or compromised SSH credentials."
+  },
+  {
+   "sec": 524,
+   "point": "Using BigQuery to scan public GitHub code repositories revealed a massive amount of open-source projects containing this exact vulnerability."
+  },
+  {
+   "sec": 605,
+   "point": "An analysis of Q and A threads on Stack Overflow showed that the vast majority of code examples provided for extracting archives in Java were vulnerable."
+  },
+  {
+   "sec": 964,
+   "point": "Copying code snippets from online forums is risky because the most popular answers prioritize getting code to work quickly over security, and copied code cannot easily receive security updates."
+  }
+ ],
+ "takeaways": [
+  "Always validate and sanitize file paths derived from untrusted archive entries to prevent directory traversal attacks.",
+  "Be cautious when copy-pasting code snippets from online developer forums, as popular answers may contain security flaws.",
+  "Keep open-source dependencies and libraries updated to the latest patched versions to automatically benefit from security fixes."
+ ],
+ "tags": [
+  "best practices",
+  "code review",
+  "java",
+  "open source",
+  "security",
+  "vulnerabilities"
+ ],
+ "technologies": [
+  "Jenkins",
+  "Java",
+  "Python",
+  "AWS",
+  "BigQuery",
+  "Git",
+  "GitHub"
+ ],
+ "questions": [
+  "What is the Zip Slip vulnerability and how does it allow attackers to execute arbitrary code?",
+  "How can developers safely extract archive files in Java without risking path traversal?",
+  "Why are code snippets copied from Stack Overflow often insecure, and how can developers mitigate this risk?"
+ ],
+ "id": "2018/38-rx_zK-MIkvA",
+ "year": 2018,
+ "title": "Stackoverflow, the vulnerability marketplace",
+ "speaker": "Danny Grander",
+ "youtube": "https://www.youtube.com/watch?v=rx_zK-MIkvA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00145
+}

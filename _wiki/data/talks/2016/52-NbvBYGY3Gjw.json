@@ -1,0 +1,56 @@
+{
+ "summary": "This talk explores the relationship between science fiction movies and actual technological advancements. The speaker examines various films that successfully predicted future innovations, such as tablets, self-driving cars, and voice-controlled assistants, as well as those that missed the mark with flying cars or time travel. The main argument is that thorough production preparation involving futurists leads to better predictions, and that sci-fi can actively inspire real-world engineering. The audience learns how cinema and technology continuously influence one another.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "Sci-fi movies often attempt to predict future technologies with varying degrees of success."
+  },
+  {
+   "sec": 79,
+   "point": "Several classic films accurately anticipated technologies like tablets, autonomous cars, and natural language processing."
+  },
+  {
+   "sec": 139,
+   "point": "Many movies also failed significantly in their predictions, missing the mark on flying cars, time travel, and advanced artificial intelligence."
+  },
+  {
+   "sec": 226,
+   "point": "Movies that consult industrial designers and futurists tend to make much more accurate technological predictions."
+  },
+  {
+   "sec": 226,
+   "point": "Science fiction actively inspires real-world product development, such as self-lacing shoes and flip phones."
+  }
+ ],
+ "takeaways": [
+  "Involve domain experts and futurists when trying to conceptualize long-term technological roadmaps.",
+  "Recognize that popular media and science fiction can serve as a powerful source of inspiration for real-world engineering projects."
+ ],
+ "tags": [
+  "future tech",
+  "innovation",
+  "product design",
+  "science fiction",
+  "trends"
+ ],
+ "technologies": [
+  "Google Now",
+  "Siri",
+  "Pokémon Go"
+ ],
+ "questions": [
+  "How accurately can science fiction movies predict real-world technological trends?",
+  "In what ways do filmmakers collaborate with experts to design realistic future technologies?",
+  "Can science-fiction movies actively influence and accelerate actual hardware and software development?"
+ ],
+ "id": "2016/52-NbvBYGY3Gjw",
+ "year": 2016,
+ "title": "Can Sci-Fi movies predict the future?",
+ "speaker": "Hagai Levin",
+ "youtube": "https://www.youtube.com/watch?v=NbvBYGY3Gjw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

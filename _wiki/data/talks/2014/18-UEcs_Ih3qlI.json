@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker introduces an open source proxy library written in Go designed to make building custom HTTP and HTTPS proxies simple and lightweight. The talk covers the motivation behind creating the tool, such as easily simulating network latency for frontend developers and testing specific edge cases. Additionally, the speaker explains various advanced use cases like modifying requests on the fly, recording traffic for load testing, and enforcing application invariants. Ultimately, the audience learns how a simple standalone proxy can solve diverse development, testing, and debugging challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces Go Proxy, a library that allows developers to easily create HTTP and HTTPS proxy servers."
+  },
+  {
+   "sec": 68,
+   "point": "The library enables developers to act as a man-in-the-middle to modify requests and responses, offering good performance and easy deployment as a single binary."
+  },
+  {
+   "sec": 129,
+   "point": "The project originated from a need to simulate slow CDN responses for frontend testing using just a couple of lines of code."
+  },
+  {
+   "sec": 189,
+   "point": "Developers can use the proxy to manipulate caching headers during development or automatically collect performance metrics across builds."
+  },
+  {
+   "sec": 256,
+   "point": "The proxy facilitates recording HTTP traffic to create realistic workloads for load testing, serving as an alternative to tools like Selenium."
+  },
+  {
+   "sec": 316,
+   "point": "Additional use cases include enforcing invariants like consistent library versions, optimizing images on the fly, and providing secure access to internal corporate networks."
+  }
+ ],
+ "takeaways": [
+  "Use a programmable proxy to easily simulate network latency and edge cases during development.",
+  "Leverage single-binary deployment languages like Go for tools that need to be easily distributed and run as services.",
+  "Implement custom proxy logic to inspect, record, and modify HTTP/HTTPS traffic for testing and optimization."
+ ],
+ "tags": [
+  "development tools",
+  "go",
+  "http",
+  "open source",
+  "proxy",
+  "testing"
+ ],
+ "technologies": [
+  "Go",
+  "HTTP",
+  "HTTPS",
+  "JavaScript",
+  "jQuery",
+  "Ubuntu",
+  "Squid",
+  "Fiddler",
+  "Selenium"
+ ],
+ "questions": [
+  "How can I simulate slow network conditions or CDN failures during local frontend development?",
+  "What are the advantages of writing a custom proxy server in Go compared to configuring traditional proxy software?",
+  "How can an HTTP proxy be utilized to generate realistic load testing scenarios from real user traffic?"
+ ],
+ "id": "2014/18-UEcs_Ih3qlI",
+ "year": 2014,
+ "title": "Open Source in Israel - Go Proxy",
+ "speaker": "Elazar Leibovitch",
+ "youtube": "https://www.youtube.com/watch?v=UEcs_Ih3qlI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00121
+}

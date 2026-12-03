@@ -1,0 +1,54 @@
+{
+ "overview": "The Reversim community has explored functional programming through various languages, paradigms, and architectural designs, prominently featuring Scala, Clojure, and JavaScript. A central theme across these discussions is the shift away from mutable state and blocking I/O toward immutability, referential transparency, and data-first design.\n\nKey lessons emphasize that functional concepts—such as pure functions, higher-order functions, actor models, and reactive streams—help eliminate entire classes of bugs, simplify testing, and manage high-concurrency systems efficiently. Speakers also highlight the value of understanding underlying abstractions by looking directly into source code or implementing fundamental interpreters.",
+ "evolution": "Discussions on functional programming evolved from language-specific adoption and feature comparisons in the early years (2013-2015) to broader architectural impacts, such as event-driven microservices and frontend reactive programming later in the decade (2016-2019). Early talks in 2013 and 2014 focused on adopting languages like Scala and Clojure, introducing monads, and building reactive actors. By 2015 and 2016, the scope expanded to building scalable microservices architectures with Kafka, designing validation libraries, and exploring language interpreters. In 2018 and 2019, focus shifted toward frontend frameworks, RxJS, and critically evaluating Functional Reactive Programming (FRP).",
+ "themes": [
+  {
+   "name": "Functional Languages and Ecosystems",
+   "description": "Explorations of adopting languages like Scala or Clojure, highlighting how their type systems, case classes, and protocols bridge object-oriented and functional paradigms.",
+   "talks": [
+    "2013/04-GOAX1ypl2jc",
+    "2013/13-CiJCZpuG6WE",
+    "2015/10-AyjrAfLQfBw"
+   ]
+  },
+  {
+   "name": "Reactive Programming and Concurrency",
+   "description": "Using asynchronous message passing, actor models, and reactive streams to build scalable, resilient, and non-blocking systems.",
+   "talks": [
+    "2014/13-hi1pz0IPkr0",
+    "2015/16-fLLxGJNb8bY",
+    "2018/14-UXhsOoma4ss",
+    "2019/39-bLv9J0B8ySQ"
+   ]
+  },
+  {
+   "name": "Functional Concepts in Dynamic Languages",
+   "description": "Applying core functional programming techniques like closures, higher-order functions, and immutability to languages like JavaScript.",
+   "talks": [
+    "2014/41-bU_apDqC5fM"
+   ]
+  },
+  {
+   "name": "Architecture and Language Design",
+   "description": "Examining how data-first design, immutability, and functional patterns influence software architecture and language interpretation.",
+   "talks": [
+    "2016/17-VzI0CIqT6s8",
+    "2016/37-mBTv4g7xdgU"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/31--GJq0sAqOOY",
+  "2014/41-bU_apDqC5fM",
+  "2016/37-mBTv4g7xdgU"
+ ],
+ "related": [
+  "software-engineering",
+  "architecture",
+  "distributed-systems",
+  "microservices",
+  "frontend"
+ ],
+ "n_talks": 14
+}

@@ -1,0 +1,81 @@
+{
+ "overview": "The 2022 Reversim Summit program focused on a wide spectrum of software engineering topics, ranging from frontend architecture, machine learning applications, and data engineering to developer experience, hardware projects, and engineering management. What stands out compared to a typical software conference of that time is the heavy emphasis on unconventional, hands-on side projects, psychological and interpersonal aspects of the tech industry, and deep hardware-software exploration.",
+ "themes": [
+  {
+   "name": "Machine Learning and Artificial Intelligence",
+   "description": "Talks exploring the practical application of machine learning, natural language processing, and computer vision across diverse domains like source code analysis, music recommendation, transportation, and healthcare.",
+   "talks": [
+    "2022/03-XXmTXMPD7j4",
+    "2022/04-h7x2nyOuAkk",
+    "2022/05-Iv6ifIAQX7M",
+    "2022/43-TQ5UuIphdSg",
+    "2022/44-GoyqeE-jHT4",
+    "2022/45-Q4zC7TqBS_w"
+   ]
+  },
+  {
+   "name": "Frontend and Web Engineering",
+   "description": "Discussions covering modern frontend architectures, the challenges of data-rich user interfaces, local versus global state management, and creative ways to optimize web applications.",
+   "talks": [
+    "2022/02-pCY09FDvC5I",
+    "2022/06-r2Sdvo4E3Do",
+    "2022/07-48nIJc1ek8o",
+    "2022/08-BzkV-9pvpaA",
+    "2022/17-7rz_MfAIJnY",
+    "2022/56-_ajyx6ry22A"
+   ]
+  },
+  {
+   "name": "Architecture, Scaling, and Reliability",
+   "description": "Sessions diving into backend infrastructure, distributed event-driven systems, caching strategies, database design, key-value stores, and production stability patterns.",
+   "talks": [
+    "2022/11-3XK7JOLNomY",
+    "2022/12-MKnc31NWIOs",
+    "2022/13-PuyuDvWhH4E",
+    "2022/15-uzy3exRq-v4",
+    "2022/21-MqRL2vwRlJg",
+    "2022/23-zX8kXNW0Vn0",
+    "2022/31-4alePSc9DVg",
+    "2022/49-7Yi9uBe-LMg"
+   ]
+  },
+  {
+   "name": "Developer Experience and Tooling",
+   "description": "Presentations focusing on how tooling, database deployments, debugging methods, documentation, and workflow design impact the daily happiness and productivity of developers.",
+   "talks": [
+    "2022/10-QTg8ZBXNri8",
+    "2022/26-oqAEPbi_bCc",
+    "2022/27-mlybXXeWZpw",
+    "2022/35-bTMVk22FCkA",
+    "2022/37-uNq2Inls1J4",
+    "2022/53-x8Fd5qpIogM"
+   ]
+  },
+  {
+   "name": "Hardware and Low-Level Engineering",
+   "description": "Talks exploring custom hardware design, microcontrollers, FPGA programming, quantum computing, and the intersection between physical hardware and software.",
+   "talks": [
+    "2022/24-gPBwtckdHL4",
+    "2022/25-D15eKbqqmDc",
+    "2022/32-OHtIJ8rliZs",
+    "2022/54-ib6Tz7JbRDs",
+    "2022/55-_ajfVpwXdTA"
+   ]
+  },
+  {
+   "name": "Culture, Management, and Human Factors",
+   "description": "Discussions addressing team leadership, engineering management, burnout prevention, cognitive load, diversity, and the psychological and social dynamics of the tech industry.",
+   "talks": [
+    "2022/16-FVnYCE_uGmM",
+    "2022/18-jKJeA7eqavM",
+    "2022/30-GVnXg4eGcPY",
+    "2022/34-3Kz5YgXmRjQ",
+    "2022/41-CKQ5hIUVano",
+    "2022/47-dOr4LxmWAtI",
+    "2022/48-dCUoGCZ34g4",
+    "2022/51-AdfjK8qyTI0"
+   ]
+  }
+ ],
+ "start_here": []
+}

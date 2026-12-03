@@ -1,0 +1,33 @@
+{
+ "summary": "This short video serves as an introductory clip for the Reversim Summit conference. It features brief welcomes and atmosphere building from the event organizers. The clip does not contain any technical content or in-depth software engineering discussions.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 48,
+   "point": "The speaker greets the audience and opens the conference clip."
+  }
+ ],
+ "takeaways": [
+  "Enjoy the conference atmosphere.",
+  "Get ready for the upcoming technical sessions."
+ ],
+ "tags": [
+  "community",
+  "conference",
+  "intro"
+ ],
+ "technologies": [],
+ "questions": [
+  "What is the purpose of this conference clip?",
+  "Who is organizing the event?"
+ ],
+ "id": "2022/01-gZpYoqsDZ3s",
+ "year": 2022,
+ "title": "Reversim Summit 2022 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=gZpYoqsDZ3s",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00035
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "This talk offers practical productivity and leadership tips for technical leaders and senior developers striving to maximize their impact with limited time. The speaker shares personal lessons on moving from an overwhelmed state to a more structured approach by ruthlessly prioritizing, setting clear boundaries, and carving out dedicated time for technical planning. Listeners learn actionable frameworks for filtering tasks, empowering others through principles rather than direct solutions, and systematically pushing innovative ideas forward.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces the topic and acknowledges that time management is a constant struggle for technical leaders."
+  },
+  {
+   "sec": 67,
+   "point": "Technical leaders must proactively block dedicated focus time in their calendars and protect it rigorously."
+  },
+  {
+   "sec": 128,
+   "point": "Tasks should be filtered by questioning whether only you can do them, whether they align with your focus, and if they teach others."
+  },
+  {
+   "sec": 128,
+   "point": "When people ask for help, give them principles instead of direct solutions to save time and foster growth."
+  },
+  {
+   "sec": 189,
+   "point": "Leaders must deliberately schedule time to design the technical future of the product."
+  },
+  {
+   "sec": 189,
+   "point": "Systematically review your own ideas and look for ongoing projects where those ideas can be integrated."
+  },
+  {
+   "sec": 262,
+   "point": "Perform regular weekly self-monitoring to ensure you are staying on track and adapting your workflow."
+  }
+ ],
+ "takeaways": [
+  "Block dedicated time in your calendar for focus and technical planning, treating it with the same respect as meetings with others.",
+  "Filter incoming tasks by delegating anything that does not strictly require your personal expertise.",
+  "Empower team members by teaching principles rather than solving problems for them.",
+  "Schedule weekly self-reflection sessions to evaluate your workflow and ensure you are moving in the right direction."
+ ],
+ "tags": [
+  "career growth",
+  "management",
+  "prioritization",
+  "productivity",
+  "technical leadership",
+  "time management"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can technical leaders manage their time effectively when overwhelmed by interruptions and meetings?",
+  "What criteria should be used to filter tasks and decide what to delegate?",
+  "How can a technical leader successfully introduce new ideas and architecture into existing projects?"
+ ],
+ "id": "2015/25-tZ3A81f89GI",
+ "year": 2015,
+ "title": "Ignites, Technical leadership - more impact in less time",
+ "speaker": "Gili Nachum",
+ "youtube": "https://www.youtube.com/watch?v=tZ3A81f89GI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00111
+}

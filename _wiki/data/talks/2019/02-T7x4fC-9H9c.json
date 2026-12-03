@@ -1,0 +1,77 @@
+{
+ "summary": "The speaker presents the design and evolution of an internal, fully serverless data orchestration platform built to support data engineers, analysts, and scientists. The platform simplifies running, scheduling, and monitoring Python and SQL jobs through Git-based configuration without managing underlying infrastructure. Over time, the speaker's team added advanced features such as job dependencies, custom runtimes, a REST API, and a Slack integration for debugging and triggering jobs. Ultimately, the serverless architecture enables thousands of daily runs cost-effectively while maintaining high developer engagement.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 146,
+   "point": "The company outgrew running ad-hoc data jobs on standalone EC2 instances due to scaling limits and resource variety challenges."
+  },
+  {
+   "sec": 211,
+   "point": "The team developed a serverless data orchestration platform named Bejo to unify data workflows for engineers, analysts, and data scientists."
+  },
+  {
+   "sec": 339,
+   "point": "Developers define jobs easily by adding script resources and a simple configuration file inside a dedicated Git repository."
+  },
+  {
+   "sec": 539,
+   "point": "AWS Step Functions and Fargate were introduced to wrap container execution and provide reliable state machine management and error notifications."
+  },
+  {
+   "sec": 813,
+   "point": "Job dependencies were implemented using SNS, Lambda, and DynamoDB to allow multi-layered data processing pipelines."
+  },
+  {
+   "sec": 1013,
+   "point": "Custom runtimes and a REST API were added to support languages beyond Python and SQL, such as Node and Go."
+  },
+  {
+   "sec": 1346,
+   "point": "A Slack bot integration was built to let users conveniently view logs, check runtime history, and trigger jobs directly from Slack."
+  },
+  {
+   "sec": 1408,
+   "point": "The serverless setup successfully handles over 4000 daily runs at a very low cost with zero idle infrastructure expense."
+  }
+ ],
+ "takeaways": [
+  "Leverage serverless components like AWS Fargate and Step Functions to run containerized workloads without managing underlying servers.",
+  "Improve developer adoption by centering configuration around familiar tools like Git and Slack.",
+  "Use infrastructure-as-code templates like CloudFormation to automate the provisioning of states and triggers for new jobs."
+ ],
+ "tags": [
+  "automation",
+  "aws",
+  "containers",
+  "data engineering",
+  "developer experience",
+  "orchestration",
+  "serverless"
+ ],
+ "technologies": [
+  "AWS",
+  "Docker",
+  "Python",
+  "SQL",
+  "Node",
+  "Go",
+  "Slack",
+  "DynamoDB",
+  "Jenkins"
+ ],
+ "questions": [
+  "How can you orchestrate containerized data jobs on AWS using serverless primitives like Step Functions and Fargate?",
+  "What is an effective pattern for implementing job dependencies when the underlying orchestrator lacks native support?",
+  "How do you design a developer-friendly interface that integrates Git, CI/CD, and Slack for data workflow management?"
+ ],
+ "id": "2019/02-T7x4fC-9H9c",
+ "year": 2019,
+ "title": "Orchestrating Data Workflows Using a Fully Serverless Architecture",
+ "speaker": "Tomer Levi",
+ "youtube": "https://www.youtube.com/watch?v=T7x4fC-9H9c",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00239
+}

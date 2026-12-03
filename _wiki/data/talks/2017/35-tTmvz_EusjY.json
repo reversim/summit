@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores the challenges and best practices of building and scaling a remote engineering site. The speaker shares practical insights from growing a development center from day one while collaborating closely with a global headquarters and other distributed teams. Attendees learn how to establish an internal engineering brand, overcome timezone barriers, align cross-site development, and maintain strong human connections across geographical distances.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 388,
+   "point": "When opening a remote site, ensure you hire cross-functional teams including product, design, QA, and data to enable complete development cycles locally."
+  },
+  {
+   "sec": 449,
+   "point": "Build a strong internal brand from day one by choosing a self-contained first project set for success and maintaining high standards of engineering excellence."
+  },
+  {
+   "sec": 577,
+   "point": "Local leadership must consistently provide context about company goals, organizational changes, and overall business direction to keep the remote team aligned."
+  },
+  {
+   "sec": 744,
+   "point": "Use long-term visits and extended in-person exchanges between sites as a powerful tool for knowledge transfer and relationship building."
+  },
+  {
+   "sec": 804,
+   "point": "Combat the absence of spontaneous hallway conversations by scheduling regular recurring meetings and adopting cross-site code and design reviews."
+  },
+  {
+   "sec": 996,
+   "point": "Always assume good intentions when communicating across sites to avoid misunderstandings and negative dynamics."
+  },
+  {
+   "sec": 1190,
+   "point": "Invest in high-quality audio and video equipment to make remote meetings effective and prevent them from becoming a waste of time."
+  },
+  {
+   "sec": 1632,
+   "point": "Proactively manage timezone differences and limited overlapping working hours by establishing clear communication protocols and structured agendas."
+  }
+ ],
+ "takeaways": [
+  "Carefully choose the first project for a new remote site to ensure a high probability of success and establish a positive reputation.",
+  "Proactively schedule recurring syncs and cross-site reviews to compensate for the lack of spontaneous watercooler communication.",
+  "Treat long-term employee rotations and visits between headquarters and remote sites as core operational tools.",
+  "Always assume good intentions from colleagues in other locations when dealing with misunderstandings or asynchronous feedback."
+ ],
+ "tags": [
+  "communication",
+  "company culture",
+  "distributed teams",
+  "engineering management",
+  "remote teams",
+  "scaling"
+ ],
+ "technologies": [],
+ "questions": [
+  "How do we choose the right first project when opening a new remote development site?",
+  "How can we maintain strong alignment and company culture across multiple time zones?",
+  "What strategies help overcome the lack of spontaneous communication between headquarters and remote offices?"
+ ],
+ "id": "2017/35-tTmvz_EusjY",
+ "year": 2017,
+ "title": "Being a remote site doesn’t have to suck / Hagai Levin & Noy Gabay",
+ "speaker": "חגי לוין ונוי גבאי",
+ "youtube": "https://www.youtube.com/watch?v=tTmvz_EusjY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00302
+}

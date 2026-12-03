@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker explores the common communication gap between software developers and management regarding the necessity of investing in good code and infrastructure. By sharing personal experiences transitioning from a developer to a CEO, the speaker explains that business leaders prioritize immediate value and revenue, whereas developers focus on technical excellence. The audience learns practical strategies to align technical improvements with business goals, speak the language of value, and improve collaboration across departments.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the topic of how to convince CEOs and management to invest in good code."
+  },
+  {
+   "sec": 205,
+   "point": "The tension between developers wanting clean architecture and management facing strict business pressures is highlighted."
+  },
+  {
+   "sec": 521,
+   "point": "The speaker argues that a good product is ultimately defined by what sells and brings value to the company, rather than just technical perfection."
+  },
+  {
+   "sec": 649,
+   "point": "An analysis of development velocity shows that infrastructure investments take a long time to pay off, which can conflict with short startup runways."
+  },
+  {
+   "sec": 802,
+   "point": "Developers are advised to speak in terms of business value, metrics, and risk reduction rather than abstract technical concepts."
+  },
+  {
+   "sec": 955,
+   "point": "Timing matters greatly when asking for refactoring time, avoiding critical demo periods and breaking requests into smaller increments."
+  },
+  {
+   "sec": 1119,
+   "point": "Understanding the personal motivations and pain points of different stakeholders helps in framing technical proposals effectively."
+  }
+ ],
+ "takeaways": [
+  "Translate technical debt and infrastructure needs into business value and metrics that management cares about.",
+  "Avoid asking for entire sprints for refactoring; instead, negotiate incremental improvements over time.",
+  "Align engineering goals with the company's overall success rather than viewing management as an opponent."
+ ],
+ "tags": [
+  "business value",
+  "communication",
+  "developer relations",
+  "management",
+  "startups",
+  "technical debt"
+ ],
+ "technologies": [
+  "AWS"
+ ],
+ "questions": [
+  "How can developers effectively convince management to allocate time for refactoring and technical debt?",
+  "What is the best way to frame infrastructure improvements in terms of business metrics?",
+  "How should engineering teams handle disagreements with product and sales priorities?"
+ ],
+ "id": "2018/05-St3PbiTc5fM",
+ "year": 2018,
+ "title": "Devs are from Mars, Managers are from Venus: How to convince your CEO better code.../ Michael Shalyt",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=St3PbiTc5fM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00199
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses the challenges of visual regressions in modern web development and how friction between developers and designers can be reduced through automated visual testing. By treating UI components as isolated units within a style guide catalog and leveraging headless browsers, developers can catch unintended visual changes early. The talk demonstrates how integrating these visual tests into a CI/CD pipeline using Docker ensures consistent rendering across different operating systems. Ultimately, this approach saves time, eliminates subjective arguments about pixels, and automates the verification process with designers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 86,
+   "point": "Visual regressions often break user interfaces after code changes, leading to frequent friction and arguments between developers and designers."
+  },
+  {
+   "sec": 301,
+   "point": "Full-page visual tests are often unreliable due to unpredictable dynamic data, lazy loading, and rendering differences across browsers and operating systems."
+  },
+  {
+   "sec": 447,
+   "point": "Shifting visual testing from entire pages to individual components inside a UI catalog turns them into reliable visual unit tests."
+  },
+  {
+   "sec": 806,
+   "point": "Combining a headless browser runner with snapshot testing tools allows automated capturing and comparison of component images."
+  },
+  {
+   "sec": 1263,
+   "point": "Running visual tests inside containers eliminates font-rendering discrepancies between different developer operating systems."
+  },
+  {
+   "sec": 1535,
+   "point": "Integrating visual checks into the build pipeline automatically alerts developers and designers via chat tools when a component's appearance changes."
+  }
+ ],
+ "takeaways": [
+  "Adopt component-driven development and maintain a centralized UI catalog to avoid duplicating UI work across teams.",
+  "Implement automated visual tests for individual components rather than entire pages to achieve higher test reliability.",
+  "Use containerization for your test runners to guarantee consistent font rendering and avoid cross-environment visual false positives.",
+  "Streamline design reviews by letting automated visual diffs serve as the source of truth during pull requests."
+ ],
+ "tags": [
+  "automation",
+  "ci/cd",
+  "design systems",
+  "frontend",
+  "testing",
+  "ui components",
+  "visual testing"
+ ],
+ "technologies": [
+  "React",
+  "Angular",
+  "Vue",
+  "Storybook",
+  "Puppeteer",
+  "Jest",
+  "Docker",
+  "Jenkins"
+ ],
+ "questions": [
+  "How can I prevent visual tests from failing due to minor font and rendering differences across developer machines?",
+  "What is the best way to integrate visual regression testing into an existing React component library and CI pipeline?",
+  "How do you handle dynamic content and asynchronous loading when capturing screenshots for visual tests?"
+ ],
+ "id": "2019/36-zjmo3u7-Gig",
+ "year": 2019,
+ "title": "The wild side of visual tests",
+ "speaker": "Eran Shapira",
+ "youtube": "https://www.youtube.com/watch?v=zjmo3u7-Gig",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0023
+}

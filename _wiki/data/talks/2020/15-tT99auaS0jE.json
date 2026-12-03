@@ -1,0 +1,70 @@
+{
+ "summary": "This talk explores how a company navigated the onset of the COVID-19 pandemic, which caused in-person event bookings to drop to zero almost overnight. The leadership describes the difficult decisions made, including halting hiring, cutting executive salaries, and eventually laying off a significant portion of the staff to survive. By rapidly shifting focus to build a comprehensive virtual events platform, the company managed to capture exploding market demand. The speaker emphasizes the importance of radical transparency, swift decision-making, and maintaining deep trust with employees.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 135,
+   "point": "The company operated as an event success platform with about 150 employees, experiencing rapid growth primarily driven by in-person events."
+  },
+  {
+   "sec": 322,
+   "point": "As the pandemic began to spread globally, event cancellations mounted and the core business revenue dropped to zero within two weeks."
+  },
+  {
+   "sec": 450,
+   "point": "Leadership quickly created three different scenarios with the board of directors and decided to halt hiring and prepare for a severe downturn."
+  },
+  {
+   "sec": 596,
+   "point": "Despite extensive cost-cutting measures such as eliminating travel, the company was forced to lay off over thirty percent of its workforce as a last resort."
+  },
+  {
+   "sec": 1116,
+   "point": "Within weeks of development, the company launched a new virtual events product to meet the urgent market need."
+  },
+  {
+   "sec": 1644,
+   "point": "Hosting their own large-scale virtual conference proved to be a massive turning point that generated overwhelming inbound demand and business growth."
+  },
+  {
+   "sec": 1847,
+   "point": "As revenue rebounded, the company successfully rehired the vast majority of the employees who had been laid off."
+  },
+  {
+   "sec": 2063,
+   "point": "Scaling up to support massive global enterprise events required significant infrastructure improvements and a renewed focus on system reliability."
+  }
+ ],
+ "takeaways": [
+  "Make critical decisions quickly during a crisis rather than waiting for absolute certainty.",
+  "Maintain radical transparency with employees and stakeholders when facing severe business challenges.",
+  "Pivoting product offerings rapidly can turn an existential threat into a massive growth opportunity."
+ ],
+ "tags": [
+  "business continuity",
+  "crisis management",
+  "layoffs",
+  "leadership",
+  "remote work",
+  "scaling",
+  "startup pivot"
+ ],
+ "technologies": [
+  "Docker",
+  "Kubernetes"
+ ],
+ "questions": [
+  "How should a startup leadership team handle severe revenue drops during a sudden market crash?",
+  "What is the process of successfully pivoting a product roadmap to virtual events under extreme time pressure?",
+  "How can a company maintain employee trust and rehire laid-off staff after a successful business rebound?"
+ ],
+ "id": "2020/15-tT99auaS0jE",
+ "year": 2020,
+ "title": "Bizzabo Transformation During COVID-19",
+ "speaker": "Boaz Katz & Chen Salmon",
+ "youtube": "https://www.youtube.com/watch?v=tT99auaS0jE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00593
+}

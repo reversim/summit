@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker discusses how early-stage business-to-business startups can apply lean startup methodologies when they have limited resources and no initial customers. The presentation focuses on identifying the biggest risks, primarily customer acquisition, and choosing between a touchless self-service model or a high-touch sales-driven model. The audience learns how to validate their business assumptions and acquire their first users through parallel execution of product development and customer outreach.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 93,
+   "point": "Early-stage B2B startups typically begin with a big vision, a tiny budget, a few founders, and no customers."
+  },
+  {
+   "sec": 160,
+   "point": "The main challenges are figuring out what to validate first, knowing when validation is successful, and finding customers when none exist yet."
+  },
+  {
+   "sec": 245,
+   "point": "The primary risk for an early B2B startup is customer acquisition, which generally falls into either a no-touch or high-touch model."
+  },
+  {
+   "sec": 390,
+   "point": "The chosen acquisition model defines the primary risk, such as achieving sufficient traffic volume in a no-touch model."
+  },
+  {
+   "sec": 688,
+   "point": "High-touch models focus on higher price points and securing letters of intent or early commitments through direct sales efforts."
+  },
+  {
+   "sec": 994,
+   "point": "Startups must execute product development and customer acquisition in parallel to ensure they are building what customers actually want."
+  },
+  {
+   "sec": 1180,
+   "point": "The choice between no-touch and high-touch depends on factors like product complexity, pricing strategy, and team skill set."
+  }
+ ],
+ "takeaways": [
+  "Identify and validate your startup's highest risks first, focusing heavily on customer acquisition.",
+  "Choose a clear customer acquisition model, whether touchless self-service or high-touch sales, based on your product and price point.",
+  "Run product development and customer acquisition efforts in parallel to avoid building the wrong solution."
+ ],
+ "tags": [
+  "b2b",
+  "customer acquisition",
+  "lean startup",
+  "product management",
+  "startups",
+  "validation"
+ ],
+ "technologies": [
+  "LinkedIn",
+  "Keynote",
+  "PowerPoint"
+ ],
+ "questions": [
+  "How do early-stage B2B startups acquire their first customers when they have zero traffic?",
+  "Should a new startup choose a no-touch self-service model or a high-touch sales model?",
+  "How can founders balance product development with customer validation in parallel?"
+ ],
+ "id": "2013/06-A9z0e_ppq-A",
+ "year": 2013,
+ "title": "Doing Lean in B2B",
+ "speaker": "Oren Raboy",
+ "youtube": "https://www.youtube.com/watch?v=A9z0e_ppq-A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00192
+}

@@ -1,0 +1,85 @@
+{
+ "summary": "The speaker shares the architectural evolution of a mobile measurement platform that scaled rapidly from handling millions to billions of daily events. To cope with this massive growth, the engineering team transitioned from a monolithic Python codebase to an event-driven microservices architecture powered by Clojure and Kafka. The talk covers the rationale behind choosing specialized databases for different microservices, the integration of streaming pipelines, and practical strategies for testing and deployment. Attendees learn how combining functional programming with immutable event logs can help build resilient, high-scale distributed systems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the platform's domain, tracking mobile app marketing campaigns and processing billions of daily events with a very small engineering team."
+  },
+  {
+   "sec": 0,
+   "point": "The system originally started as a monolithic Python application using Redis for internal messaging before outgrowing it."
+  },
+  {
+   "sec": 646,
+   "point": "The team adopted a microservices approach where each logical domain owns its dedicated database, avoiding a one-size-fits-all data storage solution."
+  },
+  {
+   "sec": 1019,
+   "point": "The platform utilizes a variety of specialized databases including Couchbase, TokuMX, Google BigQuery, and Redshift tailored to specific operational needs."
+  },
+  {
+   "sec": 1636,
+   "point": "Apache Kafka serves as the central event-driven backbone, allowing multiple independent consumer groups to process persistent streams of data reliably."
+  },
+  {
+   "sec": 1823,
+   "point": "The backend was migrated to Clojure on the JVM to leverage functional programming paradigms, seamless Java interoperability, and better parallel data processing."
+  },
+  {
+   "sec": 2295,
+   "point": "New microservices can be easily tested in production with real data by assigning them independent consumer groups in Kafka."
+  },
+  {
+   "sec": 2835,
+   "point": "Deployments and service discovery are fully automated using Docker, Consul, and internal deployment tooling."
+  }
+ ],
+ "takeaways": [
+  "Choose specialized data stores for each microservice based on its specific access patterns rather than forcing a single database for everything.",
+  "Use persistent event logs like Kafka as a communication backbone to decouple services and replay data streams safely.",
+  "Leverage functional programming languages and immutable data structures to simplify parallel processing and high-throughput data pipelines.",
+  "Enable safe integration testing in production by running new service instances alongside existing ones using isolated consumer groups."
+ ],
+ "tags": [
+  "clojure",
+  "databases",
+  "distributed systems",
+  "event-driven architecture",
+  "kafka",
+  "microservices",
+  "scalability"
+ ],
+ "technologies": [
+  "Python",
+  "Clojure",
+  "Java",
+  "Kafka",
+  "RabbitMQ",
+  "Redis",
+  "Couchbase",
+  "MongoDB",
+  "TokuMX",
+  "Google BigQuery",
+  "Amazon Redshift",
+  "Spark",
+  "Docker",
+  "Consul",
+  "Jenkins",
+  "JVM"
+ ],
+ "questions": [
+  "How do you handle schema evolution and data consistency across independent microservices in an event-driven architecture?",
+  "What are the best practices for testing streaming data pipelines and microservices in a high-throughput production environment?",
+  "When should an engineering team choose an event streaming platform like Kafka over traditional message queues or HTTP REST calls?"
+ ],
+ "id": "2015/16-fLLxGJNb8bY",
+ "year": 2015,
+ "title": "Microservices and Event-Driven-Architecture with Clojure and Kafka",
+ "speaker": "Nir Rubinstein",
+ "youtube": "https://www.youtube.com/watch?v=fLLxGJNb8bY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00322
+}

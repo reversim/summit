@@ -1,0 +1,65 @@
+{
+ "summary": "This talk explores the inner workings of Java debugging, contrasting traditional black-box debugging with deep white-box approaches. The speaker explains the core JVM execution lifecycle, including building, loading, and compilation phases. Additionally, the audience learns about low-level instrumentation mechanisms like JVMTI and Java Agents, which enable runtime code manipulation for building production debuggers and profilers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 67,
+   "point": "Debugging can be approached through black-box methods focusing on inputs and outputs, or white-box methods involving step-by-step code inspection."
+  },
+  {
+   "sec": 193,
+   "point": "The JVM executes code through three main phases: build, load, and execution."
+  },
+  {
+   "sec": 325,
+   "point": "During execution, the JVM starts with an interpreter and later utilizes C1 and C2 compilers to optimize frequently called functions."
+  },
+  {
+   "sec": 466,
+   "point": "Traditional Java debugging relies on JDWP and JVMTI, but they present significant complexity, security, and performance challenges in production environments."
+  },
+  {
+   "sec": 839,
+   "point": "Java Agents and the java.lang.instrument API provide a safer, purely Java-based mechanism to transform classes and modify bytecode at runtime."
+  },
+  {
+   "sec": 1360,
+   "point": "Generating stack traces efficiently requires bypassing standard exception conversion overhead, utilizing internal secrets in Java 8 or the newer StackWalker API in Java 9."
+  },
+  {
+   "sec": 1480,
+   "point": "Because Java does not preserve local variable names at runtime, debuggers must use bytecode visitors during instrumentation to capture variable values."
+  }
+ ],
+ "takeaways": [
+  "Understand the trade-offs between black-box and white-box debugging techniques.",
+  "Utilize Java Agents and the java.lang.instrument API to safely intercept and modify bytecode at runtime.",
+  "Optimize stack trace generation performance by choosing version-appropriate APIs like StackWalker."
+ ],
+ "tags": [
+  "bytecode",
+  "debugging",
+  "instrumentation",
+  "java",
+  "jvm",
+  "performance"
+ ],
+ "technologies": [
+  "Java",
+  "JVM"
+ ],
+ "questions": [
+  "How do Java Agents allow runtime modification of classes without restarting the application?",
+  "What are the performance differences between using standard exceptions and the StackWalker API for generating stack traces?",
+  "How can a developer inspect local variables at runtime given that Java discards variable names during compilation?"
+ ],
+ "id": "2021/14-0EgZrL7hxSM",
+ "year": 2021,
+ "title": "Understanding Java’s Debugging Internals",
+ "speaker": "Liran Haimovitch",
+ "youtube": "https://www.youtube.com/watch?v=0EgZrL7hxSM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00209
+}

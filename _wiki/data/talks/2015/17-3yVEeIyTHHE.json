@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker shares practical experiences with using Riemann for monitoring distributed systems at a startup. The talk explains how Riemann was utilized as an event stream processor to handle alerts, system health probes, and application metrics. The audience learns about the benefits and dangers of using a powerful tool written in Clojure for real-time monitoring. Finally, the speaker demonstrates how to aggregate metrics and integrate them with dashboards and external services.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 120,
+   "point": "Riemann acts as an event stream processor optimized specifically for monitoring infrastructure and business metrics."
+  },
+  {
+   "sec": 418,
+   "point": "Running periodic system tests as probes helps generate reliable alerts and continuous coverage for the system."
+  },
+  {
+   "sec": 612,
+   "point": "Riemann uses a Clojure-based DSL to filter event streams, detect state changes, and trigger alerts."
+  },
+  {
+   "sec": 796,
+   "point": "Statistical aggregation over time windows prevents alert fatigue caused by sporadic test failures."
+  },
+  {
+   "sec": 1049,
+   "point": "Integrating Riemann with visualization tools and application instrumentation enables deep operational visibility."
+  },
+  {
+   "sec": 1699,
+   "point": "Maintenance modes can be implemented in Riemann to suppress unwanted alerts during deployment windows."
+  },
+  {
+   "sec": 1885,
+   "point": "By tracking producers and consumers, Riemann can calculate metrics such as latency over distributed queues."
+  }
+ ],
+ "takeaways": [
+  "Use automated system tests as external health probes to catch unexpected production failures.",
+  "Apply statistical aggregation over time windows to avoid noisy alerts from flaky tests.",
+  "Implement rate limiting and throttling strategies when integrating monitoring tools with notification services."
+ ],
+ "tags": [
+  "alerting",
+  "devops",
+  "distributed systems",
+  "event stream processing",
+  "monitoring",
+  "observability"
+ ],
+ "technologies": [
+  "Riemann",
+  "Clojure",
+  "Elasticsearch",
+  "Kibana",
+  "Node.js",
+  "Java",
+  "Python",
+  "PagerDuty",
+  "GitHub",
+  "AWS",
+  "Kinesis"
+ ],
+ "questions": [
+  "How can I prevent alert fatigue caused by flaky integration tests in my monitoring system?",
+  "What is the best way to process and aggregate high-throughput event streams in real-time?",
+  "How do I integrate an event stream processor like Riemann with dashboards and third-party alerting tools?"
+ ],
+ "id": "2015/17-3yVEeIyTHHE",
+ "year": 2015,
+ "title": "Power Trip with a Power Drill - Monitoring distributed systems with Riemann",
+ "speaker": "Itai Frenkel",
+ "youtube": "https://www.youtube.com/watch?v=3yVEeIyTHHE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00288
+}

@@ -1,0 +1,86 @@
+{
+ "overview": "The Reversim community frequently explores product management through the lens of bridging the gap between technical execution and business value. Talks emphasize that building successful software requires a deep understanding of customer behavior, careful metric selection, and continuous validation rather than endless feature creation. A recurring theme is the cultural and communication friction between software developers and product managers, highlighting the need for mutual trust, shared goals, and collaborative planning.",
+ "evolution": "Discussions on product management have matured over the years, moving from early foundational lean startup principles and basic minimum viable products in 2013-2014 to sophisticated experimentation platforms, advanced data-driven growth strategies, and the integration of AI-driven tools and agentic persona simulations by 2025. While early years focused heavily on basic customer discovery and distribution, later sessions addressed complex backend experimentation, alternative agile cycles like Shape Up, and the changing landscape of software-as-a-service.",
+ "themes": [
+  {
+   "name": "Lean Startups and Product Validation",
+   "description": "Strategies for early-stage startups and product teams to validate assumptions, test market demand, and achieve product-market fit with minimal resources.",
+   "talks": [
+    "2013/06-A9z0e_ppq-A",
+    "2013/17-5XfjKHrPxkE",
+    "2014/27-lELLLbXjJWM",
+    "2015/38-hPfxuRsp3HI",
+    "2018/52-RNKzf2-GZb8",
+    "2024/14-QSZb576i5RI"
+   ]
+  },
+  {
+   "name": "Metrics, Analytics, and A/B Testing",
+   "description": "Techniques for measuring user behavior, designing custom key performance indicators, and running reliable production experiments.",
+   "talks": [
+    "2013/30-QvMjIi3N1XA",
+    "2014/45-WFl7hQjkHf4",
+    "2015/32-fe8rN_er3kU",
+    "2018/35-DtsaKDSbVoc",
+    "2022/22-Lh4c2Pp5wW8",
+    "2024/37-O4GuA7KQhKM",
+    "2025/28-fv7WNb1MzSs",
+    "2025/37-rOiINwgpdYs"
+   ]
+  },
+  {
+   "name": "Developer-Product Collaboration",
+   "description": "Addressing the tension and communication gaps between developers and product managers, fostering trust, and aligning technical and business goals.",
+   "talks": [
+    "2014/38-UtQS2vsFClM",
+    "2014/29-C8iS7X1rilk",
+    "2016/04-Kh5WMFue5do",
+    "2018/05-St3PbiTc5fM",
+    "2019/28-hYDCgDJEX8o",
+    "2024/08-AupRgDNGavw",
+    "2025/05-5_bzC_WwEV8"
+   ]
+  },
+  {
+   "name": "User Experience and Emotional Design",
+   "description": "Designing products that resonate emotionally with users, solve real problems, and prioritize user simplicity over bloated feature sets.",
+   "talks": [
+    "2013/27-EBCDGVzg2H4",
+    "2014/07-QCVkA3BI_UI",
+    "2016/39-11LH06WpqwA",
+    "2017/22-r3uC-af4RV0",
+    "2018/10--dJRcPtgNbs",
+    "2018/50-UedXU0RA_k8"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some talks advocate for relying strictly on direct customer feedback to guide development, while others argue that customer-suggested solutions can be flawed and require deeper vision or internal redesign.",
+   "talks": [
+    "2014/27-lELLLbXjJWM",
+    "2018/06-WgbX7vWCOPA"
+   ]
+  },
+  {
+   "description": "Certain sessions emphasize quantitative data-driven decision making and A/B testing as the core foundation for product success, whereas others warn about the limitations of metrics and advocate for qualitative observation and human intuition.",
+   "talks": [
+    "2015/32-fe8rN_er3kU",
+    "2019/37-lq6lvIkA5VM",
+    "2025/28-fv7WNb1MzSs"
+   ]
+  }
+ ],
+ "start_here": [
+  "2016/04-Kh5WMFue5do",
+  "2018/50-UedXU0RA_k8",
+  "2019/09-MUSTIr2Slg0"
+ ],
+ "related": [
+  "career-growth",
+  "engineering-management",
+  "agile",
+  "engineering-culture"
+ ],
+ "n_talks": 85
+}

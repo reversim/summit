@@ -1,0 +1,64 @@
+{
+ "summary": "This talk explores the realities of transitioning into a software management role through a creative framing of speaking to one's past self. The speaker discusses the profound impact of showing appreciation, reframing fear into curiosity when facing conflicts, and realizing that human management requires repetition and empathy rather than rigid commands. The audience learns practical approaches to building psychological safety, handling team feedback, and communicating vision effectively.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker imagines traveling back in time to give advice to her first day as a manager."
+  },
+  {
+   "sec": 11,
+   "point": "A simple word of recognition or an appreciative message can have a massive positive impact on a developer."
+  },
+  {
+   "sec": 93,
+   "point": "Creative appreciation can range from custom cakes to connecting team members directly with data and revenue impact."
+  },
+  {
+   "sec": 93,
+   "point": "Facing team pushback can trigger imposter syndrome, but replacing fear with curiosity transforms the dynamic."
+  },
+  {
+   "sec": 161,
+   "point": "Treating conflict like salt—using it in the right dose—fosters psychological safety and openness."
+  },
+  {
+   "sec": 161,
+   "point": "Unlike software, people have state and memory, meaning you cannot manage them with a simple git command."
+  },
+  {
+   "sec": 229,
+   "point": "People are not computers and require repeated communication to fully align and commit to team goals and principles."
+  }
+ ],
+ "takeaways": [
+  "Express genuine and creative appreciation for your team's hard work regularly.",
+  "Replace defensive reactions to criticism with curious questions to build psychological safety.",
+  "Understand that people need to hear important messages and values repeated multiple times to internalize them."
+ ],
+ "tags": [
+  "communication",
+  "feedback",
+  "leadership",
+  "management",
+  "psychological safety",
+  "team building"
+ ],
+ "technologies": [
+  "Git"
+ ],
+ "questions": [
+  "How can new managers handle impostor syndrome and pushback from team members?",
+  "What are effective ways to show appreciation and measure their impact on developers?",
+  "How do you effectively communicate team values and ensure they are understood?"
+ ],
+ "id": "2022/16-FVnYCE_uGmM",
+ "year": 2022,
+ "title": "Human Management or: Managing Humanly",
+ "speaker": "Lea Cohen Tannoudji",
+ "youtube": "https://www.youtube.com/watch?v=FVnYCE_uGmM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

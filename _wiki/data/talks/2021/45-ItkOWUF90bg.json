@@ -1,0 +1,59 @@
+{
+ "summary": "The speakers describe how playing a daily online geography guessing game became a central tradition in their R&D department. They explain how this short daily break improved company culture, flattened hierarchy, and fostered informal connections across different teams and seniority levels. What started as a manual Excel tracking sheet eventually evolved into a custom end-to-end web application built by the team. The audience learns how organic, bottom-up gaming initiatives can successfully drive organizational values and team bonding.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speakers introduce a daily ten-minute routine of playing a geography guessing game at their company."
+  },
+  {
+   "sec": 77,
+   "point": "They explain how company culture is usually driven top-down, but their culture was built bottom-up through a game."
+  },
+  {
+   "sec": 146,
+   "point": "As the game grew popular, tracking scores manually in Excel became tedious, prompting the team to automate it."
+  },
+  {
+   "sec": 210,
+   "point": "The game helped bridge gaps between different teams, flatten hierarchies, and enable healthy trash-talk across all seniority levels."
+  },
+  {
+   "sec": 270,
+   "point": "The speakers encourage the audience to adopt similar initiatives and mention they are building a community-focused scoring platform."
+  }
+ ],
+ "takeaways": [
+  "Short daily recreational breaks can significantly improve workplace culture and employee well-being.",
+  "Bottom-up initiatives can effectively build team bonding and flatten corporate hierarchies.",
+  "Internal engagement tools can be organic catalysts for developers to learn and experiment with new technologies."
+ ],
+ "tags": [
+  "bottom-up culture",
+  "company culture",
+  "developer community",
+  "team building",
+  "workplace wellness"
+ ],
+ "technologies": [
+  "Python",
+  "MongoDB",
+  "React",
+  "Node.js",
+  "Jenkins"
+ ],
+ "questions": [
+  "How can you use casual games to improve engineering team culture?",
+  "What are the benefits of bottom-up initiatives in software R&D organizations?",
+  "How can small side projects help integrate new team members and break down organizational hierarchies?"
+ ],
+ "id": "2021/45-ItkOWUF90bg",
+ "year": 2021,
+ "title": "GeoGuessing our Way to R&D Culture",
+ "speaker": "Lior Resisi & Ilay Azulay",
+ "youtube": "https://www.youtube.com/watch?v=ItkOWUF90bg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00103
+}

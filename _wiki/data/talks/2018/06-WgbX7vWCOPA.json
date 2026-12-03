@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker shares a candid story about building the exact same product feature twice over the course of a year after making a major architectural mistake. Initially, the team blindly adopted a customer's suggested solution of filtering out alerts, which compromised their core event correlation value proposition. After realizing the mistake, they redesigned the feature to keep alerts in the pipeline while providing proper management tools and visibility. Through this journey, the speaker highlights crucial lessons about validating customer requests, defining a true MVP that delivers value, and improving internal cross-team communication.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 284,
+   "point": "A major enterprise deal presented an opportunity for the startup, but the client demanded a maintenance plan feature to suppress specific alerts."
+  },
+  {
+   "sec": 351,
+   "point": "The team implemented the feature using a suppression mechanism that dropped matching alerts entirely before they entered the pipeline."
+  },
+  {
+   "sec": 414,
+   "point": "Three months into development, the team realized this approach destroyed their core event correlation capability and hid critical ongoing issues."
+  },
+  {
+   "sec": 485,
+   "point": "After recognizing the flawed approach, the team went back to the drawing board and spent a year rebuilding the feature correctly."
+  },
+  {
+   "sec": 546,
+   "point": "The first major lesson learned was not to blindly accept a customer's proposed technical solution just because they have a problem."
+  },
+  {
+   "sec": 816,
+   "point": "The second lesson focused on building a true MVP that delivers actual customer value rather than over-reducing the feature scope to the point of uselessness."
+  },
+  {
+   "sec": 1008,
+   "point": "The third lesson highlighted the importance of breaking down silos and ensuring robust communication between business, product, and technical teams."
+  }
+ ],
+ "takeaways": [
+  "Do not blindly adopt a customer's requested technical solution; instead, understand the underlying pain points and design a solution that fits your product's architecture.",
+  "Ensure your MVP provides genuine user value rather than cutting the scope so much that the feature becomes useless.",
+  "Maintain transparent and continuous communication across all company departments including product, engineering, sales, and customer success."
+ ],
+ "tags": [
+  "customer feedback",
+  "event correlation",
+  "mvp",
+  "product management",
+  "software architecture",
+  "startup lessons",
+  "team communication"
+ ],
+ "technologies": [
+  "Slack"
+ ],
+ "questions": [
+  "How do you balance customer feature requests with your product's core architectural advantages?",
+  "What defines a proper MVP when building complex enterprise features?",
+  "How can engineering and business teams improve cross-functional communication during feature development?"
+ ],
+ "id": "2018/06-WgbX7vWCOPA",
+ "year": 2018,
+ "title": "Same same, but different: Lessons learned from building the same feature twice a 1Y/ Shachar Brenner",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=WgbX7vWCOPA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00183
+}

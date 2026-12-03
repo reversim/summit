@@ -1,0 +1,75 @@
+{
+ "summary": "The speaker shares how their engineering organization evolved its monitoring strategy from relying on a single dedicated individual to a decentralized, self-service model. By implementing monitoring-as-code and utilizing tools like Prometheus, Icinga, and Puppet, developers are empowered to define and maintain their own alerts. This approach reduces alert fatigue, fosters a culture of ownership, and ensures that the people writing the code are also responsible for its reliability in production. Ultimately, the audience learns how to scale monitoring alongside team growth by making it accessible and democratic across the entire engineering department.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker defines monitoring as gaining visibility into production systems to understand user experience and get notified of critical issues."
+  },
+  {
+   "sec": 196,
+   "point": "The organization's monitoring journey started with a single designated person who handled all alerts, leading to burnout."
+  },
+  {
+   "sec": 320,
+   "point": "To scale effectively, the team established three core requirements for a new monitoring solution: self-service, scalability, and being open-source."
+  },
+  {
+   "sec": 381,
+   "point": "The underlying data layer utilizes Prometheus for metrics and Elasticsearch for logs, coupled with Icinga for checking system states."
+  },
+  {
+   "sec": 567,
+   "point": "By combining Icinga with Puppet, developers can configure monitoring declarations as code using familiar JSON formats and templates."
+  },
+  {
+   "sec": 748,
+   "point": "PagerDuty is used as the alerting layer to route notifications reliably to developers through Slack, mobile apps, or phone calls."
+  },
+  {
+   "sec": 875,
+   "point": "A decentralized monitoring-as-code repository enabled over 73 contributors to write checks, including non-developers tracking business KPIs."
+  }
+ ],
+ "takeaways": [
+  "Adopt a monitoring-as-code approach using configuration management tools like Puppet to let developers define alerts easily.",
+  "Empower developers to own the alerts for the services they build, closing the loop between development and production support.",
+  "Extend monitoring beyond traditional infrastructure metrics to include direct business KPIs and user experience indicators."
+ ],
+ "tags": [
+  "alerting",
+  "culture",
+  "devops",
+  "monitoring",
+  "observability",
+  "open source",
+  "scaling"
+ ],
+ "technologies": [
+  "Prometheus",
+  "Elasticsearch",
+  "Icinga",
+  "Puppet",
+  "PagerDuty",
+  "Grafana",
+  "Kubernetes",
+  "Docker",
+  "JavaScript",
+  "Python",
+  "Ruby"
+ ],
+ "questions": [
+  "How can you scale monitoring and reduce alert fatigue as an engineering team grows?",
+  "What is the advantage of using a monitoring-as-code workflow with tools like Puppet and Icinga?",
+  "How do you enable non-developers to contribute to and benefit from the monitoring infrastructure?"
+ ],
+ "id": "2018/32-R03hGovUvpw",
+ "year": 2018,
+ "title": "Monitoria - A Monitoring Democracy",
+ "speaker": "Yaron Idan",
+ "youtube": "https://www.youtube.com/watch?v=R03hGovUvpw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00237
+}

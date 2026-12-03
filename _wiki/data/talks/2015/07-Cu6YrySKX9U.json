@@ -1,0 +1,63 @@
+{
+ "summary": "This talk features a collection of humorous and humbling disaster stories shared by software engineers about major production failures they caused. The speakers recount incidents ranging from automated parking lot mishaps and accidental massive cloud restoration fees to corrupted databases and inappropriate images displayed during investor pitches. The main lesson is that mistakes happen to everyone, and resilience, proper testing, and keeping a sense of humor are vital parts of software development. The audience learns about real-world failure modes and the importance of robust safety checks in engineering operations.",
+ "language": "he",
+ "talk_type": "session",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker describes developing an automated robotic parking garage managed entirely by software."
+  },
+  {
+   "sec": 77,
+   "point": "A logic oversight caused a rare car model to collide with another robotic lift in production."
+  },
+  {
+   "sec": 413,
+   "point": "A developer attempting to restore archived files from cloud storage inadvertently triggered a massive restoration bill costing thousands of dollars."
+  },
+  {
+   "sec": 707,
+   "point": "An attempt to rebuild a failed database RAID array mistakenly targeted the wrong drive, completely wiping the core intelligence database."
+  },
+  {
+   "sec": 1235,
+   "point": "A stray semicolon typed into a permission-change command accidentally altered directory permissions and took down a third of production."
+  },
+  {
+   "sec": 1425,
+   "point": "An educational prank by a colleague left an inappropriate image in a management system that accidentally popped up during an important investor presentation."
+  }
+ ],
+ "takeaways": [
+  "Always double-check backup integrity and test recovery procedures rather than trusting success reports.",
+  "Be extremely cautious with production scripts, file permissions, and batch operations to avoid catastrophic data loss.",
+  "Understand cloud pricing models thoroughly before executing large-scale data operations or restorations."
+ ],
+ "tags": [
+  "cloud costs",
+  "database backup",
+  "disaster recovery",
+  "post mortems",
+  "production bugs",
+  "software engineering humor"
+ ],
+ "technologies": [
+  "Amazon S3",
+  "Cassandra",
+  "Linux",
+  "Turbo Pascal"
+ ],
+ "questions": [
+  "How can teams prevent simple command-line typos from causing widespread production outages?",
+  "What strategies ensure that disaster recovery plans and backups actually work when needed?",
+  "How should engineering teams handle and learn from critical production failures without inducing blame?"
+ ],
+ "id": "2015/07-Cu6YrySKX9U",
+ "year": 2015,
+ "title": "The Hall of Shame",
+ "speaker": "Multiple speakers",
+ "youtube": "https://www.youtube.com/watch?v=Cu6YrySKX9U",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00178
+}

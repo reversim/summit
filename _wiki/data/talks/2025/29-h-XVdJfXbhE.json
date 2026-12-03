@@ -1,0 +1,56 @@
+{
+ "summary": "The speaker argues that the traditional SaaS model is declining due to changing market dynamics and the AI revolution, making way for a new paradigm of service-based tech companies. Rather than selling software to other businesses, these modern companies use AI to deliver end-to-end traditional services directly to consumers with software at their core. The speaker shares personal insights from building a proptech service company, highlighting how AI automates complex knowledge tasks and operational workflows. Ultimately, the talk encourages software developers to embrace this shift and explore opportunities in AI-native service companies.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker shares their career transition from traditional software development and management to founding a tech-driven building management service company."
+  },
+  {
+   "sec": 71,
+   "point": "While SaaS has been the dominant software distribution model for two decades, the AI revolution is driving down development costs, eroding differentiation, and signaling the end of the traditional SaaS era."
+  },
+  {
+   "sec": 135,
+   "point": "Foundation models and large language models enable the automation of knowledge-based tasks, opening the door for traditional industries like legal, accounting, and property management to become AI-native services."
+  },
+  {
+   "sec": 199,
+   "point": "Building AI-native service companies requires combining software engineering with deep domain expertise and handling complex operations, regulations, and integrations."
+  },
+  {
+   "sec": 271,
+   "point": "Developers anxious about the future of SaaS should view the rise of AI-native service companies as a massive new opportunity for technical talent."
+  }
+ ],
+ "takeaways": [
+  "Explore career opportunities in AI-native service companies where software delivers end-to-end solutions rather than just B2B SaaS tools.",
+  "Incorporate domain experts directly into product squads alongside developers to build accurate workflows for specialized industries.",
+  "Design multi-modal client interfaces combined with backend agent workflows to automate complex knowledge-based services effectively."
+ ],
+ "tags": [
+  "ai",
+  "llm",
+  "product management",
+  "saas",
+  "software architecture",
+  "startups"
+ ],
+ "technologies": [
+  "AI"
+ ],
+ "questions": [
+  "How does the business model of an AI-native service company differ from traditional B2B SaaS?",
+  "How should engineering teams be structured when building a product that delivers end-to-end services?",
+  "What role do domain experts play in the architecture and operation of AI-driven service workflows?"
+ ],
+ "id": "2025/29-h-XVdJfXbhE",
+ "year": 2025,
+ "title": "The End of SaaS: The (Re)birth of Service Companies",
+ "speaker": "Nir Hemed",
+ "youtube": "https://www.youtube.com/watch?v=h-XVdJfXbhE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00111
+}

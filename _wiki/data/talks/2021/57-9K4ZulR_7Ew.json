@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker shares the story of developing a COVID-19 contact tracing and data visualization system for the Ministry of Health during the pandemic. The talk covers technical challenges of rendering massive datasets using D3.js combined with React and WebGL-based libraries. Through code examples and a system demonstration, the audience learns how to build performant, interactive data visualizations for complex epidemiological networks.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The project started at the beginning of the pandemic when the Ministry of Health needed a tool to trace infection chains."
+  },
+  {
+   "sec": 255,
+   "point": "Data visualization translates raw tables and databases into clear visual formats like graphs, charts, and maps."
+  },
+  {
+   "sec": 332,
+   "point": "D3.js is a powerful library that uses a fluent API to transform data and manipulate SVG surfaces for visualization."
+  },
+  {
+   "sec": 722,
+   "point": "Integrating D3 with React requires separating concerns where React manages the DOM and D3 handles math and SVG rendering."
+  },
+  {
+   "sec": 1082,
+   "point": "Rendering tens of thousands of daily infected cases using SVG causes performance bottlenecks in the browser."
+  },
+  {
+   "sec": 1262,
+   "point": "Combining D3 with PixiJS and WebGL allows rendering large datasets efficiently on a canvas element."
+  },
+  {
+   "sec": 1562,
+   "point": "The production system runs on a Python backend with a Neo4j graph database, updating hourly with epidemiological data."
+  },
+  {
+   "sec": 1862,
+   "point": "The system features interactive components including hierarchical graphs, force graphs, bubble charts, maps, and dynamic filters."
+  }
+ ],
+ "takeaways": [
+  "Separate UI management from visualization logic when combining frameworks like React with D3.",
+  "Switch from SVG to WebGL-based rendering via Pixi.js when handling large-scale data to maintain high browser performance.",
+  "Use graph databases like Neo4j effectively for querying connected network data such as infection chains."
+ ],
+ "tags": [
+  "d3.js",
+  "data visualization",
+  "frontend",
+  "graph database",
+  "performance optimization",
+  "react",
+  "webgl"
+ ],
+ "technologies": [
+  "JavaScript",
+  "React",
+  "D3.js",
+  "PixiJS",
+  "WebGL",
+  "SVG",
+  "Python",
+  "Neo4j"
+ ],
+ "questions": [
+  "How can you combine React and D3.js without conflicting DOM manipulation?",
+  "What is the best way to render tens of thousands of data points in a browser without performance degradation?",
+  "How do you structure a backend architecture to support complex graph queries and real-time data filtering?"
+ ],
+ "id": "2021/57-9K4ZulR_7Ew",
+ "year": 2021,
+ "title": "Using Data Visualization to Fight COVID-19",
+ "speaker": "Gil Fink",
+ "youtube": "https://www.youtube.com/watch?v=9K4ZulR_7Ew",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.002
+}

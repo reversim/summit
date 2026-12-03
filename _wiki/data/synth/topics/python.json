@@ -1,0 +1,44 @@
+{
+ "overview": "Talks related to Python cover a diverse range of software engineering applications, extending far beyond traditional web development into hardware control, data science, security, and playful scripting. The community emphasizes pragmatic approaches, utilizing Python's rich ecosystem of libraries, APIs, and tools to solve complex or unconventional problems quickly.",
+ "evolution": "Over the years, talks involving Python shifted from early hobbyist hardware tinkering and basic scripting in the mid-2010s toward advanced data science workflows, security applications, and integration with modern artificial intelligence models by 2024 and 2025.",
+ "themes": [
+  {
+   "name": "Data Science and Notebooks",
+   "description": "Explores techniques and frameworks to streamline data processing pipelines and improve efficiency in data science environments.",
+   "talks": [
+    "2017/39-ariZeH1QUZA",
+    "2021/37-eOxBcxiwAEE"
+   ]
+  },
+  {
+   "name": "Security and AI Supply Chain",
+   "description": "Examines risks in open-source components, insecure serialization formats, and utilizing models for source code classification.",
+   "talks": [
+    "2024/05-2duNtWZogRg",
+    "2024/06-8XysLIq-e3s"
+   ]
+  },
+  {
+   "name": "Hardware and Automation",
+   "description": "Demonstrates the use of Python for controlling physical devices, parsing files, and automating tasks.",
+   "talks": [
+    "2014/03-dzN88byWM-0",
+    "2018/33-ai-q50AB-9M",
+    "2024/40-Rsbqb_zvZw8"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/03-dzN88byWM-0",
+  "2021/37-eOxBcxiwAEE",
+  "2024/40-Rsbqb_zvZw8"
+ ],
+ "related": [
+  "data-science",
+  "security",
+  "machine-learning",
+  "software-engineering"
+ ],
+ "n_talks": 11
+}

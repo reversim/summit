@@ -1,0 +1,87 @@
+{
+ "overview": "The 2016 Reversim Summit program focused on a wide spectrum of software engineering topics, ranging from deep technical explorations in mobile and cloud architectures to organizational culture, open-source projects, and personal well-being. Unlike a typical software conference of that era, the program prominently featured unconventional and human-centric discussions—such as software punk philosophies, mindfulness and stress management, bridging the cultural gap between HR and engineers, science fiction influences, and open confessions of professional failures—blending rigorous technical depth with candid reflections on the realities of the tech industry.",
+ "themes": [
+  {
+   "name": "Architecture and Infrastructure",
+   "description": "Talks exploring modern infrastructure strategies, cloud application design, microservices, containerization, and high-concurrency systems.",
+   "talks": [
+    "2016/05-VOBHQCQ9Xs4",
+    "2016/06-2_ueSCacllY",
+    "2016/18-Tck4DQkL-Us",
+    "2016/20-AT1M_MDDJKo",
+    "2016/21-Rc1K1CXjb7s",
+    "2016/24-H5Yo5a8SG6g",
+    "2016/26-kuJ--_yWKYM",
+    "2016/29-fQjshljdEdA",
+    "2016/30-XtHCs2odiec",
+    "2016/44-gRUXJRTvjqM",
+    "2016/49-RjNV6Iw6uME",
+    "2016/50-f2u0w0n64Z8"
+   ]
+  },
+  {
+   "name": "Open Source and Community Projects",
+   "description": "Presentations detailing the creation, community building, and business evolution of open-source libraries and social impact applications.",
+   "talks": [
+    "2016/09-2LdUi6RlJvU",
+    "2016/10-JxdYo_X-H_A",
+    "2016/11-fZy1tO3SGW4",
+    "2016/32-upE95kiCg90",
+    "2016/33-v8w32wC6ppI",
+    "2016/34-v3mRfkLKYNw",
+    "2016/35-j5elkjovzj4"
+   ]
+  },
+  {
+   "name": "Machine Learning and Data Processing",
+   "description": "Discussions on artificial intelligence, natural language processing, deep learning, anomaly detection, and data analysis pipelines.",
+   "talks": [
+    "2016/13-H0hiqWJYw8c",
+    "2016/27-gB_1mJ58aDk",
+    "2016/42-KbTFBhy0Aq8",
+    "2016/57-dedGFA5WGNE"
+   ]
+  },
+  {
+   "name": "Engineering Culture and Management",
+   "description": "Talks focusing on organizational dynamics, management challenges, team communication, product management, and workplace transparency.",
+   "talks": [
+    "2016/03-zc3zSSl_a_s",
+    "2016/04-Kh5WMFue5do",
+    "2016/14-qq_vQgweVRU",
+    "2016/16-3tqCXNJg1Nk",
+    "2016/22-bFnrdPsmoGQ",
+    "2016/25-nEu8zAIqTRQ",
+    "2016/31-35NTHa8ocCE",
+    "2016/45-KnNA66H8Rnc",
+    "2016/48-AehHGZKjvFM",
+    "2016/54-doFsrSL6iho"
+   ]
+  },
+  {
+   "name": "Code Craftsmanship and Quality",
+   "description": "Presentations examining testing methodologies, static analysis, performance monitoring, functional programming, and coding practices.",
+   "talks": [
+    "2016/08-JZ_KMkHOR7M",
+    "2016/12-D9vFLE3lR-0",
+    "2016/19-R9CfZlbkd2g",
+    "2016/37-mBTv4g7xdgU",
+    "2016/38-EA-Cd0ZHt6M",
+    "2016/43-pRBrQW_Slo8",
+    "2016/46-R_M7IgtwRO4",
+    "2016/51-4GIkPRsSzhQ",
+    "2016/55-lsM346P9-K8"
+   ]
+  },
+  {
+   "name": "Personal Growth, Well-being, and Culture",
+   "description": "Reflections on work-life balance, mindfulness, stress reduction, and professional failure in the software industry.",
+   "talks": [
+    "2016/15-eQkH684Y994",
+    "2016/36-bjDprrTnnLg",
+    "2016/56-eDP-twWcCUA"
+   ]
+  }
+ ],
+ "start_here": []
+}

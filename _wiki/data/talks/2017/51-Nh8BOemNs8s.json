@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker discusses the challenges of managing code review processes in large repositories and the friction caused by unclear pull requests. To solve this, the speaker developed an automated bot called Revi that listens to pull request events and enforces rules defined in YAML files. The tool helps categorize, size, and label pull requests, enforce testing conventions, and even lock comment threads when developers argue instead of talking. Ultimately, the tool reduces frustration and automates repetitive communication tasks in software development teams.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Managing code repositories often starts with frustration over unclear pull request titles, missing context, and unknown testing status."
+  },
+  {
+   "sec": 77,
+   "point": "Team agreements and manual code reviews both fail to scale and lead to endless arguments or burnout."
+  },
+  {
+   "sec": 142,
+   "point": "The speaker created a bot named Revi to automate pull request management, categorization, and communication."
+  },
+  {
+   "sec": 203,
+   "point": "Revi can add labels, assign reviewers, restrict pull request sizes, and trigger end-to-end CI pipelines in systems like Jenkins."
+  },
+  {
+   "sec": 271,
+   "point": "The bot includes features like locking comment threads to force developers to talk in person and automatically merging approved changes."
+  },
+  {
+   "sec": 342,
+   "point": "Revi operates using a set of rules defined in YAML format that react to webhook events."
+  },
+  {
+   "sec": 409,
+   "point": "Revi is open-source under the Apache 2 license and can be deployed as binary, Docker container, or soon as a hosted service."
+  },
+  {
+   "sec": 481,
+   "point": "Existing tools in the industry include internal bots at Google and HashiCorp, while GitHub provides basic features like CODEOWNERS."
+  }
+ ],
+ "takeaways": [
+  "Automate repetitive communication and metadata enforcement in code reviews to save developer time.",
+  "Use declarative configuration files like YAML to define custom workflows and rules for pull requests.",
+  "Enforce size limits and testing conventions on pull requests to maintain high code quality standards."
+ ],
+ "tags": [
+  "automation",
+  "ci/cd",
+  "code review",
+  "developer tools",
+  "github",
+  "open source"
+ ],
+ "technologies": [
+  "Git",
+  "GitHub",
+  "Jenkins",
+  "Docker"
+ ],
+ "questions": [
+  "How can you automate the enforcement of code review standards and pull request sizes?",
+  "What is the best way to handle missing tests and categorization in pull requests automatically?",
+  "How can you reduce friction and endless arguments during code reviews?"
+ ],
+ "id": "2017/51-Nh8BOemNs8s",
+ "year": 2017,
+ "title": "Automate Your Review Process",
+ "speaker": "Eliran Bivas",
+ "youtube": "https://www.youtube.com/watch?v=Nh8BOemNs8s",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00142
+}

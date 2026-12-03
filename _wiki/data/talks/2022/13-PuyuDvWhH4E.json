@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the internal architecture and design trade-offs of key-value stores, focusing on how different data structures manage data on disk versus in memory. The speaker breaks down five distinct design approaches, including B-Trees, LSM-Trees, and log-plus-index systems, analyzing their impact on read, write, and scan performance. Through this comparison, the audience learns how to evaluate these trade-offs to choose the right database architecture for specific application requirements.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "A key-value store is the most basic type of database, supporting core operations such as put, get, scan, and delete."
+  },
+  {
+   "sec": 223,
+   "point": "Working with disk storage requires handling block devices efficiently, meaning reads and writes should be performed in large chunks rather than single bytes."
+  },
+  {
+   "sec": 421,
+   "point": "B-Trees organize data into wide, fixed-size nodes mapped to disk blocks, providing efficient sorted range scans and low-depth traversal."
+  },
+  {
+   "sec": 991,
+   "point": "LSM-Trees separate fast frequent writes in a memory table and a sequential log from slower background compaction processes across tiered disk files."
+  },
+  {
+   "sec": 1383,
+   "point": "Separating keys from values in an LSM architecture allows smaller index structures that fit better in cache, though range scans become less efficient."
+  },
+  {
+   "sec": 1508,
+   "point": "Log-plus-index designs keep all keys in main memory for fast gets and puts, but suffer from slow recovery times after server restarts."
+  },
+  {
+   "sec": 1642,
+   "point": "Choosing a key-value store design always involves a trade-off between immediate write updates, scan performance, memory usage, and recovery speed."
+  }
+ ],
+ "takeaways": [
+  "Understand that disk I/O efficiency relies on working with block-sized chunks of data rather than individual bytes.",
+  "Evaluate whether your application prioritizes fast writes (like LSM-Trees) or fast range scans (like B-Trees).",
+  "Consider memory constraints and recovery times when deciding whether to keep indexes in RAM or on disk."
+ ],
+ "tags": [
+  "b-tree",
+  "data structures",
+  "databases",
+  "disk i/o",
+  "lsm-tree",
+  "performance",
+  "storage engines"
+ ],
+ "technologies": [
+  "Redis",
+  "MySQL",
+  "RocksDB",
+  "LevelDB"
+ ],
+ "questions": [
+  "What are the core performance differences between B-Tree and LSM-Tree storage engines?",
+  "Why is sequential block I/O preferred over random access when designing disk-based databases?",
+  "How do log-plus-index architectures impact database recovery time after a crash?"
+ ],
+ "id": "2022/13-PuyuDvWhH4E",
+ "year": 2022,
+ "title": "Behind the doors of key-value stores",
+ "speaker": "Eran Gilad",
+ "youtube": "https://www.youtube.com/watch?v=PuyuDvWhH4E",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00224
+}

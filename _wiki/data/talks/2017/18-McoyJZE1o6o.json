@@ -1,0 +1,61 @@
+{
+ "summary": "This talk provides a practical, step-by-step framework for starting casual conversations with strangers at networking events and conferences. The speaker addresses the common social anxiety and fear of rejection associated with entering unfamiliar crowds. The audience learns how to identify optimal group structures in a room, approach them effectively, and engage others through active listening and genuine curiosity.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "Entering a venue where you know no one is stressful, and we all experience the natural fear of rejection."
+  },
+  {
+   "sec": 84,
+   "point": "People at events typically form singles, pairs, and groups, which can be closed or open to outsiders."
+  },
+  {
+   "sec": 144,
+   "point": "The best strategy is to approach an open group of three, join them, and simply ask if you can join."
+  },
+  {
+   "sec": 144,
+   "point": "After asking to join, embrace the silence and remember you have nothing to lose."
+  },
+  {
+   "sec": 144,
+   "point": "The most important part of conversation is active listening with your whole body while putting away distractions like phones."
+  },
+  {
+   "sec": 219,
+   "point": "Find common ground instead of trying to win arguments, and ask engaging questions beyond standard small talk."
+  },
+  {
+   "sec": 285,
+   "point": "Make others talk about themselves and what matters to them before trying to make yourself interesting."
+  }
+ ],
+ "takeaways": [
+  "Look for open groups of three people when networking at conferences instead of targeting isolated individuals.",
+  "Be direct and honest by simply asking to join the conversation and then focusing on listening.",
+  "Ask meaningful, engaging questions instead of relying on boring small talk."
+ ],
+ "tags": [
+  "career growth",
+  "communication",
+  "networking",
+  "public speaking",
+  "social skills"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I overcome social anxiety when attending tech conferences alone?",
+  "What is the best way to approach a group of strangers at an event?",
+  "How do I move past boring small talk into more meaningful conversations?"
+ ],
+ "id": "2017/18-McoyJZE1o6o",
+ "year": 2017,
+ "title": "The ultimate 5 min practical guide on how to casually chat with the people...",
+ "speaker": "Michal Brosh",
+ "youtube": "https://www.youtube.com/watch?v=McoyJZE1o6o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

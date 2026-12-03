@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker introduces a lightweight internal dashboard application designed to help organizations track and share business metrics scattered across multiple data sources. The tool allows employees to save, browse, search, and modify database queries, democratizing data access for both technical and non-technical users. By sharing these queries, team members gain the same intimate data knowledge as the developers who built the features. The speaker explains the system's interface and capabilities, noting plans to open-source the project for other companies facing similar scaling challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces an internal tool called Batyam, built to solve the difficulty of tracking business metrics spread across multiple persistent storage systems."
+  },
+  {
+   "sec": 64,
+   "point": "Batyam acts as a collaborative query dashboard where users can input, browse, search, and edit queries written by anyone in the organization."
+  },
+  {
+   "sec": 64,
+   "point": "The user interface is inspired by popular text editors like Sublime Text, featuring a folder tree and robust free-text search capabilities."
+  },
+  {
+   "sec": 172,
+   "point": "Query results are typically displayed as tables, providing instant visibility into core business data such as top gigs or recent revenue."
+  },
+  {
+   "sec": 234,
+   "point": "Users can view the underlying SQL of any report, allowing them to easily modify it to answer specific ad-hoc questions without needing to know the underlying database schema."
+  },
+  {
+   "sec": 309,
+   "point": "The system supports multiple data sources including relational databases, NoSQL, and even custom scripts in Ruby to join data across disparate systems."
+  }
+ ],
+ "takeaways": [
+  "Build internal tools that allow team members to share and reuse database queries to break down data silos.",
+  "Design developer-facing internal UIs with familiar paradigms like code editor search and folder structures to drive adoption.",
+  "Enable non-technical staff to easily modify existing queries so they can answer their own data questions."
+ ],
+ "tags": [
+  "collaboration",
+  "dashboards",
+  "data accessibility",
+  "databases",
+  "internal tools",
+  "open source"
+ ],
+ "technologies": [
+  "SQL",
+  "MySQL",
+  "MongoDB",
+  "Redis",
+  "Impala",
+  "Ruby"
+ ],
+ "questions": [
+  "How can an organization democratize access to business metrics stored across multiple different databases?",
+  "What is a practical way to let non-technical employees run and modify complex database queries?",
+  "How can teams prevent duplicated effort when writing internal business reports and data extractions?"
+ ],
+ "id": "2015/11-AzM1U8NmGV0",
+ "year": 2015,
+ "title": "open source, Batyam - a simple, stronger, collaborative dashboard",
+ "speaker": "Sella Rafaeli",
+ "youtube": "https://www.youtube.com/watch?v=AzM1U8NmGV0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00125
+}

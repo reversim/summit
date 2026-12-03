@@ -1,0 +1,61 @@
+{
+ "summary": "The speaker introduces an open-source JavaScript validation library designed to solve common maintenance and readability issues in complex form validations. By adopting a syntax inspired by unit testing frameworks, the library allows developers to write decoupled, framework-agnostic validation logic. The presentation covers features such as asynchronous tests, warnings, conditional validations, and a live code demonstration using React hooks. Ultimately, the audience learns how to structure validation code cleanly to prevent spaghetti code and improve reusability across applications.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 76,
+   "point": "Complex forms with numerous interdependent fields often lead to spaghetti code and unmaintainable validation logic."
+  },
+  {
+   "sec": 155,
+   "point": "The speaker outlines core requirements for a better validation solution: ease of writing, code reusability, and framework agnosticism."
+  },
+  {
+   "sec": 232,
+   "point": "The introduced library, Passable, borrows its syntax and structural patterns from unit testing tools to make validations readable."
+  },
+  {
+   "sec": 301,
+   "point": "Library features include asynchronous checks, non-failing warnings instead of strict errors, and conditional field testing."
+  },
+  {
+   "sec": 374,
+   "point": "A live coding demonstration integrates the validation library into a React form using standard hooks and state management."
+  },
+  {
+   "sec": 746,
+   "point": "The demonstration shows how to perform asynchronous server-side checks and guard them using intermediate draft validation states."
+  }
+ ],
+ "takeaways": [
+  "Separate validation logic from UI components to improve maintainability and code reuse.",
+  "Use unit-test-like syntax (such as describe, test, and expect equivalents) to make validation rules more readable.",
+  "Implement non-blocking warnings to guide users without preventing form submission."
+ ],
+ "tags": [
+  "code quality",
+  "form validation",
+  "frontend",
+  "javascript",
+  "open source",
+  "react"
+ ],
+ "technologies": [
+  "JavaScript",
+  "React"
+ ],
+ "questions": [
+  "How can I structure complex form validations in JavaScript without creating spaghetti code?",
+  "How do I handle asynchronous validations, such as checking if a username already exists on the server?",
+  "Can I issue warnings that do not block form submission alongside strict validation errors?"
+ ],
+ "id": "2019/32-_R5WfSXBruk",
+ "year": 2019,
+ "title": "Rethinking JS form validations. Say hi to Passable",
+ "speaker": "Evyatar Alush",
+ "youtube": "https://www.youtube.com/watch?v=_R5WfSXBruk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00153
+}

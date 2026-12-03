@@ -1,0 +1,56 @@
+{
+ "summary": "This talk explores the outdated nature of traditional B2B software design and argues that enterprise products should offer the same engaging experience as consumer applications. The speaker highlights how modern workplaces are populated by digital natives who expect intuitive, social, and delightful interfaces. By examining examples like Slack, Monday.com, and Salesforce, the audience learns how consumer-grade UX principles can be successfully applied to business tools. Ultimately, developers and designers are reminded that B2B software is used by real people whose expectations are shaped by everyday mobile apps.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "Traditional B2B products often feature complex, technical, and unengaging user experiences that need to change."
+  },
+  {
+   "sec": 84,
+   "point": "The rise of digital natives in the workplace means that business software users now expect consumer-like standards."
+  },
+  {
+   "sec": 150,
+   "point": "Adding delightful social elements and micro-interactions to work tools can actually improve team productivity and communication."
+  },
+  {
+   "sec": 217,
+   "point": "Large enterprise companies are successfully redesigning their platforms to match the personalized, feed-based experiences people enjoy on social media."
+  },
+  {
+   "sec": 282,
+   "point": "To build better enterprise products, designers must talk directly to users, understand their complete journey, and recognize that their real competition is everyday consumer apps."
+  }
+ ],
+ "takeaways": [
+  "Design B2B software for the human beings using it, not just abstract business entities.",
+  "Incorporate delightful, consumer-like micro-interactions to improve engagement and productivity in enterprise tools.",
+  "Study user behavior outside of work hours to understand what kind of modern interface experiences they expect."
+ ],
+ "tags": [
+  "b2b",
+  "enterprise software",
+  "product management",
+  "user experience",
+  "ux design"
+ ],
+ "technologies": [
+  "Slack",
+  "Salesforce"
+ ],
+ "questions": [
+  "How can we apply consumer UX patterns to enterprise software without losing focus on business tasks?",
+  "Why is user research crucial when designing B2B products compared to relying solely on data?",
+  "What makes digital natives demand higher usability standards from workplace applications?"
+ ],
+ "id": "2018/50-UedXU0RA_k8",
+ "year": 2018,
+ "title": "There is no B2B experience",
+ "speaker": "Shani Brusilovsky",
+ "youtube": "https://www.youtube.com/watch?v=UedXU0RA_k8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00102
+}

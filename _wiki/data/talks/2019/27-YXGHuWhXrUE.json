@@ -1,0 +1,68 @@
+{
+ "summary": "Many data science projects fail because they struggle with moving models into production and maintaining them over time. The speaker explains how applying agile methodologies and building internal infrastructure can dramatically reduce these failure rates. By automating testing, model serving, and pipeline management, organizations can iterate quickly and deliver real value. The talk demonstrates practical tools developed to streamline this lifecycle from research to production.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Many data science projects fail in real-world scenarios due to issues with data collection, validation, and maintenance."
+  },
+  {
+   "sec": 231,
+   "point": "While standard software development projects have a much lower failure rate, data science projects can improve drastically by adopting agile practices."
+  },
+  {
+   "sec": 292,
+   "point": "Agile in data science means breaking projects down into small, iterative steps that deliver minimal value to production quickly, embracing fast failure."
+  },
+  {
+   "sec": 488,
+   "point": "An internal tool called Modelannis was created to automate testing, visualization, and performance comparison for machine learning models."
+  },
+  {
+   "sec": 1903,
+   "point": "A standardized model serving framework was developed to package machine learning models into Docker containers and deploy them easily to production."
+  },
+  {
+   "sec": 3418,
+   "point": "Version control and fallback strategies are essential when updating models in production to prevent breaking client APIs."
+  },
+  {
+   "sec": 5131,
+   "point": "Future infrastructure efforts focus on automating the data pipeline stage, keeping raw data centralized and accessible close to research code."
+  }
+ ],
+ "takeaways": [
+  "Apply agile iterations to data science projects to fail fast and deliver incremental value.",
+  "Automate model testing, validation, and serving to bridge the gap between research and production.",
+  "Use containerization like Docker to ensure consistent model dependencies and smooth deployments."
+ ],
+ "tags": [
+  "agile",
+  "automation",
+  "data science",
+  "infrastructure",
+  "mlops",
+  "production",
+  "testing"
+ ],
+ "technologies": [
+  "Python",
+  "Docker",
+  "Flask",
+  "Scikit-learn"
+ ],
+ "questions": [
+  "How can we reduce the high failure rate of data science projects?",
+  "How do we bridge the gap between data science research and production deployment?",
+  "What is the best way to handle versioning and API changes for machine learning models in production?"
+ ],
+ "id": "2019/27-YXGHuWhXrUE",
+ "year": 2019,
+ "title": "Agile Data Science",
+ "speaker": "Noa Agiv",
+ "youtube": "https://www.youtube.com/watch?v=YXGHuWhXrUE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00237
+}

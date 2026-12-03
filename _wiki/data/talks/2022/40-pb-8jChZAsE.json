@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores how software teams can shift their perspective on production incidents from a negative chore to a valuable learning opportunity. The speaker argues that while incidents are stressful and unavoidable, analyzing them through a blameless culture helps build more resilient systems and teams. Audiences learn practical strategies such as utilizing the five whys technique, establishing incident roles, and treating failure as education.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 138,
+   "point": "Incidents are unplanned service disruptions that require emergency response, meaning they are stressful and cannot be completely prevented."
+  },
+  {
+   "sec": 200,
+   "point": "The incident response timeline includes detection, escalation, remediation to stop the bleeding, fixing the bug, and finally post-mortem reviews."
+  },
+  {
+   "sec": 387,
+   "point": "Teams often hate handling incidents due to shame, burnout, distrust, and the broken windows effect where unaddressed problems lead to neglect."
+  },
+  {
+   "sec": 701,
+   "point": "Unlike software teams, aviation and medical industries embrace incident reporting as a vital mechanism to reduce risk and save lives."
+  },
+  {
+   "sec": 762,
+   "point": "Defining clear incident roles such as owner, subject matter experts, scribes, and managers helps distribute the load effectively."
+  },
+  {
+   "sec": 1011,
+   "point": "Zero incidents should never be the goal, because fewer reported incidents usually mean less learning and lower system resilience."
+  },
+  {
+   "sec": 1291,
+   "point": "Effective post-mortems must be blameless, balancing safety and accountability while focusing on system improvements rather than personal faults."
+  },
+  {
+   "sec": 1696,
+   "point": "Using techniques like the Five Whys helps teams dig deeper past superficial fixes to find the true root causes of failures."
+  }
+ ],
+ "takeaways": [
+  "Adopt a blameless post-mortem culture that assumes good intent and treats failure as an educational investment.",
+  "Define clear roles during an incident response, such as assigning a scribe to document events so engineers can focus on fixing the issue.",
+  "Ask deeper questions during incident reviews using the Five Whys methodology to uncover root causes rather than applying quick patches."
+ ],
+ "tags": [
+  "debugging",
+  "engineering culture",
+  "incident management",
+  "post mortem",
+  "reliability",
+  "system resilience"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can a team transition from avoiding incident reports to actively embracing a blameless post-mortem culture?",
+  "What specific roles should be assigned during an active production incident to ensure smooth mitigation?",
+  "How do you measure the success of incident response if zero incidents is not the right goal?"
+ ],
+ "id": "2022/40-pb-8jChZAsE",
+ "year": 2022,
+ "title": "Getting to Love Incidents",
+ "speaker": "Oleg Chernoguz",
+ "youtube": "https://www.youtube.com/watch?v=pb-8jChZAsE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00234
+}

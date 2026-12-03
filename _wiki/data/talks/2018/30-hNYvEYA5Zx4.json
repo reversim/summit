@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares how a genetic algorithm was used to solve a complex course scheduling problem in college when traditional backtracking failed due to performance limits. The speaker explains the core components of genetic algorithms, including initial populations, fitness evaluation, reproduction, crossover, and mutation. Additionally, the speaker discusses performance optimization using tournament selection instead of roulette wheel selection through practical trial and error.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 198,
+   "point": "The speaker faced a constraint satisfaction problem when trying to build a college timetable with ten courses."
+  },
+  {
+   "sec": 259,
+   "point": "Traditional backtracking failed because it would take millions of years to compute all possible combinations for a large number of courses."
+  },
+  {
+   "sec": 322,
+   "point": "The speaker introduced genetic algorithms as an alternative method to find a good enough solution quickly."
+  },
+  {
+   "sec": 451,
+   "point": "The algorithm starts by generating a random initial population of potential solutions, including invalid ones."
+  },
+  {
+   "sec": 513,
+   "point": "A fitness function grades each solution based on predefined penalties for constraints like schedule gaps and class clashes."
+  },
+  {
+   "sec": 759,
+   "point": "Reproduction uses selection methods and crossover to generate new solutions from existing parent solutions."
+  },
+  {
+   "sec": 1012,
+   "point": "Mutations are crucial to introduce variety and prevent the algorithm from getting stuck in a local maximum."
+  },
+  {
+   "sec": 1319,
+   "point": "Switching from roulette wheel selection to tournament selection improved the performance of a subsequent diet planner project."
+  }
+ ],
+ "takeaways": [
+  "Use genetic algorithms to solve complex constraint satisfaction problems when exact algorithms like backtracking are too slow.",
+  "Do not discard invalid solutions immediately; include them in the initial population and penalize them in the fitness function to maintain solution diversity.",
+  "Fine-tune algorithm parameters such as population size, mutation rate, and selection methods through iterative trial and error.",
+  "Implement tournament selection instead of roulette wheel selection to improve the performance of the genetic algorithm."
+ ],
+ "tags": [
+  "algorithms",
+  "constraint satisfaction",
+  "evolutionary algorithms",
+  "optimization",
+  "performance",
+  "problem solving"
+ ],
+ "technologies": [
+  "C#"
+ ],
+ "questions": [
+  "When should a developer choose a genetic algorithm over exact search algorithms like backtracking?",
+  "How do you design a fitness function for a custom constraint satisfaction problem?",
+  "How can you prevent a genetic algorithm from getting stuck at a local maximum?"
+ ],
+ "id": "2018/30-hNYvEYA5Zx4",
+ "year": 2018,
+ "title": "Evolution 3.0 : solve your everyday problems with genetic algorithm",
+ "speaker": "Mey Maayan Akiva",
+ "youtube": "https://www.youtube.com/watch?v=hNYvEYA5Zx4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00178
+}

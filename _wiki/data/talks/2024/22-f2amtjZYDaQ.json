@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker introduces the concept of management debt, comparing it to technical debt as short-term management decisions that carry long-term costs. The talk explores different categories of management debt, including organizational structure, managerial capabilities, and interpersonal relationships. The speaker presents a practical framework using a backlog to track and manage existing debt, as well as a decision-making model for taking on new debt. Ultimately, the audience learns how to identify, monitor, and pay off management debt collaboratively within their organizations.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 204,
+   "point": "Management debt refers to managerial decisions that offer short-term advantages but incur expensive long-term consequences and interest."
+  },
+  {
+   "sec": 269,
+   "point": "While both technical and management debt accrue interest over time, management debt is often harder to measure and less visible to the broader organization."
+  },
+  {
+   "sec": 329,
+   "point": "Management debt can be categorized into three main areas: organizational issues, managerial capabilities and practices, and people and relationships."
+  },
+  {
+   "sec": 581,
+   "point": "Management debt can be identified using methods such as satisfaction surveys, skip-level meetings, and discussions with peer managers."
+  },
+  {
+   "sec": 702,
+   "point": "A practical framework for managing existing debt involves maintaining a dedicated backlog and tracking category, owners, potential consequences, and a repayment plan."
+  },
+  {
+   "sec": 1020,
+   "point": "When considering taking on new management debt, leaders should evaluate four key questions regarding short-term criticality, long-term impact, repayment plan, and ownership."
+  },
+  {
+   "sec": 1375,
+   "point": "Managing management debt is not a solitary task, and leaders should leverage support from their managers, peers, and technical leads."
+  }
+ ],
+ "takeaways": [
+  "Maintain a management debt backlog to systematically map, categorize, and plan the repayment of organizational and leadership debts.",
+  "Evaluate four core questions before intentionally taking on new management debt to ensure the long-term risks are understood.",
+  "Use surveys, skip-level meetings, and peer discussions to uncover hidden management debt in your organization."
+ ],
+ "tags": [
+  "decision making",
+  "engineering management",
+  "leadership",
+  "management debt",
+  "organizational structure",
+  "technical debt"
+ ],
+ "technologies": [],
+ "questions": [
+  "What is management debt and how does it differ from technical debt?",
+  "How can engineering managers track and prioritize management debt in their teams?",
+  "What criteria should be used when deciding whether to intentionally take on new management debt?"
+ ],
+ "id": "2024/22-f2amtjZYDaQ",
+ "year": 2024,
+ "title": "It’s time to pay off your management debt",
+ "speaker": "Daniel Korn",
+ "youtube": "https://www.youtube.com/watch?v=f2amtjZYDaQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

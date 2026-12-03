@@ -1,0 +1,76 @@
+{
+ "summary": "This talk explores how to effectively integrate agentic AI and large language models into daily DevOps workflows. The speaker shares a practical research journey on automating continuous deployment troubleshooting and service provisioning using various AI models and tools. The audience learns about the importance of initial prompt engineering, managing token consumption, and shifting from basic tools to advanced protocols. Ultimately, the speakers argue that strategic context engineering and standardized AI gateways can significantly boost engineering productivity.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the rapid evolution of AI tools in software development and the motivation to research their practical application in DevOps."
+  },
+  {
+   "sec": 271,
+   "point": "A specific DevOps use case is presented involving frequent failures in a GitHub Actions and Argo CD deployment pipeline."
+  },
+  {
+   "sec": 428,
+   "point": "An automation workflow using low-code tools and AI is attempted to automatically detect and rerun failed deployments."
+  },
+  {
+   "sec": 553,
+   "point": "The speaker encounters major token limit errors and realizes that inefficient prompting and excessive context quickly break the models."
+  },
+  {
+   "sec": 684,
+   "point": "The approach is upgraded from basic tools to the Model Context Protocol to standardize tool integration with AI models."
+  },
+  {
+   "sec": 893,
+   "point": "After hitting roadblocks with different model providers, the speaker learns the critical value of refining the initial prompt and focusing the goal."
+  },
+  {
+   "sec": 1151,
+   "point": "The speaker proposes continuous contents engineering as a natural evolution alongside continuous integration in modern engineering."
+  },
+  {
+   "sec": 1290,
+   "point": "The second speaker presents an organizational strategy utilizing LLM gateways, agents, and reusable skills to scale AI productivity across teams."
+  }
+ ],
+ "takeaways": [
+  "Carefully design and refine your initial prompts to keep context focused and avoid token limit bottlenecks.",
+  "Utilize standardized protocols like MCP instead of ad-hoc tool configurations to let AI agents interact reliably with infrastructure.",
+  "Evaluate AI solutions not just on technical capability, but also on token costs and operational efficiency.",
+  "Implement centralized LLM gateways and reusable agent skills to scale AI adoption safely across engineering organizations."
+ ],
+ "tags": [
+  "agentic ai",
+  "automation",
+  "devops",
+  "llm",
+  "platform engineering",
+  "productivity",
+  "prompt engineering"
+ ],
+ "technologies": [
+  "GitHub Actions",
+  "Argo CD",
+  "GCP",
+  "Slack",
+  "Cursor",
+  "OpenAI",
+  "Anthropic"
+ ],
+ "questions": [
+  "How can I use AI agents to automate troubleshooting in CI/CD pipelines without blowing up my token budget?",
+  "What is the best way to connect large language models to infrastructure tools like GitHub and Argo CD securely?",
+  "How do we transition from individual AI experimentation to a standardized organizational AI strategy in DevOps?"
+ ],
+ "id": "2025/40-tS7oXioM1CM",
+ "year": 2025,
+ "title": "Agentic AI in DevOps",
+ "speaker": "Bella Markovich & Haggai Philip Zagury",
+ "youtube": "https://www.youtube.com/watch?v=tS7oXioM1CM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00238
+}

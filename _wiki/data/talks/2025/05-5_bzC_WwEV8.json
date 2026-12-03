@@ -1,0 +1,49 @@
+{
+ "summary": "This talk explores the communication gap between product managers and software developers, likening it to two aliens speaking different foreign languages. The speaker, who has experience in both product management and development, explains the differing perspectives, daily pressures, and goals of each role. Ultimately, the audience learns practical methods such as shadowing, reframing communication, and early involvement to bridge this gap and foster better collaboration.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "Product managers and developers often struggle to understand each other, operating like two aliens speaking different languages."
+  },
+  {
+   "sec": 91,
+   "point": "Developers often underestimate the complexity of seemingly simple feature requests, while product managers deal with continuous changes and user feedback."
+  },
+  {
+   "sec": 159,
+   "point": "Exposure therapy through shadowing can help developers and product managers better understand each other's daily realities."
+  },
+  {
+   "sec": 233,
+   "point": "Involving developers earlier in the process and explaining the \"why\" behind feature requests transforms the dynamic from adversaries to collaborators."
+  }
+ ],
+ "takeaways": [
+  "Use shadowing to experience the daily work and challenges of the other role.",
+  "Communicate the 'why' behind feature requests instead of just prescribing solutions.",
+  "Involve team members early in the process by sharing user research and session recordings."
+ ],
+ "tags": [
+  "communication",
+  "developer relations",
+  "engineering culture",
+  "product management",
+  "team collaboration"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can developers and product managers improve their day-to-day communication?",
+  "What is shadowing and how does it help bridge the gap between product and engineering?",
+  "Why do product managers frequently change requirements, and how should developers handle it?"
+ ],
+ "id": "2025/05-5_bzC_WwEV8",
+ "year": 2025,
+ "title": "I swear, PMs and Developers CAN Actually Like Each Other",
+ "speaker": "Neta Dror",
+ "youtube": "https://www.youtube.com/watch?v=5_bzC_WwEV8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00092
+}

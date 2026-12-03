@@ -1,0 +1,79 @@
+{
+ "overview": "The Reversim community has extensively explored the rise of generative AI, large language models, prompt engineering, and autonomous agents across multiple years. Speakers highlight that while modern AI tools drastically accelerate development, build speed, and text processing, getting projects to complete production readiness remains difficult. A recurring lesson is that engineering teams must look beyond the hype, adopting human-centric approaches, strict guardrails, and rigorous evaluation methodologies to make AI systems reliable and cost-effective.",
+ "evolution": "Discussions on generative AI evolved from early natural language processing challenges and basic chatbots in 2015 and 2016 toward massive language models, diffusion models, and code generation assistants by 2024 and 2025. While early years focused on natural language understanding and search integration, recent years emphasize prompt engineering, agentic workflows, multimodal security, and architectural patterns like the Model Context Protocol.",
+ "themes": [
+  {
+   "name": "LLMs and Code Generation",
+   "description": "Explores the use of large language models for source code classification, coding assistants, and the challenges of deploying AI in software engineering.",
+   "talks": [
+    "2024/05-2duNtWZogRg",
+    "2024/46-gIUM9tIPArQ",
+    "2025/18-RoRjItepmSo",
+    "2025/20-N2kqMbAB0io",
+    "2025/30-ZyFmScTLLM0",
+    "2025/36-sjEkLY2djKA",
+    "2025/38-kusesp7q1KY",
+    "2025/40-tS7oXioM1CM",
+    "2025/53-l9Tez1wEkow"
+   ]
+  },
+  {
+   "name": "Chatbots and Conversational Interfaces",
+   "description": "Examines the design, engineering challenges, and user experience of conversational bots replacing traditional applications.",
+   "talks": [
+    "2016/27-gB_1mJ58aDk",
+    "2016/41-hqfJ48KVi-0",
+    "2017/36-whbgMCqrJZ0",
+    "2025/04-B7t_yKNXBNs",
+    "2025/49-JBXFg0QAQuc"
+   ]
+  },
+  {
+   "name": "Optimization, Cost, and Architecture",
+   "description": "Discusses techniques for compressing models, reducing infrastructure and API costs, and designing secure architectures for generative AI applications.",
+   "talks": [
+    "2020/09-1GxdGHinpwk",
+    "2021/32-SdSqQMwgw_4",
+    "2024/12-LU4nMmgBoCc",
+    "2024/38-OB6cih-UDI8",
+    "2025/09-BgJsdS9bLTg",
+    "2025/14-DyS09rcCGls"
+   ]
+  },
+  {
+   "name": "Agents, Retrieval, and Advanced Workflows",
+   "description": "Covers building autonomous agents, upgrading vector search with reranking and query rewriting, and orchestrating multimodal workflows.",
+   "talks": [
+    "2025/16-OhxRa3MI6WY",
+    "2025/17-Ltf7OH-01kA",
+    "2025/26-eKydsQc6UbM",
+    "2025/27-YIHAw85KVTA",
+    "2025/52-hkd0NBNJsDY"
+   ]
+  },
+  {
+   "name": "Security, Trust, and Evaluation",
+   "description": "Focuses on prompt injection, multimodal guardrails, evaluating agent performance, and uncovering model vulnerabilities.",
+   "talks": [
+    "2019/68-TVmfVE3Xc_U",
+    "2025/11-Uf3d6oA2zOk",
+    "2025/27-YIHAw85KVTA",
+    "2025/41-yr1iVeDyEBw",
+    "2025/51-Bk4Z_bthGV0"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2024/46-gIUM9tIPArQ",
+  "2025/09-BgJsdS9bLTg",
+  "2025/30-ZyFmScTLLM0"
+ ],
+ "related": [
+  "machine-learning",
+  "developer-experience",
+  "software-engineering",
+  "architecture"
+ ],
+ "n_talks": 52
+}

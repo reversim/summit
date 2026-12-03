@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker discusses the common industry practice of promoting great engineers into management roles without proper training or preparation. This lack of onboarding often leads to costly mistakes, team frustration, and the loss of valuable employees. The speaker argues that management is a distinct profession that requires dedicated training, theory, peer support, and clear expectations rather than being treated merely as a promotion. Through these insights, the audience learns how to better identify management potential and support new managers during their transition.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "The speaker shares personal experience of transitioning into management overnight without guidance or training, resulting in costly mistakes and lost employees."
+  },
+  {
+   "sec": 300,
+   "point": "Management is a distinct profession that requires proper training rather than the common approach of simply throwing people into the role and hoping for the best."
+  },
+  {
+   "sec": 420,
+   "point": "Organizations heavily invest in engineering onboarding and continuous skill improvement, yet they invest almost nothing in preparing technical staff for management."
+  },
+  {
+   "sec": 960,
+   "point": "New engineering managers often suffer from imposter syndrome and frustration because they no longer just write code, struggling with people management and team dynamics."
+  },
+  {
+   "sec": 1140,
+   "point": "Management should not be viewed merely as a career promotion for top engineers, as it requires an entirely different skill set."
+  },
+  {
+   "sec": 1273,
+   "point": "Management training must go beyond soft skills to include hard skills like project management, scheduling, prioritization, and risk management."
+  },
+  {
+   "sec": 1524,
+   "point": "During the discussion, an audience member emphasizes that first-line managers should still maintain some hands-on coding to stay connected with their team."
+  }
+ ],
+ "takeaways": [
+  "Treat management as a separate profession with its own skill set rather than an automatic career promotion for top engineers.",
+  "Provide new managers with mentors, peer support groups, and structured training instead of leaving them to figure it out alone.",
+  "Ensure management training covers both interpersonal soft skills and practical hard skills like prioritization and project management."
+ ],
+ "tags": [
+  "career growth",
+  "engineering leadership",
+  "management",
+  "management training",
+  "mentorship",
+  "team building"
+ ],
+ "technologies": [
+  "Amazon",
+  "Cassandra",
+  "Jira",
+  "Python",
+  "React"
+ ],
+ "questions": [
+  "How can an organization transition top engineers into management without setting them up for failure?",
+  "What practical steps can new managers take to overcome imposter syndrome and handle team conflicts?",
+  "How should management training balance interpersonal soft skills with technical and operational responsibilities?"
+ ],
+ "id": "2016/31-35NTHa8ocCE",
+ "year": 2016,
+ "title": "THIS _IS_ YOUR JOB",
+ "speaker": "Shai Kfir",
+ "youtube": "https://www.youtube.com/watch?v=35NTHa8ocCE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00269
+}

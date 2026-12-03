@@ -1,0 +1,73 @@
+{
+ "summary": "This talk explores the true meaning of becoming data-driven in software engineering and organizational culture. Drawing parallels from solving homelessness to enterprise data scaling, the speaker explains that data must be specific, integrated, and up-to-date rather than a mere snapshot. The audience learns about the technical and cultural challenges of data-intensive systems, the leakage of abstractions, and the importance of cross-functional collaboration. Ultimately, the talk shows how investing in proper data infrastructure and human expertise enables companies to make better decisions and build smarter products.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "Effective problem solving using data requires specific, name-level insights rather than vague aggregate numbers."
+  },
+  {
+   "sec": 265,
+   "point": "True data-driven culture means people make decisions based on data, while data-driven products adapt their behavior based on data."
+  },
+  {
+   "sec": 334,
+   "point": "Traditional software developers moving to data-intensive applications often face leaky abstractions and unfamiliar distributed system constraints."
+  },
+  {
+   "sec": 670,
+   "point": "Organizational friction occurs because the necessary KPIs and metrics often do not exist initially and require upfront analytical effort."
+  },
+  {
+   "sec": 930,
+   "point": "Data science and machine learning systems are probabilistic rather than deterministic, introducing new testing and quality challenges."
+  },
+  {
+   "sec": 1175,
+   "point": "Robust data infrastructure requires central repositories, effective pipelines, abstraction layers, and careful resource management."
+  },
+  {
+   "sec": 1358,
+   "point": "An organizational data initiative relies on human experts acting as builders, consultants, and executive sponsors."
+  },
+  {
+   "sec": 1486,
+   "point": "Data democratization ensures that information is fully accessible and transparent across the entire organization."
+  }
+ ],
+ "takeaways": [
+  "Treat data as a live, continuously updating video stream rather than a static snapshot.",
+  "Invest in data analytics and metrics planning early in a project rather than measuring only at the end.",
+  "Foster long-running, multidisciplinary collaboration between product managers, developers, and data scientists.",
+  "Build abstraction layers in your infrastructure to protect engineering velocity and simplify technology swaps."
+ ],
+ "tags": [
+  "architecture",
+  "data engineering",
+  "data science",
+  "data-driven products",
+  "distributed systems",
+  "organizational culture"
+ ],
+ "technologies": [
+  "AWS",
+  "GCP",
+  "Azure",
+  "Hadoop",
+  "Spark"
+ ],
+ "questions": [
+  "How do you transition an existing engineering organization into a data-driven culture without drastically slowing down delivery?",
+  "What architectural patterns should be used when building data-intensive applications to prevent performance bottlenecks?",
+  "How can teams effectively test and deploy probabilistic machine learning systems when standard deterministic testing fails?"
+ ],
+ "id": "2019/37-lq6lvIkA5VM",
+ "year": 2019,
+ "title": "Data Driven - I don't think it means what you think it means",
+ "speaker": "Erez Lotan",
+ "youtube": "https://www.youtube.com/watch?v=lq6lvIkA5VM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00243
+}

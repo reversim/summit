@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares their journey of building a hardware side project called \"Fokimeter\" to solve a smelly restroom issue at home. They explain the process of evolving the project from an Arduino starter kit prototype to a custom microcontroller-based device powered by a printed circuit board. Along the way, the speaker covers hardware components, data sheets, handling power constraints, coding in C, debouncing with hysteresis, and debugging. Ultimately, the audience learns how software engineering skills can be successfully applied to DIY hardware projects.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 92,
+   "point": "The speaker identifies a relatable daily problem of walking into a smelly restroom and decides to build a hardware solution."
+  },
+  {
+   "sec": 237,
+   "point": "The solution, named Fokimeter, uses an air sensor to indicate the odor level in the restroom using green, orange, and red LEDs."
+  },
+  {
+   "sec": 660,
+   "point": "The initial prototype is built using an Arduino starter kit, a methane sensor, a button, and LEDs on a breadboard."
+  },
+  {
+   "sec": 1390,
+   "point": "To reduce size and cost, the project transitions to a smaller PIC microcontroller."
+  },
+  {
+   "sec": 1876,
+   "point": "Power consumption issues are discovered when running the methane sensor on a 9-volt battery, leading to a shift to USB power."
+  },
+  {
+   "sec": 2281,
+   "point": "Reading the hardware datasheet becomes essential for understanding chip pins and capabilities."
+  },
+  {
+   "sec": 3738,
+   "point": "The project is finalized by designing a custom PCB using free software, ordering it from China, and assembling a 3D-printed enclosure."
+  },
+  {
+   "sec": 3819,
+   "point": "Software techniques like hysteresis and moving averages are implemented to stabilize sensor readings and prevent LED flickering."
+  }
+ ],
+ "takeaways": [
+  "Apply software engineering problem-solving methodologies to tackle hardware projects.",
+  "Read component datasheets carefully to understand hardware limitations and pin configurations.",
+  "Use software algorithms like hysteresis and moving averages to filter out noisy sensor data."
+ ],
+ "tags": [
+  "arduino",
+  "embedded systems",
+  "hardware",
+  "iot",
+  "pcb design",
+  "side project"
+ ],
+ "technologies": [
+  "Arduino",
+  "Python"
+ ],
+ "questions": [
+  "How can you transition a prototype from an Arduino breadboard to a custom PCB?",
+  "How do you handle noisy sensor readings and prevent state flickering in embedded projects?",
+  "What considerations are important when designing low-power hardware devices?"
+ ],
+ "id": "2022/54-ib6Tz7JbRDs",
+ "year": 2022,
+ "title": "Mmm... smells like Chips!",
+ "speaker": "Diana Gastrin",
+ "youtube": "https://www.youtube.com/watch?v=ib6Tz7JbRDs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00201
+}

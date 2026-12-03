@@ -1,0 +1,70 @@
+{
+ "summary": "This talk presents a panel discussion on the practical application of Lean Startup methodologies in software startups and growing technology companies of various sizes. The participants explore how to balance structured validation, customer feedback, and data-driven decisions with product innovation and long-term vision. Through personal experiences, the panel discusses the challenges of adapting lean principles, dealing psychologically with failure, and implementing testing strategies in day-to-day development. Listeners learn how to pragmatically apply lean concepts without blindly following rigid doctrines.",
+ "language": "he",
+ "talk_type": "panel",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 77,
+   "point": "The panel members introduce their respective companies and teams, which range in size from a newly formed team of eight to established organizations with over one hundred employees."
+  },
+  {
+   "sec": 417,
+   "point": "The discussion establishes that Lean Startup is meant to be a company-wide philosophy involving product, sales, and management rather than just a development practice."
+  },
+  {
+   "sec": 543,
+   "point": "The panel highlights the primary goal of lean techniques: minimizing the impact of incorrect assumptions and saving time and money by achieving product-market fit."
+  },
+  {
+   "sec": 945,
+   "point": "The speakers debate why adoption of lean methods is not universal, emphasizing that rigid dogmas and psychological aversion to failure often create friction."
+  },
+  {
+   "sec": 1780,
+   "point": "The conversation addresses the inherent conflict between relying strictly on customer feedback and pursuing true innovation that comes from company vision."
+  },
+  {
+   "sec": 1982,
+   "point": "Panelists share practical approaches to the build-measure-learn loop, contrasting qualitative feedback from direct customer conversations with quantitative data and A/B testing."
+  },
+  {
+   "sec": 2511,
+   "point": "The speakers offer key advice on avoiding silver bullets, tailoring lean practices to the specific context of the company, and avoiding dogmatic adherence to published literature."
+  },
+  {
+   "sec": 2786,
+   "point": "The panel concludes by discussing how quantitative metrics and A/B testing transform organic company growth into a controllable and measurable process."
+  }
+ ],
+ "takeaways": [
+  "Treat Lean Startup as a flexible philosophy and set of principles rather than a rigid dogma that must be followed strictly by the book.",
+  "Actively write down your product and business assumptions and design intentional ways to validate them before investing excessive resources.",
+  "Balance qualitative feedback from direct customer conversations with quantitative data and experimentation to make informed product decisions."
+ ],
+ "tags": [
+  "ab testing",
+  "agile development",
+  "customer feedback",
+  "lean startup",
+  "product management",
+  "product-market fit",
+  "startup growth"
+ ],
+ "technologies": [
+  "Google Apps",
+  "KVM"
+ ],
+ "questions": [
+  "How can a company apply lean principles when it does not yet have enough users for statistically significant A/B testing?",
+  "How do you balance listening to customer feedback with maintaining an independent product vision and driving true innovation?",
+  "What are the main psychological and cultural barriers to embracing failure and experimentation within a software development team?"
+ ],
+ "id": "2014/27-lELLLbXjJWM",
+ "year": 2014,
+ "title": "Lean Startup",
+ "speaker": "Panel",
+ "youtube": "https://www.youtube.com/watch?v=lELLLbXjJWM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00296
+}

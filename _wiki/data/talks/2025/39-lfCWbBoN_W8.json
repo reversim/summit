@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker explores the concept of Generative UI as a way for frontend developers to lead the AI revolution instead of fearing replacement. The talk demonstrates how natural language and AI intents can simplify complex enterprise applications with deep menus by routing users directly to specific micro-frontend widgets. By combining structured JSON schemas, Zod validation, and AI agents, developers can build hybrid interfaces that understand user intent and render appropriate UI components dynamically. The audience learns architectural patterns and practical techniques to integrate large language models directly into modern frontend systems.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 134,
+   "point": "The speaker introduces the main topic of how frontend developers can lead the AI revolution rather than letting AI replace them."
+  },
+  {
+   "sec": 461,
+   "point": "The speaker contrasts simple e-commerce interactions with complex enterprise software and fintech applications that suffer from deep menus and heavy navigation."
+  },
+  {
+   "sec": 661,
+   "point": "Preparation steps for Generative UI include gathering user data, understanding user intent, and designing intent-oriented micro frontends and widgets."
+  },
+  {
+   "sec": 920,
+   "point": "The speaker explains declarative definitions, JSON schemas, and response formats as the contract for LLMs to safely return structured data."
+  },
+  {
+   "sec": 1188,
+   "point": "A live demonstration shows a hybrid chat and UI interface where natural language commands render specific functional components like balances and transactions."
+  },
+  {
+   "sec": 1390,
+   "point": "The speaker reviews the backend router and schema definitions using Zod to map user intents to specific component entry points."
+  },
+  {
+   "sec": 1656,
+   "point": "A second demonstration illustrates integrating micro frontends with external AI chat platforms using Model Context Protocol servers and UI resources."
+  }
+ ],
+ "takeaways": [
+  "Design your frontend architecture around user intents rather than deep hierarchical menus.",
+  "Use JSON schemas and validation libraries like Zod to enforce reliable structured output from LLMs.",
+  "Implement hybrid interfaces that combine natural language chat with traditional mouse and table interactions."
+ ],
+ "tags": [
+  "ai agents",
+  "frontend architecture",
+  "generative ui",
+  "json schema",
+  "mcp",
+  "micro frontends",
+  "zod"
+ ],
+ "technologies": [
+  "OpenAI",
+  "Gemini",
+  "Zod",
+  "TypeScript",
+  "JavaScript",
+  "AWS"
+ ],
+ "questions": [
+  "How can I structure my frontend application to render UI components dynamically based on LLM outputs?",
+  "How do I ensure that an LLM returns a predictable data structure that matches my component props?",
+  "What is the best way to combine natural language chat interfaces with traditional mouse-driven UI controls?"
+ ],
+ "id": "2025/39-lfCWbBoN_W8",
+ "year": 2025,
+ "title": "🔥 Generative UI: The Future of Frontend (And Why You Should Care)",
+ "speaker": "Daniel Ostrovsky",
+ "youtube": "https://www.youtube.com/watch?v=lfCWbBoN_W8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker shares a painful production incident involving a data retention script that accidentally deleted a petabyte of data, highlighting the unique challenges of maintaining reliability in large-scale data systems. The talk introduces chaos engineering as a methodology to proactively test data pipelines and infrastructure against unexpected failures before they reach production. Furthermore, the speaker discusses how adopting data version control can provide Git-like capabilities for data lakes, enabling safe staging environments, pre-merge tests, and isolated pipeline runs. Ultimately, listeners learn how combining chaos engineering with data version control significantly improves the resilience and reliability of complex data architectures.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "An accidental hard delete of a petabyte of data occurred in production due to a poorly scoped retention script."
+  },
+  {
+   "sec": 242,
+   "point": "Recovering the deleted data took three weeks because the exact snapshot state at the time of deletion was unknown."
+  },
+  {
+   "sec": 494,
+   "point": "Chaos engineering is a methodology that involves introducing controlled failures into a staging environment to test system resilience."
+  },
+  {
+   "sec": 706,
+   "point": "Applying chaos engineering to data systems requires defining steady states that include data quality metrics, duplication handling, and SLAs."
+  },
+  {
+   "sec": 1319,
+   "point": "Data version control uses pointers and metadata layers to bring Git-like branching and merging capabilities to data lakes."
+  },
+  {
+   "sec": 1508,
+   "point": "Branching and pre-merge hooks can be used to test new data ingestions safely before merging them into production."
+  }
+ ],
+ "takeaways": [
+  "Incorporate chaos engineering into data pipelines by regularly testing staging environments with simulated failures.",
+  "Define strict steady-state metrics for data systems, covering not just infrastructure health but also data quality and schema consistency.",
+  "Utilize data version control to enable branching and fast rollbacks when data operations or scripts fail."
+ ],
+ "tags": [
+  "chaos engineering",
+  "data governance",
+  "data pipelines",
+  "data reliability",
+  "data version control",
+  "production incidents"
+ ],
+ "technologies": [
+  "Git",
+  "Spark",
+  "Kafka",
+  "Presto"
+ ],
+ "questions": [
+  "How do you apply chaos engineering principles to big data systems and data lakes?",
+  "What is the best way to test data retention and deletion scripts without risking production data?",
+  "How can data version control help prevent bad data from propagating through complex pipelines?"
+ ],
+ "id": "2024/18-TMoIEX_0DiI",
+ "year": 2024,
+ "title": "Chaos Engineering and How to Manage Data Stages in Large-Scale Complex Data Flow",
+ "speaker": "Einat Orr",
+ "youtube": "https://www.youtube.com/watch?v=TMoIEX_0DiI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00177
+}

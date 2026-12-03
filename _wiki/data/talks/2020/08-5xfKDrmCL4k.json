@@ -1,0 +1,81 @@
+{
+ "summary": "This talk explores how to build and test a robust design system using component-driven development and modern tooling. The speaker explains the typical pitfalls in frontend development workflows and how adopting a design system bridges the gap between developers, designers, and product teams. The audience learns how to leverage Storybook for building, documenting, and testing UI components efficiently. Additionally, the talk covers strategies for visual, functional, and accessibility testing to ensure long-term maintainability.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 108,
+   "point": "The speaker highlights current frontend development inefficiencies where teams build isolated components without coordination, leading to duplicated work."
+  },
+  {
+   "sec": 315,
+   "point": "Component-Driven Development (CDD) is introduced as a methodology to build user interfaces from the bottom up, starting with small components and scaling up to pages."
+  },
+  {
+   "sec": 652,
+   "point": "A design system acts as a single source of truth and a bridge between engineering, design, and product disciplines."
+  },
+  {
+   "sec": 991,
+   "point": "Storybook is presented as a powerful development environment for building, documenting, and testing design systems in isolation."
+  },
+  {
+   "sec": 1261,
+   "point": "The speaker demonstrates helpful Storybook addons such as versioning, Figma integration, and Playroom for rapid multi-screen prototyping."
+  },
+  {
+   "sec": 1596,
+   "point": "The testing strategy for design systems should focus on visual regression, unit testing, and accessibility while avoiding brittle snapshot and end-to-end tests."
+  },
+  {
+   "sec": 1802,
+   "point": "The Component Story Format (CSF) simplifies writing stories and enables efficient reuse of mock data for testing."
+  },
+  {
+   "sec": 2466,
+   "point": "Deploying the design system documentation to platforms like Netlify makes it accessible to the entire company."
+  }
+ ],
+ "takeaways": [
+  "Adopt component-driven development incrementally by starting with small, basic components like buttons and inputs before building complex pages.",
+  "Utilize Storybook addons to integrate design files and accessibility checks directly into the development workflow.",
+  "Implement automated visual and accessibility testing for components to catch bugs early and prevent regressions.",
+  "Involve product and design stakeholders early to ensure alignment and adoption of the design system."
+ ],
+ "tags": [
+  "accessibility",
+  "component driven development",
+  "design system",
+  "developer workflow",
+  "frontend testing",
+  "storybook",
+  "ui components"
+ ],
+ "technologies": [
+  "React",
+  "Angular",
+  "Vue",
+  "Storybook",
+  "Figma",
+  "Sketch",
+  "Adobe XD",
+  "Jest",
+  "Material UI",
+  "Bootstrap",
+  "Netlify",
+  "GitHub"
+ ],
+ "questions": [
+  "When is the right time in a company's growth to introduce a design system?",
+  "How can Storybook be used to automate visual and accessibility testing for UI components?",
+  "What is the recommended testing strategy for a design system without getting overwhelmed by maintenance?"
+ ],
+ "id": "2020/08-5xfKDrmCL4k",
+ "year": 2020,
+ "title": "Bullet Proof Testing for your Design System",
+ "speaker": "Chen Feldman",
+ "youtube": "https://www.youtube.com/watch?v=5xfKDrmCL4k",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00691
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "This talk explores how cognitive psychology can help developers write more readable and maintainable code. The speakers explain how human brains process text and information, using concepts like the Stroop effect, working memory limits, and cognitive filtering systems. The audience learns practical techniques for naming variables, structuring functions, and conducting code reviews to reduce mental fatigue for other developers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 192,
+   "point": "The Stroop test demonstrates how the human brain automatically reads and processes text without our conscious control, causing friction when text colors and words mismatch."
+  },
+  {
+   "sec": 315,
+   "point": "Variable and function names should not only be accurate but actively build and fulfill the correct expectations for whoever reads the code next."
+  },
+  {
+   "sec": 621,
+   "point": "Human working memory is limited to about five to nine items, known as the magical number seven plus or minus two."
+  },
+  {
+   "sec": 681,
+   "point": "Developers can bypass working memory limitations by using chunking, which groups related information, parameters, or logic into smaller, meaningful pieces."
+  },
+  {
+   "sec": 983,
+   "point": "System 1 is our fast, instinctive, and emotional thinking system that constantly filters out noise and relies on predictable patterns."
+  },
+  {
+   "sec": 1105,
+   "point": "Writing predictable and neatly formatted code allows System 1 to easily filter out routine syntax and plumbing, saving System 2 for complex logic."
+  },
+  {
+   "sec": 1349,
+   "point": "Code readability is inherently subjective, making code reviews essential to verify that your intentions are clear to others."
+  },
+  {
+   "sec": 1474,
+   "point": "Cold code reviews, where the reviewer reads the code independently without the author explaining it, are necessary to spot hidden bugs and design issues."
+  }
+ ],
+ "takeaways": [
+  "Choose variable and function names that create accurate mental expectations and consistently fulfill them.",
+  "Apply chunking to long parameter lists and complex functions to respect the limits of human working memory.",
+  "Format code predictably so that readers' brains can automatically filter out routine syntax and focus on business logic.",
+  "Conduct cold code reviews without explaining the code verbally to ensure it is truly readable to others."
+ ],
+ "tags": [
+  "clean code",
+  "code readability",
+  "code review",
+  "cognitive psychology",
+  "software craftsmanship",
+  "working memory"
+ ],
+ "technologies": [
+  "AngularJS",
+  "JavaScript"
+ ],
+ "questions": [
+  "How does cognitive psychology influence the way developers read and process code?",
+  "What is chunking and how can it be applied to refactor long functions or parameter lists?",
+  "Why are cold code reviews more effective than walkthroughs when evaluating code readability?"
+ ],
+ "id": "2018/58-_JYKovIAnGs",
+ "year": 2018,
+ "title": "7±2 Reasons Psychology Will Help You Write Better Code",
+ "speaker": "Moran Weber & Jonathan Avinor",
+ "youtube": "https://www.youtube.com/watch?v=_JYKovIAnGs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00202
+}

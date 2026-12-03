@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker and their daughter present methods and projects for teaching children how to program in a fun and engaging way. They compare traditional school methods, gamification, and hands-on projects, emphasizing that project-based learning combined with passion and teamwork yields the best results. The audience learns how to use affordable hardware like microcontrollers to build interactive physical computing projects with kids.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 137,
+   "point": "The main goal of the talk is to show parents how to teach kids to program in a fun way."
+  },
+  {
+   "sec": 385,
+   "point": "Learning to code can be divided into three methods: school, gamification, and projects."
+  },
+  {
+   "sec": 446,
+   "point": "The school method relies on syllabus and online courses, but often lacks the motivation needed for children."
+  },
+  {
+   "sec": 508,
+   "point": "The gamification method uses physical and digital games to teach coding concepts through play."
+  },
+  {
+   "sec": 880,
+   "point": "Successful learning relies on the four Ps: projects, passion, peers, and play."
+  },
+  {
+   "sec": 940,
+   "point": "Microcontrollers enable children to build physical projects that bridge the digital and real worlds."
+  },
+  {
+   "sec": 1260,
+   "point": "Demonstrations include building a banana piano, a LED puzzle game, a retro game clone, and a connected rock-paper-scissors glove."
+  },
+  {
+   "sec": 2000,
+   "point": "Coding is ultimately a world of creativity and imagination rather than gender-restricted roles."
+  }
+ ],
+ "takeaways": [
+  "Choose project-based learning with a tangible physical or digital outcome to keep children motivated.",
+  "Leverage gamification tools and visual programming environments as accessible entry points for younger kids.",
+  "Work collaboratively with children as peers to foster patience and teamwork during problem-solving."
+ ],
+ "tags": [
+  "education",
+  "gamification",
+  "hardware",
+  "kids code",
+  "maker",
+  "projects"
+ ],
+ "technologies": [
+  "Arduino",
+  "Scratch",
+  "NodeMCU",
+  "Makey Makey",
+  "Swift"
+ ],
+ "questions": [
+  "What are the best methods to introduce children to programming without boring them?",
+  "How can hardware like microcontrollers be used to create interactive learning projects?",
+  "What educational resources and platforms are recommended for young programmers?"
+ ],
+ "id": "2018/16-X8AgwnoYWmw",
+ "year": 2018,
+ "title": "Daddy, where is my Arduino?",
+ "speaker": "Uri Nativ & Roni Nativ",
+ "youtube": "https://www.youtube.com/watch?v=X8AgwnoYWmw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00182
+}

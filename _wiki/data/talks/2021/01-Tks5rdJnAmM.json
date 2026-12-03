@@ -1,0 +1,53 @@
+{
+ "summary": "This short promotional clip for the Reversim Summit highlights the importance of participant experience, onboarding challenges for new developers, and organizational culture. The speaker expresses appreciation for the team managing the event and touches upon technical topics such as HTML and migrating to new programming languages. The clip serves as a brief teaser introducing the conference themes and experiences.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker expresses gratitude to the team for managing operations and ensuring proper conduct over the years."
+  },
+  {
+   "sec": 0,
+   "point": "A core focus of the conference is always ensuring a great participant experience."
+  },
+  {
+   "sec": 0,
+   "point": "The organization faces increasing challenges with onboarding new developers."
+  },
+  {
+   "sec": 84,
+   "point": "The speaker humorously bids farewell to Java and transitions to learning Scala for career growth."
+  }
+ ],
+ "takeaways": [
+  "Prioritize participant experience when organizing technical events.",
+  "Recognize the growing complexity of onboarding new developers into established teams.",
+  "Embrace continuous learning and technology transitions in your career."
+ ],
+ "tags": [
+  "career growth",
+  "conference",
+  "developer onboarding",
+  "organizational culture",
+  "team appreciation"
+ ],
+ "technologies": [
+  "HTML",
+  "Java",
+  "Scala"
+ ],
+ "questions": [
+  "What are the main priorities when organizing the Reversim Summit?",
+  "How does the engineering team handle the onboarding of new developers?",
+  "Why is transitioning between programming languages beneficial for career growth?"
+ ],
+ "id": "2021/01-Tks5rdJnAmM",
+ "year": 2021,
+ "title": "RS21 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=Tks5rdJnAmM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00065
+}

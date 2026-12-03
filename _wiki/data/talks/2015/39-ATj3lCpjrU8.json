@@ -1,0 +1,61 @@
+{
+ "summary": "This talk highlights the critical importance of monitoring Java Virtual Machine Garbage Collection logs in modern applications. The speaker explains that developers should focus on two key metrics: Garbage Collection Overhead and pause time. He demonstrates how to collect these logs reliably and introduces tools available for analyzing them effectively. Finally, the audience learns basic troubleshooting strategies, such as increasing heap size or considering architectural changes to resolve performance bottlenecks.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces Garbage Collection monitoring, focusing on two main parameters: GC Overhead and GC stop time."
+  },
+  {
+   "sec": 71,
+   "point": "Garbage Collection pauses occur when the JVM stops the application to release objects, which can severely impact performance."
+  },
+  {
+   "sec": 143,
+   "point": "Garbage Collection logs are the only reliable way to collect this data and should be enabled in all environments."
+  },
+  {
+   "sec": 218,
+   "point": "Although the raw logs are difficult to read for both humans and machines, specialized tools can analyze them."
+  },
+  {
+   "sec": 282,
+   "point": "High GC Overhead can often be fixed simply by increasing the heap size, whereas handling stop times requires more complex tuning or architectural changes."
+  }
+ ],
+ "takeaways": [
+  "Always enable Garbage Collection logging across all environments including production and development.",
+  "Monitor GC Overhead and pause times to catch application performance issues early.",
+  "Use dedicated open-source or commercial tools to parse and visualize complex Garbage Collection logs."
+ ],
+ "tags": [
+  "garbage collection",
+  "java",
+  "jvm",
+  "memory management",
+  "monitoring",
+  "performance tuning"
+ ],
+ "technologies": [
+  "Java",
+  "Scala",
+  "JRuby",
+  "Elasticsearch",
+  "Hadoop",
+  "Kafka"
+ ],
+ "questions": [
+  "How do I enable and configure Garbage Collection logs in the JVM?",
+  "What is the difference between GC Overhead and pause time, and how do I fix issues related to each?",
+  "Which tools can effectively parse and visualize complex JVM Garbage Collection logs?"
+ ],
+ "id": "2015/39-ATj3lCpjrU8",
+ "year": 2015,
+ "title": "Ignites, JVM Garbage Collection logs, you do not want to ignore them",
+ "speaker": "Haim Yadid",
+ "youtube": "https://www.youtube.com/watch?v=ATj3lCpjrU8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00099
+}

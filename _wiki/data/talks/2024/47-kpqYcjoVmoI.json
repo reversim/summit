@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares a project focused on extracting time ranges from natural language queries to support self-service business analytics. Instead of relying purely on large language models or rigid regular expressions, the team developed a custom structured language and trained a small encoder-decoder model. By separating natural language understanding from business logic and constraining the model generation, they achieved high accuracy and flexibility. The audience learns a practical paradigm for structuring unstructured text efficiently using small machine learning models.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 136,
+   "point": "The goal is to enable self-service analytics where users can query complex business data using natural language."
+  },
+  {
+   "sec": 272,
+   "point": "Using general-purpose language models for complex logical reasoning about dates proved unreliable, slow, and expensive."
+  },
+  {
+   "sec": 399,
+   "point": "The first core principle is separating language extraction from logical operations by introducing a dedicated Structured Time Language."
+  },
+  {
+   "sec": 532,
+   "point": "The architecture uses an encoder-decoder model combined with a classifier for named entity recognition to extract and tag time expressions."
+  },
+  {
+   "sec": 674,
+   "point": "The second principle involves rapidly generating a large synthetic dataset using programmatic rules and data augmentation."
+  },
+  {
+   "sec": 1066,
+   "point": "The third principle is structural generation, constraining the decoder's logits to ensure outputs always follow the strict rules of the target language."
+  },
+  {
+   "sec": 1260,
+   "point": "Careful attention to tokenization ensures that symbols map consistently to single meanings without confusing the classifier."
+  }
+ ],
+ "takeaways": [
+  "Separate language understanding from business logic when parsing unstructured text into structured formats.",
+  "Build synthetic datasets programmatically to quickly scale training data and iterate on edge cases.",
+  "Use logits processors to constrain small language models and guarantee syntactically valid outputs."
+ ],
+ "tags": [
+  "analytics",
+  "architecture",
+  "data extraction",
+  "generative ai",
+  "machine learning",
+  "nlp",
+  "transformers"
+ ],
+ "technologies": [
+  "Python",
+  "PyCharm",
+  "Hugging Face",
+  "SQL",
+  "Jira"
+ ],
+ "questions": [
+  "How can I extract structured data from natural language without relying solely on expensive large language models?",
+  "What is the best way to guarantee that a sequence-to-sequence model only outputs syntactically valid domain-specific language?",
+  "How can I programmatically generate a robust training dataset for time range extraction?"
+ ],
+ "id": "2024/47-kpqYcjoVmoI",
+ "year": 2024,
+ "title": "FormatAI: Structuring Unstructured Text using generative AI",
+ "speaker": "Oren Matar",
+ "youtube": "https://www.youtube.com/watch?v=kpqYcjoVmoI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00219
+}

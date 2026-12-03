@@ -1,0 +1,57 @@
+{
+ "summary": "This talk explores the concept of deep work and how it can transform a programmer's daily productivity and sense of meaning. The speaker shares personal struggles with constant distractions like email and chat, and explains how adopting deep work principles led to higher output and professional satisfaction. The audience learns practical strategies, such as time-blocking and eliminating distractions, to improve focus and master difficult technical concepts. Ultimately, the talk advocates for replacing multitasking with intense concentration to achieve better results.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker shares personal experiences with constant distractions at work and introduces the book Deep Work by Cal Newport."
+  },
+  {
+   "sec": 71,
+   "point": "Deep work generates high-value output that drives the company forward, while simultaneously restoring a sense of meaning to the work."
+  },
+  {
+   "sec": 132,
+   "point": "Engaging in deep work enhances core engineering skills, specifically the ability to learn difficult things quickly and deliver quality work rapidly."
+  },
+  {
+   "sec": 199,
+   "point": "The main strategy is to take breaks from focus rather than breaks from distractions, avoiding constant context switching."
+  },
+  {
+   "sec": 262,
+   "point": "The speaker recommends using timers to separate long blocks of deep work from short blocks of shallow work and rest."
+  }
+ ],
+ "takeaways": [
+  "Use time-blocking with a timer to dedicate uninterrupted hours solely to deep work.",
+  "Separate deep work sessions entirely from shallow tasks like checking emails and chat.",
+  "Train your brain to delay gratification by avoiding digital distractions during problem-solving."
+ ],
+ "tags": [
+  "career growth",
+  "deep work",
+  "focus",
+  "productivity",
+  "software engineering",
+  "time management"
+ ],
+ "technologies": [
+  "Slack",
+  "Stack Overflow"
+ ],
+ "questions": [
+  "How can programmers maintain deep focus while working in environments with constant notifications and interruptions?",
+  "What is the best way to transition from a habit of multitasking to a deep work routine?",
+  "How does deep work directly improve learning speed and code quality?"
+ ],
+ "id": "2017/08-7YD2cK1SJ1o",
+ "year": 2017,
+ "title": "Deep Work for programmers",
+ "speaker": "Pavel Brodsky",
+ "youtube": "https://www.youtube.com/watch?v=7YD2cK1SJ1o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00101
+}

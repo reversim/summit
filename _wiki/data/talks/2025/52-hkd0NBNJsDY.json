@@ -1,0 +1,75 @@
+{
+ "summary": "The talk explores the transition from traditional web applications to the \"fragmented web,\" where personal AI assistants mediate interactions through protocols like MCP (Model Context Protocol). The speakers introduce MCPUI, an open standard that lets applications send interactive UI components directly into chat interfaces instead of raw text. Attendees learn how this architecture preserves company identity and user experience while allowing AI agents to seamlessly orchestrate complex workflows across multiple services. Ultimately, the talk demonstrates how developers can break down monolithic web apps into atomic, agent-friendly components.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 136,
+   "point": "The Model Context Protocol (MCP) emerged as a universal connector, allowing AI models to interact with various applications through a single standardized protocol."
+  },
+  {
+   "sec": 202,
+   "point": "While exposing backend data as text via MCP is powerful, raw text responses degrade user experience and strip applications of their brand identity."
+  },
+  {
+   "sec": 327,
+   "point": "The speakers introduce MCPUI, an open-source extension to MCP that enables applications to send interactive UI components and widgets into chat interfaces."
+  },
+  {
+   "sec": 458,
+   "point": "MCPUI operates by passing UI resources from the MCP server to the client agent, using event handlers and post-messages to manage user interactions."
+  },
+  {
+   "sec": 843,
+   "point": "The concept of the \"fragmented web\" suggests that traditional multi-tab browsing will be replaced by personal AI assistants coordinating atomic UI snippets from different services."
+  },
+  {
+   "sec": 1167,
+   "point": "Architectural concerns such as application state management, security via sandboxed iframes, and UI styling consistency are addressed natively within the MCPUI protocol."
+  },
+  {
+   "sec": 1541,
+   "point": "Future developments for MCPUI include robust authentication mechanisms and multi-platform support for mobile clients beyond the web."
+  }
+ ],
+ "takeaways": [
+  "Deconstruct monolithic web applications into atomic, reusable UI components that can be embedded directly inside AI chat assistants.",
+  "Adopt the MCPUI open standard to send interactive widgets, maintaining brand identity and user experience within third-party AI hosts.",
+  "Design asynchronous event-driven communication flows where user intents trigger actions and tool executions across disparate connected services."
+ ],
+ "tags": [
+  "ai agents",
+  "frontend architecture",
+  "generative ai",
+  "mcp",
+  "protocol design",
+  "ui/ux"
+ ],
+ "technologies": [
+  "Python",
+  "TypeScript",
+  "Ruby",
+  "React",
+  "HTML",
+  "CSS",
+  "ChatGPT",
+  "Claude",
+  "Shopify",
+  "Hugging Face",
+  "Postman",
+  "11Labs"
+ ],
+ "questions": [
+  "How can my application maintain its brand identity and user experience when exposed through an AI chat assistant?",
+  "What is the architectural difference between standard MCP text resources and MCPUI interactive components?",
+  "How does MCPUI handle security and state management when rendering third-party UI inside an AI host?"
+ ],
+ "id": "2025/52-hkd0NBNJsDY",
+ "year": 2025,
+ "title": "Prepare for the Fragmented Web Revolution",
+ "speaker": "Liad Yosef & Ido Salomon",
+ "youtube": "https://www.youtube.com/watch?v=hkd0NBNJsDY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00247
+}

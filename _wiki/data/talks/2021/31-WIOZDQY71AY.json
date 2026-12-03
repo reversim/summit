@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores how software organizations should build the right mindset to handle major production incidents and crises. The speakers argue that catastrophic outages are inevitable at scale, and success is defined not by preventing them entirely, but by how well the organization bounces back. Through humorous personal anecdotes of causing massive system outages, the speakers emphasize cultivating a culture of blamelessness, immediate accountability, and aggressive transparency. Ultimately, the audience learns how to design communication frameworks, automation tools, and mental models to navigate crises effectively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The talk focuses on how organizations handle major crises and develop the right mindset, rather than just discussing how to prevent failures."
+  },
+  {
+   "sec": 400,
+   "point": "Borrowing from aviation emergency protocols, the response framework during an incident is structured around three steps: Aviate, Navigate, and Communicate."
+  },
+  {
+   "sec": 808,
+   "point": "Traditional corporate cultures often foster fear of blame after an incident, which damages psychological safety and transparency."
+  },
+  {
+   "sec": 1683,
+   "point": "A blameless culture focuses on fixing problems, improving systems, and learning from mistakes rather than pointing fingers at individuals."
+  },
+  {
+   "sec": 2209,
+   "point": "Taking immediate accountability and maintaining an internal locus of control empower engineers to drive solutions forward during an outage."
+  },
+  {
+   "sec": 2578,
+   "point": "Aggressive sharing and proactive transparency ensure that critical incident information reaches everyone across the organization quickly."
+  },
+  {
+   "sec": 2578,
+   "point": "Custom automation tools like incident bots, PagerDuty bots, and war room services streamline communication and task management during crises."
+  }
+ ],
+ "takeaways": [
+  "Adopt a blameless post-mortem and incident culture to encourage psychological safety and faster recovery.",
+  "Practice aggressive sharing by proactively broadcasting incident details and updates to the entire organization.",
+  "Take immediate accountability for your domain and maintain an internal locus of control when things break."
+ ],
+ "tags": [
+  "communication",
+  "culture",
+  "devops",
+  "incident management",
+  "leadership",
+  "post mortem",
+  "reliability"
+ ],
+ "technologies": [
+  "Slack",
+  "PagerDuty",
+  "Zoom"
+ ],
+ "questions": [
+  "How can an engineering team build a blameless culture that encourages people to report and own up to outages?",
+  "What communication protocols and automation tools can be implemented to streamline the response during a major production outage?",
+  "How do you shift an organization's mindset from panic to effective problem-solving when systems go down globally?"
+ ],
+ "id": "2021/31-WIOZDQY71AY",
+ "year": 2021,
+ "title": "When the Firefighters Come Knocking",
+ "speaker": "Barak Luzon & Ariel Pisetzky",
+ "youtube": "https://www.youtube.com/watch?v=WIOZDQY71AY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

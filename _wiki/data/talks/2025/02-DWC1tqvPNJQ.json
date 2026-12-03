@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker explores the logic of consensus systems by taking the audience through a series of conceptual mutations starting from traditional Paxos and moving towards minority and administered quorums. The talk demonstrates how splitting consensus into separate write and leader election quorums can optimize performance and reduce write latency. The audience learns that common database high-availability setups like MySQL semi-sync and PostgreSQL synchronous replication are actually forms of consensus systems. Ultimately, the session challenges conventional distributed systems design by decoupling management and quorum sizes from cluster scale.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 140,
+   "point": "Basic consensus systems like Paxos ensure that a write operation is acknowledged by a majority of servers before confirming success."
+  },
+  {
+   "sec": 386,
+   "point": "Traditional Paxos does not scale well because every write requires a two-step ping-pong process across nodes and suffers from potential write conflicts."
+  },
+  {
+   "sec": 450,
+   "point": "Multi-Paxos solves scalability issues by splitting the consensus mechanism into two separate mechanisms: leader election and write execution."
+  },
+  {
+   "sec": 839,
+   "point": "Using inspiration from Apache Cassandra, the speaker introduces minority write quorums combined with a large majority required for leader election."
+  },
+  {
+   "sec": 1314,
+   "point": "The speaker proposes outsourcing the leader election mechanism from the algorithm entirely and placing it into the hands of human operators."
+  },
+  {
+   "sec": 1501,
+   "point": "By decoupling the leader election quorum size from the overall cluster size, systems can maintain small, fixed on-call teams regardless of scale."
+  },
+  {
+   "sec": 1562,
+   "point": "Standard database setups like MySQL semi-sync and PostgreSQL synchronous replication function logically as distributed consensus systems with different trade-offs."
+  }
+ ],
+ "takeaways": [
+  "Understand the architectural difference between write quorums and leader election quorums in distributed databases.",
+  "Recognize how minority write quorums can improve write latency while maintaining correctness guarantees.",
+  "View common database high-availability configurations as practical implementations of consensus systems."
+ ],
+ "tags": [
+  "consensus",
+  "databases",
+  "distributed systems",
+  "high availability",
+  "paxos",
+  "replication"
+ ],
+ "technologies": [
+  "MySQL",
+  "PostgreSQL",
+  "Apache Cassandra",
+  "Consul",
+  "Vitess"
+ ],
+ "questions": [
+  "How does splitting a consensus system into write quorums and leader election quorums affect performance?",
+  "Can a distributed database operate safely using a minority write quorum?",
+  "Why are database high-availability setups like MySQL semi-sync considered consensus systems?"
+ ],
+ "id": "2025/02-DWC1tqvPNJQ",
+ "year": 2025,
+ "title": "Consensus: Quorum, Minority Quorum, Administered Quorum, and Beyond",
+ "speaker": "Shlomi Noach",
+ "youtube": "https://www.youtube.com/watch?v=DWC1tqvPNJQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00219
+}

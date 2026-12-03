@@ -1,0 +1,61 @@
+{
+ "summary": "This talk explores the importance of expectation management in software engineering and professional relationships. The speaker shares a personal anecdote about a surprise performance review to illustrate how unspoken expectations lead to disappointment and frustration. Through proactive communication and regular alignment, developers and managers can establish clear mutual understandings. Ultimately, the audience learns how to initiate expectation-setting conversations to ensure they get what they need to succeed.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the topic of expectations by jokingly comparing it to the literary work Great Expectations."
+  },
+  {
+   "sec": 72,
+   "point": "A personal story highlights the problem of waiting an entire year for a performance review filled with unspoken expectations."
+  },
+  {
+   "sec": 72,
+   "point": "Communication is highlighted as the core tool to bridge gaps and replace mind-reading assumptions."
+  },
+  {
+   "sec": 142,
+   "point": "Natural milestones for expectation setting include transitioning to new roles, teams, or working with a new manager."
+  },
+  {
+   "sec": 142,
+   "point": "Any time is a good time to realign expectations if something feels off, rather than waiting for a major conflict."
+  },
+  {
+   "sec": 207,
+   "point": "Employees should take the initiative to schedule alignment discussions if their manager does not initiate them."
+  },
+  {
+   "sec": 274,
+   "point": "While the saying goes that having no expectations prevents disappointment, realistic expectations lead to healthier outcomes."
+  }
+ ],
+ "takeaways": [
+  "Initiate expectation-setting conversations proactively instead of waiting for annual review cycles.",
+  "Do not rely on assumptions about what your manager or teammates expect from you.",
+  "Schedule alignment discussions whenever working relationships or team dynamics change."
+ ],
+ "tags": [
+  "career growth",
+  "communication",
+  "feedback",
+  "management",
+  "teamwork"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software developers handle unspoken expectations from their managers?",
+  "When is the best time to initiate a expectation-alignment discussion?",
+  "What should you do if your manager does not proactively provide feedback or set clear expectations?"
+ ],
+ "id": "2022/51-AdfjK8qyTI0",
+ "year": 2022,
+ "title": "Great Expectations",
+ "speaker": "Leah Vogel",
+ "youtube": "https://www.youtube.com/watch?v=AdfjK8qyTI0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00104
+}

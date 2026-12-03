@@ -1,0 +1,35 @@
+{
+ "summary": "This brief introductory segment at the Reversim Summit expresses gratitude to the various sponsors and partners who supported the conference. The speaker reads out a list of sponsoring companies and organizations that made the event possible. The audience receives a brief acknowledgment of the community and corporate backing behind the conference.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker thanks the first group of conference sponsors and partners."
+  },
+  {
+   "sec": 122,
+   "point": "The speaker concludes the acknowledgments by thanking an additional sponsor."
+  }
+ ],
+ "takeaways": [
+  "Acknowledge and appreciate community sponsors and partners who support tech events."
+ ],
+ "tags": [
+  "community",
+  "conference",
+  "sponsors"
+ ],
+ "technologies": [],
+ "questions": [
+  "Who are the sponsors supporting the Reversim Summit?"
+ ],
+ "id": "2021/58-To7w_jVOcLw",
+ "year": 2021,
+ "title": "RS21 behind the scenes and sponsors thank you",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=To7w_jVOcLw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00042
+}

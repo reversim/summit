@@ -1,0 +1,76 @@
+{
+ "summary": "This session features brave engineers sharing humorous and painful production failures in a lighthearted format. The speakers recount mishaps ranging from rogue cron jobs and infinite loops to database disasters and preview link blunders. The audience learns valuable lessons about software reliability, edge cases, and the importance of thorough testing.",
+ "language": "mixed",
+ "talk_type": "session",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 245,
+   "point": "The speaker shares a story about setting up a cron job that accidentally wiped data to stop log spam during an on-call shift."
+  },
+  {
+   "sec": 506,
+   "point": "Another speaker recounts accidentally bringing down millions of user websites during a hiring assignment by triggering a recursive script."
+  },
+  {
+   "sec": 760,
+   "point": "A developer discusses fighting for months to implement a CI tool before a colleague quietly replaced it with a better working solution."
+  },
+  {
+   "sec": 1023,
+   "point": "A speaker describes injecting alerts and redirects into a food-ordering platform chat interface, unintentionally breaking the site."
+  },
+  {
+   "sec": 1341,
+   "point": "An optimization consultant explains how adding caching to a function ignored global state dependencies, taking down emergency telecom services."
+  },
+  {
+   "sec": 1675,
+   "point": "A speaker details accidentally configuring an infinite data sync script that ran up massive cloud bills overnight."
+  },
+  {
+   "sec": 2002,
+   "point": "A developer shares how unhandled progress synchronization logs filled up disk space and crashed a staging server."
+  },
+  {
+   "sec": 2211,
+   "point": "The organizers reveal that printed feedback QR codes pointed to a preview URL, causing all submitted conference feedback to be lost."
+  }
+ ],
+ "takeaways": [
+  "Always double-check automation scripts and cron jobs to prevent unintended destructive behavior.",
+  "Be mindful of global state and side effects when implementing performance caches or optimization functions.",
+  "Verify that production configuration links and feedback forms point to active endpoints rather than preview modes."
+ ],
+ "tags": [
+  "automation",
+  "caching",
+  "cloud costs",
+  "debugging",
+  "devops",
+  "production incidents"
+ ],
+ "technologies": [
+  "Docker",
+  "Jenkins",
+  "AWS",
+  "Google Cloud",
+  "PHP",
+  "WordPress",
+  "Elasticsearch",
+  "Kibana",
+  "Ansible"
+ ],
+ "questions": [
+  "How can engineers prevent automated scripts and cron jobs from causing cascading failures?",
+  "What are the best practices for handling global state when implementing application caching?",
+  "How can teams avoid common pitfalls with cloud billing alerts and infinite data sync loops?"
+ ],
+ "id": "2017/60-wC_GIP_C4fc",
+ "year": 2017,
+ "title": "The Hall of Shame",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=wC_GIP_C4fc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00273
+}

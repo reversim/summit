@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker discusses how their fraud detection startup uses Apache Storm to build a low-latency decision engine that meets strict SLA requirements. The talk covers the evolution from an initial naive Node.js prototype to a robust architecture that separates data collection from real-time decision-making. The audience learns practical architectural patterns, such as using max spout pending and handling timeouts to ensure predictable performance under heavy loads. Additionally, the speaker explains how graceful degradation allows the system to return partial answers rather than failing when under extreme pressure.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces the company's domain in fraud detection and outlines the agenda focusing on Apache Storm."
+  },
+  {
+   "sec": 409,
+   "point": "The initial naive prototype was built using Node.js for rapid time to market, but it struggled with external network latency and data dependencies."
+  },
+  {
+   "sec": 684,
+   "point": "Apache Storm was chosen for its static topologies, JVM ecosystem support, and stateless deployment model."
+  },
+  {
+   "sec": 809,
+   "point": "The architecture separates data collection and external API calls from the real-time decision pipeline to protect the sub-second SLA."
+  },
+  {
+   "sec": 1065,
+   "point": "Running the decision topology on a single machine helps avoid network fluctuations and simplifies latency control."
+  },
+  {
+   "sec": 1258,
+   "point": "Using the max spout pending feature is critical to limiting concurrency and preventing system saturation during traffic peaks."
+  },
+  {
+   "sec": 1392,
+   "point": "Custom handling for joins and error propagation prevents blocked pipelines and cascading timeouts."
+  },
+  {
+   "sec": 1919,
+   "point": "Garbage collection tuning and graceful degradation ensure that the system still returns answers under heavy load even if data is partial."
+  }
+ ],
+ "takeaways": [
+  "Separate heavy data collection and external API calls from strict low-latency decision paths.",
+  "Use framework mechanisms like max spout pending to control concurrency and maintain predictable latencies under load.",
+  "Implement graceful degradation to return partial or approximate results rather than violating strict SLAs during traffic spikes."
+ ],
+ "tags": [
+  "architecture",
+  "distributed systems",
+  "fraud detection",
+  "latency optimization",
+  "scaling",
+  "stream processing"
+ ],
+ "technologies": [
+  "Apache Storm",
+  "Node.js",
+  "Java",
+  "Python",
+  "Redis",
+  "Scala",
+  "Clojure"
+ ],
+ "questions": [
+  "How can you achieve sub-second SLAs in stream processing frameworks when relying on external network services?",
+  "What strategies can prevent pipeline saturation and control latency during peak traffic in Apache Storm?",
+  "How do you handle data dependencies and error propagation in static stream topologies without hurting performance?"
+ ],
+ "id": "2015/06-zcqcZ_0d5Lk",
+ "year": 2015,
+ "title": "Storm in under a second",
+ "speaker": "Reem Bensimhon",
+ "youtube": "https://www.youtube.com/watch?v=zcqcZ_0d5Lk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00244
+}

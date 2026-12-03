@@ -1,0 +1,53 @@
+{
+ "summary": "This talk introduces the concept of quines, which are computer programs that take no input and output an exact copy of their own source code. The speaker explains how reading source files externally is considered cheating, leading to the challenge of writing a true quine. Through examples in programming languages like Ruby and Java, the audience learns how to structure a program using a data section and a code section to successfully reproduce itself. Ultimately, the speaker encourages listeners to experiment with writing their own quines in their favorite programming languages.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker defines a quine as a non-empty program that takes no input and outputs its own source code."
+  },
+  {
+   "sec": 84,
+   "point": "A quine can be built using two parts: a data section holding a string representation of the code, and a code section that prints it twice."
+  },
+  {
+   "sec": 153,
+   "point": "Formatting issues like missing newlines can be resolved by explicitly adding printing instructions to both the program and its internal string data."
+  },
+  {
+   "sec": 221,
+   "point": "Quines can be extended to execute arbitrary logic, such as implementing Conway's Game of Life while printing their next generation."
+  }
+ ],
+ "takeaways": [
+  "Understand the structural definition and rules of a true quine.",
+  "Split a self-reproducing program into a data payload and execution logic.",
+  "Handle string escaping and formatting quirks when generating source code dynamically."
+ ],
+ "tags": [
+  "code golf",
+  "meta-programming",
+  "puzzles",
+  "quine",
+  "source code"
+ ],
+ "technologies": [
+  "Ruby",
+  "Java",
+  "C#"
+ ],
+ "questions": [
+  "What is the strict definition of a quine?",
+  "How can a program output its own source code without reading its source file from disk?",
+  "How do you handle string escaping when constructing a quine?"
+ ],
+ "id": "2016/53-Di3t9uWgpjA",
+ "year": 2016,
+ "title": "self.reproduce!",
+ "speaker": "Inbal Galai",
+ "youtube": "https://www.youtube.com/watch?v=Di3t9uWgpjA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00098
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores how to leverage social media as a real-time source for cyber threat intelligence by using Large Language Models to extract indicators of compromise. The speaker explains that crucial security breach details appear on social networks long before official advisories, but filtering the overwhelming noise is a significant challenge. By fine-tuning a small language model with curated examples, developers can efficiently and accurately extract malicious IP addresses, domains, and URLs while reducing both false positives and API costs. Ultimately, this approach allows organizations to identify and block active threats much faster than traditional vendor feeds.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 175,
+   "point": "Critical security breach information often appears on social media hours or days before official channels or security agencies acknowledge it."
+  },
+  {
+   "sec": 990,
+   "point": "The goal of monitoring social streams is to extract Indicators of Compromise such as C2 server IP addresses and phishing domains."
+  },
+  {
+   "sec": 1335,
+   "point": "Traditional vendor feeds are reliable but too slow, whereas scanning social media platforms manually creates too much noise to handle."
+  },
+  {
+   "sec": 1335,
+   "point": "Out-of-the-box LLMs and basic prompt engineering fail to reliably extract structured indicators and often produce false positives."
+  },
+  {
+   "sec": 1145,
+   "point": "Fine-tuning a smaller language model using a small dataset of custom examples successfully enforces strict output schemas and eliminates noise."
+  },
+  {
+   "sec": 1335,
+   "point": "Fine-tuning improved extraction accuracy twofold while reducing operational costs eightfold compared to using larger vanilla models."
+  },
+  {
+   "sec": 1513,
+   "point": "Early detection from social media allows security systems to block malicious infrastructure days before standard commercial threat feeds recognize it."
+  }
+ ],
+ "takeaways": [
+  "Use social media platforms as a proactive, real-time data source for discovering emerging security threats.",
+  "Fine-tune smaller language models instead of relying solely on prompt engineering when strict output formatting and low false-positive rates are required.",
+  "Combine automated threat extraction with reputation scoring to block malicious indicators before traditional vendors flag them."
+ ],
+ "tags": [
+  "automation",
+  "cyber security",
+  "data extraction",
+  "fine-tuning",
+  "llm",
+  "threat intelligence"
+ ],
+ "technologies": [
+  "OpenAI",
+  "GPT-4",
+  "VirusTotal"
+ ],
+ "questions": [
+  "How can I use large language models to extract structured data from unstructured social media text?",
+  "Why is fine-tuning preferred over prompt engineering for specific text extraction tasks?",
+  "How do I prevent false positives when automating threat intelligence extraction from noisy data sources?"
+ ],
+ "id": "2025/51-Bk4Z_bthGV0",
+ "year": 2025,
+ "title": "LLMs Suck at Cyber Intel—Unless You Hack Them Right",
+ "speaker": "Inga Cherny",
+ "youtube": "https://www.youtube.com/watch?v=Bk4Z_bthGV0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0019
+}

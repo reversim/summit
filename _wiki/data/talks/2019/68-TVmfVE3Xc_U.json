@@ -1,0 +1,70 @@
+{
+ "summary": "This talk explores the importance of explainable machine learning and how to interpret complex models. The speaker explains why understanding model decisions is crucial for high-risk applications, regulatory compliance, bias detection, and debugging. Furthermore, the speaker presents various global and local interpretation techniques, such as sensitivity analysis and partial dependence plots, to open up machine learning black boxes. The audience learns how to apply these methods to extract business insights and trust their predictive models.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "Model interpretability is essential for users to understand and trust predictions, especially when dealing with automated machine learning systems."
+  },
+  {
+   "sec": 148,
+   "point": "Interpretability addresses critical needs such as high-risk applications, regulatory compliance, and detecting bias or discrimination in predictions."
+  },
+  {
+   "sec": 210,
+   "point": "Understanding models also helps identify data leakage, debug errors, and build user trust."
+  },
+  {
+   "sec": 284,
+   "point": "Model interpretation methods are divided into global approaches, which explain overall behavior, and local approaches, which explain specific predictions."
+  },
+  {
+   "sec": 477,
+   "point": "Advanced pipelines involving preprocessing, feature engineering, ensembles, and neural networks create black box models that are difficult to interpret."
+  },
+  {
+   "sec": 672,
+   "point": "Sensitivity analysis is a global method that measures feature importance by observing how prediction outputs change when specific feature values are transformed."
+  },
+  {
+   "sec": 996,
+   "point": "Partial dependence plots illustrate how a specific feature globally affects the model's predictions across the dataset."
+  },
+  {
+   "sec": 1409,
+   "point": "Local interpretation techniques like LIME approximate complex models around a specific instance to explain individual predictions."
+  }
+ ],
+ "takeaways": [
+  "Use sensitivity analysis to determine which features globally drive your machine learning model's predictions.",
+  "Combine partial dependence plots with statistical measures like standard deviation to understand the reliability of feature impacts.",
+  "Apply local explanation methods like LIME to interpret individual predictions and understand why a specific decision was made."
+ ],
+ "tags": [
+  "data science",
+  "explainable ai",
+  "feature importance",
+  "machine learning",
+  "model interpretability"
+ ],
+ "technologies": [
+  "XGBoost",
+  "Random Forest",
+  "Neural Network",
+  "LIME"
+ ],
+ "questions": [
+  "How can I explain black box machine learning models like neural networks and gradient boosting?",
+  "What is the difference between global and local model interpretability?",
+  "How do I identify feature importance and data leakage in complex prediction pipelines?"
+ ],
+ "id": "2019/68-TVmfVE3Xc_U",
+ "year": 2019,
+ "title": "Towards Explainable Machine Learning",
+ "speaker": "Einat Naaman",
+ "youtube": "https://www.youtube.com/watch?v=TVmfVE3Xc_U",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00209
+}

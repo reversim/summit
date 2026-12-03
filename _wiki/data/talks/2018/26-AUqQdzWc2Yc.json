@@ -1,0 +1,81 @@
+{
+ "summary": "The speaker discusses the critical importance of shifting security to the left by addressing secrets management from day one of software development. The talk highlights three core requirements for protecting secrets: authentication and authorization for both humans and machines, secret rotation, and auditing. To solve these challenges, the speaker introduces an open-source secrets management tool and demonstrates how it integrates seamlessly with applications without requiring code changes. Ultimately, developers learn how to reduce their attack vector and meet compliance standards efficiently.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker shares a personal story of a product release delay caused by a critical security vulnerability involving hardcoded credentials."
+  },
+  {
+   "sec": 75,
+   "point": "Three basic requirements for secrets management are introduced: secure authentication and authorization, especially for machine-to-machine communication."
+  },
+  {
+   "sec": 135,
+   "point": "The second and third requirements are secret rotation to minimize the lifespan of exposed secrets, and comprehensive auditing for security forensics and compliance."
+  },
+  {
+   "sec": 198,
+   "point": "Security is often patched on late in the development cycle, which disrupts workflows and leads to vulnerabilities."
+  },
+  {
+   "sec": 260,
+   "point": "An open-source secrets management tool is presented, offering role-based access control, machine identity solutions, rotation mechanisms, and native integrations."
+  },
+  {
+   "sec": 325,
+   "point": "A demo is set up using a Java Spring web application interacting with a database using traditional hardcoded environment variables."
+  },
+  {
+   "sec": 387,
+   "point": "The security tool is configured using a YAML policy file to define hosts, secrets, and permissions."
+  },
+  {
+   "sec": 507,
+   "point": "A companion CLI and execution wrapper tool injects secrets safely into environment variables at runtime without modifying application code."
+  }
+ ],
+ "takeaways": [
+  "Incorporate secrets management and security considerations from the very first day of the development lifecycle.",
+  "Solve machine identity and authentication challenges by defining clear host and container attributes in security policies.",
+  "Use runtime wrapper tools to inject secrets into environment variables securely without hardcoding or altering application source code."
+ ],
+ "tags": [
+  "authentication",
+  "compliance",
+  "containers",
+  "devsecops",
+  "open source",
+  "secrets management",
+  "security"
+ ],
+ "technologies": [
+  "Kubernetes",
+  "AWS",
+  "PCF",
+  "OpenShift",
+  "Ansible",
+  "Puppet",
+  "Chef",
+  "Jenkins",
+  ".NET",
+  "Java",
+  "Ruby",
+  "Go",
+  "Spring"
+ ],
+ "questions": [
+  "How can developers securely manage application secrets without hardcoding them or exposing them in environment variables?",
+  "What are the best practices for authenticating non-human entities like microservices and containers?",
+  "How can you implement secret rotation and auditing without rewriting existing application code?"
+ ],
+ "id": "2018/26-AUqQdzWc2Yc",
+ "year": 2018,
+ "title": "Shifting Sec to the Left with Conjur Open Source",
+ "speaker": "Inbal Zilberman Kubovsky",
+ "youtube": "https://www.youtube.com/watch?v=AUqQdzWc2Yc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00149
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "The talk discusses the architecture of streaming business intelligence systems that handle massive scale data processing and real-time analytics. The speaker explains how to implement the Lambda Architecture to combine batch processing using Hadoop with real-time speed layers using Storm and Kafka. The audience learns about the technical challenges of reconciling different data pipelines, dealing with distinct storage engines, and making product trade-offs to handle latency. Ultimately, the speaker highlights how technical architecture and product design must work together to deliver actionable insights to different internal and external personas.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 6,
+   "point": "The speaker introduces streaming business intelligence and the Lambda Architecture developed by the creator of Storm."
+  },
+  {
+   "sec": 342,
+   "point": "The system serves three main personas: agents, agent managers, and campaign managers, each with different latency and data needs."
+  },
+  {
+   "sec": 528,
+   "point": "The Lambda Architecture divides big data processing into a batch layer, a serving layer, and a speed layer."
+  },
+  {
+   "sec": 845,
+   "point": "The speaker explains the concrete architecture implemented at their company, using Kafka for message bus ingestion, Hadoop for batch, and Storm for real-time."
+  },
+  {
+   "sec": 1106,
+   "point": "The system utilizes Vertica for high-performance analytical queries and Cassandra for low-latency real-time storage."
+  },
+  {
+   "sec": 1374,
+   "point": "A major challenge in Lambda Architecture is maintaining consistent business logic across both the batch and real-time processing pipelines."
+  },
+  {
+   "sec": 1771,
+   "point": "Another architectural friction point is bridging the gap between SQL-based analytical databases and NoSQL real-time stores."
+  },
+  {
+   "sec": 2243,
+   "point": "Many data processing difficulties are best solved through product trade-offs rather than purely technological solutions."
+  }
+ ],
+ "takeaways": [
+  "Adopt the Lambda Architecture to successfully balance deep historical analysis with low-latency real-time insights.",
+  "Be aware of the business logic divergence issue when running parallel batch and stream processing pipelines.",
+  "Address complex data correlation and distinct count challenges through smart product design and UI trade-offs rather than over-engineering the backend."
+ ],
+ "tags": [
+  "architecture trade-offs",
+  "big data",
+  "data processing",
+  "lambda architecture",
+  "real-time analytics",
+  "streaming bi"
+ ],
+ "technologies": [
+  "Storm",
+  "Hadoop",
+  "Kafka",
+  "Vertica",
+  "Cassandra"
+ ],
+ "questions": [
+  "How can you implement the Lambda Architecture to support both real-time operational needs and deep historical analytics?",
+  "What are the best strategies to resolve discrepancies in business logic between batch and stream processing layers?",
+  "How do you choose between SQL and NoSQL databases when designing a dual-layer data serving architecture?"
+ ],
+ "id": "2013/29-Yo5EKwpGLto",
+ "year": 2013,
+ "title": "Streaming BI",
+ "speaker": "Haggai Sachar",
+ "youtube": "https://www.youtube.com/watch?v=Yo5EKwpGLto",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00287
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "The speaker shares a lighthearted story about using an HTTP proxy to inspect mobile game traffic while pretending to work. By intercepting network requests, the speaker discovered that the game server was sending all possible valid words for the board and accepting client-submitted scores without validation. This security flaw allowed the speaker to easily win word games against a younger brother by manipulating the data. Ultimately, the talk highlights how accessible network traffic inspection is and serves as a reminder to developers not to trust client-side data.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intro",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "A manager suggested that the speaker learn how to use an HTTP proxy for development tasks."
+  },
+  {
+   "sec": 11,
+   "point": "An HTTP proxy allows routing a phone's internet traffic through a computer to inspect HTTP requests and responses."
+  },
+  {
+   "sec": 11,
+   "point": "While playing a mobile word game, the speaker noticed API calls passing user profile data and game states through the proxy."
+  },
+  {
+   "sec": 11,
+   "point": "Inspecting the game's initial API response revealed a field containing all the correct words for the current board."
+  },
+  {
+   "sec": 11,
+   "point": "The speaker noticed that POST requests at the end of a game were sending the final score and word list directly to the server."
+  },
+  {
+   "sec": 11,
+   "point": "By editing and replaying the POST requests, the speaker was able to manipulate scores and win games against their brother."
+  }
+ ],
+ "takeaways": [
+  "Use an HTTP proxy to debug mobile applications and inspect network traffic easily.",
+  "Never trust data sent from the client side, including scores and game validation logic.",
+  "Avoid storing sensitive game data or answers where they can be easily read by clients."
+ ],
+ "tags": [
+  "api security",
+  "debugging",
+  "http proxy",
+  "mobile games",
+  "security"
+ ],
+ "technologies": [
+  "Python"
+ ],
+ "questions": [
+  "How can I inspect HTTP traffic coming from a mobile device on my computer?",
+  "Why is it dangerous to calculate and accept scores directly from the client side?",
+  "How do API responses expose unintended data to mobile application users?"
+ ],
+ "id": "2021/54-abyNOiFsKro",
+ "year": 2021,
+ "title": "How I Used \"Cyber\" to Beat my Little Brother",
+ "speaker": "Akiva Schiff Blass",
+ "youtube": "https://www.youtube.com/watch?v=abyNOiFsKro",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0012
+}

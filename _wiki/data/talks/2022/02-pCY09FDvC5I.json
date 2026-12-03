@@ -1,0 +1,77 @@
+{
+ "summary": "The speaker argues that the open web has degraded into a commodified, ad-driven ecosystem managed by walled gardens, creating conflicts of interest between users and platforms. To counter this, the speaker introduces the concept of developer versus user abstractions, noting how developers enjoy rich open-source ecosystems while end-users are stuck in proprietary silos. The proposed solution is an open standard called the block protocol, which separates UI blocks from hosting applications to restore data interoperability and user freedom. Ultimately, this protocol aims to empower individuals to publish structured, reusable content independently and revitalize the open web.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The worldwide web started with great promise in the 1990s and peaked around 2005, but has since become dominated by advertising, sponsored agendas, and closed social networks."
+  },
+  {
+   "sec": 144,
+   "point": "Abstractions in software development successfully hide complexity and have made building technical infrastructure dramatically easier over the years."
+  },
+  {
+   "sec": 288,
+   "point": "While developers enjoy powerful, free, and open-source abstractions like React and Kubernetes, everyday users have been left with proprietary, monetized abstractions inside walled gardens like Facebook and LinkedIn."
+  },
+  {
+   "sec": 554,
+   "point": "Commodified spaces where buying and selling take place create inherent conflicts of interest, prioritizing algorithmic engagement and corporate profit over human needs."
+  },
+  {
+   "sec": 1269,
+   "point": "Modern applications like Notion, Coda, and WordPress use rich content blocks, but they are entirely proprietary and cannot be shared across different platforms."
+  },
+  {
+   "sec": 1655,
+   "point": "A standardized protocol for blocks can separate block components from hosting applications, enabling seamless data portability and universal reuse."
+  },
+  {
+   "sec": 1725,
+   "point": "The open-source block protocol initiative allows any block to work inside any hosting app, giving users control over their data and content."
+  },
+  {
+   "sec": 1849,
+   "point": "By introducing high-level abstractions to the open web through standardized blocks, the community can fight back against centralized platforms and upgrade the web's foundational capabilities."
+  }
+ ],
+ "takeaways": [
+  "Distinguish between developer abstractions and user abstractions to understand where platforms fail end-users.",
+  "Recognize how commercialization and algorithms on major platforms create conflicts of interest with user goals.",
+  "Contribute to or utilize open-source standards like the block protocol to enhance data interoperability across applications."
+ ],
+ "tags": [
+  "abstractions",
+  "content management",
+  "decentralization",
+  "open source",
+  "protocols",
+  "user experience",
+  "web development"
+ ],
+ "technologies": [
+  "HTML",
+  "CSS",
+  "React",
+  "Kubernetes",
+  "WordPress",
+  "Notion",
+  "Coda",
+  "PHP",
+  "AWS"
+ ],
+ "questions": [
+  "How can we build a decentralized web that prevents tech monopolies from controlling user data?",
+  "What is the architectural difference between developer abstractions and user-facing blocks?",
+  "How does the block protocol solve the problem of vendor lock-in across content editing applications?"
+ ],
+ "id": "2022/02-pCY09FDvC5I",
+ "year": 2022,
+ "title": "What’s Next, or, how we messed up the WWW, and how to fix it!",
+ "speaker": "Joel Spolsky",
+ "youtube": "https://www.youtube.com/watch?v=pCY09FDvC5I",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00214
+}

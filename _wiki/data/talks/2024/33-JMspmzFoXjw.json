@@ -1,0 +1,57 @@
+{
+ "summary": "This talk explores the concept of time arbitrage, suggesting that software developers can optimize their productivity by aligning tasks with their personal energy cycles rather than treating all hours equally. The speaker explains how recognizing whether one is a morning or night person helps in matching deep-focus tasks and creative work to the optimal times of day. By setting clear boundaries and optimizing schedules around nutrition and rest, engineers can achieve much higher output. Ultimately, the audience learns to master relativistic productivity, turning an hour of well-timed work into the equivalent of multiple hours of unfocused effort.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "The speaker introduces the concept of time arbitrage, drawing an analogy from financial markets to trading and optimizing personal time."
+  },
+  {
+   "sec": 76,
+   "point": "Setting clear professional boundaries is essential to protect personal time and manage expectations with management or remote teams."
+  },
+  {
+   "sec": 136,
+   "point": "The first law of time magic states that one hour is not always equal to another hour due to varying levels of human focus."
+  },
+  {
+   "sec": 201,
+   "point": "Challenging tasks should be performed during peak concentration hours, whereas uninspired or low-focus hours are often best for creative thinking."
+  },
+  {
+   "sec": 201,
+   "point": "Habits like eating, exercising, and sleeping heavily influence overall daily productivity and cognitive performance."
+  },
+  {
+   "sec": 261,
+   "point": "By knowing yourself and tracking your energy patterns, you can shift from linear time to relativistic Einstein time, greatly increasing your output."
+  }
+ ],
+ "takeaways": [
+  "Match your hardest technical tasks with your personal peak energy hours, whether you are a morning person or a night owl.",
+  "Use low-focus times for creative brainstorming rather than forcing deep technical concentration.",
+  "Set strict availability boundaries to prevent burnout and protect personal commitments."
+ ],
+ "tags": [
+  "developer wellness",
+  "focus",
+  "productivity",
+  "time management",
+  "work life balance"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software developers optimize their daily schedules based on their natural energy peaks?",
+  "What strategies can remote developers use to set boundaries with international teams across different time zones?",
+  "How does timing affect cognitive focus and creative output during software engineering tasks?"
+ ],
+ "id": "2024/33-JMspmzFoXjw",
+ "year": 2024,
+ "title": "It's Time to Become a Time Wizard",
+ "speaker": "Guy Erez",
+ "youtube": "https://www.youtube.com/watch?v=JMspmzFoXjw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0011
+}

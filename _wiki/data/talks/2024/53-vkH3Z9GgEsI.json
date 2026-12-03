@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores how fundamental economic concepts can be applied to software engineering and tech leadership. The speaker discusses how principles like incentives, metric design, and insurance help teams make better decisions and avoid common pitfalls. By looking at examples from finance and economics, the audience learns to critically evaluate management strategies in tech. Ultimately, the session provides practical mental models for balancing business needs with technical execution.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 137,
+   "point": "The talk uses economic concepts to help managers and engineers make better decisions."
+  },
+  {
+   "sec": 269,
+   "point": "Using poorly designed financial incentives can backfire, much like the historical cobra effect."
+  },
+  {
+   "sec": 710,
+   "point": "Goodhart's Law states that when a measure becomes a target, it ceases to be a good measure."
+  },
+  {
+   "sec": 1034,
+   "point": "System reliability and redundancy can be modeled as an insurance policy with premiums and deductibles."
+  },
+  {
+   "sec": 1304,
+   "point": "Technological improvements, such as traffic throttling mechanisms, can alter the required insurance parameters."
+  },
+  {
+   "sec": 1506,
+   "point": "Failed proof-of-concept projects allow teams to write off technical debt without paying the full cost."
+  },
+  {
+   "sec": 1572,
+   "point": "Teams can use economic auction mechanisms to distribute tasks fairly among members."
+  }
+ ],
+ "takeaways": [
+  "Always analyze the root causes of a problem before creating incentives to fix it.",
+  "Combine quantitative metrics with qualitative feedback to avoid optimization distortions.",
+  "Treat high availability and disaster recovery planning as an economic trade-off between premiums and deductibles."
+ ],
+ "tags": [
+  "engineering management",
+  "incentives",
+  "metrics",
+  "risk management",
+  "tech leadership",
+  "technical debt"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can engineering managers design effective incentives without causing unintended side effects?",
+  "How do you balance quantitative dashboards with qualitative team feedback?",
+  "How can risk and redundancy be quantified in system architecture using insurance concepts?"
+ ],
+ "id": "2024/53-vkH3Z9GgEsI",
+ "year": 2024,
+ "title": "Can Silicon Valley Learn from Wall St? The Economic Side of Tech Leadership",
+ "speaker": "Yonatan Maman",
+ "youtube": "https://www.youtube.com/watch?v=vkH3Z9GgEsI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00211
+}

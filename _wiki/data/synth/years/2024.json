@@ -1,0 +1,91 @@
+{
+ "overview": "The 2024 Reversim Summit program focused on practical engineering challenges, software architecture, modern AI applications, and developer productivity. Compared to typical software conferences of that time, it stands out by blending deep technical sessions on system resilience, security, and low-level optimization with candid discussions on engineering culture, management debt, interpersonal workplace dynamics, and career growth.",
+ "themes": [
+  {
+   "name": "Artificial Intelligence and Machine Learning",
+   "description": "Explores practical implementations of large language models, generative AI, diffusion models, and open-source AI risks, moving past the hype to hands-on applications in security and text processing.",
+   "talks": [
+    "2024/01-gbcaCFO65Bo",
+    "2024/02-UewAtdxY4-Y",
+    "2024/05-2duNtWZogRg",
+    "2024/06-8XysLIq-e3s",
+    "2024/11-Jfy5qNshp18",
+    "2024/12-LU4nMmgBoCc",
+    "2024/21-_pQNJ6LecGI",
+    "2024/23-gJW9HRe2Ayc",
+    "2024/38-OB6cih-UDI8",
+    "2024/46-gIUM9tIPArQ",
+    "2024/47-kpqYcjoVmoI",
+    "2024/55-wlP-e-GMCCw",
+    "2024/56-km3lh7VCpAA"
+   ]
+  },
+  {
+   "name": "Architecture, Scalability, and Performance",
+   "description": "Covers strategies for designing robust distributed systems, managing extreme traffic, optimizing memory and web performance, and scaling backend and container architectures.",
+   "talks": [
+    "2024/04-2SLUiD4Xc1E",
+    "2024/15-QjYo8eJj0tg",
+    "2024/17-SKyHuxl92ZQ",
+    "2024/32-Gd3NJef7aS0",
+    "2024/36-MVkIplMDDSk",
+    "2024/39-PmyBgLckW8A",
+    "2024/48-kwACp1K_yrQ"
+   ]
+  },
+  {
+   "name": "Frontend Development and Modern Web Standards",
+   "description": "Focuses on leveraging native browser APIs, headless components, framework-agnostic UI testing, and avoiding pitfalls like local storage to build resilient frontend applications.",
+   "talks": [
+    "2024/09-EIj8WwqHgFU",
+    "2024/19-V2W_D2s_0bw",
+    "2024/20-ZPDgqJKocvs",
+    "2024/25-uHj5e7Hmfeo",
+    "2024/52-uzNambAk9DU"
+   ]
+  },
+  {
+   "name": "Security and Infrastructure Reliability",
+   "description": "Examines everyday security vulnerabilities, supply chain risks, database migration hazards, chaos engineering, and disaster recovery planning for enterprise systems.",
+   "talks": [
+    "2024/03-6hdvLeHzL88",
+    "2024/13-PezOrCKBYEM",
+    "2024/18-TMoIEX_0DiI",
+    "2024/31-CJNATrVcuws",
+    "2024/44-b2w26PUy3HA",
+    "2024/54-wY3GHppd4l0"
+   ]
+  },
+  {
+   "name": "Engineering Culture, Leadership, and Career Growth",
+   "description": "Addresses the human side of software engineering, including agile methodologies, management debt, difficult conversations, career advancement for individual contributors, and personal productivity.",
+   "talks": [
+    "2024/08-AupRgDNGavw",
+    "2024/10-ImZ0dJVusms",
+    "2024/16-RKbEZHAt33U",
+    "2024/22-f2amtjZYDaQ",
+    "2024/28-1p8K3aqZJhA",
+    "2024/30-9t8UOiKb3fk",
+    "2024/33-JMspmzFoXjw",
+    "2024/34-JNQd757r2Kc",
+    "2024/37-O4GuA7KQhKM",
+    "2024/43-XbmAXxTRTTY",
+    "2024/53-vkH3Z9GgEsI",
+    "2024/57-gkih0021ZN0"
+   ]
+  },
+  {
+   "name": "Hardware, IoT, and Creative Coding",
+   "description": "Showcases creative intersection projects between software, hardware, IoT devices, graphics shaders, and math-based audio visualizers.",
+   "talks": [
+    "2024/07-Aq0GgPUUH90",
+    "2024/27-yxdIw6-PaK4",
+    "2024/29-5o7UNB4eptk",
+    "2024/35-KDs9ykZ2IMs",
+    "2024/41-Vwu3Nu2SdFA",
+    "2024/49-mydvwR4IRVE"
+   ]
+  }
+ ],
+ "start_here": []
+}

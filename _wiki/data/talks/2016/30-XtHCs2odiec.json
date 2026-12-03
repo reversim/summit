@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker discusses MicroApps architecture, a pattern designed to break down large monolithic web applications into smaller, manageable, and independent services. The speaker explains the challenges of maintaining a legacy web monolith and why standard microservices do not directly solve frontend-specific concerns like session management and security. By introducing a custom gateway proxy layer, teams can achieve technological freedom and faster deployment while centralizing cross-cutting infrastructure concerns. Ultimately, the audience learns how to apply microservices principles specifically to web applications.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the MicroApps architecture as a way to split large monolithic web applications into smaller parts."
+  },
+  {
+   "sec": 69,
+   "point": "Many startups begin with a single web application that naturally grows over time and accumulates significant technical debt."
+  },
+  {
+   "sec": 333,
+   "point": "As multiple teams work on the same monolith, dependencies in testing, deployment, and ownership create bottlenecks."
+  },
+  {
+   "sec": 532,
+   "point": "While backend microservices solve some scaling problems, applying them naively to web apps creates new issues with routing, sessions, and security."
+  },
+  {
+   "sec": 788,
+   "point": "The proposed MicroApps architecture uses a centralized gateway proxy to handle cross-cutting concerns while routing traffic to independent web apps."
+  },
+  {
+   "sec": 1046,
+   "point": "The proxy injects necessary headers, user session data, and client IP addresses before forwarding requests to the specific backend application."
+  },
+  {
+   "sec": 1198,
+   "point": "Benefits of this approach include infrastructure as a service, team autonomy, technology diversity, and independent deployments."
+  },
+  {
+   "sec": 2098,
+   "point": "Drawbacks include added latency, debugging complexity with an extra network hop, and the challenge of sharing static frontend assets."
+  }
+ ],
+ "takeaways": [
+  "Deconstruct monolithic web applications by placing a gateway proxy in front of independent, domain-specific web apps.",
+  "Centralize cross-cutting infrastructure concerns such as authentication, sessions, and security at the proxy layer.",
+  "Allow individual development teams to choose their own technology stacks to increase ownership and velocity."
+ ],
+ "tags": [
+  "frontend architecture",
+  "microservices",
+  "monolith to microservices",
+  "scalability",
+  "system design",
+  "web architecture"
+ ],
+ "technologies": [
+  "Java",
+  "Node.js",
+  "Express",
+  "Scala",
+  "Spring",
+  "Struts",
+  "HTTP"
+ ],
+ "questions": [
+  "How can you handle user session management and authentication when splitting a web monolith into multiple applications?",
+  "What are the trade-offs of introducing a gateway proxy layer for web microservices versus standard load balancers?",
+  "How do you gradually migrate a legacy web monolithic codebase to a MicroApps architecture?"
+ ],
+ "id": "2016/30-XtHCs2odiec",
+ "year": 2016,
+ "title": "MicroApps Architecture -- The way to do microservices for web apps",
+ "speaker": "Yonatan Maman",
+ "youtube": "https://www.youtube.com/watch?v=XtHCs2odiec",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00266
+}

@@ -1,0 +1,61 @@
+{
+ "summary": "The speaker discusses property-based testing as an effective strategy to write numerous tests and catch bugs earlier with less effort. The talk explains how generating diverse inputs and verifying properties or state transitions allows computers to find edge cases and provide minimal failing examples. Through practical examples including a sorting function and a web application with state, the audience learns how property-based testing compares to traditional testing and how to apply it effectively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "Traditional testing is often expensive to write and maintain, which is why property-based testing is introduced as a more efficient alternative."
+  },
+  {
+   "sec": 136,
+   "point": "Instead of specifying exact inputs and outputs, the developer defines input generators and output properties, letting the computer find failing cases."
+  },
+  {
+   "sec": 330,
+   "point": "Property-based test frameworks automatically perform shrinking to find the smallest and simplest input that still causes the test to fail."
+  },
+  {
+   "sec": 455,
+   "point": "Stateful testing extends the technique to APIs with underlying state by defining API operations, a state model, state transitions, and post-conditions."
+  },
+  {
+   "sec": 1264,
+   "point": "Challenges of property-based testing include handling performance issues and finding sufficiently strong properties that actually catch bugs."
+  },
+  {
+   "sec": 1385,
+   "point": "Common property-based testing patterns such as invariants, round-trip checks, and test oracles help developers write more effective tests."
+  }
+ ],
+ "takeaways": [
+  "Use property-based testing to generate diverse inputs automatically and uncover unexpected edge cases.",
+  "Apply stateful testing patterns to verify complex sequences of API calls against a simplified state model.",
+  "Leverage test shrinking to quickly isolate and debug minimal failing scenarios."
+ ],
+ "tags": [
+  "automation",
+  "bug hunting",
+  "property-based testing",
+  "software architecture",
+  "testing"
+ ],
+ "technologies": [
+  "Python",
+  "HTTP",
+  "JSON"
+ ],
+ "questions": [
+  "What is the difference between traditional example-based testing and property-based testing?",
+  "How do you design strong properties for a property-based test without duplicating the implementation logic?",
+  "When should a developer choose stateful testing over standard unit tests?"
+ ],
+ "id": "2021/52-ahGLUdW3cqk",
+ "year": 2021,
+ "title": "Write Thousands of Tests and Catch Bugs Earlier with Property-Based Testing",
+ "speaker": "Shai Geva",
+ "youtube": "https://www.youtube.com/watch?v=ahGLUdW3cqk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00228
+}

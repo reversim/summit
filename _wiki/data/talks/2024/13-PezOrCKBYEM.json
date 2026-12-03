@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses the common pitfalls of using Object-Relational Mappers (ORMs) to manage database schemas and migrations. The main argument is that treating database migrations as a localized problem within each programming language leads to outdated practices and severe production incidents. The audience learns about the declarative approach to database schema management and how treating database infrastructure separately can prevent costly outages.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "The speaker shares a horror story from 2021 where adding an enum value to a user status in a Node.js application caused a major production incident."
+  },
+  {
+   "sec": 208,
+   "point": "Modifying an enum type in MySQL improperly required the database to rewrite the entire table on disk, taking locks that caused a complete outage."
+  },
+  {
+   "sec": 545,
+   "point": "Traditional migration tools rely on an imperative approach where developers must manually plan the exact steps, contrasting with modern declarative infrastructure tools like Terraform."
+  },
+  {
+   "sec": 1002,
+   "point": "Database migrations carry high risks such as accidental data loss, failed deployments due to constraint violations, and breaking changes."
+  },
+  {
+   "sec": 1348,
+   "point": "The industry needs to stop treating schema management as a localized problem for every ORM and instead adopt a shared infrastructure approach."
+  },
+  {
+   "sec": 1476,
+   "point": "A schema loader interface allows any ORM or programming language to export its data model state so external tools can plan and apply migrations safely."
+  }
+ ],
+ "takeaways": [
+  "Avoid relying solely on ORM-generated imperative migrations for complex database schema changes.",
+  "Adopt declarative database management to reduce mental overhead and let specialized tools calculate diffs automatically.",
+  "Implement static analysis and linting for database migrations to catch breaking changes before reaching production."
+ ],
+ "tags": [
+  "databases",
+  "devops",
+  "infrastructure",
+  "migrations",
+  "mysql",
+  "orm",
+  "postgres"
+ ],
+ "technologies": [
+  "MySQL",
+  "PostgreSQL",
+  "Node.js",
+  "Go",
+  "Sequelize",
+  "Ent",
+  "Atlas",
+  "Terraform",
+  "Kubernetes"
+ ],
+ "questions": [
+  "How can we prevent database locks and outages when performing schema migrations on large tables?",
+  "What are the main differences between imperative and declarative database migration approaches?",
+  "How can developers integrate database schema validation into their CI/CD pipelines?"
+ ],
+ "id": "2024/13-PezOrCKBYEM",
+ "year": 2024,
+ "title": "Stop using your ORM to manage your database schema",
+ "speaker": "Rotem Tamir",
+ "youtube": "https://www.youtube.com/watch?v=PezOrCKBYEM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00204
+}

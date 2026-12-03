@@ -1,0 +1,59 @@
+{
+ "overview": "The 2020 Reversim Summit took place as a fully virtual conference amidst lockdowns and holidays, maintaining a strong focus on high-scale architecture, engineering excellence, front-end development, data science, and startup entrepreneurship. What stands out compared to a typical software conference of that time is the acute adaptation to the COVID-19 pandemic, where sessions transparently addressed the survival strategies of tech companies facing sudden market collapses alongside deep technical dives into distributed systems, component-driven development, and custom machine learning tools.",
+ "themes": [
+  {
+   "name": "System Invincibility and Performance",
+   "description": "Sessions in this theme examine how to handle performance issues, avoid premature optimization, and maintain high-scale architectures using data-driven decisions.",
+   "talks": [
+    "2020/01-1VbkG9CaoU8",
+    "2020/02-JWknJNtOnVU",
+    "2020/03-n3z7u79VSkM"
+   ]
+  },
+  {
+   "name": "Microservices and Data Sharing",
+   "description": "Discussions focus on the practical trade-offs of microservices, domain boundaries, event-driven architectures, and sharing data across services via in-memory data grids.",
+   "talks": [
+    "2020/04-3DzAqfUcp-4",
+    "2020/05-GB1IXhqEn70",
+    "2020/16-xcI06LHG1k4",
+    "2020/17-NmvK4pHUuaw"
+   ]
+  },
+  {
+   "name": "Front-End Runtimes and Design Systems",
+   "description": "This theme covers the evolution of JavaScript runtimes like Node.js and Deno, as well as component-driven development and testing for design systems.",
+   "talks": [
+    "2020/06-jTwbRkC8SWk",
+    "2020/07-GAQls8vM95I",
+    "2020/08-5xfKDrmCL4k"
+   ]
+  },
+  {
+   "name": "Machine Learning and Graphics",
+   "description": "Talks explore advanced topics such as auxiliary tuning for large language models and building custom graphics applications for human-in-the-loop machine learning.",
+   "talks": [
+    "2020/09-1GxdGHinpwk",
+    "2020/10-v_T4SrODHTw"
+   ]
+  },
+  {
+   "name": "Humanity, Vision, and Personal Branding",
+   "description": "Focused on soft skills, introverted networking, personal branding, and the ideation process for building new ventures.",
+   "talks": [
+    "2020/11-Aj0xEyLVeRc",
+    "2020/12-O9Qf8YlGsc8",
+    "2020/13-qGtCI7sWPXM",
+    "2020/14-4mAD0Hc38LY"
+   ]
+  },
+  {
+   "name": "Crisis Management and Startup Transformation",
+   "description": "This theme highlights how technology companies faced extreme market challenges during the global pandemic by making difficult structural decisions and rapidly pivoting products.",
+   "talks": [
+    "2020/15-tT99auaS0jE"
+   ]
+  }
+ ],
+ "start_here": []
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker discusses active learning as a strategy to prioritize data quality over quantity when training computer vision models for medical applications. By leveraging unlabeled data and intelligent data selectors, the team can identify difficult cases that require expert annotation. The talk compares two active learning approaches based on model consistency and loss prediction, highlighting how they improve performance on edge cases. Ultimately, the speaker emphasizes the importance of looking behind the scenes of performance graphs to validate that models are actually learning from the most challenging data.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 287,
+   "point": "The computer vision pipeline for wound measurement involves wound detection followed by precise segmentation."
+  },
+  {
+   "sec": 357,
+   "point": "Getting expert annotations from clinicians is expensive and time-consuming, necessitating smarter data selection."
+  },
+  {
+   "sec": 420,
+   "point": "Random sampling of unlabeled data is inefficient, whereas active learning targets the specific examples where the model struggles."
+  },
+  {
+   "sec": 690,
+   "point": "Active learning methods can be categorized into diversity-based approaches and uncertainty-based approaches."
+  },
+  {
+   "sec": 818,
+   "point": "The first method tested uses model consistency across training checkpoints to measure uncertainty and select difficult images."
+  },
+  {
+   "sec": 1007,
+   "point": "Using annotator agreement as a ground-truth proxy helps verify whether the data selector successfully identifies hard images."
+  },
+  {
+   "sec": 1284,
+   "point": "The second method tested trains an auxiliary network to predict the loss value of the primary model on unlabeled data."
+  },
+  {
+   "sec": 1541,
+   "point": "Analysis of the loss-prediction method shows that most performance improvements stem from better handling of hard images."
+  }
+ ],
+ "takeaways": [
+  "Implement active learning to reduce annotation costs and focus labeling efforts on informative, difficult data.",
+  "Do not rely solely on top-level performance metrics; inspect the internal behavior of your data selectors.",
+  "Use annotator consensus on edge cases to validate whether your active learning pipeline successfully targets hard samples."
+ ],
+ "tags": [
+  "active learning",
+  "computer vision",
+  "data quality",
+  "machine learning",
+  "model training",
+  "neural networks"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can you implement active learning when you have large amounts of unlabeled data and expensive expert annotations?",
+  "What are the trade-offs between consistency-based and loss-prediction-based active learning strategies?",
+  "How do you validate that an active learning data selector is actually choosing harder examples rather than just random ones?"
+ ],
+ "id": "2021/33-wlRLI1J-nFs",
+ "year": 2021,
+ "title": "Quality Over Quantity - The Secret Behind Active Learning",
+ "speaker": "Sivan Biham",
+ "youtube": "https://www.youtube.com/watch?v=wlRLI1J-nFs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00246
+}

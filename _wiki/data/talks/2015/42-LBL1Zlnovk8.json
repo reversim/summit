@@ -1,0 +1,77 @@
+{
+ "summary": "The speaker shares insights and lessons learned from building and launching a public API over the course of a year. The talk explores treating an API as a product with its own UX, handling documentation effectively, and dealing with challenges like ID obfuscation and versioning. Ultimately, the audience learns practical strategies for designing developer-friendly APIs and avoiding common pitfalls.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 77,
+   "point": "An API is an extension of a product that carries maximum responsibility and minimal control over its usage."
+  },
+  {
+   "sec": 203,
+   "point": "Developers are the primary users of the API, and direct feedback from early adopters is invaluable."
+  },
+  {
+   "sec": 354,
+   "point": "The UX of an API consists of its resources, URIs, and HTTP methods, requiring consistency and adherence to standards."
+  },
+  {
+   "sec": 608,
+   "point": "When designing resource retrieval, deciding whether to embed related objects requires balancing convenience and flexibility."
+  },
+  {
+   "sec": 872,
+   "point": "Comprehensive documentation is crucial, and platforms that automatically generate mock servers from documentation help developers work in parallel."
+  },
+  {
+   "sec": 1372,
+   "point": "Exposing sequential database IDs in an API creates security and privacy risks that can be mitigated by mapping them to external IDs."
+  },
+  {
+   "sec": 1568,
+   "point": "Versioning strategies require careful consideration, whether by maintaining strict backward compatibility or embedding versions in the URL."
+  },
+  {
+   "sec": 1696,
+   "point": "Using separate data transfer objects (DTOs) for different API operations and internal logic prevents tight coupling."
+  }
+ ],
+ "takeaways": [
+  "Treat your API as a first-class product with a strong focus on developer experience and consistent error handling.",
+  "Invest in great documentation and leverage tools that provide mock servers so clients can build against your API before it is fully implemented.",
+  "Avoid exposing raw database primary keys in your endpoints to protect user privacy and improve security.",
+  "Use distinct data models for internal services and public API contracts to maintain flexibility."
+ ],
+ "tags": [
+  "api design",
+  "developer experience",
+  "documentation",
+  "public api",
+  "security",
+  "versioning"
+ ],
+ "technologies": [
+  "REST",
+  "JSON",
+  "XML",
+  "Java",
+  "JavaScript",
+  "Ruby",
+  "Python",
+  "Scala",
+  "Spring MVC"
+ ],
+ "questions": [
+  "How should you handle API versioning and backward compatibility?",
+  "What are the best practices for designing clear and useful API documentation?",
+  "How can you prevent exposing internal database IDs through public endpoints?"
+ ],
+ "id": "2015/42-LBL1Zlnovk8",
+ "year": 2015,
+ "title": "Developing a public API",
+ "speaker": "Yonatan Maman",
+ "youtube": "https://www.youtube.com/watch?v=LBL1Zlnovk8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

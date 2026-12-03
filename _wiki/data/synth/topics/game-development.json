@@ -1,0 +1,55 @@
+{
+ "overview": "The Reversim community approaches game development and graphics programming not just as a commercial domain, but as a creative playground for learning low-level technologies, experimenting with artificial intelligence, and pushing web browsers to their limits. A recurring lesson is that building custom games, graphics engines, and visualizers—even as weekend projects or unconventional onboarding tasks—helps developers break routine, understand hardware pipelines, and master unfamiliar tools like TypeScript, shaders, and spatial computing.",
+ "evolution": "Talks on this topic evolved from early community overviews of the Israeli video game industry in 2015 and casual browser gaming experiments in 2018 toward deep dives into GPU programming, augmented reality, procedural generation, and advanced AI systems by 2024 and 2025. While earlier sessions focused on web frameworks like React and reinforcement learning basics, later years shifted heavily toward high-performance graphics, custom shaders, CSS Houdini, and the physical limitations of modern neural networks.",
+ "themes": [
+  {
+   "name": "Graphics and Shaders",
+   "description": "Exploring computer graphics, GPU pipelines, signed distance functions, and custom shaders to build real-time visualizers and animations.",
+   "talks": [
+    "2020/10-v_T4SrODHTw",
+    "2021/07-EX-cYcThGK4",
+    "2024/27-yxdIw6-PaK4",
+    "2025/08-9uon3gU7JrE"
+   ]
+  },
+  {
+   "name": "Artificial Intelligence and Reinforcement Learning",
+   "description": "Applying deep learning, neuroevolution algorithms, and reinforcement learning agents to solve games and simulate complex environments.",
+   "talks": [
+    "2018/22-c_oAlYJ6k4s",
+    "2018/43-JhBA-NhV1Eo",
+    "2025/12-WfWBwWPY4c0"
+   ]
+  },
+  {
+   "name": "Web and Procedural Generation",
+   "description": "Leveraging JavaScript, React, web graphics libraries, and mathematical algorithms to generate procedural environments and browser games.",
+   "talks": [
+    "2018/09-T-vJvtGnC6k",
+    "2019/54-yuKDBN490oQ",
+    "2022/56-_ajyx6ry22A"
+   ]
+  },
+  {
+   "name": "Immersive Environments and Industry",
+   "description": "Overview of the Israeli video game ecosystem and live coding augmented reality applications using LiDAR sensors and spatial tracking.",
+   "talks": [
+    "2015/34-Y6ZrSHmHatQ",
+    "2021/08-If_544UO3fw"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2018/09-T-vJvtGnC6k",
+  "2021/08-If_544UO3fw",
+  "2024/27-yxdIw6-PaK4"
+ ],
+ "related": [
+  "frontend",
+  "performance",
+  "machine-learning",
+  "software-engineering"
+ ],
+ "n_talks": 13
+}

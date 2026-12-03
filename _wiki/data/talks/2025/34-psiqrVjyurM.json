@@ -1,0 +1,76 @@
+{
+ "summary": "This talk explores how to scale data and AI platforms cost-effectively using open table formats on object storage. The speaker explains how these modern formats eliminate data duplication and enable ACID transactions across multiple compute engines. The audience learns about key architectural challenges such as optimizing data layout, managing small files through compaction, and maintaining efficient active storage.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "The format enables ACID transactions on object storage and prevents data corruption when multiple writers and readers access the same data."
+  },
+  {
+   "sec": 291,
+   "point": "Using a unified table format allows organizations to ingest data once and query it from multiple compute engines without expensive duplication."
+  },
+  {
+   "sec": 480,
+   "point": "Engines utilize predicate pushdown and file statistics to filter out irrelevant data before scanning disk storage."
+  },
+  {
+   "sec": 545,
+   "point": "Scan efficiency measures the ratio of useful data read versus total data scanned, directly impacting both query performance and cost."
+  },
+  {
+   "sec": 797,
+   "point": "Streaming pipelines often accumulate small files, which increases storage request overhead and degrades compression and query performance."
+  },
+  {
+   "sec": 859,
+   "point": "Data compaction merges small files into optimal target sizes using atomic snapshots without causing data corruption."
+  },
+  {
+   "sec": 1174,
+   "point": "Active storage tracks the ratio of current data versus historical snapshot versions retained for features like time travel."
+  },
+  {
+   "sec": 1306,
+   "point": "Running regular snapshot expirations and orphan file cleanups helps reclaim storage and maintain a healthy active storage ratio."
+  }
+ ],
+ "takeaways": [
+  "Design optimal data layouts using partitioning and sorting based on actual user query patterns to maximize scan efficiency.",
+  "Implement scheduled data compaction strategies to balance small file overhead against rewriting costs and commit conflicts.",
+  "Monitor active storage and expire old snapshots regularly to avoid unnecessary cloud storage expenses while retaining time travel capabilities."
+ ],
+ "tags": [
+  "big data",
+  "cost optimization",
+  "data engineering",
+  "data lakes",
+  "performance tuning",
+  "storage architecture"
+ ],
+ "technologies": [
+  "Apache Iceberg",
+  "Spark",
+  "Amazon S3",
+  "Athena",
+  "Trino",
+  "Hive",
+  "Presto",
+  "DBT",
+  "Kinesis"
+ ],
+ "questions": [
+  "How can I prevent small file issues in streaming data pipelines?",
+  "What is the best strategy to balance query performance and storage costs using table compaction?",
+  "How do I determine the optimal retention period for historical snapshots in data lakehouses?"
+ ],
+ "id": "2025/34-psiqrVjyurM",
+ "year": 2025,
+ "title": "Iceberg Lakehouses: Scaling Data & AI Without Breaking the Bank",
+ "speaker": "Guy Gadon",
+ "youtube": "https://www.youtube.com/watch?v=psiqrVjyurM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00216
+}

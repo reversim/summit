@@ -1,0 +1,74 @@
+{
+ "overview": "The Reversim community has extensively explored soft skills, emphasizing that communication, empathy, and psychological well-being are just as critical to engineering success as technical proficiency. Through practical frameworks, personal confessions, and humorous musical performances, speakers have addressed major human challenges in the tech industry, such as imposter syndrome, burnout, fear of one's own code, and cross-functional friction.",
+ "evolution": "In the earlier years (2013-2017), talks on this topic primarily focused on individual psychological hurdles like defensive programming roots, work-life balance, and overcoming the fear of public speaking or open-source maintenance. By 2018-2022, the scope expanded toward organizational dynamics, leadership without authority, navigating culture differences, expectation management, and mental health awareness during high-stress crises or remote work. In 2024-2025, discussions matured into tactical workplace communication, mastering time management, and recognizing personal achievements internally rather than seeking external validation.",
+ "themes": [
+  {
+   "name": "Mental Health, Stress, and Imposter Syndrome",
+   "description": "Explores the psychological roots of burnout, workplace anxiety, and imposter syndrome, offering mindfulness, self-compassion, and internal locus of control as remedies.",
+   "talks": [
+    "2013/08-NcXEBc3dX5A",
+    "2016/36-bjDprrTnnLg",
+    "2018/02-Lckris5U5iw",
+    "2019/58-kttJ7js7uC8",
+    "2019/63-UpY3P1MmwMg",
+    "2019/75-JG37q97YDWM",
+    "2022/18-jKJeA7eqavM",
+    "2025/21-gBSwzsZuCFU"
+   ]
+  },
+  {
+   "name": "Interpersonal Communication and Conflict Resolution",
+   "description": "Focuses on bridging communication gaps between developers, product managers, management, and HR using empathy, radical candor, and tailored personal APIs.",
+   "talks": [
+    "2014/38-UtQS2vsFClM",
+    "2016/54-doFsrSL6iho",
+    "2019/13-YZf_h_dUXNs",
+    "2021/34-iUyJv4B-_M0",
+    "2021/39-FlCP2zWThpI",
+    "2022/47-dOr4LxmWAtI",
+    "2024/30-9t8UOiKb3fk",
+    "2024/43-XbmAXxTRTTY"
+   ]
+  },
+  {
+   "name": "Storytelling, Personal Branding, and Presentation",
+   "description": "Examines how to structure narratives, design engaging slides, build a personal brand without traditional networking, and capture professional achievements.",
+   "talks": [
+    "2013/09-Iuiy283SZvU",
+    "2016/22-bFnrdPsmoGQ",
+    "2017/16-Vy1iZ9QQbbA",
+    "2017/18-McoyJZE1o6o",
+    "2020/12-O9Qf8YlGsc8",
+    "2020/13-qGtCI7sWPXM",
+    "2024/10-ImZ0dJVusms"
+   ]
+  },
+  {
+   "name": "Career Optimization and Personal Growth",
+   "description": "Discusses rethinking work-life balance, evaluating career trajectories for personal happiness rather than default management tracks, and managing expectations.",
+   "talks": [
+    "2014/32-cpK1VN3A8xY",
+    "2016/15-eQkH684Y994",
+    "2017/23-nIjwwRko6Ls",
+    "2019/55-TspN1NLcabM",
+    "2021/47-6QMzUnQ-3yw",
+    "2022/51-AdfjK8qyTI0",
+    "2024/33-JMspmzFoXjw"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2016/22-bFnrdPsmoGQ",
+  "2024/30-9t8UOiKb3fk",
+  "2024/10-ImZ0dJVusms"
+ ],
+ "related": [
+  "career-growth",
+  "engineering-management",
+  "product-management",
+  "engineering-culture",
+  "agile"
+ ],
+ "n_talks": 66
+}

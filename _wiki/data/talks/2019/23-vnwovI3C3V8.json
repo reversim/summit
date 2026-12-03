@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker shares the journey of developing a custom, polyglot Remote Procedure Call (RPC) system called Conjure to handle communication across hundreds of microservices. Facing limitations and excessive flexibility in existing technologies like Jax RS and Swagger, the team built a lightweight, backwards-compatible, and language-independent solution. The talk explores Conjure's architecture, code generation capabilities, and how simplicity enables powerful features like self-hosting and seamless protocol bridges. Ultimately, the audience learns that while building a custom RPC system sounds daunting, prioritizing simplicity and consistency can yield massive organizational benefits.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces Conjure, a custom polyglot RPC system built to solve growing architectural challenges."
+  },
+  {
+   "sec": 558,
+   "point": "Existing alternatives like Jax RS and Swagger were too flexible and complex, while gRPC did not exist at the time."
+  },
+  {
+   "sec": 618,
+   "point": "Conjure was created to be simple, platform-independent, and backwards-compatible with existing HTTP JSON endpoints."
+  },
+  {
+   "sec": 680,
+   "point": "The architecture relies on a central API definition that uses code generators to output native code for different languages."
+  },
+  {
+   "sec": 871,
+   "point": "Integration into standard build tools like Gradle ensures developers can adopt the system with zero friction."
+  },
+  {
+   "sec": 1121,
+   "point": "Owning the RPC system enables advanced capabilities, such as self-hosting the compiler and writing backward-compatibility checkers."
+  },
+  {
+   "sec": 1192,
+   "point": "Simplicity allows for creating translation bridges that can help migrate services to other protocols like gRPC effortlessly."
+  },
+  {
+   "sec": 1192,
+   "point": "The core takeaways from the journey are that simplicity beats expressiveness, and consistency is crucial for RPC."
+  }
+ ],
+ "takeaways": [
+  "Prioritize simplicity over feature richness when designing internal developer tools to drive adoption.",
+  "Enforce consistency across your RPC layer because it acts as the primary glue binding microservices together.",
+  "Building custom infrastructure can be a pragmatic choice if existing tools fail to meet specific organizational constraints."
+ ],
+ "tags": [
+  "api design",
+  "architecture",
+  "code generation",
+  "developer experience",
+  "microservices",
+  "rpc"
+ ],
+ "technologies": [
+  "Java",
+  "TypeScript",
+  "gRPC",
+  "Thrift",
+  "Swagger",
+  "Gradle",
+  "HTTP"
+ ],
+ "questions": [
+  "When does it make sense to build a custom RPC system instead of using established open-source alternatives?",
+  "How do you maintain backward compatibility when evolving a multi-language API specification?",
+  "What strategies can be used to seamlessly migrate microservices from a custom RPC protocol to gRPC?"
+ ],
+ "id": "2019/23-vnwovI3C3V8",
+ "year": 2019,
+ "title": "Conjure: simple, polyglot RPC",
+ "speaker": "Robert Fink",
+ "youtube": "https://www.youtube.com/watch?v=vnwovI3C3V8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00203
+}

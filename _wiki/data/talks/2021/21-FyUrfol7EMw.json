@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores the turbulent history, politics, and technical challenges surrounding the adoption of ECMAScript Modules (ESM) in Node.js. The speaker details the deep clash between the CommonJS ecosystem and native ESM standards, highlighting how architectural disagreements and standardization efforts caused intense community friction. Ultimately, the audience learns how persistence, compromises, and sheer community burnout shaped the modern module system we use today.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 276,
+   "point": "Node.js originally adopted CommonJS as its module system in 2009 because JavaScript lacked a built-in module system at the time."
+  },
+  {
+   "sec": 466,
+   "point": "Browserify and later Babel combined with Webpack bridged frontend and backend development by transforming ESM to CommonJS."
+  },
+  {
+   "sec": 591,
+   "point": "ES 2015 officially introduced ESM as a language-level syntax with static exports and asynchronous loading semantics."
+  },
+  {
+   "sec": 1115,
+   "point": "Integrating native ESM into Node.js sparked a massive architectural dilemma regarding how to handle interoperation with CommonJS files."
+  },
+  {
+   "sec": 1380,
+   "point": "Node.js ultimately decided to rely on file extensions and package configuration flags to distinguish between ESM and CommonJS, triggering fierce public backlash."
+  },
+  {
+   "sec": 1568,
+   "point": "A dedicated working group was formed to seek consensus, but progress stalled for over a year due to irreconcilable disagreements."
+  },
+  {
+   "sec": 1702,
+   "point": "Many vocal opponents eventually left the working group out of exhaustion, leaving the original maintainers to finalize a pragmatic, good-enough compromise."
+  }
+ ],
+ "takeaways": [
+  "Understand the fundamental differences between CommonJS runtime execution and ESM static graph loading.",
+  "Recognize that large-scale architectural migrations in foundational ecosystems often require years of iteration and compromise.",
+  "Be aware of open-source burnout and the human cost of intense technical debates."
+ ],
+ "tags": [
+  "commonjs",
+  "esm",
+  "javascript",
+  "nodejs",
+  "open source",
+  "software architecture",
+  "standardization"
+ ],
+ "technologies": [
+  "Node.js",
+  "JavaScript",
+  "Babel",
+  "Webpack",
+  "Browserify"
+ ],
+ "questions": [
+  "What are the core technical differences between CommonJS and ECMAScript Modules?",
+  "Why was bringing native ESM support to Node.js such a controversial and difficult process?",
+  "How do module bundlers like Webpack differ in execution compared to native Node.js module resolution?"
+ ],
+ "id": "2021/21-FyUrfol7EMw",
+ "year": 2021,
+ "title": "ESM in Node.js: a tangled tale of asynchronicity, compatibility, and people",
+ "speaker": "Gil Tayar",
+ "youtube": "https://www.youtube.com/watch?v=FyUrfol7EMw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0023
+}

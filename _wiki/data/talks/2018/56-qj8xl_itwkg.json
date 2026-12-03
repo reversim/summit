@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker shares a challenging data science project involving the implementation of an emergency panic button using only accelerometer data from smartwatches. Facing severe false positive rates with initial machine learning models, the speaker developed innovative solutions including automated online tagging and personalized online learning. Ultimately, the work yielded valuable techniques applicable to other projects, even though a hardware solution was found simultaneously. The audience learns how to handle sudden, unconventional data science constraints and turn them into learning opportunities.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 140,
+   "point": "A potential client requested a panic button feature on smartwatches, but the watch button only generated a half-second vibration without triggering software events."
+  },
+  {
+   "sec": 352,
+   "point": "Faced with a looming contract deadline, the leadership asked the data science team to detect the button's vibration pattern using machine learning."
+  },
+  {
+   "sec": 557,
+   "point": "To prevent data leakage between training and validation sets caused by similar sliding window samples, a group k-fold cross-validation strategy was implemented."
+  },
+  {
+   "sec": 689,
+   "point": "Logistic regression was chosen as the initial algorithm for its simplicity, low complexity, and adaptability to run on various compute environments."
+  },
+  {
+   "sec": 904,
+   "point": "Initial model evaluation revealed an unacceptably high false positive rate, which would generate far too many false alarms for caregivers in production."
+  },
+  {
+   "sec": 1122,
+   "point": "An automated online tagging mechanism was introduced where unconfirmed app alerts were automatically labeled as negative data and sent to the database."
+  },
+  {
+   "sec": 1194,
+   "point": "A personalized online learning model was implemented to continuously calibrate the algorithm specifically for each individual user."
+  }
+ ],
+ "takeaways": [
+  "Start with simple models like logistic regression before moving to complex alternatives.",
+  "Use group-based cross-validation to prevent data leakage when working with overlapping time-series windows.",
+  "Leverage user feedback loops to collect negative samples and perform online learning in production."
+ ],
+ "tags": [
+  "data science",
+  "edge computing",
+  "healthcare",
+  "machine learning",
+  "time series",
+  "validation"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can you handle data collection and validation when building a machine learning model under tight time constraints?",
+  "What strategies can be used to prevent data leakage in sliding-window time-series data?",
+  "How do you implement personalized online learning to adapt a model to individual users in production?"
+ ],
+ "id": "2018/56-qj8xl_itwkg",
+ "year": 2018,
+ "title": "Don't Panic! (even if you get some really crazy data science project)",
+ "speaker": "Dana Averbuch",
+ "youtube": "https://www.youtube.com/watch?v=qj8xl_itwkg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00185
+}

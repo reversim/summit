@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker demonstrates a systematic, step-by-step approach to refactoring complex legacy code safely in Java. The main argument is that writing comprehensive unit tests first eliminates the fear of breaking existing functionality and guides the understanding of unfamiliar code. Through live coding, the audience learns how to eliminate tight coupling, remove static calls, reduce variable scopes, and handle dependencies effectively.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The first step in refactoring legacy code is writing tests starting from the shortest and most outer branches to remove the fear of breaking things."
+  },
+  {
+   "sec": 7,
+   "point": "When encountering tightly coupled static calls that frameworks like Mockito cannot mock easily, extracting them to a protected method and overriding them in a test subclass is a practical workaround."
+  },
+  {
+   "sec": 892,
+   "point": "Running test coverage helps visualize which lines of code are covered and which branches still need tests before refactoring begins."
+  },
+  {
+   "sec": 1202,
+   "point": "Refactoring should proceed in reverse, starting from the innermost branch where the logic is most self-contained."
+  },
+  {
+   "sec": 1328,
+   "point": "Applying Test-Driven Development (TDD) helps refactor domain logic, such as extracting feature-envy code into proper domain object methods."
+  },
+  {
+   "sec": 2087,
+   "point": "When changing public APIs that rely on primitive parameters to accept domain objects instead, maintain backward compatibility using deprecation before removing old versions."
+  },
+  {
+   "sec": 2457,
+   "point": "Static data access objects (DAOs) can be transitioned to dependency-injected instances to improve testability and allow swapping implementations."
+  }
+ ],
+ "takeaways": [
+  "Always write unit tests for legacy code before attempting any refactoring to ensure safety.",
+  "Start refactoring from the innermost code branches and work your way out.",
+  "Minimize variable scope and remove unnecessary variables to reduce code complexity.",
+  "Convert static method calls into injectable dependencies to enable better mocking and flexibility."
+ ],
+ "tags": [
+  "clean code",
+  "dependency injection",
+  "java",
+  "legacy code",
+  "refactoring",
+  "tdd",
+  "unit testing"
+ ],
+ "technologies": [
+  "Java",
+  "Mockito"
+ ],
+ "questions": [
+  "How can I refactor legacy code safely when there are no existing unit tests?",
+  "What is the best way to handle and mock static method calls in legacy Java code?",
+  "How do I transition from static data access calls to dependency injection without breaking the entire codebase?"
+ ],
+ "id": "2015/48-pN40_0waGVw",
+ "year": 2015,
+ "title": "Refactoring of Legacy Code",
+ "speaker": "Avi Etzioni",
+ "youtube": "https://www.youtube.com/watch?v=pN40_0waGVw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00305
+}

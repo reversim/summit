@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker discusses the challenge of frequent UI redesigns in frontend development and how they lead to wasted effort. To solve this, the speaker advocates for applying the separation of concerns principle by building unstyled, headless components. The audience learns how to decouple component behavior from presentation using React context and composition. Ultimately, this approach makes applications much more adaptable to future design changes and brand updates.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 62,
+   "point": "Developers often spend significant time building polished UI components like dropdowns that end up needing a complete rewrite due to rebranding."
+  },
+  {
+   "sec": 506,
+   "point": "The core solution to the problem of frequent UI rewrites is applying separation of concerns, a principle sometimes neglected in frontend development."
+  },
+  {
+   "sec": 1182,
+   "point": "The speaker uses a tabs component example to analyze the underlying behaviors and sub-components needed before writing any code."
+  },
+  {
+   "sec": 1182,
+   "point": "By using React context, all component behavior and state management can be extracted away from the visual representation."
+  },
+  {
+   "sec": 1182,
+   "point": "Once behavior is decoupled, applying a completely new design or layout variation becomes a matter of swapping styles rather than rewriting logic."
+  },
+  {
+   "sec": 1182,
+   "point": "Developers do not necessarily need to build headless component libraries from scratch, as robust open-source options already exist."
+  }
+ ],
+ "takeaways": [
+  "Separate component logic and behavior from visual styling using the headless component pattern.",
+  "Utilize React context and composition to manage component state cleanly across sub-components.",
+  "Adopt existing headless component libraries or patterns to easily handle future UI redesigns and rebranding."
+ ],
+ "tags": [
+  "architecture",
+  "components",
+  "design systems",
+  "frontend",
+  "react",
+  "refactoring",
+  "ui design"
+ ],
+ "technologies": [
+  "React",
+  "Backbone.js",
+  "Qwik"
+ ],
+ "questions": [
+  "How can I prevent throwing away my UI code every time a redesign happens?",
+  "What is a headless component and how do I implement one in React?",
+  "When should I build my own unstyled component library versus using an existing one?"
+ ],
+ "id": "2024/19-V2W_D2s_0bw",
+ "year": 2024,
+ "title": "Losing your Components' Head",
+ "speaker": "Gil Fink",
+ "youtube": "https://www.youtube.com/watch?v=V2W_D2s_0bw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00139
+}

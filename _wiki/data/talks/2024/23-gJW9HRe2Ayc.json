@@ -1,0 +1,60 @@
+{
+ "summary": "The speaker shares a personal and professional journey of watching their niche academic field transform into a massive tech hype cycle. They discuss the overwhelming feeling of irrelevance and impostor syndrome when marketing buzzwords and new roles take over an industry. Ultimately, the speaker realizes that deep foundational knowledge and realistic expectations are precisely what is needed to guide the technology through its disillusionment phase into maturity. The audience learns how to cope with industry hype without abandoning their core expertise.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker compares the sudden explosion of their professional domain to marrying a quiet chess nerd who unexpectedly becomes a rock star."
+  },
+  {
+   "sec": 15,
+   "point": "The speaker describes the early days of NLP as a niche academic field focused on linguistics and mathematical equations like perplexity."
+  },
+  {
+   "sec": 15,
+   "point": "Using the Gartner Hype Cycle, the speaker highlights how generative AI reached peak expectations and created massive industry hype."
+  },
+  {
+   "sec": 15,
+   "point": "The extreme hype led to feelings of alienation, fear of irrelevance, and pressure to reinvent oneself as a prompt or data engineer."
+  },
+  {
+   "sec": 15,
+   "point": "Relief arrived when models started making mistakes, reminding the speaker that handling errors is a fundamental part of the original domain."
+  },
+  {
+   "sec": 15,
+   "point": "The speaker realizes their role is not to stay at the peak of the hype, but to help bridge the technology toward stability and maturity."
+  }
+ ],
+ "takeaways": [
+  "Do not panic or abandon your core expertise when your field suddenly experiences a massive technology hype cycle.",
+  "Foundational domain knowledge and realistic expectations are essential for managing flawed or unpredictable technologies.",
+  "Your years of experience with the fundamentals are exactly what a maturing technology needs to become truly useful."
+ ],
+ "tags": [
+  "ai hype",
+  "career growth",
+  "generative ai",
+  "impostor syndrome",
+  "industry trends",
+  "nlp"
+ ],
+ "technologies": [
+  "OpenAI",
+  "NLP"
+ ],
+ "questions": [
+  "How can software engineers and researchers survive and stay relevant during a massive industry hype cycle?",
+  "Why are foundational domain knowledge and handling model errors more valuable than chasing the latest hype trends?"
+ ],
+ "id": "2024/23-gJW9HRe2Ayc",
+ "year": 2024,
+ "title": "Surviving the Hype - How to Not Let the Success of Your Domain Ruin You",
+ "speaker": "Rachel Wities",
+ "youtube": "https://www.youtube.com/watch?v=gJW9HRe2Ayc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00118
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the challenges and importance of making quick decisions in software development and tech management. The speaker illustrates the dangers of over-analyzing and indecision through a humorous variation of Buridan's ass parable. The audience learns practical frameworks and techniques, such as limiting options, setting strict deadlines, and using comparison tables, to make timely choices without sacrificing quality. Ultimately, the talk emphasizes that a good-enough decision executed promptly is far better than an endless search for perfection.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker opens with a parable about a smart donkey that starves to death because it cannot decide between two identical haystacks."
+  },
+  {
+   "sec": 71,
+   "point": "Decision-making is difficult because choosing one option means killing all other possibilities and carrying the responsibility of being wrong."
+  },
+  {
+   "sec": 131,
+   "point": "Indecision carries a heavy cost in time, money, and momentum, which can be mitigated by reducing the number of options to a maximum of three."
+  },
+  {
+   "sec": 131,
+   "point": "Using comparison tables and setting clear, strict deadlines helps structure the decision-making process."
+  },
+  {
+   "sec": 191,
+   "point": "If a decision cannot be reached, flipping a coin can break a tie between equally good options."
+  },
+  {
+   "sec": 191,
+   "point": "Embracing the principle that 'done is better than perfect' allows teams to move forward quickly while maintaining quality."
+  },
+  {
+   "sec": 253,
+   "point": "Avoid making decisions that are hard to reverse, preferring small, incremental changes like migrating a single component rather than an entire system."
+  },
+  {
+   "sec": 253,
+   "point": "Every meeting must end with a concrete decision or actionable next steps assigned to a specific owner with a deadline."
+  }
+ ],
+ "takeaways": [
+  "Limit your choices to two or three options to prevent analysis paralysis.",
+  "Set strict deadlines for every decision to avoid wasting time and losing momentum.",
+  "Choose reversible solutions and start with small, incremental changes to test your decisions safely.",
+  "Ensure every meeting concludes with clear decisions or assigned actions with owners."
+ ],
+ "tags": [
+  "decision making",
+  "leadership",
+  "management",
+  "productivity",
+  "team work"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers and managers overcome analysis paralysis when choosing between multiple technologies?",
+  "What practical strategies can be used to make faster decisions without compromising quality?",
+  "How do you handle situations where a team is reluctant to make a final decision?"
+ ],
+ "id": "2018/51-sOZrHtHPCpU",
+ "year": 2018,
+ "title": "Making Quick Decisions",
+ "speaker": "Zohar Lerman",
+ "youtube": "https://www.youtube.com/watch?v=sOZrHtHPCpU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00118
+}

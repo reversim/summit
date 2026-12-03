@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker shares a personal hobby project of creating a procedurally generated galaxy using basic mathematics, trigonometry, and JavaScript. The talk walks through the evolution of generating random points, constraining them into circles, applying easing functions, and utilizing logarithmic spirals to mimic real galaxies. The audience learns how to combine randomization with determinism using seeds and visual effects to create realistic game environments.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "Procedural generation is defined as a collection of processes used to create large amounts of data or graphics using algorithms, heuristics, and mathematics."
+  },
+  {
+   "sec": 583,
+   "point": "Pseudorandom number generators (RNG) allow developers to introduce determinism into random generation by using a seed."
+  },
+  {
+   "sec": 712,
+   "point": "Polar coordinate systems with radius and angle are often much easier to work with than Cartesian coordinates when dealing with circular structures."
+  },
+  {
+   "sec": 865,
+   "point": "The area of a circle scales quadratically with its radius, meaning raw random distribution will cause bunching in the center unless corrected with square roots."
+  },
+  {
+   "sec": 943,
+   "point": "Easing functions, commonly used in web animations, can be repurposed to redistribute random values and alter density curves."
+  },
+  {
+   "sec": 1212,
+   "point": "Logarithmic spirals combined with multiple arms and scattering offsets create realistic spiral galaxy structures."
+  },
+  {
+   "sec": 1470,
+   "point": "CSS filters like blur and blending modes can be stacked to add realistic glows and aesthetic depth to generated graphics."
+  }
+ ],
+ "takeaways": [
+  "Use seeded random number generators to ensure your procedural generation is reproducible for debugging and sharing.",
+  "Apply mathematical transformations like square roots and easing functions to fix natural density biases in random distributions.",
+  "Combine basic geometric shapes and mathematical formulas with visual post-processing effects to achieve high-quality rendering results."
+ ],
+ "tags": [
+  "algorithms",
+  "game development",
+  "graphics",
+  "javascript",
+  "mathematics",
+  "procedural generation"
+ ],
+ "technologies": [
+  "JavaScript",
+  "React",
+  "CSS"
+ ],
+ "questions": [
+  "How can I make procedurally generated content deterministic for debugging purposes?",
+  "How do I achieve an even distribution of points when generating elements inside a circle?",
+  "What mathematical approach can be used to generate spiral patterns like galaxies?"
+ ],
+ "id": "2019/54-yuKDBN490oQ",
+ "year": 2019,
+ "title": "In a galaxy far, far away - A procedural generation tale",
+ "speaker": "Shay Davidson",
+ "youtube": "https://www.youtube.com/watch?v=yuKDBN490oQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker introduces the concept of Coderetreat as a way for software developers to practice and improve their craft away from everyday delivery pressures. By repeatedly solving the same simple problem in short paired sessions under strict constraints, developers can focus purely on code quality rather than completion. The talk explains the core format, including pair programming and deleting all code at the end of each session. Ultimately, participants learn how deliberate practice helps bridge the gap between ideal coding standards and daily habits.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces Coderetreat as a routine practice that helps teams continuously improve their coding skills."
+  },
+  {
+   "sec": 9,
+   "point": "Daily software development often forces compromises and shortcuts due to strict timelines and delivery pressures."
+  },
+  {
+   "sec": 118,
+   "point": "A Coderetreat event consists of multiple 45-minute pair programming sessions solving the same problem repeatedly."
+  },
+  {
+   "sec": 118,
+   "point": "All code written during each session is immediately deleted to remove attachment and encourage a fresh start."
+  },
+  {
+   "sec": 200,
+   "point": "Sessions introduce artificial constraints, such as prohibiting certain language constructs or enforcing strict Test-Driven Development."
+  },
+  {
+   "sec": 268,
+   "point": "Just like athletes train with weights to perform better later, developers use these constraints to build mental muscles for everyday coding."
+  }
+ ],
+ "takeaways": [
+  "Practice coding through repetition and strict constraints to focus on quality instead of delivery.",
+  "Use pair programming with distinct roles like navigator and driver to enhance collaboration.",
+  "Embrace throwing away experimental code to learn without the fear of failure."
+ ],
+ "tags": [
+  "code quality",
+  "coderetreat",
+  "deliberate practice",
+  "pair programming",
+  "tdd"
+ ],
+ "technologies": [],
+ "questions": [
+  "What is the format of a Coderetreat session and how long does it last?",
+  "Why do participants delete their code at the end of each session?",
+  "How do artificial constraints improve everyday coding practices?"
+ ],
+ "id": "2016/51-4GIkPRsSzhQ",
+ "year": 2016,
+ "title": "Coderetreat - What, Why and How",
+ "speaker": "Erez Lotan",
+ "youtube": "https://www.youtube.com/watch?v=4GIkPRsSzhQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

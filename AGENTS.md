@@ -80,6 +80,34 @@ It writes Jekyll pages into `transcripts/` (ignored by git, do not commit):
 `/transcripts/`, `/transcripts/<year>/`, and `/transcripts/<year>/<NN>-<video_id>/`.
 A talk page embeds the YouTube video. A click on a timestamp plays the video from that time (small inline script).
 
+### Talk wiki
+
+`_wiki/` is an LLM-written wiki over the transcripts, in the "LLM wiki" pattern (Karpathy).
+This section is its schema.
+
+- Raw sources: `_transcripts/`. The wiki never changes them.
+- `_wiki/data/`: what the LLM extracted. `talks/<year>/<stem>.json` (one per talk), `topics.json` (topic list
+  and tag-to-topic map), `synth/` (topic and year pages), `log.jsonl`. Committed. Not published.
+- `_wiki/*.md` and `_wiki/talks.jsonl`: the pages. `render` writes them from `data/`. Do not edit them by hand.
+- `scripts/gen_llms.py` publishes the pages at `/wiki/` and adds a "Talk wiki" section to `llms.txt`.
+
+`scripts/build_wiki.py` has four stages: `ingest`, `topics`, `synth`, `render`.
+All stages except `render` call Gemini and need `GEMINI_API_KEY`. The deploy job does not run it.
+Run it by hand and commit `_wiki/`.
+
+To add a new year after its transcripts are in `_transcripts/<year>/`:
+
+```sh
+uv run --with google-genai python3 scripts/build_wiki.py ingest --years <year>
+uv run --with google-genai python3 scripts/build_wiki.py topics     # maps only the new tags
+rm -r _wiki/data/synth/topics                                         # topic pages must include the new talks
+uv run --with google-genai python3 scripts/build_wiki.py synth
+python3 scripts/build_wiki.py render
+```
+
+Talk pages call the speaker "the speaker" and do not name other people. Speaker names come only from the
+transcript header. Keep it so: transcripts misspell names.
+
 ### Agent skill
 
 `_skill/SKILL.md` is a skill file for agents that use the site. It tells them how to find, read, and cite talks.

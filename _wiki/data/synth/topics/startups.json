@@ -1,0 +1,80 @@
+{
+ "overview": "The Reversim community approaches startups and entrepreneurship with a blend of practical experimentation, lean methodologies, and candid reflections on failure. A recurring theme is the necessity of validating business assumptions and finding product-market fit early, whether through high-touch sales, no-touch self-service, or low-cost prototyping techniques like fake doors. Founders and engineers explore how to navigate fundraising, manage team culture, scale distribution channels, and transition products from side projects into sustainable businesses.",
+ "evolution": "Discussions on startups have evolved from early 2013-2014 focuses on lean methodology basics, gender diversity in entrepreneurship, and open-source monetization, to later considerations of growth hacking, algorithmic user acquisition, and venture capital mechanics in 2016-2021. By 2025, the conversation shifts toward the impact of artificial intelligence and the changing landscape of software business models, specifically debating the end of traditional SaaS in favor of AI-native service companies.",
+ "themes": [
+  {
+   "name": "Lean Startup and MVP Validation",
+   "description": "Techniques for validating business ideas, executing minimum viable products, and using rapid experimentation to minimize risk.",
+   "talks": [
+    "2013/06-A9z0e_ppq-A",
+    "2014/27-lELLLbXjJWM",
+    "2018/06-WgbX7vWCOPA",
+    "2018/52-RNKzf2-GZb8",
+    "2024/14-QSZb576i5RI"
+   ]
+  },
+  {
+   "name": "Fundraising and Investor Relations",
+   "description": "Navigating the venture capital ecosystem, pitching investors, managing financial runway, and avoiding common fundraising pitfalls.",
+   "talks": [
+    "2016/48-AehHGZKjvFM",
+    "2017/13-d5mbGt7hYBM",
+    "2021/20-YReY_xpdo78"
+   ]
+  },
+  {
+   "name": "Growth, Distribution, and Marketing",
+   "description": "Acquiring users through creative coding, reverse engineering ad algorithms, and building sustainable distribution machines.",
+   "talks": [
+    "2014/33-A8XBLLCA6MU",
+    "2015/38-hPfxuRsp3HI",
+    "2021/24-BC-fBhvExlM",
+    "2021/48-ud4aKKRjoyw"
+   ]
+  },
+  {
+   "name": "Entrepreneurial Failures and Lessons",
+   "description": "Reflections on startup failures, team dynamics, resilience, and bootstrapping side projects into real businesses.",
+   "talks": [
+    "2013/03-5qiG6EgB4A4",
+    "2016/35-j5elkjovzj4"
+   ]
+  },
+  {
+   "name": "Future of Software Businesses",
+   "description": "Examining shifting paradigms in software creation, including the decline of traditional SaaS and the rise of AI-native services.",
+   "talks": [
+    "2025/29-h-XVdJfXbhE"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some speakers emphasize relying on data-driven methodologies and objective metrics during fundraising, while others highlight the prevalence and necessity of storytelling and personal charisma.",
+   "talks": [
+    "2016/22-bFnrdPsmoGQ",
+    "2017/13-d5mbGt7hYBM"
+   ]
+  },
+  {
+   "description": "Disagreements exist on whether customer feedback should dictate product features immediately, with counter-warnings against blindly adopting customer-suggested solutions that compromise core product value.",
+   "talks": [
+    "2014/27-lELLLbXjJWM",
+    "2018/06-WgbX7vWCOPA"
+   ]
+  }
+ ],
+ "start_here": [
+  "2013/03-5qiG6EgB4A4",
+  "2014/27-lELLLbXjJWM",
+  "2016/48-AehHGZKjvFM"
+ ],
+ "related": [
+  "product-management",
+  "career-growth",
+  "engineering-management",
+  "generative-ai",
+  "software-engineering"
+ ],
+ "n_talks": 45
+}

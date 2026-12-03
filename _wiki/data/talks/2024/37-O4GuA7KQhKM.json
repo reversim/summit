@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker explores the dangers of relying on flawed software metrics and key performance indicators, arguing that metrics are frequently used to deceive oneself and management. The talk highlights how poor metrics drive toxic behaviors, such as gaming code coverage or suppressing production changes, while offering better alternatives like combining leading and lagging indicators. Ultimately, the audience learns how to align metrics with real organizational dilemmas, use trends over snapshots, and design safe experiments to drive genuine improvements.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "Software engineering teams often use metrics and numbers to deceive themselves and others."
+  },
+  {
+   "sec": 200,
+   "point": "Common bad metrics include lines of code per day and standalone code coverage percentages."
+  },
+  {
+   "sec": 322,
+   "point": "Trends over time are much more meaningful than isolated snapshots because they provide the necessary context to measure improvement."
+  },
+  {
+   "sec": 583,
+   "point": "Every metric should be tied to a specific organizational dilemma, an experiment, or a behavioral change."
+  },
+  {
+   "sec": 2386,
+   "point": "Lead time measures the total duration from a feature's conception to its production deployment, while cycle time measures handoffs within teams."
+  },
+  {
+   "sec": 3888,
+   "point": "Leading indicators track daily actions, whereas lagging indicators reflect ultimate outcomes like quality or escape bugs."
+  },
+  {
+   "sec": 3888,
+   "point": "Anonymous confidence surveys and recovery times are powerful tools to prevent gaming the system and align team incentives."
+  }
+ ],
+ "takeaways": [
+  "Always analyze metrics as trends over time rather than isolated snapshots to track real progress.",
+  "Combine leading indicators with lagging indicators to ensure that short-term activities actually improve final outcomes.",
+  "Avoid vanity metrics like standalone code coverage and instead track metrics that are hard to fake, such as escape bugs and lead time.",
+  "Establish confidence index surveys to gauge how developers truly feel about their code and testing reliability."
+ ],
+ "tags": [
+  "agile",
+  "continuous delivery",
+  "developer productivity",
+  "engineering management",
+  "kpi",
+  "metrics",
+  "software quality"
+ ],
+ "technologies": [
+  "Git",
+  "Jira"
+ ],
+ "questions": [
+  "How can engineering teams choose metrics that genuinely reflect software delivery performance without encouraging bad behaviors?",
+  "What is the difference between leading and lagging indicators, and how should they be used together?",
+  "Why are traditional metrics like code coverage misleading, and how can teams measure test effectiveness more accurately?"
+ ],
+ "id": "2024/37-O4GuA7KQhKM",
+ "year": 2024,
+ "title": "Lies, Damned Lies, Metrics and KPIs",
+ "speaker": "Roy Osherove",
+ "youtube": "https://www.youtube.com/watch?v=O4GuA7KQhKM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00248
+}

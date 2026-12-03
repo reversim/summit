@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores the ongoing friction between software developers and product managers, arguing that despite different daily goals, both parties ultimately share the objective of company success. The speaker outlines the core conflict triangle of time, code quality, and task scope, comparing it to the classic project management trade-offs. Through practical advice, the audience learns how to better estimate time, handle technical debt, and communicate effectively to bridge the gap between engineering and product teams.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "Despite constant tension, both developers and product managers share the ultimate goal of driving organizational success and business growth."
+  },
+  {
+   "sec": 133,
+   "point": "The core conflict revolves around a triangle of constraints: time, code quality, and task scope, where you can typically only optimize for two."
+  },
+  {
+   "sec": 193,
+   "point": "Time management and realistic estimations are crucial for cross-team coordination and providing transparency to management."
+  },
+  {
+   "sec": 463,
+   "point": "Proper estimation requires breaking down large features through research, design documents, and defining small, manageable tasks."
+  },
+  {
+   "sec": 586,
+   "point": "Developers must always include a buffer in their time estimates to account for unexpected issues, production bugs, and sick days."
+  },
+  {
+   "sec": 884,
+   "point": "Technical debt is inevitable even with high initial code quality due to shifting library versions and system evolution."
+  },
+  {
+   "sec": 1066,
+   "point": "Engineering workloads consist of much more than just features, including bug fixes, technical debt, and production maintenance."
+  }
+ ],
+ "takeaways": [
+  "Break down large features into small tasks and perform thorough research and design before giving time estimates.",
+  "Always include a time buffer proportional to the task length to account for unexpected engineering hurdles.",
+  "Communicate clearly with product managers to ensure non-feature tasks like maintenance and technical debt are accounted for in planning."
+ ],
+ "tags": [
+  "code quality",
+  "developers",
+  "estimation",
+  "product management",
+  "team collaboration",
+  "technical debt"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can developers provide accurate time estimates when requirements are constantly changing?",
+  "What is the best way to convince product managers to allocate time for refactoring and technical debt?",
+  "How do you balance maintaining high code quality standards under heavy delivery pressure from management?"
+ ],
+ "id": "2019/28-hYDCgDJEX8o",
+ "year": 2019,
+ "title": "The battle of the techies - developers vs product managers",
+ "speaker": "Dalia Simons",
+ "youtube": "https://www.youtube.com/watch?v=hYDCgDJEX8o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00163
+}

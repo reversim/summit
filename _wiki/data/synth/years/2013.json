@@ -1,0 +1,80 @@
+{
+ "overview": "The 2013 Reversim Summit program focused heavily on modern web and mobile application engineering, scaling distributed systems, data processing at scale, and the intersection of technical architecture with lean product development. Compared to a typical software conference of that era, the event placed an exceptionally strong emphasis on organizational culture, business realities, startup failures, and open discussions about community dynamics, mentalities, and the future of the local tech industry.",
+ "themes": [
+  {
+   "name": "Web and Mobile Architecture",
+   "description": "Sessions in this theme cover building modern web and mobile applications using advanced HTML5 APIs, client-side frameworks like Ember.js and Node.js, and strategies for optimizing performance and network efficiency.",
+   "talks": [
+    "2013/01-p12xEOD4d5w",
+    "2013/02-b-Lt5SI72cM",
+    "2013/05-0R8omuCREMw",
+    "2013/12-f-C9BJtkfbU",
+    "2013/16-EHgtBq2zz4Q",
+    "2013/19-hVyHwU1gfjg",
+    "2013/31-wle8Qghlzu0"
+   ]
+  },
+  {
+   "name": "Big Data and Distributed Systems",
+   "description": "These talks explore the engineering challenges of managing large-scale data workflows, real-time stream processing, and running cloud and massively parallel architectures.",
+   "talks": [
+    "2013/10-JyyBuDN6Qn0",
+    "2013/18-C5XRptocF90",
+    "2013/24-hGF-Y1uFZyE",
+    "2013/25-vutizEzkGFY",
+    "2013/28-EzsckTggDiM",
+    "2013/29-Yo5EKwpGLto"
+   ]
+  },
+  {
+   "name": "Startup Growth and Lean Methodologies",
+   "description": "Focusing on the entrepreneurial journey, these presentations discuss lean strategies for B2B ventures, navigating failures, discovering features, and scaling products beyond early stages.",
+   "talks": [
+    "2013/03-5qiG6EgB4A4",
+    "2013/06-A9z0e_ppq-A",
+    "2013/17-5XfjKHrPxkE",
+    "2013/20-8go-a2KpOvE"
+   ]
+  },
+  {
+   "name": "Software Quality and Development Practices",
+   "description": "This theme addresses programming paradigms, testing practices, version control workflows, and the psychological and organizational aspects of maintaining reliable codebases.",
+   "talks": [
+    "2013/04-GOAX1ypl2jc",
+    "2013/08-NcXEBc3dX5A",
+    "2013/11-qKLz4CNRBb0",
+    "2013/13-CiJCZpuG6WE",
+    "2013/14-1l4bKhoPnjs",
+    "2013/23-Y-IfitsRbqc",
+    "2013/26-SbHa3gG6WQU"
+   ]
+  },
+  {
+   "name": "Operations, Deployment, and Infrastructure",
+   "description": "Covering practices that bridge development and operations, these talks examine continuous deployment at scale and configuration management tools for reproducible environments.",
+   "talks": [
+    "2013/15-phFcnLfB2fY",
+    "2013/32-R8CD97SE6Eg"
+   ]
+  },
+  {
+   "name": "User Experience, Happiness, and Design",
+   "description": "These presentations explore the principles of data visualization, product emotional design, and quantitative methods for measuring and improving user satisfaction.",
+   "talks": [
+    "2013/09-Iuiy283SZvU",
+    "2013/27-EBCDGVzg2H4",
+    "2013/30-QvMjIi3N1XA"
+   ]
+  },
+  {
+   "name": "Industry Culture and Workplace Organization",
+   "description": "Panel discussions and talks focused on rethinking organizational models, distributed workplaces, and evaluating the local tech sector as a collaborative industry.",
+   "talks": [
+    "2013/07-rH7foZ2WiwY",
+    "2013/21-ObVGae8w3Xc",
+    "2013/22-XA1aP-zxCoE"
+   ]
+  }
+ ],
+ "start_here": []
+}

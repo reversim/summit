@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares a personal story about building a real-time voting system for a pilot reality show that failed unexpectedly despite having green dashboards and normal error rates. The main argument is that relying on basic metrics and averages is not enough to understand system health because most system degradation happens in the grey area before total failure. The audience learns to look beyond simple metrics by utilizing behavioral signals, statistical percentiles, and environmental context to predict issues proactively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "The speaker shares how a newly built real-time voting application experienced unexpected user complaints, lag, and failures despite initial positive expectations."
+  },
+  {
+   "sec": 143,
+   "point": "Standard dashboards showed green status, acceptable response times, and normal error rates, which masked the fact that users were actually unsatisfied."
+  },
+  {
+   "sec": 332,
+   "point": "Systems spend most of their time in a grey area between fully healthy and totally broken, where subtle warning signs appear before a catastrophe."
+  },
+  {
+   "sec": 457,
+   "point": "Behavioral signals such as frequent reconnections and silent or redundant retries indicate underlying system instability even if the backend appears functional."
+  },
+  {
+   "sec": 703,
+   "point": "Relying on averages is misleading, and teams must monitor percentiles like P50 and P95 to catch edge cases where users suffer from severe latency."
+  },
+  {
+   "sec": 960,
+   "point": "Environmental context such as geographic locations, device types, and time of day heavily influences performance data and must be factored into analysis."
+  },
+  {
+   "sec": 1148,
+   "point": "Large tech companies like Netflix, Google, and LinkedIn successfully use telemetry and predictive scoring models to foresee issues and user churn."
+  },
+  {
+   "sec": 1475,
+   "point": "Developers can build predictive forecasting systems using existing data and open-source machine learning tools because they best understand their own infrastructure."
+  }
+ ],
+ "takeaways": [
+  "Do not trust green dashboards alone; look for subtle behavioral signals and early signs of degradation.",
+  "Avoid relying solely on averages and instead monitor percentiles like P95 to detect edge cases where users experience severe issues.",
+  "Adopt a proactive approach to observability by using existing telemetry data to predict and prevent failures rather than just putting out fires."
+ ],
+ "tags": [
+  "metrics",
+  "monitoring",
+  "observability",
+  "reliability",
+  "system architecture",
+  "telemetry"
+ ],
+ "technologies": [
+  "Node.js",
+  "Kibana",
+  "Elasticsearch"
+ ],
+ "questions": [
+  "How can we detect system degradation before users start complaining on social media?",
+  "Why are average response times misleading when measuring application performance?",
+  "How can developers implement predictive anomaly detection without expensive commercial tools?"
+ ],
+ "id": "2025/15-PpF3gOQoRiQ",
+ "year": 2025,
+ "title": "Not Broken Yet: Observability Beyond the Obvious",
+ "speaker": "Oren Efraim",
+ "youtube": "https://www.youtube.com/watch?v=PpF3gOQoRiQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

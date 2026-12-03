@@ -1,0 +1,61 @@
+{
+ "summary": "This talk demonstrates how to create real-time visualizers and animations for music using math and shaders. The speakers explain the fundamentals of GPU programming, signed distance functions, and how to map audio frequency data to visual elements. Through live coding, they show how simple mathematical equations can generate complex and captivating graphical experiences.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 277,
+   "point": "The speaker introduces the render pipeline and explains that fragment shaders execute a function for every pixel coordinate to determine its color."
+  },
+  {
+   "sec": 470,
+   "point": "Color channels in GLSL shaders range from zero to one and represent red, green, blue, and alpha values."
+  },
+  {
+   "sec": 669,
+   "point": "Signed distance functions calculate the distance from any point to the border of a shape, enabling precise geometric rendering."
+  },
+  {
+   "sec": 860,
+   "point": "Time uniforms provided by the game engine allow developers to drive animations by dynamically altering shader parameters."
+  },
+  {
+   "sec": 991,
+   "point": "Computer audio is fundamentally an analog waveform sampled into discrete sequences of numbers that can be processed in shaders."
+  },
+  {
+   "sec": 1276,
+   "point": "Applying Fourier transform concepts allows developers to break down audio into frequency histograms and map different frequencies to visual components."
+  }
+ ],
+ "takeaways": [
+  "Use signed distance functions to mathematically define and render shapes in fragment shaders.",
+  "Leverage the GPU's parallel processing capabilities by writing lightweight GLSL code for real-time 60fps animations.",
+  "Map audio waveforms and frequency bands to visual properties to create music-reactive graphics."
+ ],
+ "tags": [
+  "audio processing",
+  "creative coding",
+  "frontend",
+  "graphics",
+  "math",
+  "shaders"
+ ],
+ "technologies": [
+  "GLSL",
+  "Unity"
+ ],
+ "questions": [
+  "How can I write a fragment shader to draw basic shapes using UV coordinates?",
+  "What is a signed distance function and how is it used in graphics programming?",
+  "How do I connect audio frequency data to shader parameters for music visualization?"
+ ],
+ "id": "2024/27-yxdIw6-PaK4",
+ "year": 2024,
+ "title": "Bragging with math at parties: Visualizing your music with shaders and math/ Sagie Levy Genadi Iosad",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=yxdIw6-PaK4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00205
+}

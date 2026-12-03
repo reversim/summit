@@ -1,0 +1,57 @@
+{
+ "summary": "This talk explores the surprising benefits of doodling during meetings and complex problem-solving. The speaker introduces a coined term for doodles and shares research demonstrating that doodling significantly improves memory retention and focus compared to non-doodling. Through personal notebooks and historical examples, the speaker illustrates how mindless sketching can lead to better meeting recall and even mathematical breakthroughs. The audience learns why allowing oneself to doodle is a valid and effective strategy to combat distraction in the workplace.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker noticed that their old work notebooks from before the pandemic were filled with spontaneous doodles."
+  },
+  {
+   "sec": 11,
+   "point": "Modern human attention span has drastically declined due to multitasking and screens, dropping even lower than that of a goldfish."
+  },
+  {
+   "sec": 11,
+   "point": "A British study showed that people who are allowed to doodle while listening to a list of names remember significantly more information than non-doodlers."
+  },
+  {
+   "sec": 11,
+   "point": "Reviewing past notebooks revealed a direct correlation between the speaker's doodles and the specific technical details discussed in those meetings."
+  },
+  {
+   "sec": 11,
+   "point": "Doodling has historically contributed to major mathematical concepts, such as the Ulam spiral discovered during a boring conference lecture."
+  },
+  {
+   "sec": 11,
+   "point": "The speaker encourages the audience to embrace doodling as a tool to stay focused during difficult algorithmic tasks, production bugs, or boring meetings."
+  }
+ ],
+ "takeaways": [
+  "Doodling during meetings is not a sign of disengagement, but rather a cognitive tool that improves memory retention and focus.",
+  "Allowing yourself to sketch on paper can help anchor meeting details and complex technical discussions in your memory.",
+  "Embrace doodling as a legitimate method to maintain concentration during long or tedious work sessions."
+ ],
+ "tags": [
+  "focus",
+  "meetings",
+  "memory",
+  "productivity",
+  "psychology",
+  "workplace"
+ ],
+ "technologies": [],
+ "questions": [
+  "How does doodling affect memory retention during long meetings?",
+  "Can sketching and doodling help with complex problem-solving and software debugging?"
+ ],
+ "id": "2022/39-ckQ4VBDH4IU",
+ "year": 2022,
+ "title": "'kushkubayes': The easy way to stay focused during meetings",
+ "speaker": "Bracha Elitzur",
+ "youtube": "https://www.youtube.com/watch?v=ckQ4VBDH4IU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00102
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker explores the history of software engineering revolutions by examining various paradigm shifts, from early assembly and programming languages to object-oriented programming and agile methodologies. The main argument is that throughout history, every major leap in software abstraction required developers to trade off certain levels of control or determinism in exchange for higher productivity. Finally, the speaker analyzes how the rise of generative AI and coding assistants represents the latest evolution in this chain of trade-offs, concluding that English is becoming the newest programming language. The audience learns to contextualize current AI trends within the broader history of computer science.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 80,
+   "point": "The speaker introduces their background as a software engineer and data scientist, bridging the gap between rigorous mathematical data and practical software development."
+  },
+  {
+   "sec": 154,
+   "point": "The introduction of programming languages was the first massive revolution, moving developers away from manual binary input via switches and assembly."
+  },
+  {
+   "sec": 401,
+   "point": "The introduction of runtime environments and garbage collection relieved developers from manual memory management at the cost of processing overhead."
+  },
+  {
+   "sec": 663,
+   "point": "The rise of object-oriented programming brought engineering properties like encapsulation and reusability, mimicking physical building blocks."
+  },
+  {
+   "sec": 1059,
+   "point": "Model-driven development attempted to use graphical diagrams to represent software, but largely failed due to the complexity of real-world applications."
+  },
+  {
+   "sec": 1188,
+   "point": "Agile methodologies revolutionized software management by emphasizing working software, customer collaboration, and quick responses to change."
+  },
+  {
+   "sec": 1382,
+   "point": "Generative AI coding tools introduce a new trade-off, allowing developers to write in English while sacrificing output determinism."
+  },
+  {
+   "sec": 1637,
+   "point": "The speaker predicts a return to model-driven development powered by language models that can read both requirements and existing code effectively."
+  }
+ ],
+ "takeaways": [
+  "Understand that every major productivity leap in software engineering involves a trade-off where developers sacrifice granular control for higher-level abstraction.",
+  "Recognize that AI coding assistants are statistical tools that depend heavily on context, clear requirements, and existing codebases to function properly.",
+  "View modern AI tools not as a replacement for software engineering principles, but as the next step in the continuous evolution of development methodologies."
+ ],
+ "tags": [
+  "agile",
+  "artificial intelligence",
+  "future of coding",
+  "programming languages",
+  "software architecture",
+  "software history"
+ ],
+ "technologies": [
+  "Cobol",
+  "Fortran",
+  "Lisp",
+  "C++",
+  "Java",
+  "Python",
+  "JavaScript",
+  "TypeScript",
+  "GitHub Copilot"
+ ],
+ "questions": [
+  "How do historical shifts in software engineering abstractions compare to the current adoption of generative AI tools?",
+  "What are the core trade-offs developers make when relying on non-deterministic AI code generation?",
+  "Will model-driven development make a comeback now that language models can bridge the gap between text and code?"
+ ],
+ "id": "2024/46-gIUM9tIPArQ",
+ "year": 2024,
+ "title": "From Cobol to Copilot",
+ "speaker": "Guy Wiener",
+ "youtube": "https://www.youtube.com/watch?v=gIUM9tIPArQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00232
+}

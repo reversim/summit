@@ -1,0 +1,63 @@
+{
+ "summary": "This talk explores how object-oriented programming concepts can be achieved in a functional language using Clojure. The speaker uses a matrix model of types and functionalities to compare traditional object-oriented programming with Clojure's approach. The audience learns how to implement encapsulation, polymorphism, and inheritance through data structures, protocols, and multi-methods.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 68,
+   "point": "Software can be modeled as a matrix where rows are data types and columns are API operations."
+  },
+  {
+   "sec": 275,
+   "point": "Clojure organizes projects into namespaces, allowing functional information hiding."
+  },
+  {
+   "sec": 338,
+   "point": "Clojure provides type and record meta-objects for defining custom data types."
+  },
+  {
+   "sec": 602,
+   "point": "Protocols in Clojure decouple the definition of an API from its implementation across data types."
+  },
+  {
+   "sec": 722,
+   "point": "Multi-methods enable functional polymorphism by utilizing user-defined dispatching functions."
+  },
+  {
+   "sec": 856,
+   "point": "The derive mechanism allows establishing inheritance relationships between types in multi-methods."
+  }
+ ],
+ "takeaways": [
+  "Use protocols to separate API definitions from data types for better modularity.",
+  "Leverage multi-methods when dispatch logic needs to be custom-tailored beyond simple type matching.",
+  "Be cautious with global state modifications such as derive in multi-methods to avoid side effects."
+ ],
+ "tags": [
+  "clojure",
+  "design patterns",
+  "functional programming",
+  "object oriented programming",
+  "polymorphism"
+ ],
+ "technologies": [
+  "Clojure",
+  "Java",
+  "JVM",
+  "JavaScript",
+  "Python"
+ ],
+ "questions": [
+  "How does Clojure handle polymorphism without traditional class-based inheritance?",
+  "What is the difference between using protocols and multi-methods in Clojure?",
+  "How can you extend existing data types with new interfaces without recompiling code?"
+ ],
+ "id": "2013/04-GOAX1ypl2jc",
+ "year": 2013,
+ "title": "Functional OOP, Clojure style",
+ "speaker": "Yoav Rubin",
+ "youtube": "https://www.youtube.com/watch?v=GOAX1ypl2jc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0017
+}

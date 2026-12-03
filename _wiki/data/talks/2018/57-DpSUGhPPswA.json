@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker introduces an open-source serverless platform designed to overcome the performance and architectural limitations of traditional cloud-native serverless offerings. The presentation explains how the platform achieves high concurrency and throughput by using Go, supporting various event sources, and allowing persistent database connections and custom Docker images. Through live demonstrations, the audience learns how to deploy functions, handle dependencies, and integrate machine learning models from tools like Jupyter notebooks.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces serverless computing and explains that writing the actual code only accounts for 20 percent of software development effort."
+  },
+  {
+   "sec": 81,
+   "point": "Traditional serverless platforms automatically build code into Docker images and manage scaling, popularized by services like AWS Lambda."
+  },
+  {
+   "sec": 296,
+   "point": "Standard serverless implementations suffer from significant limitations including performance bottlenecks, cold starts, restricted event sources, and debugging difficulties."
+  },
+  {
+   "sec": 433,
+   "point": "The speaker introduces a high-performance open-source serverless project designed to handle demanding real-time analytics and high concurrency."
+  },
+  {
+   "sec": 568,
+   "point": "The platform supports persistent volumes, database connections, and flexible execution environments including local setups, Kubernetes, and cloud providers."
+  },
+  {
+   "sec": 774,
+   "point": "A live demonstration shows how to quickly create, configure, and deploy a Python function using built-in templates and custom specifications."
+  },
+  {
+   "sec": 905,
+   "point": "Another demonstration highlights handling external dependencies and testing natural language processing libraries within the platform."
+  },
+  {
+   "sec": 1096,
+   "point": "The presentation demonstrates integrating data science workflows from Jupyter notebooks to run machine learning models and frameworks like TensorFlow at scale."
+  }
+ ],
+ "takeaways": [
+  "Evaluate open-source serverless alternatives when cloud provider limitations on performance, dependencies, or event sources become restrictive.",
+  "Utilize context initialization and connection caching to maintain persistent database connections and state across function executions.",
+  "Leverage Kubernetes as a standard infrastructure layer to ensure portability of serverless functions across different cloud environments."
+ ],
+ "tags": [
+  "docker",
+  "kubernetes",
+  "machine learning",
+  "open source",
+  "performance",
+  "serverless"
+ ],
+ "technologies": [
+  "Docker",
+  "Kubernetes",
+  "Go",
+  "Python",
+  "Node.js",
+  "Jupyter",
+  "TensorFlow",
+  "Spark",
+  "AWS Lambda"
+ ],
+ "questions": [
+  "How can developers overcome the cold start and single-request concurrency limitations of traditional serverless platforms?",
+  "What is the best way to handle persistent database connection pools in a serverless architecture?",
+  "How do you deploy heavy machine learning models and manage complex dependencies in serverless functions without size restrictions?"
+ ],
+ "id": "2018/57-DpSUGhPPswA",
+ "year": 2018,
+ "title": "nuclio - a super-fast open-source serverless",
+ "speaker": "Yaron Haviv",
+ "youtube": "https://www.youtube.com/watch?v=DpSUGhPPswA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

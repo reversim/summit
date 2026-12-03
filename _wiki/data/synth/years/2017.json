@@ -1,0 +1,109 @@
+{
+ "overview": "The 2017 Reversim Summit program focused heavily on balancing technical architecture challenges—such as microservices, scaling, and data replication—with organizational culture, product mindset, and developer well-being. What stands out compared to a typical technical conference of that era is the wide-ranging inclusion of unconventional, human-centric topics, spanning deep psychological reflections on productivity, open-source maintainership, safety thinking, philosophy, networking strategies, and humorous explorations of hiring and production disasters.",
+ "themes": [
+  {
+   "name": "Distributed Systems & Architecture",
+   "description": "Explores the technical realities of scaling applications, rewriting monolithic systems into microservices, and managing database challenges.",
+   "talks": [
+    "2017/03-Qa25xSpYGb4",
+    "2017/04-kvc6fE9yPr8",
+    "2017/06-_EUMawqEfyc",
+    "2017/09-GWQbnpFpSJc",
+    "2017/10-k16gXpiQNjc",
+    "2017/12-6q2nZq8mEfE",
+    "2017/25-dd4p8V8C1Ak",
+    "2017/29-tgDpQUiykjg",
+    "2017/41-oYZu2u76otk",
+    "2017/61-hsNxTW8v_bc"
+   ]
+  },
+  {
+   "name": "Product Mindset & Engineering Culture",
+   "description": "Examines how engineering teams align with product goals, build platform ecosystems, and navigate the dynamics between frontend, backend, and management.",
+   "talks": [
+    "2017/07-AgExa5dpjLg",
+    "2017/33-AGevNM5dAeY",
+    "2017/34-A0OBs3kl9Rs",
+    "2017/35-tTmvz_EusjY",
+    "2017/53-ddN-t4j0LNU",
+    "2017/55-H_AnSGHh8YI",
+    "2017/57-AvRnY9pDmSw"
+   ]
+  },
+  {
+   "name": "Security, Privacy & Resiliency",
+   "description": "Focuses on defending systems against failures, cyber threats, and security vulnerabilities while embracing modern safety thinking and chaos engineering.",
+   "talks": [
+    "2017/17-zxJ7j-Xwc_4",
+    "2017/24-VNvv825eaAM",
+    "2017/28-Jecwwd_xoiI",
+    "2017/37-Ni0o7uhpTfQ",
+    "2017/42-vhYiL9xxwuE",
+    "2017/46-kELjS_che_M"
+   ]
+  },
+  {
+   "name": "Data, Machine Learning & Analytics",
+   "description": "Covers practical data science, data pipeline visualization, search mechanics, and the cognitive biases involved in interpreting data.",
+   "talks": [
+    "2017/15-phvcl5k8AR0",
+    "2017/20-NgSxx-JO5Xo",
+    "2017/21-u_eX8vW5mM4",
+    "2017/27-qge79roph_E",
+    "2017/31-wEUuNQ8d808",
+    "2017/39-ariZeH1QUZA"
+   ]
+  },
+  {
+   "name": "Developer Life, Growth & Open Source",
+   "description": "Explores the personal and professional experiences of software developers, covering open-source maintainership, side projects, deep work, and career growth.",
+   "talks": [
+    "2017/01-ltY6Ut9bGOw",
+    "2017/05-Xy1X1CqrnDQ",
+    "2017/08-7YD2cK1SJ1o",
+    "2017/11-bwP1_lIlHPg",
+    "2017/13-d5mbGt7hYBM",
+    "2017/18-McoyJZE1o6o",
+    "2017/23-nIjwwRko6Ls",
+    "2017/40-LPQJ4ZJizog",
+    "2017/54-pzq37L4UBUU",
+    "2017/58-e6U51IGWTM8"
+   ]
+  },
+  {
+   "name": "Frontend, Automation & Creative Engineering",
+   "description": "Highlights modern web tooling, automation frameworks, creative hardware integration, and unorthodox perspectives on software design.",
+   "talks": [
+    "2017/43-13ykkP8b4LE",
+    "2017/44-TW3X7i4-QYM",
+    "2017/45-7s_zfHHUnqI",
+    "2017/47-vLvhilFjGq0",
+    "2017/48-Okh9vlxPnbU",
+    "2017/49-_Q3yUb3yADc",
+    "2017/50-aBnIeAk5Ua8",
+    "2017/51-Nh8BOemNs8s",
+    "2017/52-rjvmdwOogqY",
+    "2017/59-NSNmwETCCh0"
+   ]
+  },
+  {
+   "name": "Humor, Society & Digital Culture",
+   "description": "Reflects on the broader impact of digital technology on human culture, along with lighthearted musical parodies, interviews, and production horror stories.",
+   "talks": [
+    "2017/02-EYLqAQN4lOU",
+    "2017/14-lUubm2B4VIU",
+    "2017/16-Vy1iZ9QQbbA",
+    "2017/19-bI4ojSXzKzY",
+    "2017/22-r3uC-af4RV0",
+    "2017/26-b2RbssB8L-I",
+    "2017/30-RATSlFznPwI",
+    "2017/32-a_bpEelXfG0",
+    "2017/36-whbgMCqrJZ0",
+    "2017/38-6v_SA81jB-Q",
+    "2017/56-md8uf3Yo5h8",
+    "2017/60-wC_GIP_C4fc"
+   ]
+  }
+ ],
+ "start_here": []
+}

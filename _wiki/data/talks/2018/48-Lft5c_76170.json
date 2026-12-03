@@ -1,0 +1,55 @@
+{
+ "summary": "The speaker explores the phenomenon of fake news, focusing particularly on health-related misinformation and how it spreads online. The talk highlights real-world consequences, such as the discontinuation of water fluoridation due to dubious claims, and provides practical criteria for evaluating the credibility of sources. Attendees learn how to critically assess sensational headlines, identify logical fallacies like confusing correlation with causation, and verify medical claims against trusted institutions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces the topic of fake news through misleading medical headlines and presents her background in public health information and debunking."
+  },
+  {
+   "sec": 71,
+   "point": "An example from 2013 shows how public pressure and misinformation can influence health policy, leading to the cancellation of water fluoridation in Israel."
+  },
+  {
+   "sec": 133,
+   "point": "The speaker advises skepticism if an article's source is untrustworthy, if the headline uses sensational words like 'secret' or 'truth', or if the author lacks relevant professional credentials."
+  },
+  {
+   "sec": 195,
+   "point": "Articles should ideally provide direct links or references to scientific studies, and readers must be careful not to confuse laboratory petri dish results with real-world treatments."
+  },
+  {
+   "sec": 257,
+   "point": "Correlation does not imply causation, and foreign context or extreme conditions do not always apply locally, such as the case of lychee poisoning in malnourished children."
+  }
+ ],
+ "takeaways": [
+  "Always perform a basic sanity test and check if a claim contradicts established scientific consensus.",
+  "Verify the author's credentials and ensure they are genuine experts in the specific field of the article.",
+  "Look for primary research sources and references rather than accepting sensationalized headlines.",
+  "Consult trusted health organizations or professional doctors instead of relying on unverified internet advice."
+ ],
+ "tags": [
+  "critical thinking",
+  "fake news",
+  "health",
+  "media literacy",
+  "misinformation",
+  "science communication"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can developers identify misleading statistics and false causality in technical articles and research papers?",
+  "What heuristic rules can be applied automatically or manually to filter out unreliable news sources?",
+  "How do sensationalist narratives distort scientific findings, and how can one trace claims back to their original sources?"
+ ],
+ "id": "2018/48-Lft5c_76170",
+ "year": 2018,
+ "title": "Keeping it real - a practical guide to identifying fake news",
+ "speaker": "Ayelet Dekel",
+ "youtube": "https://www.youtube.com/watch?v=Lft5c_76170",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00106
+}

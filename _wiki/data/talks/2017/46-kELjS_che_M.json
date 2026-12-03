@@ -1,0 +1,72 @@
+{
+ "summary": "This talk explores how handling production incidents and middle-of-the-night pages can ultimately make software engineers better at their craft. Drawing on real-world failures at scale, the speaker illustrates how unexpected traffic spikes, third-party limits, and resource exhaustion can break distributed systems. The audience learns the importance of designing for service degradation, implementing proper monitoring, and understanding the foundational tools and libraries they rely on. Ultimately, the talk encourages developers to embrace production challenges with fearlessness and teamwork.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 319,
+   "point": "A sudden traffic spike in the core click-handling service caused queue saturation and widespread 503 service unavailable errors."
+  },
+  {
+   "sec": 705,
+   "point": "Systems must be designed with service degradation in mind to protect critical functionality when underlying dependencies fail."
+  },
+  {
+   "sec": 839,
+   "point": "A client sending a push notification that triggered a restart loop caused a massive, unexpected surge in incoming events."
+  },
+  {
+   "sec": 1102,
+   "point": "Developing visualization tools and dynamic configuration management allows teams to quickly mitigate traffic anomalies without pushing emergency code fixes."
+  },
+  {
+   "sec": 1435,
+   "point": "A minor scale increase caused a Python-based service to break because the language lacked built-in DNS caching by default, overwhelming the internal DNS server."
+  },
+  {
+   "sec": 1942,
+   "point": "Engineers must dig deep into how their technology stack and libraries actually work under the hood rather than relying blindly on defaults."
+  },
+  {
+   "sec": 2119,
+   "point": "When a production incident strikes, the immediate priority is to do whatever is necessary to keep the core business service alive."
+  }
+ ],
+ "takeaways": [
+  "Design services to degrade gracefully by dropping non-essential background tasks before failing core user-facing features.",
+  "Always invest in robust monitoring and visibility for internal queues and bottlenecks to detect problems early.",
+  "Understand the default behaviors of underlying libraries and runtimes, such as DNS caching, to prevent unexpected resource exhaustion at scale.",
+  "Rely on teamwork and escalation during high-pressure incidents rather than trying to solve everything alone in the middle of the night."
+ ],
+ "tags": [
+  "distributed systems",
+  "incident response",
+  "microservices",
+  "monitoring",
+  "production incidents",
+  "reliability",
+  "scalability"
+ ],
+ "technologies": [
+  "AWS",
+  "Kafka",
+  "RabbitMQ",
+  "Clojure",
+  "Python",
+  "Consul",
+  "Jenkins"
+ ],
+ "questions": [
+  "How can I design my microservice to handle downstream failures without crashing the entire system?",
+  "What strategies can I use to quickly mitigate unexpected traffic floods from misbehaving clients?",
+  "Why do seemingly minor language runtime defaults, like missing DNS caching, cause major production outages at scale?"
+ ],
+ "id": "2017/46-kELjS_che_M",
+ "year": 2017,
+ "title": "Baptism By Fire - why production issues make you a better developer",
+ "speaker": "Adi Belan",
+ "youtube": "https://www.youtube.com/watch?v=kELjS_che_M",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0027
+}

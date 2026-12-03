@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares their journey of building a smart digital chess board from scratch as a weekend hardware and software project. The talk covers designing the physical board using reed switches and a key-pad matrix to detect piece positions, overcoming communication and state-management challenges, and integrating it with a web application. Through this process, the speaker highlights the complexity of hardware development and the importance of keeping software logic on the server side. Ultimately, the project demonstrates how developers can bridge the physical and digital worlds using simple IoT components.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 211,
+   "point": "The speaker outlines the three main requirements for the project: reading the board state, sending data to a server, and calculating the chess moves."
+  },
+  {
+   "sec": 275,
+   "point": "Magnetic reed switches are chosen over computer vision to detect piece positions without requiring external cameras or setups."
+  },
+  {
+   "sec": 592,
+   "point": "A key-pad matrix wiring technique is implemented to reduce the required connections from 64 down to 16 for an 8-by-8 board."
+  },
+  {
+   "sec": 860,
+   "point": "Initial HTTP POST requests introduced high latency, prompting a switch to the MQTT protocol tailored for low-power IoT devices."
+  },
+  {
+   "sec": 1172,
+   "point": "A complex state machine is developed on the server side to handle missing intermediate states and accurately track special moves like captures and castling."
+  },
+  {
+   "sec": 1375,
+   "point": "Using magnets inside wooden pieces required manual drilling and custom placement since standard magnetic chess pieces did not interact correctly with a wooden board."
+  }
+ ],
+ "takeaways": [
+  "Keep as much logic and processing as possible on the server side to make debugging and iterating easier compared to working with hardware.",
+  "Adopt appropriate communication protocols like MQTT rather than standard HTTP when building Internet of Things (IoT) applications.",
+  "Break complex multidisciplinary projects down and solve one challenge at a time iteratively."
+ ],
+ "tags": [
+  "embedded systems",
+  "full stack",
+  "hardware",
+  "iot",
+  "side project",
+  "state machine"
+ ],
+ "technologies": [
+  "Arduino",
+  "ESP32",
+  "MQTT",
+  "Redis",
+  "Node.js",
+  "Next.js",
+  "Vercel",
+  "React"
+ ],
+ "questions": [
+  "How can you read a 64-square chessboard using fewer GPIO pins on a microcontroller?",
+  "What is the best way to handle network latency and state tracking in IoT hobby projects?",
+  "How do you reconstruct game moves when intermediate state information is lost by simple hardware sensors?"
+ ],
+ "id": "2024/29-5o7UNB4eptk",
+ "year": 2024,
+ "title": "The Queen's Gambit",
+ "speaker": "Uri Nativ",
+ "youtube": "https://www.youtube.com/watch?v=5o7UNB4eptk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

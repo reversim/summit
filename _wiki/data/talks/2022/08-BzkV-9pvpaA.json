@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker demonstrates how to turn a web browser into a musical instrument using the Web Audio API. The talk explains the fundamental concepts of sound, waveforms, frequency, and amplitude, and how these are processed programmatically. The audience learns how to create oscillators, apply audio filters, synthesize drum sounds, and perform sound analysis for audio visualization.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the core question of whether a browser can become a musical instrument using the Web Audio API."
+  },
+  {
+   "sec": 86,
+   "point": "Sound is explained physically as vibrations and waves that travel through molecules and are interpreted by the brain."
+  },
+  {
+   "sec": 147,
+   "point": "Waveforms are described through three main components: frequency, amplitude, and wave type."
+  },
+  {
+   "sec": 276,
+   "point": "The Web Audio API works by constructing a graph composed of connected audio nodes that perform specific operations."
+  },
+  {
+   "sec": 474,
+   "point": "Basic sound synthesis is demonstrated using oscillators and gain nodes connected to the audio context destination."
+  },
+  {
+   "sec": 665,
+   "point": "More complex sounds like a snare drum are created by combining white noise buffers, high-pass filters, and oscillators."
+  },
+  {
+   "sec": 985,
+   "point": "Audio analysis is performed using analyzer nodes that implement the Fast Fourier Transform algorithm to extract frequency data."
+  },
+  {
+   "sec": 1048,
+   "point": "Microphone input can be captured via media devices and processed through the audio graph for real-time sound visualization."
+  }
+ ],
+ "takeaways": [
+  "Utilize the Web Audio API to synthesize and manipulate sounds directly in modern web browsers.",
+  "Combine audio nodes such as oscillators, gain nodes, and filters to build complex sound effects like drum hits.",
+  "Implement the Fast Fourier Transform using analyzer nodes to create real-time audio visualizations."
+ ],
+ "tags": [
+  "audio processing",
+  "browser apis",
+  "frontend",
+  "javascript",
+  "sound synthesis",
+  "web audio api"
+ ],
+ "technologies": [
+  "Web Audio API",
+  "JavaScript"
+ ],
+ "questions": [
+  "How can I generate custom synthetic sounds using JavaScript in the browser?",
+  "What is the difference between source nodes, processing nodes, and destination nodes in the Web Audio API?",
+  "How do I analyze audio frequencies in real-time to create visualizer graphics?"
+ ],
+ "id": "2022/08-BzkV-9pvpaA",
+ "year": 2022,
+ "title": "My Browser can be a Musical Instrument?",
+ "speaker": "Marik Shnitman",
+ "youtube": "https://www.youtube.com/watch?v=BzkV-9pvpaA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00185
+}

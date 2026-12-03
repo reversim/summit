@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker introduces Subdivision, a small open-source JavaScript library designed to help structure and decouple complex web applications. The talk highlights architectural challenges in growing front-end apps, such as managing menus, module dependencies, and applying solid principles. The speaker demonstrates how the library uses add-in trees, registries, and topological sorting to organize code cleanly. Ultimately, audience members learn an alternative approach to modularizing client and server JavaScript applications.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces Subdivision, a tiny JavaScript library for Node.js and browsers designed to help organize application code."
+  },
+  {
+   "sec": 72,
+   "point": "Complex web applications often face architectural challenges when menus and UI components need to know about all system modules."
+  },
+  {
+   "sec": 138,
+   "point": "Applying Robert Martin's Solid principles helps create extensible and maintainable software architecture."
+  },
+  {
+   "sec": 199,
+   "point": "The Open-Closed Principle states that entities should be open for extension but closed for modification."
+  },
+  {
+   "sec": 264,
+   "point": "Using a generic registry helps decouple modules from UI elements like menus, but managing order and feature flags still requires better patterns."
+  },
+  {
+   "sec": 325,
+   "point": "Subdivision is inspired by the add-in tree concept found in platforms like SharpDevelop and brings an opinionated structure to JavaScript."
+  },
+  {
+   "sec": 390,
+   "point": "The library is built around registries, topological sorting for ordering, builders for transformations, and manifests."
+  },
+  {
+   "sec": 450,
+   "point": "The project includes additional utilities like services and commands, high unit test coverage, and complete documentation."
+  }
+ ],
+ "takeaways": [
+  "Apply the Open-Closed Principle to prevent modifying core components every time a new feature is added.",
+  "Use a registry pattern to decouple UI components from the underlying application modules.",
+  "Consider add-in tree architectures and topological sorting when managing ordered extensions in complex web apps."
+ ],
+ "tags": [
+  "architecture",
+  "front-end",
+  "javascript",
+  "modularity",
+  "open source",
+  "solid principles"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Node.js",
+  "React",
+  "Angular"
+ ],
+ "questions": [
+  "How can I decouple navigation menus from feature modules in a large front-end application?",
+  "What is an add-in tree pattern and how can it be applied to JavaScript web apps?",
+  "How does topological sorting help manage module ordering and extensions dynamically?"
+ ],
+ "id": "2016/11-fZy1tO3SGW4",
+ "year": 2016,
+ "title": "Subdivision - a tiny library for building highly decoupled and modular web apps",
+ "speaker": "Boris Kozorovitzky",
+ "youtube": "https://www.youtube.com/watch?v=fZy1tO3SGW4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00131
+}

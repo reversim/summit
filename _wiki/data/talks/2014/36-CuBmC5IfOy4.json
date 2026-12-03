@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker humorously presents what they playfully describe as the peak of their career: a complex SQL query that generates a pie chart directly from database data. The talk walks through the layers of the query, including running totals and custom matrices, while poking fun at over-engineered SQL solutions. Ultimately, the speaker reflects on how exploring the limits of database languages can be a fun and creative exercise, even if no one uses it in production. The audience learns not to take themselves too seriously while exploring unconventional uses of standard database tools.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 16,
+   "point": "The speaker introduces the concept of the peak of their career, comparing complex systems to a perspective zooming out from cells to galaxies."
+  },
+  {
+   "sec": 86,
+   "point": "The speaker reveals the masterpiece: a single SQL query that renders a graphic pie chart based on actual table data."
+  },
+  {
+   "sec": 149,
+   "point": "The mechanics of the query are explained, utilizing running totals, session variables, and string aggregation to build a 2D matrix."
+  },
+  {
+   "sec": 149,
+   "point": "Despite presenting this revolutionary query to top tech companies, nobody in the industry actually uses it in production."
+  },
+  {
+   "sec": 213,
+   "point": "The speaker concludes that SQL is evolving beyond simple aggregations and joins into the realm of graphics and charts."
+  }
+ ],
+ "takeaways": [
+  "Explore unconventional uses of standard technologies for creative problem-solving and fun.",
+  "Understand advanced SQL features like session variables and string aggregation for complex data manipulation.",
+  "Balance technical depth with humor when sharing experiences with the engineering community."
+ ],
+ "tags": [
+  "career growth",
+  "data visualization",
+  "databases",
+  "humor",
+  "sql"
+ ],
+ "technologies": [
+  "MySQL",
+  "SQL",
+  "Node.js"
+ ],
+ "questions": [
+  "How can session variables be used to perform running totals in MySQL?",
+  "Can relational databases be used effectively for data visualization and rendering graphics?",
+  "Where is the boundary between practical database engineering and creative over-engineering?"
+ ],
+ "id": "2014/36-CuBmC5IfOy4",
+ "year": 2014,
+ "title": "Ignites - The query which is the peak of my career",
+ "speaker": "Shlomi Noach",
+ "youtube": "https://www.youtube.com/watch?v=CuBmC5IfOy4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00099
+}

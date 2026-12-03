@@ -1,0 +1,75 @@
+{
+ "summary": "The speaker presents a system and methodology developed to measure and monitor client-side performance for a JavaScript-based product hosted on external websites. The talk explains how automated tests running in a lab environment collect metrics on memory consumption, load times, and bundle sizes, feeding them into dashboards for the development team. The speaker shares practical tips on reducing noise, handling cross-browser testing, and writing tests for performance regressions to prevent bad experiences for end users.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces a project focused on measuring and monitoring client-side performance for a product hosted inside other websites."
+  },
+  {
+   "sec": 130,
+   "point": "The solution involves an automated monitoring system that runs performance tests in a lab environment and sends results to dashboards."
+  },
+  {
+   "sec": 263,
+   "point": "Tracking performance metrics helps prevent regressions, especially since customers often use weaker hardware than developers."
+  },
+  {
+   "sec": 469,
+   "point": "The main steps to implement performance monitoring include defining key metrics, creating test cases, and setting up automated test cycles."
+  },
+  {
+   "sec": 596,
+   "point": "The collected data is sent to an ELK stack to create Kibana dashboards that provide visibility for all developers."
+  },
+  {
+   "sec": 689,
+   "point": "Best practices for stable measurements include running tests on identical machines and using daily averages to flatten noise."
+  },
+  {
+   "sec": 826,
+   "point": "Adopting a TDD approach for performance means writing a test that reproduces a discovered issue before attempting to fix it."
+  },
+  {
+   "sec": 1084,
+   "point": "Additional monitoring is used to track JavaScript bundle sizes and detect unexpected growth caused by dependencies or code patterns."
+  }
+ ],
+ "takeaways": [
+  "Build automated performance tests that run regularly in a controlled lab environment with identical hardware to minimize noise.",
+  "Use daily averages of metrics to keep trend graphs stable and easily spot performance regressions.",
+  "Adopt performance-driven TDD by writing a reproducing test whenever a performance issue or memory leak is discovered.",
+  "Monitor client-side bundle sizes and set up alerts for minor file size increases to catch unintended bloat early."
+ ],
+ "tags": [
+  "automation",
+  "ci/cd",
+  "client-side",
+  "javascript",
+  "memory leaks",
+  "metrics",
+  "performance monitoring"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Selenium",
+  "Elasticsearch",
+  "Logstash",
+  "Kibana",
+  "HTML5"
+ ],
+ "questions": [
+  "How can you accurately measure client-side performance and memory consumption in a lab environment?",
+  "What strategies help reduce noise and volatility when running automated performance tests?",
+  "How can a development team integrate performance monitoring into their daily culture and CI pipeline?"
+ ],
+ "id": "2016/38-EA-Cd0ZHt6M",
+ "year": 2016,
+ "title": "Measuring and monitoring client side performance",
+ "speaker": "Nir Nahum",
+ "youtube": "https://www.youtube.com/watch?v=EA-Cd0ZHt6M",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00233
+}

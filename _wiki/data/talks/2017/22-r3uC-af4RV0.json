@@ -1,0 +1,58 @@
+{
+ "summary": "This talk explores the profound impact that small, thoughtful product features can have on user experience and emotional connection. The speaker illustrates how seemingly minor details, such as read receipts or visual cues, drive user engagement, satisfaction, and even behavioral changes. The audience learns why prioritizing these micro-features is crucial instead of constantly postponing them for larger agendas. Ultimately, the speaker encourages product teams to use their own products to identify and build these delightful details.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "Small missing features in user interfaces, like independent volume controls, can cause daily frustration and affect brand loyalty."
+  },
+  {
+   "sec": 77,
+   "point": "Micro-features like read receipts create emotional connections and a sense of reassurance or engagement for the user."
+  },
+  {
+   "sec": 149,
+   "point": "Simple visual elements, such as a painted fly on a urinal or an emoji on an electricity bill, can significantly change human behavior."
+  },
+  {
+   "sec": 213,
+   "point": "Product teams should stop postponing small details in favor of larger agendas and instead give them proper attention."
+  },
+  {
+   "sec": 278,
+   "point": "Building products with close attention to detail prevents the software world from becoming functional and boring."
+  }
+ ],
+ "takeaways": [
+  "Experience your own product as a real user to naturally discover friction points and areas for improvement.",
+  "Do not dismiss small features; they often create the strongest emotional connection between the user and the product.",
+  "Involve team members from all disciplines, including QA and development, in using the product to gather diverse ideas for micro-improvements."
+ ],
+ "tags": [
+  "customer engagement",
+  "design details",
+  "dogfooding",
+  "feature prioritization",
+  "product management",
+  "user experience"
+ ],
+ "technologies": [
+  "Android",
+  "iOS",
+  "WhatsApp"
+ ],
+ "questions": [
+  "How can product teams identify which small features to prioritize over major roadmap items?",
+  "Why are micro-interactions so effective at driving user engagement and emotional connection?",
+  "What practical methods can a development team use to better understand their users' daily pain points?"
+ ],
+ "id": "2017/22-r3uC-af4RV0",
+ "year": 2017,
+ "title": "A World without WhatsApp's Blue Lines",
+ "speaker": "Gil Vind Picciotto",
+ "youtube": "https://www.youtube.com/watch?v=r3uC-af4RV0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00107
+}

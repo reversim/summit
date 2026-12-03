@@ -1,0 +1,59 @@
+{
+ "summary": "This talk explores the ongoing friction between software developers and product managers, proposing ways to establish a collaborative and productive working relationship. The speaker argues that transitioning from waterfall to agile methodologies makes daily interactions much more frequent, intensifying any existing conflicts. The core argument is that building mutual trust is essential for overcoming these challenges and improving overall team effectiveness. The audience learns actionable strategies, such as treating both roles as co-founders, relying on data during discussions, and avoiding dismissive remarks to foster a unified team culture.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces the classic and long-standing tension between product managers and software developers."
+  },
+  {
+   "sec": 91,
+   "point": "The speaker argues that building mutual trust between developers and product managers is the foundational solution to improving their relationship."
+  },
+  {
+   "sec": 161,
+   "point": "Both product managers and developers should be treated as a single unified team or co-founders of the product."
+  },
+  {
+   "sec": 161,
+   "point": "Teams should bring objective data to meetings to justify risks, customer importance, or effort estimates."
+  },
+  {
+   "sec": 221,
+   "point": "Both sides must avoid condescending remarks, such as questioning estimates or bringing up past development experiences."
+  },
+  {
+   "sec": 281,
+   "point": "Building trust requires time and deliberate effort, but it ultimately drives the product forward with a positive atmosphere."
+  }
+ ],
+ "takeaways": [
+  "Treat product managers and developers as co-founders sharing a single boat with joint responsibility for success and failure.",
+  "Use objective data and clear explanations when discussing technical risks, effort, or business priorities.",
+  "Listen actively during meetings and remain open to being convinced by the other side.",
+  "Eliminate dismissive comments regarding estimates or technical decisions to maintain a healthy working environment."
+ ],
+ "tags": [
+  "agile",
+  "communication",
+  "product management",
+  "software development",
+  "teamwork",
+  "trust building"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can product managers and developers build trust in a fast-paced agile environment?",
+  "What are effective ways to handle disagreements over estimations and feature priorities?",
+  "What common phrases should developers and product managers avoid saying to each other?"
+ ],
+ "id": "2014/38-UtQS2vsFClM",
+ "year": 2014,
+ "title": "Ignites - Drop your weapons",
+ "speaker": "Moran Shimron",
+ "youtube": "https://www.youtube.com/watch?v=UtQS2vsFClM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

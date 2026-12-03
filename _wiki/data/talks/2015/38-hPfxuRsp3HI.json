@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker discusses the challenge of product distribution and how to find a reliable customer acquisition machine. Instead of relying on luck or viral hits, companies should look for a controllable, scalable, and cost-effective acquisition mechanism. The speaker explains how to design experiments that target the weakest assumptions of a potential distribution channel with minimal investment. Ultimately, treating distribution as a series of experiments helps teams filter out bad ideas, focus on what works, and embrace failure as part of the learning process.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "After building a good product with an active user base, the next major challenge for a company is distribution."
+  },
+  {
+   "sec": 8,
+   "point": "Distribution should be viewed as a controllable machine connecting resources to new users rather than hoping for a random viral hit."
+  },
+  {
+   "sec": 83,
+   "point": "A good distribution machine must be scalable and cost-effective regarding time, money, and human resources."
+  },
+  {
+   "sec": 83,
+   "point": "To evaluate a distribution idea, teams should run experiments that target the weakest assumptions of the proposed machine."
+  },
+  {
+   "sec": 159,
+   "point": "A good experiment should cost a fraction of full development and have a high chance of failure to genuinely test the concept."
+  },
+  {
+   "sec": 159,
+   "point": "The speaker shares an example of testing whether users who watch tutorial videos will actually install the app."
+  },
+  {
+   "sec": 219,
+   "point": "Paid traffic can be used as an experimental tool to quickly validate riskiest assumptions before fully committing to building a feature."
+  },
+  {
+   "sec": 280,
+   "point": "Most experiments fail, but failures provide crucial learnings that help teams eliminate bad ideas and focus on the right path."
+  }
+ ],
+ "takeaways": [
+  "Treat customer acquisition as a controllable engine rather than waiting for a viral accident.",
+  "Design low-cost experiments to test the riskiest assumptions of your distribution strategy before building it.",
+  "Embrace failure in experiments as a valuable filtering mechanism to discard non-viable ideas."
+ ],
+ "tags": [
+  "experimentation",
+  "growth hacking",
+  "marketing",
+  "product distribution",
+  "product management",
+  "startups"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can a startup validate a distribution channel without spending a massive budget on development?",
+  "What defines a good distribution experiment and how do you measure its success?",
+  "How do you identify and target the riskiest assumptions in your growth strategy?"
+ ],
+ "id": "2015/38-hPfxuRsp3HI",
+ "year": 2015,
+ "title": "Ignites, Distribution First",
+ "speaker": "Lital Hassine",
+ "youtube": "https://www.youtube.com/watch?v=hPfxuRsp3HI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0012
+}

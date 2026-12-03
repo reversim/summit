@@ -1,0 +1,72 @@
+{
+ "summary": "This talk explores the challenges and architectural strategies of running big data workloads in cloud environments. The speaker discusses how the exploding volume and total cost of data make cloud adoption an economic necessity rather than a choice. The audience learns about utilizing automation, recipes, and consistent management to achieve infrastructure portability without vendor lock-in.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 203,
+   "point": "The majority of organizations do not run big data in the cloud due to perceived risks and the critical value of their data."
+  },
+  {
+   "sec": 265,
+   "point": "Rapid data growth and rising total cost of ownership make managing large datasets in an on-premise data center economically unviable."
+  },
+  {
+   "sec": 393,
+   "point": "A case study of an enterprise company shows the need for big data to handle multi-source data streams and deep customer profiling."
+  },
+  {
+   "sec": 1246,
+   "point": "Running big data infrastructure successfully at scale is impossible without full automation using APIs for servers and networks."
+  },
+  {
+   "sec": 1730,
+   "point": "The three core pillars for solving cloud big data challenges are consistent management, workload portability, and automation."
+  },
+  {
+   "sec": 1987,
+   "point": "Achieving infrastructure portability is simplified by standardizing on an operating system layer and connecting via SSH rather than building a lowest-common-denominator cloud API."
+  },
+  {
+   "sec": 2620,
+   "point": "Cloud providers offer native services for specific big data tools, but using them can create deep dependencies on a single cloud vendor."
+  }
+ ],
+ "takeaways": [
+  "Treat big data infrastructure and its management layer as separate concerns from your application code.",
+  "Leverage automation and recipes to define consistent installation and scaling behaviors across different environments.",
+  "Achieve multi-cloud portability by relying on standard operating systems and SSH access rather than complex virtual machine abstractions."
+ ],
+ "tags": [
+  "big data",
+  "cloud computing",
+  "cost optimization",
+  "distributed systems",
+  "infrastructure automation",
+  "portability",
+  "scalability"
+ ],
+ "technologies": [
+  "Hadoop",
+  "Cassandra",
+  "MongoDB",
+  "Storm",
+  "Zookeeper",
+  "Tomcat",
+  "OpenStack",
+  "Amazon Web Services"
+ ],
+ "questions": [
+  "How can we run big data architectures in the cloud without becoming locked into a single proprietary cloud provider?",
+  "What are the best practices for automating the deployment and scaling of complex distributed systems like Hadoop and Cassandra?",
+  "How can organizations justify the cost and complexity of moving large-scale data systems to the cloud?"
+ ],
+ "id": "2013/10-JyyBuDN6Qn0",
+ "year": 2013,
+ "title": "Big data in the cloud",
+ "speaker": "Nati Shalom",
+ "youtube": "https://www.youtube.com/watch?v=JyyBuDN6Qn0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.003
+}

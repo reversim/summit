@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores how analyzing millions of examples of existing code can revolutionize programming tasks such as code completion, search, and vulnerability detection. The speaker explains that while programs are data transformers with infinite potential behaviors, small code fragments share common patterns and invariants similar to features in images. By leveraging these vast codebases statically without running the code, developers can better navigate complex APIs and find semantic similarities. Ultimately, the audience learns how automated representation and probabilistic models can help harness big code for practical engineering tasks.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 84,
+   "point": "The massive availability of open-source and binary code creates an opportunity to build exciting tools, though the data is currently unorganized."
+  },
+  {
+   "sec": 242,
+   "point": "Comparing programs is much harder than comparing images because programs are data transformers with infinite potential run-time behaviors."
+  },
+  {
+   "sec": 311,
+   "point": "Despite entire programs being unique, small fragments of code are not unique, mirroring how images share recurring semantic objects."
+  },
+  {
+   "sec": 498,
+   "point": "To analyze code at scale, we must rely on static representations rather than executing millions of snippets at runtime."
+  },
+  {
+   "sec": 1195,
+   "point": "API usage patterns can be represented as control tracelets and finite state automata to capture client behavior."
+  },
+  {
+   "sec": 1627,
+   "point": "Aggregating automata from millions of code examples creates probabilistic models that represent common API usage trends."
+  },
+  {
+   "sec": 2130,
+   "point": "Semantic similarity can even bridge different programming languages by linking code snippets through natural language descriptions."
+  }
+ ],
+ "takeaways": [
+  "Utilize static code representations to analyze and search through large codebases without needing to execute them.",
+  "Leverage community-driven code patterns to understand correct API usage sequences and generate code completions.",
+  "Recognize that small code fragments often share common invariants, making them suitable for pattern matching and clustering."
+ ],
+ "tags": [
+  "api usage",
+  "big code",
+  "code completion",
+  "machine learning for code",
+  "program synthesis",
+  "semantic search",
+  "static analysis"
+ ],
+ "technologies": [
+  "GitHub",
+  "Stack Overflow",
+  "Android",
+  "Python",
+  "C",
+  "Java",
+  "X86 Assembly"
+ ],
+ "questions": [
+  "How can we compare the functional similarity of two programs without actually running them?",
+  "How do we extract reliable API usage patterns from millions of incomplete open-source code examples?",
+  "Can we find semantic similarities between code written in entirely different programming languages?"
+ ],
+ "id": "2015/18-hujAPFtrZ2o",
+ "year": 2015,
+ "title": "Programming with Millions of Examples",
+ "speaker": "Eran Yahav",
+ "youtube": "https://www.youtube.com/watch?v=hujAPFtrZ2o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00293
+}

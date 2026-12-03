@@ -1,0 +1,4408 @@
+{
+ "topics": [
+  {
+   "slug": "architecture",
+   "name": "Architecture",
+   "description": "System design, software architecture patterns, and scalable infrastructure."
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine Learning",
+   "description": "Artificial intelligence, deep learning, NLP, computer vision, and modern data science."
+  },
+  {
+   "slug": "generative-ai",
+   "name": "Generative AI",
+   "description": "Large language models, prompt engineering, AI agents, and generative artificial intelligence tools."
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps",
+   "description": "CI/CD, infrastructure automation, containerization, deployment, and cloud operations."
+  },
+  {
+   "slug": "microservices",
+   "name": "Microservices",
+   "description": "Distributed systems, service mesh, API design, and decoupled system architectures."
+  },
+  {
+   "slug": "scalability",
+   "name": "Scalability",
+   "description": "High availability, performance optimization, caching, and handling massive traffic growth."
+  },
+  {
+   "slug": "distributed-systems",
+   "name": "Distributed Systems",
+   "description": "Concurrency, networking, consensus protocols, and resilient multi-node architectures."
+  },
+  {
+   "slug": "career-growth",
+   "name": "Career Growth",
+   "description": "Professional development, mentorship, hiring, interviews, and navigating the tech industry."
+  },
+  {
+   "slug": "engineering-management",
+   "name": "Engineering Management",
+   "description": "Leadership, team building, organizational culture, communication, and management strategies."
+  },
+  {
+   "slug": "product-management",
+   "name": "Product Management",
+   "description": "Product strategy, user experience, feature prioritization, and business value delivery."
+  },
+  {
+   "slug": "software-engineering",
+   "name": "Software Engineering",
+   "description": "General programming principles, clean code, design patterns, and software craftsmanship."
+  },
+  {
+   "slug": "productivity",
+   "name": "Productivity",
+   "description": "Developer workflow, time management, personal efficiency, and developer tools."
+  },
+  {
+   "slug": "performance",
+   "name": "Performance",
+   "description": "Low-level optimization, memory management, latency reduction, and profiling."
+  },
+  {
+   "slug": "javascript",
+   "name": "JavaScript",
+   "description": "Modern JavaScript ecosystem, TypeScript, Node.js, and related web technologies."
+  },
+  {
+   "slug": "security",
+   "name": "Security",
+   "description": "Cybersecurity, cryptography, vulnerability management, authentication, and web safety."
+  },
+  {
+   "slug": "debugging",
+   "name": "Debugging",
+   "description": "Troubleshooting, monitoring, observability, logging, and production incident response."
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend",
+   "description": "Web development, UI components, frontend frameworks, and browser performance."
+  },
+  {
+   "slug": "developer-experience",
+   "name": "Developer Experience",
+   "description": "Developer tooling, documentation, internal platforms, and improving daily developer workflows."
+  },
+  {
+   "slug": "data-science",
+   "name": "Data Science",
+   "description": "Data analysis, data engineering, big data pipelines, and analytics infrastructure."
+  },
+  {
+   "slug": "startups",
+   "name": "Startups",
+   "description": "Entrepreneurship, MVP creation, fundraising, and startup growth strategies."
+  },
+  {
+   "slug": "engineering-culture",
+   "name": "Engineering Culture",
+   "description": "Company culture, collaboration, psychological safety, teamwork, and remote work dynamics."
+  },
+  {
+   "slug": "databases",
+   "name": "Databases",
+   "description": "SQL, NoSQL, database design, data persistence, and query optimization."
+  },
+  {
+   "slug": "agile",
+   "name": "Agile",
+   "description": "Scrum, Kanban, iterative development, and adaptive project management methodologies."
+  },
+  {
+   "slug": "testing",
+   "name": "Testing",
+   "description": "Test-driven development, automated testing, QA strategies, and code coverage."
+  },
+  {
+   "slug": "cloud",
+   "name": "Cloud Computing",
+   "description": "AWS, multi-cloud strategies, serverless computing, and cloud cost optimization."
+  },
+  {
+   "slug": "python",
+   "name": "Python",
+   "description": "Python programming language, ecosystem libraries, and backend development."
+  },
+  {
+   "slug": "java",
+   "name": "Java",
+   "description": "Java ecosystem, JVM internals, garbage collection, and enterprise applications."
+  },
+  {
+   "slug": "ux-design",
+   "name": "UX Design",
+   "description": "User experience, user research, design systems, and product accessibility."
+  },
+  {
+   "slug": "technical-debt",
+   "name": "Technical Debt",
+   "description": "Refactoring, legacy code migration, system modernization, and code quality maintenance."
+  },
+  {
+   "slug": "infrastructure",
+   "name": "Infrastructure",
+   "description": "Kubernetes, containers, hardware management, and bare-metal servers."
+  },
+  {
+   "slug": "open-source",
+   "name": "Open Source",
+   "description": "Contributing to open source, community building, licensing, and maintainer workflows."
+  },
+  {
+   "slug": "mobile-development",
+   "name": "Mobile Development",
+   "description": "iOS, Android, cross-platform mobile apps, and mobile performance optimization."
+  },
+  {
+   "slug": "networking",
+   "name": "Networking",
+   "description": "TCP/IP, DNS, web protocols, CDNs, and edge computing infrastructure."
+  },
+  {
+   "slug": "algorithms",
+   "name": "Algorithms",
+   "description": "Data structures, computational complexity, and fundamental computer science mathematics."
+  },
+  {
+   "slug": "functional-programming",
+   "name": "Functional Programming",
+   "description": "Immutability, pure functions, reactive programming, and functional languages like Scala or Clojure."
+  },
+  {
+   "slug": "iot",
+   "name": "IoT",
+   "description": "Internet of things, embedded systems, hardware hacking, and edge devices."
+  },
+  {
+   "slug": "game-development",
+   "name": "Game Development",
+   "description": "Game engines, graphics programming, physics simulations, and game AI."
+  },
+  {
+   "slug": "soft-skills",
+   "name": "Soft Skills",
+   "description": "Public speaking, storytelling, mental health, emotional intelligence, and interpersonal communication."
+  },
+  {
+   "slug": "mlops",
+   "name": "MLOps",
+   "description": "Production machine learning pipelines, model monitoring, deployment, and data governance."
+  },
+  {
+   "slug": "data-engineering",
+   "name": "Data Engineering",
+   "description": "ETL pipelines, data lakes, data warehousing, and stream processing."
+  }
+ ],
+ "map": {
+  "cloud services": [
+   "cloud"
+  ],
+  "developer tools": [
+   "developer-experience",
+   "productivity"
+  ],
+  "html5": [
+   "frontend"
+  ],
+  "offline first": [],
+  "performance": [
+   "performance"
+  ],
+  "rest apis": [
+   "microservices"
+  ],
+  "web development": [
+   "frontend"
+  ],
+  "caching": [
+   "scalability"
+  ],
+  "cdn": [
+   "networking"
+  ],
+  "frontend deployment": [
+   "devops"
+  ],
+  "http headers": [
+   "networking"
+  ],
+  "performance optimization": [
+   "performance",
+   "scalability"
+  ],
+  "web architecture": [
+   "architecture"
+  ],
+  "acquisition": [
+   "startups"
+  ],
+  "bootstrapping": [
+   "startups"
+  ],
+  "entrepreneurship": [
+   "startups"
+  ],
+  "failure": [],
+  "mobile games": [
+   "game-development",
+   "mobile-development"
+  ],
+  "startups": [
+   "startups"
+  ],
+  "clojure": [
+   "functional-programming"
+  ],
+  "design patterns": [
+   "software-engineering"
+  ],
+  "functional programming": [
+   "functional-programming"
+  ],
+  "object oriented programming": [
+   "software-engineering"
+  ],
+  "polymorphism": [
+   "software-engineering"
+  ],
+  "data binding": [
+   "frontend"
+  ],
+  "ember.js": [
+   "frontend"
+  ],
+  "frontend architecture": [
+   "frontend"
+  ],
+  "javascript": [
+   "javascript"
+  ],
+  "mvc": [
+   "software-engineering"
+  ],
+  "b2b": [
+   "product-management"
+  ],
+  "customer acquisition": [
+   "product-management"
+  ],
+  "lean startup": [
+   "startups"
+  ],
+  "product management": [
+   "product-management"
+  ],
+  "validation": [
+   "product-management"
+  ],
+  "agile development": [
+   "agile"
+  ],
+  "asynchronous communication": [
+   "engineering-culture"
+  ],
+  "company culture": [
+   "engineering-culture"
+  ],
+  "distributed teams": [
+   "engineering-culture"
+  ],
+  "hiring": [
+   "career-growth",
+   "engineering-management"
+  ],
+  "remote work": [
+   "engineering-culture"
+  ],
+  "best practices": [
+   "software-engineering"
+  ],
+  "code quality": [
+   "software-engineering",
+   "technical-debt"
+  ],
+  "defensive programming": [
+   "software-engineering"
+  ],
+  "refactoring": [
+   "technical-debt"
+  ],
+  "software psychology": [
+   "soft-skills"
+  ],
+  "technical debt": [
+   "technical-debt"
+  ],
+  "color theory": [
+   "ux-design"
+  ],
+  "data visualization": [
+   "data-science"
+  ],
+  "frontend": [
+   "frontend"
+  ],
+  "storytelling": [
+   "soft-skills"
+  ],
+  "typography": [
+   "ux-design"
+  ],
+  "ux design": [
+   "ux-design"
+  ],
+  "big data": [
+   "data-engineering",
+   "data-science"
+  ],
+  "cloud computing": [
+   "cloud"
+  ],
+  "cost optimization": [
+   "cloud"
+  ],
+  "distributed systems": [
+   "distributed-systems"
+  ],
+  "infrastructure automation": [
+   "devops",
+   "infrastructure"
+  ],
+  "portability": [
+   "infrastructure"
+  ],
+  "scalability": [
+   "scalability"
+  ],
+  "branching strategy": [
+   "devops"
+  ],
+  "ci cd": [
+   "devops"
+  ],
+  "git": [
+   "developer-experience"
+  ],
+  "git-flow": [
+   "devops"
+  ],
+  "version control": [
+   "developer-experience"
+  ],
+  "android": [
+   "mobile-development"
+  ],
+  "memory management": [
+   "performance"
+  ],
+  "optimization": [
+   "performance"
+  ],
+  "profiling": [
+   "performance"
+  ],
+  "ui rendering": [
+   "frontend"
+  ],
+  "immutability": [
+   "functional-programming"
+  ],
+  "jvm": [
+   "java"
+  ],
+  "scala": [
+   "functional-programming"
+  ],
+  "tdd": [
+   "testing"
+  ],
+  "unit testing": [
+   "testing"
+  ],
+  "behavior driven development": [
+   "agile",
+   "testing"
+  ],
+  "pair programming": [
+   "engineering-culture"
+  ],
+  "qa without qa": [
+   "testing"
+  ],
+  "short feedback loops": [
+   "productivity",
+   "testing"
+  ],
+  "test driven development": [
+   "testing"
+  ],
+  "zero bug policy": [
+   "debugging",
+   "testing"
+  ],
+  "agile": [
+   "agile"
+  ],
+  "automation": [
+   "devops"
+  ],
+  "continuous deployment": [
+   "devops"
+  ],
+  "devops": [
+   "devops"
+  ],
+  "feature flags": [
+   "devops"
+  ],
+  "lean": [
+   "agile"
+  ],
+  "microservices": [
+   "microservices"
+  ],
+  "battery life": [
+   "mobile-development",
+   "performance"
+  ],
+  "ios": [
+   "mobile-development"
+  ],
+  "mobile performance": [
+   "mobile-development",
+   "performance"
+  ],
+  "networking": [
+   "networking"
+  ],
+  "tcp": [
+   "networking"
+  ],
+  "continuous delivery": [
+   "devops"
+  ],
+  "feature discovery": [
+   "product-management"
+  ],
+  "lean development": [
+   "agile"
+  ],
+  "architecture": [
+   "architecture"
+  ],
+  "databases": [
+   "databases"
+  ],
+  "scaling": [
+   "scalability"
+  ],
+  "asynchronous": [
+   "distributed-systems"
+  ],
+  "backend": [
+   "software-engineering"
+  ],
+  "nodejs": [
+   "javascript"
+  ],
+  "websockets": [
+   "networking"
+  ],
+  "fundraising": [
+   "startups"
+  ],
+  "product market fit": [
+   "product-management",
+   "startups"
+  ],
+  "sales": [
+   "product-management"
+  ],
+  "career growth": [
+   "career-growth"
+  ],
+  "continuous learning": [
+   "career-growth",
+   "productivity"
+  ],
+  "developer culture": [
+   "engineering-culture"
+  ],
+  "legacy code": [
+   "technical-debt"
+  ],
+  "productivity": [
+   "productivity"
+  ],
+  "software engineering": [
+   "software-engineering"
+  ],
+  "tech community": [
+   "open-source"
+  ],
+  "community building": [
+   "open-source"
+  ],
+  "knowledge sharing": [
+   "engineering-culture"
+  ],
+  "open source": [
+   "open-source"
+  ],
+  "startup culture": [
+   "engineering-culture",
+   "startups"
+  ],
+  "tech ecosystem": [
+   "startups"
+  ],
+  "developer productivity": [
+   "developer-experience",
+   "productivity"
+  ],
+  "minimalism": [
+   "productivity"
+  ],
+  "python": [
+   "python"
+  ],
+  "software architecture": [
+   "architecture"
+  ],
+  "analytics": [
+   "data-science"
+  ],
+  "data modeling": [
+   "databases"
+  ],
+  "data warehouse": [
+   "data-engineering"
+  ],
+  "database migration": [
+   "databases"
+  ],
+  "data engineering": [
+   "data-engineering"
+  ],
+  "real-time data": [
+   "data-engineering"
+  ],
+  "stream processing": [
+   "data-engineering"
+  ],
+  "java": [
+   "java"
+  ],
+  "play framework": [
+   "java"
+  ],
+  "reactive programming": [
+   "functional-programming"
+  ],
+  "branding": [
+   "product-management"
+  ],
+  "prototyping": [
+   "product-management",
+   "ux-design"
+  ],
+  "user engagement": [
+   "product-management",
+   "ux-design"
+  ],
+  "data pipelines": [
+   "data-engineering"
+  ],
+  "dependencies": [
+   "software-engineering"
+  ],
+  "infrastructure": [
+   "infrastructure"
+  ],
+  "monitoring": [
+   "debugging"
+  ],
+  "workflow management": [
+   "productivity"
+  ],
+  "architecture trade-offs": [
+   "architecture"
+  ],
+  "data processing": [
+   "data-science"
+  ],
+  "lambda architecture": [
+   "data-engineering",
+   "distributed-systems"
+  ],
+  "real-time analytics": [
+   "data-science"
+  ],
+  "streaming bi": [
+   "data-engineering"
+  ],
+  "customer satisfaction": [
+   "product-management"
+  ],
+  "feedback": [
+   "product-management"
+  ],
+  "metrics": [
+   "data-science",
+   "product-management"
+  ],
+  "user experience": [
+   "ux-design"
+  ],
+  "data persistence": [
+   "databases"
+  ],
+  "mobile development": [
+   "mobile-development"
+  ],
+  "sqlite": [
+   "databases"
+  ],
+  "dependency management": [
+   "software-engineering"
+  ],
+  "infrastructure as code": [
+   "devops",
+   "infrastructure"
+  ],
+  "puppet": [
+   "devops",
+   "infrastructure"
+  ],
+  "vagrant": [
+   "devops",
+   "infrastructure"
+  ],
+  "virtualization": [
+   "infrastructure"
+  ],
+  "conference intro": [],
+  "reversim summit": [],
+  "civic tech": [],
+  "data scraping": [
+   "data-science"
+  ],
+  "government transparency": [],
+  "drones": [
+   "iot"
+  ],
+  "hardware": [
+   "iot",
+   "infrastructure"
+  ],
+  "iot": [
+   "iot"
+  ],
+  "robotics": [
+   "iot"
+  ],
+  "tinkering": [
+   "iot"
+  ],
+  "learning": [
+   "career-growth"
+  ],
+  "memory": [
+   "performance"
+  ],
+  "tools": [
+   "developer-experience"
+  ],
+  "workflow": [
+   "productivity"
+  ],
+  "diversity": [
+   "engineering-culture"
+  ],
+  "gender equality": [
+   "engineering-culture"
+  ],
+  "stereotypes": [
+   "engineering-culture"
+  ],
+  "full-stack": [
+   "software-engineering"
+  ],
+  "meteor": [
+   "javascript"
+  ],
+  "real-time": [
+   "distributed-systems"
+  ],
+  "startup advice": [
+   "startups"
+  ],
+  "user feedback": [
+   "product-management"
+  ],
+  "user testing": [
+   "ux-design"
+  ],
+  "apache spark": [
+   "data-engineering"
+  ],
+  "data architecture": [
+   "architecture",
+   "databases"
+  ],
+  "system design": [
+   "architecture",
+   "distributed-systems"
+  ],
+  "team collaboration": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "cap theorem": [
+   "distributed-systems"
+  ],
+  "database consistency": [
+   "databases"
+  ],
+  "eventual consistency": [
+   "distributed-systems"
+  ],
+  "high availability": [
+   "scalability"
+  ],
+  "replication": [
+   "databases",
+   "distributed-systems"
+  ],
+  "engineering culture": [
+   "engineering-culture"
+  ],
+  "organizational structure": [
+   "engineering-management"
+  ],
+  "team management": [
+   "engineering-management"
+  ],
+  "async": [
+   "distributed-systems"
+  ],
+  "messaging": [
+   "distributed-systems"
+  ],
+  "monolith": [
+   "architecture"
+  ],
+  "rabbitmq": [
+   "distributed-systems"
+  ],
+  "actor model": [
+   "distributed-systems"
+  ],
+  "concurrency": [
+   "distributed-systems"
+  ],
+  "error handling": [
+   "software-engineering"
+  ],
+  "database performance": [
+   "databases",
+   "performance"
+  ],
+  "json": [
+   "javascript"
+  ],
+  "migration": [
+   "technical-debt"
+  ],
+  "nosql": [
+   "databases"
+  ],
+  "orm": [
+   "databases"
+  ],
+  "postgresql": [
+   "databases"
+  ],
+  "agile delivery": [
+   "agile"
+  ],
+  "corporate innovation": [
+   "startups"
+  ],
+  "enterprise software": [
+   "software-engineering"
+  ],
+  "startup acquisition": [
+   "startups"
+  ],
+  "community": [
+   "open-source"
+  ],
+  "full stack": [
+   "software-engineering"
+  ],
+  "single page application": [
+   "frontend"
+  ],
+  "cloud management": [
+   "cloud",
+   "devops"
+  ],
+  "logging": [
+   "debugging"
+  ],
+  "provisioning": [
+   "devops",
+   "infrastructure"
+  ],
+  "development tools": [
+   "developer-experience"
+  ],
+  "go": [
+   "software-engineering"
+  ],
+  "http": [
+   "networking"
+  ],
+  "proxy": [
+   "networking"
+  ],
+  "testing": [
+   "testing"
+  ],
+  "cross compilation": [
+   "software-engineering"
+  ],
+  "raspberry pi": [
+   "iot"
+  ],
+  "systems programming": [
+   "software-engineering"
+  ],
+  "background processing": [
+   "distributed-systems"
+  ],
+  "ruby": [
+   "software-engineering"
+  ],
+  "geolocation": [
+   "mobile-development"
+  ],
+  "maps": [
+   "mobile-development"
+  ],
+  "serverless": [
+   "cloud"
+  ],
+  "cloud infrastructure": [
+   "cloud",
+   "infrastructure"
+  ],
+  "community management": [
+   "open-source"
+  ],
+  "licensing": [
+   "open-source"
+  ],
+  "operating systems": [
+   "infrastructure"
+  ],
+  "business intelligence": [
+   "data-science"
+  ],
+  "dashboards": [
+   "data-science"
+  ],
+  "sql": [
+   "databases"
+  ],
+  "collaboration": [
+   "engineering-culture"
+  ],
+  "github": [
+   "developer-experience",
+   "open-source"
+  ],
+  "industry trends": [
+   "startups"
+  ],
+  "mentorship": [
+   "career-growth"
+  ],
+  "talent shortage": [
+   "engineering-management"
+  ],
+  "tech education": [
+   "career-growth"
+  ],
+  "ab testing": [
+   "product-management",
+   "testing"
+  ],
+  "customer feedback": [
+   "product-management"
+  ],
+  "product-market fit": [
+   "product-management",
+   "startups"
+  ],
+  "startup growth": [
+   "startups"
+  ],
+  "computer vision": [
+   "machine-learning"
+  ],
+  "deep learning": [
+   "machine-learning"
+  ],
+  "feature extraction": [
+   "machine-learning"
+  ],
+  "machine learning": [
+   "machine-learning"
+  ],
+  "neural networks": [
+   "machine-learning"
+  ],
+  "unsupervised learning": [
+   "machine-learning"
+  ],
+  "developer lifecycle": [
+   "developer-experience"
+  ],
+  "qa automation": [
+   "testing"
+  ],
+  "team culture": [
+   "engineering-culture"
+  ],
+  "history of computing": [],
+  "software design": [
+   "architecture",
+   "software-engineering"
+  ],
+  "tech talks": [
+   "soft-skills"
+  ],
+  "monads": [
+   "functional-programming"
+  ],
+  "career change": [
+   "career-growth"
+  ],
+  "education": [],
+  "kids and coding": [],
+  "motivation": [
+   "soft-skills"
+  ],
+  "programming fundamentals": [
+   "software-engineering"
+  ],
+  "content marketing": [],
+  "data mining": [
+   "data-science"
+  ],
+  "developer marketing": [],
+  "growth hacking": [
+   "startups"
+  ],
+  "seo": [],
+  "beginners": [
+   "career-growth"
+  ],
+  "diversity in tech": [
+   "engineering-culture"
+  ],
+  "humor": [
+   "soft-skills"
+  ],
+  "tooling": [
+   "developer-experience"
+  ],
+  "communication": [
+   "soft-skills"
+  ],
+  "software development": [
+   "software-engineering"
+  ],
+  "teamwork": [
+   "engineering-culture"
+  ],
+  "trust building": [
+   "engineering-culture",
+   "soft-skills"
+  ],
+  "containers": [
+   "devops",
+   "infrastructure"
+  ],
+  "docker": [
+   "devops",
+   "infrastructure"
+  ],
+  "hackathon": [
+   "engineering-culture"
+  ],
+  "social impact": [],
+  "closures": [
+   "javascript"
+  ],
+  "memoization": [
+   "algorithms",
+   "performance"
+  ],
+  "recursion": [
+   "algorithms"
+  ],
+  "streams": [
+   "functional-programming"
+  ],
+  "evolutionary computation": [
+   "machine-learning"
+  ],
+  "genetic algorithms": [
+   "algorithms",
+   "machine-learning"
+  ],
+  "traveling salesperson problem": [
+   "algorithms"
+  ],
+  "developer motivation": [
+   "developer-experience",
+   "productivity"
+  ],
+  "engineering leadership": [
+   "engineering-management"
+  ],
+  "onboarding": [
+   "developer-experience",
+   "engineering-management"
+  ],
+  "team autonomy": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "production support": [
+   "debugging",
+   "devops"
+  ],
+  "data-driven": [
+   "data-science"
+  ],
+  "kpi": [
+   "product-management"
+  ],
+  "mobile apps": [
+   "mobile-development"
+  ],
+  "actors": [
+   "distributed-systems"
+  ],
+  "data races": [
+   "distributed-systems"
+  ],
+  "multi-threading": [
+   "distributed-systems"
+  ],
+  "code review": [
+   "software-engineering"
+  ],
+  "engineering management": [
+   "engineering-management"
+  ],
+  "continuous integration": [
+   "devops"
+  ],
+  "hypervisor": [
+   "infrastructure"
+  ],
+  "qa strategy": [
+   "testing"
+  ],
+  "test automation": [
+   "testing"
+  ],
+  "programming languages": [
+   "software-engineering"
+  ],
+  "security": [
+   "security"
+  ],
+  "debugging": [
+   "debugging"
+  ],
+  "human error": [
+   "engineering-culture"
+  ],
+  "postmortems": [
+   "debugging"
+  ],
+  "production incidents": [
+   "debugging"
+  ],
+  "system reliability": [
+   "scalability"
+  ],
+  "agile testing": [
+   "agile",
+   "testing"
+  ],
+  "culture shift": [
+   "engineering-culture"
+  ],
+  "qa evolution": [
+   "testing"
+  ],
+  "quality assurance": [
+   "testing"
+  ],
+  "risk analysis": [
+   "product-management"
+  ],
+  "latency": [
+   "performance"
+  ],
+  "rendering": [
+   "frontend"
+  ],
+  "a/b testing": [
+   "product-management"
+  ],
+  "data integrity": [
+   "databases"
+  ],
+  "production systems": [
+   "scalability"
+  ],
+  "web scale": [
+   "scalability"
+  ],
+  "code reuse": [
+   "software-engineering"
+  ],
+  "content publishing": [],
+  "web engagement": [],
+  "container orchestration": [
+   "infrastructure",
+   "devops"
+  ],
+  "production": [
+   "devops"
+  ],
+  "reliability": [
+   "scalability"
+  ],
+  "content creation": [],
+  "developer branding": [
+   "career-growth"
+  ],
+  "code modularization": [
+   "software-engineering"
+  ],
+  "orchestration": [
+   "infrastructure"
+  ],
+  "workflow engine": [
+   "devops"
+  ],
+  "fraud detection": [
+   "machine-learning"
+  ],
+  "latency optimization": [
+   "performance"
+  ],
+  "cloud costs": [
+   "cloud"
+  ],
+  "database backup": [
+   "databases"
+  ],
+  "disaster recovery": [
+   "distributed-systems"
+  ],
+  "post mortems": [
+   "debugging"
+  ],
+  "production bugs": [
+   "debugging"
+  ],
+  "software engineering humor": [],
+  "customer churn": [
+   "product-management"
+  ],
+  "email marketing": [],
+  "frontend optimization": [
+   "frontend",
+   "performance"
+  ],
+  "http2": [
+   "networking"
+  ],
+  "protocols": [
+   "networking"
+  ],
+  "web performance": [
+   "frontend",
+   "performance"
+  ],
+  "dsl": [
+   "software-engineering"
+  ],
+  "macros": [
+   "software-engineering"
+  ],
+  "data accessibility": [
+   "data-science"
+  ],
+  "internal tools": [
+   "developer-experience"
+  ],
+  "ember": [
+   "frontend"
+  ],
+  "single page applications": [
+   "frontend",
+   "javascript"
+  ],
+  "project management": [
+   "agile"
+  ],
+  "software maintenance": [
+   "technical-debt"
+  ],
+  "localization": [],
+  "load testing": [
+   "testing",
+   "performance"
+  ],
+  "performance testing": [
+   "testing",
+   "performance"
+  ],
+  "event-driven architecture": [
+   "microservices",
+   "distributed-systems"
+  ],
+  "kafka": [
+   "distributed-systems",
+   "data-engineering"
+  ],
+  "alerting": [
+   "debugging"
+  ],
+  "event stream processing": [
+   "data-engineering"
+  ],
+  "observability": [
+   "debugging"
+  ],
+  "api usage": [
+   "microservices"
+  ],
+  "big code": [
+   "software-engineering"
+  ],
+  "code completion": [
+   "generative-ai"
+  ],
+  "machine learning for code": [
+   "machine-learning"
+  ],
+  "program synthesis": [],
+  "semantic search": [
+   "machine-learning"
+  ],
+  "static analysis": [
+   "testing"
+  ],
+  "clean code": [
+   "software-engineering"
+  ],
+  "outside-in development": [
+   "agile",
+   "testing"
+  ],
+  "back pressure": [
+   "distributed-systems"
+  ],
+  "load balancing": [
+   "scalability",
+   "networking"
+  ],
+  "algorithms": [
+   "algorithms"
+  ],
+  "content discovery": [],
+  "marketplace": [
+   "product-management"
+  ],
+  "monetization": [
+   "product-management"
+  ],
+  "recommendation systems": [
+   "machine-learning"
+  ],
+  "cross-functional teams": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "scaling r&d": [
+   "engineering-management",
+   "scalability"
+  ],
+  "squads and guilds": [
+   "engineering-culture"
+  ],
+  "multi-cloud": [
+   "cloud"
+  ],
+  "ios development": [
+   "mobile-development"
+  ],
+  "language comparison": [
+   "software-engineering"
+  ],
+  "objective-c": [
+   "mobile-development"
+  ],
+  "swift": [
+   "mobile-development"
+  ],
+  "management": [
+   "engineering-management"
+  ],
+  "prioritization": [
+   "product-management"
+  ],
+  "technical leadership": [
+   "engineering-management"
+  ],
+  "time management": [
+   "productivity"
+  ],
+  "isomorphic javascript": [
+   "javascript",
+   "frontend"
+  ],
+  "server side rendering": [
+   "frontend"
+  ],
+  "single page apps": [
+   "frontend",
+   "javascript"
+  ],
+  "android testing": [
+   "testing",
+   "mobile-development"
+  ],
+  "mobile automation": [
+   "testing",
+   "mobile-development"
+  ],
+  "test reliability": [
+   "testing"
+  ],
+  "data-driven development": [
+   "agile",
+   "product-management"
+  ],
+  "experiment-driven development": [
+   "agile"
+  ],
+  "production deployments": [
+   "devops"
+  ],
+  "animations": [
+   "frontend"
+  ],
+  "browser rendering": [
+   "frontend"
+  ],
+  "frontend development": [
+   "frontend"
+  ],
+  "mobile web": [
+   "mobile-development",
+   "frontend"
+  ],
+  "web standards": [
+   "frontend"
+  ],
+  "career transition": [
+   "career-growth"
+  ],
+  "game development": [
+   "game-development"
+  ],
+  "gamedev": [
+   "game-development"
+  ],
+  "israel tech": [],
+  "virtual reality": [],
+  "artificial intelligence": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "future of work": [
+   "engineering-culture"
+  ],
+  "kaizen": [
+   "agile"
+  ],
+  "retrospective": [
+   "agile",
+   "engineering-culture"
+  ],
+  "scrum": [
+   "agile"
+  ],
+  "software engineering processes": [
+   "agile",
+   "software-engineering"
+  ],
+  "gamification": [],
+  "experimentation": [
+   "product-management"
+  ],
+  "marketing": [],
+  "product distribution": [
+   "product-management"
+  ],
+  "garbage collection": [
+   "performance",
+   "java"
+  ],
+  "performance tuning": [
+   "performance"
+  ],
+  "event loop": [
+   "javascript",
+   "performance"
+  ],
+  "single threaded": [
+   "distributed-systems"
+  ],
+  "web workers": [
+   "frontend",
+   "javascript"
+  ],
+  "feedback loops": [
+   "developer-experience"
+  ],
+  "regular expressions": [],
+  "repl": [],
+  "scripting": [
+   "python"
+  ],
+  "api design": [
+   "microservices",
+   "software-engineering"
+  ],
+  "developer experience": [
+   "developer-experience"
+  ],
+  "documentation": [
+   "developer-experience"
+  ],
+  "public api": [
+   "microservices"
+  ],
+  "versioning": [
+   "software-engineering"
+  ],
+  "ecosystem": [],
+  "build tools": [
+   "devops"
+  ],
+  "groovy": [],
+  "configuration management": [
+   "devops",
+   "infrastructure"
+  ],
+  "deployment pipelines": [
+   "devops"
+  ],
+  "service discovery": [
+   "microservices",
+   "distributed-systems"
+  ],
+  "presentation skills": [
+   "soft-skills"
+  ],
+  "public speaking": [
+   "soft-skills"
+  ],
+  "stand-up comedy": [],
+  "developer recruitment": [
+   "career-growth",
+   "engineering-management"
+  ],
+  "interview process": [
+   "career-growth"
+  ],
+  "technical interviews": [
+   "career-growth"
+  ],
+  "dependency injection": [
+   "software-engineering"
+  ],
+  "conference": [],
+  "intro": [],
+  "music": [],
+  "team building": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "transparency": [
+   "engineering-culture"
+  ],
+  "execution": [
+   "product-management"
+  ],
+  "cross platform": [
+   "mobile-development"
+  ],
+  "react native": [
+   "mobile-development",
+   "frontend"
+  ],
+  "ebpf": [
+   "networking",
+   "performance"
+  ],
+  "linux kernel": [
+   "infrastructure"
+  ],
+  "performance monitoring": [
+   "debugging",
+   "performance"
+  ],
+  "tracing": [
+   "debugging"
+  ],
+  "archiving": [],
+  "data loss": [
+   "databases"
+  ],
+  "digital preservation": [],
+  "emulation": [],
+  "history of technology": [],
+  "legacy systems": [
+   "technical-debt"
+  ],
+  "end-to-end testing": [
+   "testing"
+  ],
+  "front-end testing": [
+   "testing",
+   "frontend"
+  ],
+  "selenium": [
+   "testing"
+  ],
+  "visual validation": [
+   "testing"
+  ],
+  "community projects": [
+   "open-source"
+  ],
+  "hybrid apps": [
+   "mobile-development"
+  ],
+  "side projects": [
+   "productivity"
+  ],
+  "football": [],
+  "web application": [
+   "frontend"
+  ],
+  "front-end": [
+   "frontend"
+  ],
+  "modularity": [
+   "software-engineering"
+  ],
+  "solid principles": [
+   "software-engineering"
+  ],
+  "object-oriented programming": [
+   "software-engineering"
+  ],
+  "testing strategies": [
+   "testing"
+  ],
+  "bioinformatics": [
+   "data-science"
+  ],
+  "nlp": [
+   "machine-learning"
+  ],
+  "relation extraction": [
+   "machine-learning"
+  ],
+  "text classification": [
+   "machine-learning"
+  ],
+  "feature prioritization": [
+   "product-management"
+  ],
+  "mvp": [
+   "startups",
+   "product-management"
+  ],
+  "software delivery": [
+   "devops",
+   "agile"
+  ],
+  "burnout": [
+   "soft-skills"
+  ],
+  "lifestyle": [],
+  "mental health": [
+   "soft-skills"
+  ],
+  "work-life balance": [
+   "soft-skills",
+   "productivity"
+  ],
+  "conways law": [
+   "architecture"
+  ],
+  "team communication": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "compilers": [
+   "performance"
+  ],
+  "interpreters": [],
+  "lisp": [
+   "functional-programming"
+  ],
+  "backend architecture": [
+   "architecture",
+   "software-engineering"
+  ],
+  "fault tolerance": [
+   "distributed-systems",
+   "scalability"
+  ],
+  "automated testing": [
+   "testing"
+  ],
+  "ci/cd": [
+   "devops"
+  ],
+  "deployment automation": [
+   "devops"
+  ],
+  "pitching": [
+   "startups"
+  ],
+  "strategy": [
+   "product-management"
+  ],
+  "business value": [
+   "product-management"
+  ],
+  "sre": [
+   "devops",
+   "scalability"
+  ],
+  "system administration": [
+   "infrastructure"
+  ],
+  "deployment": [
+   "devops"
+  ],
+  "ownership": [
+   "engineering-culture"
+  ],
+  "system architecture": [
+   "architecture"
+  ],
+  "database architecture": [
+   "databases"
+  ],
+  "middleware": [
+   "architecture"
+  ],
+  "chatbots": [
+   "generative-ai"
+  ],
+  "data analysis": [
+   "data-science"
+  ],
+  "elastic search": [
+   "databases"
+  ],
+  "search engines": [
+   "databases"
+  ],
+  "anti patterns": [
+   "software-engineering",
+   "architecture"
+  ],
+  "app performance": [
+   "performance"
+  ],
+  "asynchronous processing": [
+   "distributed-systems",
+   "performance"
+  ],
+  "cloud architecture": [
+   "cloud",
+   "architecture"
+  ],
+  "storage": [
+   "infrastructure"
+  ],
+  "monolith to microservices": [
+   "microservices",
+   "technical-debt"
+  ],
+  "management training": [
+   "engineering-management"
+  ],
+  "event management": [],
+  "logistics": [],
+  "sponsorships": [],
+  "volunteering": [],
+  "hebrew": [],
+  "indexing": [
+   "databases"
+  ],
+  "morphology": [],
+  "natural language processing": [
+   "machine-learning"
+  ],
+  "community contribution": [
+   "open-source"
+  ],
+  "developer journey": [
+   "developer-experience"
+  ],
+  "business models": [
+   "startups"
+  ],
+  "saas": [
+   "startups"
+  ],
+  "mindfulness": [
+   "soft-skills"
+  ],
+  "stress management": [
+   "soft-skills",
+   "productivity"
+  ],
+  "workplace culture": [
+   "engineering-culture"
+  ],
+  "client-side": [
+   "frontend"
+  ],
+  "memory leaks": [
+   "performance",
+   "debugging"
+  ],
+  "behavioral analysis": [
+   "data-science"
+  ],
+  "interviews": [
+   "career-growth"
+  ],
+  "user research": [
+   "ux-design",
+   "product-management"
+  ],
+  "kids coding": [],
+  "startup pivot": [
+   "startups"
+  ],
+  "reinforcement learning": [
+   "machine-learning"
+  ],
+  "transfer learning": [
+   "machine-learning"
+  ],
+  "testing strategy": [
+   "testing"
+  ],
+  "cpu architecture": [
+   "performance"
+  ],
+  "low level programming": [
+   "performance"
+  ],
+  "multithreading": [
+   "distributed-systems",
+   "performance"
+  ],
+  "leadership": [
+   "engineering-management"
+  ],
+  "language design": [
+   "software-engineering"
+  ],
+  "programming quirks": [
+   "software-engineering"
+  ],
+  "type systems": [
+   "software-engineering"
+  ],
+  "datacenter": [
+   "infrastructure"
+  ],
+  "operations": [
+   "devops"
+  ],
+  "reverse engineering": [
+   "security"
+  ],
+  "business strategy": [
+   "product-management"
+  ],
+  "investor relations": [
+   "startups"
+  ],
+  "venture capital": [
+   "startups"
+  ],
+  "coderetreat": [],
+  "deliberate practice": [
+   "productivity"
+  ],
+  "future tech": [],
+  "innovation": [
+   "startups"
+  ],
+  "product design": [
+   "ux-design",
+   "product-management"
+  ],
+  "science fiction": [],
+  "trends": [],
+  "code golf": [],
+  "meta-programming": [
+   "software-engineering"
+  ],
+  "puzzles": [],
+  "quine": [],
+  "source code": [
+   "software-engineering"
+  ],
+  "developer mindset": [
+   "productivity",
+   "career-growth"
+  ],
+  "hr and engineering": [
+   "engineering-management"
+  ],
+  "bug fixing": [
+   "debugging"
+  ],
+  "anomaly detection": [
+   "machine-learning",
+   "debugging"
+  ],
+  "data distributions": [
+   "data-science"
+  ],
+  "gpu acceleration": [
+   "performance"
+  ],
+  "similarity matrix": [
+   "machine-learning"
+  ],
+  "mobile technology": [
+   "mobile-development"
+  ],
+  "ai": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "digital culture": [
+   "engineering-culture"
+  ],
+  "disruption": [
+   "startups"
+  ],
+  "privacy": [
+   "security"
+  ],
+  "society": [],
+  "golang": [],
+  "high performance": [
+   "performance",
+   "scalability"
+  ],
+  "kotlin": [
+   "mobile-development"
+  ],
+  "library distribution": [
+   "open-source"
+  ],
+  "backend development": [
+   "architecture"
+  ],
+  "c": [
+   "performance"
+  ],
+  "in-memory database": [
+   "databases"
+  ],
+  "redis": [
+   "databases"
+  ],
+  "deep work": [
+   "productivity"
+  ],
+  "focus": [
+   "productivity"
+  ],
+  "developer burnout": [
+   "soft-skills"
+  ],
+  "maintainers": [
+   "open-source"
+  ],
+  "conflict resolution": [
+   "engineering-culture",
+   "soft-skills"
+  ],
+  "cross region replication": [
+   "distributed-systems",
+   "databases"
+  ],
+  "event driven architecture": [
+   "microservices",
+   "distributed-systems"
+  ],
+  "investors": [
+   "startups"
+  ],
+  "career": [
+   "career-growth"
+  ],
+  "interviewing": [
+   "career-growth"
+  ],
+  "data science": [
+   "data-science"
+  ],
+  "ethics": [],
+  "open data": [
+   "data-science"
+  ],
+  "scraping": [],
+  "slide design": [],
+  "account security": [
+   "security"
+  ],
+  "authentication": [
+   "security"
+  ],
+  "social engineering": [
+   "security"
+  ],
+  "social skills": [
+   "soft-skills"
+  ],
+  "community governance": [
+   "open-source"
+  ],
+  "content moderation": [],
+  "open knowledge": [
+   "open-source"
+  ],
+  "wikipedia": [],
+  "methodology": [
+   "agile"
+  ],
+  "troubleshooting": [
+   "debugging"
+  ],
+  "data analytics": [
+   "data-science"
+  ],
+  "human behavior": [],
+  "news media": [],
+  "scale": [
+   "scalability"
+  ],
+  "traffic analysis": [
+   "networking"
+  ],
+  "customer engagement": [
+   "product-management"
+  ],
+  "design details": [],
+  "dogfooding": [],
+  "cryptography parallels": [
+   "security"
+  ],
+  "hardware hacking": [
+   "iot"
+  ],
+  "lock picking": [],
+  "physical security": [
+   "security"
+  ],
+  "security engineering": [
+   "security"
+  ],
+  "vulnerabilities": [
+   "security"
+  ],
+  "database replication": [
+   "databases"
+  ],
+  "failover": [
+   "databases"
+  ],
+  "mysql": [
+   "databases"
+  ],
+  "raft protocol": [
+   "distributed-systems"
+  ],
+  "influence": [
+   "soft-skills"
+  ],
+  "stakeholder management": [
+   "engineering-management"
+  ],
+  "getting started": [],
+  "practical projects": [],
+  "chaos engineering": [
+   "debugging"
+  ],
+  "incident response": [
+   "debugging"
+  ],
+  "resilience": [
+   "distributed-systems"
+  ],
+  "search engine": [],
+  "emergent behavior": [],
+  "simulation": [],
+  "swarm intelligence": [],
+  "cognitive biases": [],
+  "decision making": [],
+  "statistics": [
+   "data-science"
+  ],
+  "blockchain": [],
+  "cryptography": [
+   "security"
+  ],
+  "decentralization": [
+   "distributed-systems"
+  ],
+  "p2p networks": [
+   "distributed-systems"
+  ],
+  "apis": [
+   "microservices"
+  ],
+  "integrations": [
+   "microservices"
+  ],
+  "platform engineering": [
+   "devops"
+  ],
+  "product strategy": [
+   "product-management"
+  ],
+  "career development": [
+   "career-growth"
+  ],
+  "culture": [
+   "engineering-culture"
+  ],
+  "personal growth": [
+   "career-growth"
+  ],
+  "remote teams": [
+   "engineering-culture"
+  ],
+  "mobile messaging": [
+   "mobile-development"
+  ],
+  "botnets": [
+   "security"
+  ],
+  "cybersecurity": [
+   "security"
+  ],
+  "dns": [
+   "networking"
+  ],
+  "threat detection": [
+   "security"
+  ],
+  "competition": [],
+  "edge computing": [
+   "networking"
+  ],
+  "startup strategy": [
+   "startups"
+  ],
+  "telecom": [
+   "networking"
+  ],
+  "framework design": [
+   "software-engineering"
+  ],
+  "business vision": [
+   "product-management"
+  ],
+  "consulting": [],
+  "freelancing": [],
+  "pricing strategy": [],
+  "queues": [
+   "distributed-systems"
+  ],
+  "vendor lock-in": [],
+  "incident management": [
+   "debugging"
+  ],
+  "post mortem": [
+   "debugging"
+  ],
+  "safety culture": [
+   "engineering-culture"
+  ],
+  "language semantics": [],
+  "philosophy": [],
+  "domain driven design": [
+   "software-engineering"
+  ],
+  "over engineering": [
+   "technical-debt"
+  ],
+  "css coverage": [
+   "frontend"
+  ],
+  "dev tools protocol": [
+   "developer-experience"
+  ],
+  "headless chrome": [
+   "frontend"
+  ],
+  "puppeteer": [
+   "frontend"
+  ],
+  "web automation": [
+   "testing"
+  ],
+  "augmented reality": [],
+  "image processing": [
+   "machine-learning"
+  ],
+  "retail": [],
+  "micro frontends": [
+   "microservices"
+  ],
+  "state management": [
+   "frontend"
+  ],
+  "web frameworks": [
+   "frontend"
+  ],
+  "graphql": [
+   "frontend"
+  ],
+  "react": [
+   "frontend"
+  ],
+  "browser apis": [
+   "frontend"
+  ],
+  "web bluetooth": [],
+  "employee engagement": [
+   "engineering-culture"
+  ],
+  "retention": [],
+  "compensation": [],
+  "developer interview": [
+   "career-growth"
+  ],
+  "salary negotiation": [
+   "career-growth"
+  ],
+  "cloud migration": [
+   "cloud"
+  ],
+  "product development": [
+   "product-management"
+  ],
+  "startup engineering": [
+   "startups"
+  ],
+  "backpressure": [
+   "distributed-systems"
+  ],
+  "streaming": [
+   "data-engineering"
+  ],
+  "cqrs": [
+   "microservices"
+  ],
+  "database design": [
+   "databases"
+  ],
+  "event sourcing": [
+   "databases"
+  ],
+  "tradeoffs": [
+   "software-engineering"
+  ],
+  "internal developer platform": [
+   "developer-experience"
+  ],
+  "podcasts": [],
+  "dev culture": [
+   "engineering-culture"
+  ],
+  "imposter syndrome": [
+   "career-growth"
+  ],
+  "self efficacy": [
+   "productivity"
+  ],
+  "recruiting": [
+   "engineering-management"
+  ],
+  "developer relations": [
+   "developer-experience"
+  ],
+  "event correlation": [
+   "debugging"
+  ],
+  "startup lessons": [
+   "startups"
+  ],
+  "developer velocity": [
+   "developer-experience"
+  ],
+  "personalization": [
+   "machine-learning"
+  ],
+  "psychology": [],
+  "user retention": [
+   "product-management"
+  ],
+  "ux ui": [
+   "ux-design"
+  ],
+  "component design": [
+   "frontend"
+  ],
+  "front-end architecture": [
+   "frontend"
+  ],
+  "maintainability": [
+   "technical-debt"
+  ],
+  "modular code": [
+   "software-engineering"
+  ],
+  "push notifications": [
+   "mobile-development"
+  ],
+  "pwa": [
+   "frontend"
+  ],
+  "service workers": [
+   "frontend"
+  ],
+  "web apis": [
+   "frontend"
+  ],
+  "angular": [
+   "frontend"
+  ],
+  "framework internals": [
+   "software-engineering"
+  ],
+  "rx.js": [
+   "functional-programming"
+  ],
+  "agile teams": [
+   "agile"
+  ],
+  "generalist developer": [],
+  "problem solving": [
+   "algorithms"
+  ],
+  "team organization": [
+   "engineering-management"
+  ],
+  "kids code": [],
+  "maker": [],
+  "projects": [],
+  "rpc": [
+   "distributed-systems"
+  ],
+  "ast": [],
+  "maintenance": [
+   "technical-debt"
+  ],
+  "risk management": [],
+  "graph database": [
+   "databases"
+  ],
+  "linear algebra": [
+   "algorithms"
+  ],
+  "query languages": [
+   "databases"
+  ],
+  "sparse matrices": [
+   "data-science"
+  ],
+  "evolutionary algorithms": [
+   "algorithms"
+  ],
+  "game ai": [
+   "game-development"
+  ],
+  "neuroevolution": [
+   "machine-learning"
+  ],
+  "ctr prediction": [
+   "machine-learning"
+  ],
+  "exploration exploitation": [
+   "machine-learning"
+  ],
+  "uncertainty estimation": [
+   "machine-learning"
+  ],
+  "combinatorics": [
+   "algorithms"
+  ],
+  "inductives": [],
+  "ride sharing": [],
+  "sequence alignment": [
+   "algorithms"
+  ],
+  "self-supervised learning": [
+   "machine-learning"
+  ],
+  "compliance": [],
+  "devsecops": [
+   "devops"
+  ],
+  "secrets management": [
+   "security"
+  ],
+  "code sharing": [
+   "open-source"
+  ],
+  "components": [
+   "frontend"
+  ],
+  "startup": [
+   "startups"
+  ],
+  "information filtering": [
+   "data-science"
+  ],
+  "knowledge management": [
+   "developer-experience"
+  ],
+  "study habits": [
+   "productivity"
+  ],
+  "developer community": [
+   "open-source"
+  ],
+  "personal branding": [
+   "career-growth"
+  ],
+  "thought leadership": [
+   "career-growth"
+  ],
+  "constraint satisfaction": [
+   "algorithms"
+  ],
+  "auto scaling": [
+   "scalability"
+  ],
+  "firmware": [
+   "iot"
+  ],
+  "code injection": [
+   "security"
+  ],
+  "input validation": [
+   "security"
+  ],
+  "web security": [
+   "security"
+  ],
+  "xss": [
+   "security"
+  ],
+  "migration strategy": [
+   "technical-debt"
+  ],
+  "system rewrite": [
+   "technical-debt"
+  ],
+  "cloud storage": [
+   "cloud"
+  ],
+  "data security": [
+   "security"
+  ],
+  "object storage": [
+   "cloud"
+  ],
+  "aws": [
+   "cloud"
+  ],
+  "developer effectiveness": [
+   "developer-experience"
+  ],
+  "materials science": [],
+  "modeling": [
+   "machine-learning"
+  ],
+  "physics": [],
+  "team dynamics": [
+   "engineering-culture"
+  ],
+  "machine learning infrastructure": [
+   "mlops"
+  ],
+  "database indexing": [
+   "databases"
+  ],
+  "query optimization": [
+   "databases"
+  ],
+  "sql performance": [
+   "databases"
+  ],
+  "culture fit": [
+   "engineering-culture"
+  ],
+  "recruitment": [
+   "engineering-management"
+  ],
+  "soft skills": [
+   "soft-skills"
+  ],
+  "critical thinking": [],
+  "fake news": [],
+  "health": [],
+  "media literacy": [],
+  "misinformation": [],
+  "science communication": [],
+  "freelance": [],
+  "team work": [
+   "engineering-culture"
+  ],
+  "feature deprecation": [
+   "product-management"
+  ],
+  "cognitive science": [],
+  "human computer interaction": [
+   "ux-design"
+  ],
+  "project estimation": [
+   "agile"
+  ],
+  "healthcare": [],
+  "time series": [
+   "data-science"
+  ],
+  "kubernetes": [
+   "infrastructure"
+  ],
+  "code readability": [
+   "software-engineering"
+  ],
+  "cognitive psychology": [],
+  "software craftsmanship": [
+   "software-engineering"
+  ],
+  "working memory": [],
+  "device drivers": [
+   "iot"
+  ],
+  "junior developers": [
+   "career-growth"
+  ],
+  "moderation": [],
+  "cardinality estimation": [
+   "databases"
+  ],
+  "data aggregation": [
+   "data-engineering"
+  ],
+  "streaming algorithms": [
+   "data-engineering"
+  ],
+  "queuing theory": [
+   "distributed-systems"
+  ],
+  "throughput": [
+   "performance"
+  ],
+  "aggregations": [
+   "databases"
+  ],
+  "data structures": [
+   "algorithms"
+  ],
+  "monorepo": [
+   "software-engineering"
+  ],
+  "aerospace engineering": [],
+  "embedded systems": [
+   "iot"
+  ],
+  "hardware testing": [
+   "testing"
+  ],
+  "software updates": [
+   "devops"
+  ],
+  "space missions": [],
+  "cookies": [
+   "security"
+  ],
+  "fingerprinting": [
+   "security"
+  ],
+  "tracking": [],
+  "customer development": [
+   "product-management"
+  ],
+  "jobs to be done": [
+   "product-management"
+  ],
+  "team empowerment": [
+   "engineering-management"
+  ],
+  "team growth": [
+   "engineering-management"
+  ],
+  "business culture": [
+   "engineering-culture"
+  ],
+  "international collaboration": [
+   "engineering-culture"
+  ],
+  "meetings": [
+   "productivity"
+  ],
+  "team leading": [
+   "engineering-management"
+  ],
+  "business metrics": [
+   "product-management"
+  ],
+  "company growth": [
+   "startups"
+  ],
+  "team productivity": [
+   "productivity"
+  ],
+  "software quality": [
+   "testing"
+  ],
+  "agile planning": [
+   "agile"
+  ],
+  "time estimation": [
+   "agile"
+  ],
+  "brainstorming": [],
+  "event-driven": [
+   "distributed-systems"
+  ],
+  "organizational scale": [
+   "engineering-management"
+  ],
+  "brain chemistry": [],
+  "habits": [
+   "productivity"
+  ],
+  "procrastination": [
+   "productivity"
+  ],
+  "deno": [
+   "javascript"
+  ],
+  "runtime": [
+   "javascript"
+  ],
+  "typescript": [
+   "javascript"
+  ],
+  "c++": [
+   "performance"
+  ],
+  "code generation": [
+   "software-engineering"
+  ],
+  "mlops": [
+   "mlops"
+  ],
+  "reproducible research": [
+   "data-science"
+  ],
+  "scalable architecture": [
+   "scalability"
+  ],
+  "hardware lifecycle": [
+   "infrastructure"
+  ],
+  "infrastructure economics": [
+   "cloud"
+  ],
+  "private data center": [
+   "infrastructure"
+  ],
+  "public cloud": [
+   "cloud"
+  ],
+  "factorization machines": [
+   "machine-learning"
+  ],
+  "feature engineering": [
+   "machine-learning"
+  ],
+  "production ml": [
+   "mlops"
+  ],
+  "recommender systems": [
+   "machine-learning"
+  ],
+  "developers": [],
+  "estimation": [
+   "agile"
+  ],
+  "team scaling": [
+   "engineering-management"
+  ],
+  "tech radar": [
+   "architecture"
+  ],
+  "react hooks": [
+   "frontend"
+  ],
+  "vscode": [
+   "developer-experience"
+  ],
+  "form validation": [
+   "frontend"
+  ],
+  "on call": [
+   "debugging"
+  ],
+  "production debugging": [
+   "debugging"
+  ],
+  "dotnet": [],
+  "malware": [
+   "security"
+  ],
+  "supply chain security": [
+   "security"
+  ],
+  "design systems": [
+   "ux-design"
+  ],
+  "ui components": [
+   "frontend"
+  ],
+  "visual testing": [
+   "testing"
+  ],
+  "data-driven products": [
+   "product-management"
+  ],
+  "organizational culture": [
+   "engineering-culture"
+  ],
+  "accessibility": [
+   "ux-design"
+  ],
+  "aria": [
+   "frontend"
+  ],
+  "html semantics": [
+   "frontend"
+  ],
+  "screen readers": [
+   "ux-design"
+  ],
+  "ux": [
+   "ux-design"
+  ],
+  "asynchronous programming": [
+   "functional-programming"
+  ],
+  "functional reactive programming": [
+   "functional-programming"
+  ],
+  "team structure": [
+   "engineering-management"
+  ],
+  "bundling": [
+   "frontend"
+  ],
+  "code splitting": [
+   "frontend",
+   "performance"
+  ],
+  "frontend infrastructure": [
+   "frontend",
+   "developer-experience"
+  ],
+  "testing environments": [
+   "testing",
+   "devops"
+  ],
+  "etl": [
+   "data-engineering",
+   "databases"
+  ],
+  "network effects": [
+   "product-management",
+   "startups"
+  ],
+  "social networks": [
+   "product-management",
+   "startups"
+  ],
+  "gpu management": [
+   "infrastructure",
+   "performance"
+  ],
+  "healthcare technology": [
+   "product-management"
+  ],
+  "machine learning ops": [
+   "mlops",
+   "machine-learning"
+  ],
+  "hardware optimization": [
+   "performance",
+   "infrastructure"
+  ],
+  "microarchitecture": [
+   "performance",
+   "infrastructure"
+  ],
+  "gdpr": [
+   "security",
+   "data-science"
+  ],
+  "graphics": [
+   "game-development",
+   "frontend"
+  ],
+  "mathematics": [
+   "algorithms"
+  ],
+  "procedural generation": [
+   "game-development",
+   "algorithms"
+  ],
+  "employability": [
+   "career-growth",
+   "soft-skills"
+  ],
+  "work life balance": [
+   "productivity",
+   "engineering-culture"
+  ],
+  "algorithmic bias": [
+   "machine-learning"
+  ],
+  "social media": [
+   "product-management"
+  ],
+  "team leadership": [
+   "engineering-management",
+   "engineering-culture"
+  ],
+  "career choices": [
+   "career-growth"
+  ],
+  "professional development": [
+   "career-growth",
+   "productivity"
+  ],
+  "implementation": [
+   "software-engineering"
+  ],
+  "research papers": [
+   "machine-learning"
+  ],
+  "ai monitoring": [
+   "mlops",
+   "debugging"
+  ],
+  "data drift": [
+   "mlops",
+   "data-science"
+  ],
+  "machine learning in production": [
+   "mlops",
+   "machine-learning"
+  ],
+  "model performance": [
+   "mlops",
+   "machine-learning"
+  ],
+  "developer anxiety": [
+   "productivity",
+   "soft-skills"
+  ],
+  "mindset": [
+   "productivity",
+   "soft-skills"
+  ],
+  "command line": [
+   "productivity",
+   "developer-experience"
+  ],
+  "conference organization": [
+   "soft-skills"
+  ],
+  "podcasting": [
+   "soft-skills"
+  ],
+  "software engineering culture": [
+   "engineering-culture",
+   "software-engineering"
+  ],
+  "abstractions": [
+   "software-engineering",
+   "architecture"
+  ],
+  "multi tenancy": [
+   "architecture",
+   "scalability"
+  ],
+  "staging environment": [
+   "devops",
+   "testing"
+  ],
+  "explainable ai": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "feature importance": [
+   "machine-learning",
+   "data-science"
+  ],
+  "model interpretability": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "domain-driven design": [
+   "software-engineering",
+   "architecture"
+  ],
+  "embeddings": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "reproducibility": [
+   "data-science",
+   "mlops"
+  ],
+  "active learning": [
+   "machine-learning",
+   "data-science"
+  ],
+  "bot detection": [
+   "security",
+   "machine-learning"
+  ],
+  "data labeling": [
+   "data-science",
+   "mlops"
+  ],
+  "semi-supervised learning": [
+   "machine-learning",
+   "data-science"
+  ],
+  "weak supervision": [
+   "machine-learning",
+   "data-science"
+  ],
+  "clustering": [
+   "data-science",
+   "machine-learning"
+  ],
+  "browser extensions": [
+   "frontend",
+   "javascript"
+  ],
+  "chrome": [
+   "frontend"
+  ],
+  "mental models": [
+   "productivity",
+   "software-engineering"
+  ],
+  "javascript engine": [
+   "javascript",
+   "performance"
+  ],
+  "mobile architecture": [
+   "mobile-development",
+   "architecture"
+  ],
+  "conference introduction": [
+   "soft-skills"
+  ],
+  "data sharing": [
+   "data-science",
+   "databases"
+  ],
+  "announcements": [],
+  "conference opening": [],
+  "runtimes": [
+   "javascript",
+   "performance"
+  ],
+  "component driven development": [
+   "frontend",
+   "ux-design"
+  ],
+  "design system": [
+   "ux-design",
+   "frontend"
+  ],
+  "developer workflow": [
+   "developer-experience",
+   "productivity"
+  ],
+  "frontend testing": [
+   "testing",
+   "frontend"
+  ],
+  "storybook": [
+   "frontend",
+   "developer-experience"
+  ],
+  "language models": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "text generation": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "transformers": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "computer graphics": [
+   "game-development",
+   "frontend"
+  ],
+  "desktop development": [
+   "software-engineering"
+  ],
+  "human in the loop": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "shaders": [
+   "game-development",
+   "frontend"
+  ],
+  "startup entrepreneurship": [
+   "startups",
+   "product-management"
+  ],
+  "introverts": [
+   "soft-skills",
+   "career-growth"
+  ],
+  "co-founder": [
+   "startups",
+   "engineering-management"
+  ],
+  "market validation": [
+   "product-management",
+   "startups"
+  ],
+  "startup ideation": [
+   "startups",
+   "product-management"
+  ],
+  "business continuity": [
+   "architecture",
+   "cloud"
+  ],
+  "crisis management": [
+   "engineering-management",
+   "security"
+  ],
+  "layoffs": [
+   "engineering-management",
+   "startups"
+  ],
+  "sagas": [
+   "distributed-systems",
+   "microservices"
+  ],
+  "developer onboarding": [
+   "developer-experience",
+   "engineering-culture"
+  ],
+  "team appreciation": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "recovery-oriented computing": [
+   "distributed-systems",
+   "architecture"
+  ],
+  "software aging": [
+   "technical-debt",
+   "software-engineering"
+  ],
+  "peer-to-peer": [
+   "distributed-systems",
+   "networking"
+  ],
+  "video streaming": [
+   "networking",
+   "scalability"
+  ],
+  "webrtc": [
+   "networking",
+   "frontend"
+  ],
+  "browser architecture": [
+   "frontend",
+   "performance"
+  ],
+  "frontend performance": [
+   "frontend",
+   "performance"
+  ],
+  "ide development": [
+   "developer-experience",
+   "productivity"
+  ],
+  "language server protocol": [
+   "developer-experience",
+   "software-engineering"
+  ],
+  "css": [
+   "frontend",
+   "ux-design"
+  ],
+  "ecmascript": [
+   "javascript",
+   "software-engineering"
+  ],
+  "gpu programming": [
+   "performance",
+   "game-development"
+  ],
+  "hardware acceleration": [
+   "performance",
+   "infrastructure"
+  ],
+  "parallel computing": [
+   "distributed-systems",
+   "performance"
+  ],
+  "3d graphics": [
+   "game-development",
+   "frontend"
+  ],
+  "sensors": [
+   "iot"
+  ],
+  "framework agnostic": [
+   "software-engineering",
+   "frontend"
+  ],
+  "web components": [
+   "frontend",
+   "javascript"
+  ],
+  "library design": [
+   "software-engineering",
+   "architecture"
+  ],
+  "data governance": [
+   "data-science",
+   "databases"
+  ],
+  "data mesh": [
+   "data-engineering",
+   "architecture"
+  ],
+  "bytecode": [
+   "performance",
+   "java"
+  ],
+  "instrumentation": [
+   "debugging",
+   "performance"
+  ],
+  "data lakes": [
+   "data-engineering",
+   "databases"
+  ],
+  "storage systems": [
+   "databases",
+   "infrastructure"
+  ],
+  "senior engineer": [
+   "career-growth",
+   "software-engineering"
+  ],
+  "board of directors": [
+   "engineering-management",
+   "startups"
+  ],
+  "startup funding": [
+   "startups",
+   "product-management"
+  ],
+  "valuation": [
+   "startups",
+   "product-management"
+  ],
+  "commonjs": [
+   "javascript",
+   "software-engineering"
+  ],
+  "esm": [
+   "javascript",
+   "software-engineering"
+  ],
+  "standardization": [
+   "software-engineering",
+   "architecture"
+  ],
+  "coupling": [
+   "software-engineering",
+   "architecture"
+  ],
+  "unix philosophy": [
+   "software-engineering",
+   "infrastructure"
+  ],
+  "cpu cache": [
+   "performance",
+   "infrastructure"
+  ],
+  "stack and heap": [
+   "performance",
+   "software-engineering"
+  ],
+  "ad tech": [
+   "product-management",
+   "data-science"
+  ],
+  "growth marketing": [
+   "product-management",
+   "startups"
+  ],
+  "distributed tracing": [
+   "debugging",
+   "distributed-systems"
+  ],
+  "application security": [
+   "security",
+   "software-engineering"
+  ],
+  "cloud security": [
+   "security",
+   "cloud"
+  ],
+  "vpn": [
+   "security",
+   "networking"
+  ],
+  "zero trust": [
+   "security",
+   "networking"
+  ],
+  "censorship": [
+   "security",
+   "networking"
+  ],
+  "encryption": [
+   "security"
+  ],
+  "https": [
+   "security",
+   "networking"
+  ],
+  "security best practices": [
+   "security",
+   "software-engineering"
+  ],
+  "knowledge distillation": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "model compression": [
+   "machine-learning",
+   "performance"
+  ],
+  "data quality": [
+   "data-science",
+   "data-engineering"
+  ],
+  "model training": [
+   "machine-learning",
+   "mlops"
+  ],
+  "r&d management": [
+   "engineering-management",
+   "product-management"
+  ],
+  "failure management": [
+   "distributed-systems",
+   "debugging"
+  ],
+  "women in tech": [
+   "engineering-culture",
+   "career-growth"
+  ],
+  "jupyter notebook": [
+   "python",
+   "data-science"
+  ],
+  "mentoring": [
+   "career-growth",
+   "engineering-management"
+  ],
+  "staff engineer": [
+   "career-growth",
+   "architecture"
+  ],
+  "guilds": [
+   "engineering-culture",
+   "agile"
+  ],
+  "assembly": [
+   "performance",
+   "software-engineering"
+  ],
+  "history": [],
+  "data": [
+   "data-science",
+   "databases"
+  ],
+  "reflection": [
+   "software-engineering",
+   "javascript"
+  ],
+  "bottom-up culture": [
+   "engineering-culture",
+   "startups"
+  ],
+  "workplace wellness": [
+   "productivity",
+   "engineering-culture"
+  ],
+  "cto": [
+   "engineering-management",
+   "architecture"
+  ],
+  "product led growth": [
+   "product-management",
+   "startups"
+  ],
+  "user acquisition": [
+   "product-management",
+   "startups"
+  ],
+  "ocr": [
+   "machine-learning"
+  ],
+  "community tech": [
+   "open-source",
+   "engineering-culture"
+  ],
+  "gis": [
+   "data-science"
+  ],
+  "spatial data": [
+   "data-science",
+   "databases"
+  ],
+  "urban planning": [],
+  "causal inference": [
+   "data-science",
+   "machine-learning"
+  ],
+  "e-commerce": [
+   "product-management",
+   "startups"
+  ],
+  "uplift modeling": [
+   "machine-learning",
+   "data-science"
+  ],
+  "bug hunting": [
+   "debugging",
+   "testing"
+  ],
+  "property-based testing": [
+   "testing",
+   "software-engineering"
+  ],
+  "low code": [
+   "product-management",
+   "software-engineering"
+  ],
+  "visual programming": [
+   "software-engineering",
+   "ux-design"
+  ],
+  "api security": [
+   "security",
+   "microservices"
+  ],
+  "http proxy": [
+   "networking",
+   "infrastructure"
+  ],
+  "api": [
+   "microservices",
+   "software-engineering"
+  ],
+  "animation": [
+   "frontend",
+   "ux-design"
+  ],
+  "preprocessing": [
+   "data-science",
+   "machine-learning"
+  ],
+  "d3.js": [
+   "frontend",
+   "data-science"
+  ],
+  "webgl": [
+   "frontend",
+   "game-development"
+  ],
+  "sponsors": [
+   "open-source"
+  ],
+  "content management": [
+   "software-engineering"
+  ],
+  "parsers": [
+   "software-engineering",
+   "algorithms"
+  ],
+  "source code ai": [
+   "generative-ai",
+   "software-engineering"
+  ],
+  "product analytics": [
+   "product-management",
+   "data-science"
+  ],
+  "routing": [
+   "networking",
+   "frontend"
+  ],
+  "sequential models": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "transportation": [],
+  "audio processing": [
+   "performance",
+   "machine-learning"
+  ],
+  "music recommendation": [
+   "machine-learning",
+   "data-science"
+  ],
+  "hooks": [
+   "frontend",
+   "javascript"
+  ],
+  "sound synthesis": [],
+  "web audio api": [
+   "frontend",
+   "javascript"
+  ],
+  "content strategy": [
+   "product-management"
+  ],
+  "cli design": [
+   "developer-experience",
+   "software-engineering"
+  ],
+  "product mindset": [
+   "product-management",
+   "software-engineering"
+  ],
+  "b-tree": [
+   "databases",
+   "algorithms"
+  ],
+  "disk i/o": [
+   "databases",
+   "performance"
+  ],
+  "lsm-tree": [
+   "databases",
+   "performance"
+  ],
+  "storage engines": [
+   "databases",
+   "infrastructure"
+  ],
+  "api reverse engineering": [
+   "security",
+   "software-engineering"
+  ],
+  "side project": [
+   "productivity",
+   "startups"
+  ],
+  "psychological safety": [
+   "engineering-culture",
+   "soft-skills"
+  ],
+  "compression": [
+   "performance",
+   "algorithms"
+  ],
+  "encoding": [
+   "performance",
+   "algorithms"
+  ],
+  "generative art": [
+   "frontend",
+   "generative-ai"
+  ],
+  "html": [
+   "frontend"
+  ],
+  "web3": [
+   "distributed-systems",
+   "security"
+  ],
+  "lifecycle management": [
+   "software-engineering",
+   "architecture"
+  ],
+  "processes": [
+   "agile",
+   "engineering-management"
+  ],
+  "data consistency": [
+   "databases",
+   "distributed-systems"
+  ],
+  "message queues": [
+   "distributed-systems",
+   "microservices"
+  ],
+  "software engineering best practices": [
+   "software-engineering"
+  ],
+  "cloud": [
+   "cloud",
+   "infrastructure"
+  ],
+  "production stability": [
+   "debugging",
+   "devops"
+  ],
+  "hardware-software co-design": [
+   "infrastructure",
+   "performance"
+  ],
+  "quantum computing": [
+   "algorithms"
+  ],
+  "dx": [
+   "developer-experience",
+   "productivity"
+  ],
+  "community organizing": [
+   "open-source",
+   "engineering-culture"
+  ],
+  "environment": [
+   "devops"
+  ],
+  "geocoding": [
+   "data-science"
+  ],
+  "web scraping": [
+   "python",
+   "data-science"
+  ],
+  "esp32": [
+   "iot"
+  ],
+  "home automation": [
+   "iot"
+  ],
+  "smart home": [
+   "iot"
+  ],
+  "corporate culture": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "schema migration": [
+   "databases"
+  ],
+  "bluetooth": [
+   "iot",
+   "networking"
+  ],
+  "network protocols": [
+   "networking",
+   "distributed-systems"
+  ],
+  "radio frequencies": [
+   "iot",
+   "networking"
+  ],
+  "wifi jamming": [
+   "security",
+   "networking"
+  ],
+  "wireless security": [
+   "security",
+   "networking"
+  ],
+  "access control": [
+   "security",
+   "architecture"
+  ],
+  "security architecture": [
+   "security",
+   "architecture"
+  ],
+  "video security": [
+   "security",
+   "networking"
+  ],
+  "technical skills": [
+   "career-growth",
+   "software-engineering"
+  ],
+  "cognitive load": [
+   "developer-experience",
+   "architecture"
+  ],
+  "note taking": [
+   "productivity"
+  ],
+  "second brain": [
+   "productivity"
+  ],
+  "design": [
+   "ux-design",
+   "product-management"
+  ],
+  "human vision": [
+   "machine-learning",
+   "ux-design"
+  ],
+  "math": [
+   "algorithms"
+  ],
+  "printing": [],
+  "workplace": [
+   "engineering-culture",
+   "engineering-management"
+  ],
+  "system resilience": [
+   "distributed-systems",
+   "architecture"
+  ],
+  "antifragility": [
+   "architecture",
+   "distributed-systems"
+  ],
+  "employer branding": [
+   "engineering-culture",
+   "startups"
+  ],
+  "data labelling": [
+   "data-science",
+   "mlops"
+  ],
+  "3d reconstruction": [
+   "machine-learning"
+  ],
+  "ai development": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "medical imaging": [
+   "machine-learning"
+  ],
+  "synthetic data": [
+   "machine-learning",
+   "data-science"
+  ],
+  "credit scoring": [
+   "data-science",
+   "machine-learning"
+  ],
+  "fintech": [
+   "product-management",
+   "startups"
+  ],
+  "model explainability": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "tabular data": [
+   "data-science",
+   "machine-learning"
+  ],
+  "anti-patterns": [
+   "software-engineering",
+   "architecture"
+  ],
+  "diversity and inclusion": [
+   "engineering-culture",
+   "career-growth"
+  ],
+  "gender gap": [
+   "engineering-culture",
+   "career-growth"
+  ],
+  "unconscious bias": [
+   "engineering-culture",
+   "soft-skills"
+  ],
+  "domain experts": [
+   "product-management",
+   "software-engineering"
+  ],
+  "model evaluation": [
+   "machine-learning",
+   "mlops"
+  ],
+  "precision and recall": [
+   "machine-learning",
+   "data-science"
+  ],
+  "interdisciplinary": [],
+  "career health": [
+   "career-growth",
+   "productivity"
+  ],
+  "ergonomics": [
+   "productivity"
+  ],
+  "arduino": [
+   "iot"
+  ],
+  "pcb design": [
+   "iot"
+  ],
+  "fpga": [
+   "performance"
+  ],
+  "hardware design": [
+   "infrastructure"
+  ],
+  "retro computing": [],
+  "introduction": [],
+  "green energy": [],
+  "lean management": [
+   "agile",
+   "engineering-management"
+  ],
+  "data leaks": [
+   "security",
+   "data-science"
+  ],
+  "secure coding": [
+   "security",
+   "software-engineering"
+  ],
+  "vulnerability disclosure": [
+   "security",
+   "software-engineering"
+  ],
+  "database partitioning": [
+   "databases",
+   "scalability"
+  ],
+  "high throughput": [
+   "scalability",
+   "distributed-systems"
+  ],
+  "system evolution": [
+   "architecture",
+   "technical-debt"
+  ],
+  "llm": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "malware detection": [
+   "security",
+   "machine-learning"
+  ],
+  "prompt engineering": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "source code security": [
+   "security",
+   "software-engineering"
+  ],
+  "ai security": [
+   "security",
+   "machine-learning"
+  ],
+  "code analysis": [
+   "software-engineering",
+   "debugging"
+  ],
+  "parser": [
+   "software-engineering",
+   "algorithms"
+  ],
+  "shape up": [
+   "agile",
+   "product-management"
+  ],
+  "browser features": [
+   "frontend"
+  ],
+  "progressive web apps": [
+   "frontend",
+   "mobile-development"
+  ],
+  "impostor syndrome": [
+   "career-growth",
+   "soft-skills"
+  ],
+  "interview preparation": [
+   "career-growth",
+   "algorithms"
+  ],
+  "controlnet": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "generative ai": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "image generation": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "stable diffusion": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "video generation": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "healthcare tech": [
+   "product-management",
+   "startups"
+  ],
+  "migrations": [
+   "databases",
+   "software-engineering"
+  ],
+  "postgres": [
+   "databases"
+  ],
+  "ux research": [
+   "ux-design",
+   "product-management"
+  ],
+  "arm architecture": [
+   "infrastructure",
+   "performance"
+  ],
+  "business impact": [
+   "product-management",
+   "engineering-management"
+  ],
+  "individual contributor": [
+   "career-growth",
+   "software-engineering"
+  ],
+  "bundle size": [
+   "frontend",
+   "performance"
+  ],
+  "javascript optimization": [
+   "javascript",
+   "performance"
+  ],
+  "data reliability": [
+   "data-engineering",
+   "databases"
+  ],
+  "data version control": [
+   "data-science",
+   "mlops"
+  ],
+  "ui design": [
+   "ux-design",
+   "frontend"
+  ],
+  "ui testing": [
+   "frontend",
+   "testing"
+  ],
+  "computational creativity": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "llm limitations": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "management debt": [
+   "technical-debt",
+   "engineering-management"
+  ],
+  "ai hype": [
+   "generative-ai"
+  ],
+  "graceful degradation": [
+   "scalability"
+  ],
+  "throttling": [
+   "scalability",
+   "performance"
+  ],
+  "css flexbox": [
+   "frontend"
+  ],
+  "figma": [
+   "ux-design"
+  ],
+  "content scaling": [
+   "scalability"
+  ],
+  "user generated content": [],
+  "creative coding": [
+   "game-development"
+  ],
+  "state machine": [
+   "algorithms"
+  ],
+  "developer wellness": [
+   "productivity",
+   "soft-skills"
+  ],
+  "delegation": [
+   "engineering-management"
+  ],
+  "parenting": [],
+  "error correction": [
+   "debugging"
+  ],
+  "cli": [
+   "productivity",
+   "developer-experience"
+  ],
+  "fun": [],
+  "webhooks": [
+   "networking"
+  ],
+  "chip design": [
+   "iot"
+  ],
+  "hardware verification": [
+   "testing"
+  ],
+  "combinatorial testing": [
+   "testing"
+  ],
+  "model-based testing": [
+   "testing"
+  ],
+  "home network": [
+   "networking"
+  ],
+  "iot security": [
+   "security",
+   "iot"
+  ],
+  "network scanning": [
+   "security",
+   "networking"
+  ],
+  "penetration testing": [
+   "security"
+  ],
+  "architecture decisions": [
+   "architecture"
+  ],
+  "kubernetes migration": [
+   "infrastructure",
+   "devops"
+  ],
+  "future of coding": [
+   "software-engineering"
+  ],
+  "software history": [],
+  "data extraction": [
+   "data-engineering"
+  ],
+  "cloud native": [
+   "cloud",
+   "infrastructure"
+  ],
+  "operators": [
+   "infrastructure"
+  ],
+  "iso committee": [],
+  "language evolution": [
+   "software-engineering"
+  ],
+  "ide plugins": [
+   "developer-experience",
+   "productivity"
+  ],
+  "build optimization": [
+   "performance",
+   "devops"
+  ],
+  "browser storage": [
+   "frontend"
+  ],
+  "indexeddb": [
+   "databases",
+   "frontend"
+  ],
+  "localstorage": [
+   "frontend"
+  ],
+  "incentives": [
+   "product-management"
+  ],
+  "tech leadership": [
+   "engineering-management"
+  ],
+  "data validation": [
+   "software-engineering"
+  ],
+  "machine learning testing": [
+   "machine-learning",
+   "testing"
+  ],
+  "model reliability": [
+   "machine-learning",
+   "mlops"
+  ],
+  "ai limitations": [
+   "generative-ai"
+  ],
+  "impact": [
+   "product-management"
+  ],
+  "independence": [],
+  "seniority": [
+   "career-growth"
+  ],
+  "consensus": [
+   "distributed-systems"
+  ],
+  "paxos": [
+   "distributed-systems"
+  ],
+  "chatbot": [
+   "generative-ai"
+  ],
+  "empathy": [
+   "soft-skills",
+   "engineering-culture"
+  ],
+  "historical preservation": [],
+  "kernel": [
+   "performance"
+  ],
+  "low level": [
+   "performance"
+  ],
+  "diy": [],
+  "hobby projects": [],
+  "canvas": [
+   "frontend",
+   "game-development"
+  ],
+  "css houdini": [
+   "frontend"
+  ],
+  "cssom": [
+   "frontend"
+  ],
+  "ai agents": [
+   "generative-ai"
+  ],
+  "llm cost optimization": [
+   "generative-ai",
+   "performance"
+  ],
+  "model cascading": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "semantic caching": [
+   "scalability",
+   "databases"
+  ],
+  "emergency response": [
+   "debugging"
+  ],
+  "non-profit": [],
+  "safety": [
+   "security"
+  ],
+  "adversarial machine learning": [
+   "machine-learning",
+   "security"
+  ],
+  "multimodal ai": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "prompt injection": [
+   "generative-ai",
+   "security"
+  ],
+  "red teaming": [
+   "security"
+  ],
+  "security guardrails": [
+   "security",
+   "generative-ai"
+  ],
+  "physics simulation": [
+   "game-development"
+  ],
+  "scaling laws": [
+   "machine-learning",
+   "scalability"
+  ],
+  "geometry": [],
+  "svg": [
+   "frontend"
+  ],
+  "vector graphics": [
+   "frontend"
+  ],
+  "healthcare data": [
+   "data-science"
+  ],
+  "llm fine-tuning": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "lora": [
+   "generative-ai"
+  ],
+  "model quantization": [
+   "machine-learning",
+   "performance"
+  ],
+  "telemetry": [
+   "debugging"
+  ],
+  "early feedback": [
+   "agile"
+  ],
+  "persona development": [
+   "product-management",
+   "ux-design"
+  ],
+  "agentic ai": [
+   "generative-ai"
+  ],
+  "fine-tuning": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "rag": [
+   "generative-ai"
+  ],
+  "ai coding": [
+   "generative-ai"
+  ],
+  "development practices": [
+   "software-engineering"
+  ],
+  "software security": [
+   "security"
+  ],
+  "ai infrastructure": [
+   "mlops",
+   "infrastructure"
+  ],
+  "cross-platform": [
+   "mobile-development"
+  ],
+  "tool adoption": [
+   "developer-experience"
+  ],
+  "workflow optimization": [
+   "productivity",
+   "developer-experience"
+  ],
+  "self-improvement": [
+   "career-growth",
+   "productivity"
+  ],
+  "ai in software development": [
+   "generative-ai",
+   "software-engineering"
+  ],
+  "dora metrics": [
+   "devops",
+   "engineering-management"
+  ],
+  "internal developer platforms": [
+   "developer-experience",
+   "infrastructure"
+  ],
+  "frontend monitoring": [
+   "frontend",
+   "debugging"
+  ],
+  "performance metrics": [
+   "performance",
+   "debugging"
+  ],
+  "classification": [
+   "machine-learning"
+  ],
+  "supervised learning": [
+   "machine-learning"
+  ],
+  "information retrieval": [
+   "machine-learning"
+  ],
+  "reranking": [
+   "machine-learning"
+  ],
+  "search": [
+   "databases"
+  ],
+  "vector search": [
+   "databases",
+   "machine-learning"
+  ],
+  "error analysis": [
+   "debugging",
+   "testing"
+  ],
+  "llm as a judge": [
+   "generative-ai",
+   "testing"
+  ],
+  "llm evaluation": [
+   "generative-ai",
+   "testing"
+  ],
+  "production readiness": [
+   "devops",
+   "mlops"
+  ],
+  "ai coding tools": [
+   "generative-ai",
+   "developer-experience"
+  ],
+  "product engineering": [
+   "software-engineering",
+   "product-management"
+  ],
+  "computer history": [],
+  "digital archives": [],
+  "hardware restoration": [],
+  "preservation": [],
+  "process improvement": [
+   "agile"
+  ],
+  "datetime": [],
+  "software bugs": [
+   "debugging"
+  ],
+  "time zones": [],
+  "storage architecture": [
+   "architecture",
+   "databases"
+  ],
+  "community collaboration": [
+   "open-source",
+   "engineering-culture"
+  ],
+  "mobile security": [
+   "mobile-development",
+   "security"
+  ],
+  "network sniffing": [
+   "networking",
+   "security"
+  ],
+  "protocol buffers": [
+   "microservices",
+   "distributed-systems"
+  ],
+  "adaptability": [
+   "career-growth"
+  ],
+  "tech industry trends": [],
+  "kpi tracking": [
+   "product-management"
+  ],
+  "trend analysis": [
+   "data-science"
+  ],
+  "ai adoption": [
+   "generative-ai"
+  ],
+  "engineering best practices": [
+   "software-engineering"
+  ],
+  "generative ui": [
+   "generative-ai",
+   "frontend"
+  ],
+  "json schema": [],
+  "mcp": [],
+  "zod": [
+   "javascript"
+  ],
+  "adversarial attacks": [
+   "security"
+  ],
+  "ai safety": [
+   "generative-ai",
+   "security"
+  ],
+  "image classification": [
+   "machine-learning"
+  ],
+  "machine learning security": [
+   "machine-learning",
+   "security"
+  ],
+  "cms": [],
+  "next.js": [
+   "frontend",
+   "javascript"
+  ],
+  "visual regression testing": [
+   "testing",
+   "frontend"
+  ],
+  "foundation models": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "queueing theory": [
+   "distributed-systems"
+  ],
+  "retries": [
+   "distributed-systems"
+  ],
+  "timeouts": [
+   "distributed-systems"
+  ],
+  "fundamentals": [
+   "software-engineering"
+  ],
+  "kids in tech": [],
+  "workshops": [],
+  "engineering challenges": [
+   "software-engineering"
+  ],
+  "system integration": [
+   "architecture",
+   "microservices"
+  ],
+  "abuse prevention": [
+   "security"
+  ],
+  "backend services": [
+   "architecture",
+   "python"
+  ],
+  "llm security": [
+   "generative-ai",
+   "security"
+  ],
+  "trust and safety": [
+   "security"
+  ],
+  "genealogy": [],
+  "conversational ai": [
+   "generative-ai"
+  ],
+  "dataset": [
+   "data-science"
+  ],
+  "cyber security": [
+   "security"
+  ],
+  "threat intelligence": [
+   "security"
+  ],
+  "protocol design": [
+   "networking",
+   "distributed-systems"
+  ],
+  "ui/ux": [
+   "ux-design",
+   "frontend"
+  ],
+  "data access layer": [
+   "databases",
+   "architecture"
+  ],
+  "community project": [
+   "open-source"
+  ],
+  "dataset creation": [
+   "data-science",
+   "machine-learning"
+  ],
+  "hebrew language": [],
+  "speech recognition": [
+   "machine-learning"
+  ]
+ }
+}

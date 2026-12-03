@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker shares a personal journey of transitioning from a corporate programmer to a technical co-founder and CTO of a startup. The talk explores how technical and managerial roles evolve over time, highlighting the realization that initial aversions to management can change as career experiences accumulate. The audience learns how to navigate technical gaps, develop soft skills, and embrace continuous personal growth in a startup environment.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker transitioned from a standard programmer to a CTO and co-founder of a startup building AI tools for HR."
+  },
+  {
+   "sec": 78,
+   "point": "Facing early growth and a lack of management experience, the speaker initially chose to hire a dedicated manager to focus purely on architecture."
+  },
+  {
+   "sec": 139,
+   "point": "After attempts to have others lead the data science team failed, the speaker reassessed and took back the management role."
+  },
+  {
+   "sec": 200,
+   "point": "The speaker realized that personal resistance to management in the past does not mean it is the wrong path for the present."
+  },
+  {
+   "sec": 270,
+   "point": "Career experiences build a growing potential that extends far beyond just writing code, encompassing business and human dynamics."
+  }
+ ],
+ "takeaways": [
+  "Willingness to manage and lead can evolve over time based on changing circumstances and acquired responsibilities.",
+  "Address technical gaps by hiring strong professionals who can teach both you and the team.",
+  "Soft skills and leadership capabilities can be learned and developed incrementally, much like technical skills."
+ ],
+ "tags": [
+  "career growth",
+  "cto",
+  "leadership",
+  "management",
+  "soft skills",
+  "startup"
+ ],
+ "technologies": [
+  "Git",
+  "Docker"
+ ],
+ "questions": [
+  "How do I decide whether to transition from a technical contributor role to a management role in a startup?",
+  "How can a technical co-founder manage knowledge gaps in areas where they are not experts?",
+  "What strategies can help developers successfully learn and improve their soft skills?"
+ ],
+ "id": "2021/47-6QMzUnQ-3yw",
+ "year": 2021,
+ "title": "My Personal Technical co-founder Story - What's my Job Here?",
+ "speaker": "Amichai Schreiber",
+ "youtube": "https://www.youtube.com/watch?v=6QMzUnQ-3yw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00105
+}

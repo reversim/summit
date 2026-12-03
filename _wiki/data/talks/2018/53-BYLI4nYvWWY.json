@@ -1,0 +1,61 @@
+{
+ "summary": "The speaker discusses why software and product teams should not be afraid to deprecate and remove features from their products. Using a personal anecdote about removing a buggy undo button, alongside examples from Twitter, Quora, and Apple, the speaker explains the value of reducing complexity and aligning with product strategy. The talk outlines key reasons for feature removal and provides a practical framework for how to execute it successfully. Audiences learn how data-driven decisions and transparent communication can turn feature deprecation into a win for the product.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the difficulty of saying goodbye to features and shares an example of removing a buggy undo button that caused daily infrastructure issues."
+  },
+  {
+   "sec": 76,
+   "point": "By analyzing usage data and finding that only ten percent of users regularly used the feature, product and engineering decided to remove it and communicate openly with customers."
+  },
+  {
+   "sec": 137,
+   "point": "The first major reason to remove a feature is low usage, while the second is reducing unnecessary complexity, as demonstrated by Twitter reducing its startup features on mobile."
+  },
+  {
+   "sec": 137,
+   "point": "A third reason for feature removal is a mismatch with product strategy, illustrated by Quora removing a direct messaging feature that contradicted its public sharing goals."
+  },
+  {
+   "sec": 204,
+   "point": "The first rule of thumb for feature deprecation is close collaboration between product and engineering to plan the removal."
+  },
+  {
+   "sec": 204,
+   "point": "The second and third rules of thumb are relying on usage data and maintaining total transparency with customers."
+  },
+  {
+   "sec": 266,
+   "point": "The fourth rule of thumb is to offer something in return when removing a feature, similar to how Apple handled the removal of the headphone jack."
+  }
+ ],
+ "takeaways": [
+  "Base feature removal decisions on usage data and product strategy rather than emotional attachment.",
+  "Collaborate closely between product and engineering teams when planning to deprecate features.",
+  "Communicate transparently with users about why a feature is being removed and offer alternatives when possible."
+ ],
+ "tags": [
+  "feature deprecation",
+  "product management",
+  "product strategy",
+  "software maintenance",
+  "user experience"
+ ],
+ "technologies": [],
+ "questions": [
+  "When should a product team decide to remove an existing feature?",
+  "How can a team handle the removal of a beloved feature without alienating users?",
+  "What factors should be considered when evaluating whether a feature adds unnecessary complexity?"
+ ],
+ "id": "2018/53-BYLI4nYvWWY",
+ "year": 2018,
+ "title": "Feature, we need to talk",
+ "speaker": "Gil Vind",
+ "youtube": "https://www.youtube.com/watch?v=BYLI4nYvWWY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00117
+}

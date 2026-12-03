@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the practical application of streaming algorithms to solve heavy data scaling challenges in real-world systems. The speaker explains how to bypass memory limitations and expensive disk operations by trading absolute accuracy for probabilistic solutions. Through a case study, the audience learns how to implement the HyperLogLog algorithm via a custom plugin to drastically reduce query times from minutes to milliseconds.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "Streaming algorithms process massive data streams sequentially with limited, finite memory without knowing the order of arrival."
+  },
+  {
+   "sec": 218,
+   "point": "Mathematically, calculating exact unique counts or cardinalities in a stream using limited memory is impossible."
+  },
+  {
+   "sec": 346,
+   "point": "By compromising on exactness, probabilistic algorithms like HyperLogLog can estimate unique counts within a very small margin of error."
+  },
+  {
+   "sec": 671,
+   "point": "A real-world analytics platform faced massive performance bottlenecks and slow query times over terabytes of distributed data."
+  },
+  {
+   "sec": 865,
+   "point": "Pre-aggregating data into fixed five-minute time batches successfully solved scaling issues for standard metrics like averages."
+  },
+  {
+   "sec": 992,
+   "point": "Calculating unique visitors across pre-aggregated time windows causes double counting errors, requiring streaming algorithm sketches instead."
+  },
+  {
+   "sec": 1185,
+   "point": "The team wrote a custom plugin to merge partial HyperLogLog states directly, dropping query execution time to half a second."
+  }
+ ],
+ "takeaways": [
+  "Consider probabilistic data structures when dealing with massive streams of data where exact counts are unnecessary.",
+  "Leverage pre-aggregation and sketch combining techniques to optimize slow distributed database queries.",
+  "Be mindful of garbage collection overhead when parsing input streams into memory-intensive data structures in Java."
+ ],
+ "tags": [
+  "big data",
+  "cardinality estimation",
+  "data aggregation",
+  "distributed systems",
+  "performance optimization",
+  "streaming algorithms"
+ ],
+ "technologies": [
+  "Elasticsearch",
+  "Cassandra",
+  "Java"
+ ],
+ "questions": [
+  "How can you calculate unique visitors across multiple pre-aggregated time intervals without double counting?",
+  "Why do traditional data structures like HashMaps fail for cardinality estimation in streaming environments?",
+  "How do distributed databases like Elasticsearch compute approximate unique counts under the hood?"
+ ],
+ "id": "2019/03-0HNr_cB8GEs",
+ "year": 2019,
+ "title": "Strike gold (and avoid drowning) with streaming algorithms",
+ "speaker": "Guy Smoilovsky",
+ "youtube": "https://www.youtube.com/watch?v=0HNr_cB8GEs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00203
+}

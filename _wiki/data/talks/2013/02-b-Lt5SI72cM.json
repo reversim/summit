@@ -1,0 +1,65 @@
+{
+ "summary": "This talk explores the challenges and best practices of caching in modern web applications. The speakers argue that relying on database caches or quick-fix strategies like cache-killers often masks architectural flaws rather than solving them. Instead, the audience learns to leverage browser caching, utilize content delivery networks effectively, and implement immutable assets with versioning in the file path.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 190,
+   "point": "Placing a cache module between the database and application server is often a symptom of architectural issues."
+  },
+  {
+   "sec": 311,
+   "point": "Modern web applications should focus on browser caching rather than overusing server-side caching layers."
+  },
+  {
+   "sec": 708,
+   "point": "HTTP headers such as max-age and cache-control directives like private versus public must be carefully configured."
+  },
+  {
+   "sec": 1028,
+   "point": "Treating all static assets and resources as immutable significantly improves application reliability and caching behavior."
+  },
+  {
+   "sec": 1348,
+   "point": "Using query-string cache-killers can lead to race conditions, proxy misbehavior, and cache poisoning."
+  },
+  {
+   "sec": 2056,
+   "point": "Versioning static files directly in the URL path is a robust solution to synchronization issues during deployments."
+  }
+ ],
+ "takeaways": [
+  "Rely on proper database design and primary key lookups instead of adding unnecessary cache layers.",
+  "Mark static assets as immutable and serve them with long expiration times.",
+  "Avoid query-string cache-busters and use versioning in the file path for reliable deployments.",
+  "Properly configure CDN and HTTP caching headers to prevent cache poisoning."
+ ],
+ "tags": [
+  "caching",
+  "cdn",
+  "frontend deployment",
+  "http headers",
+  "performance optimization",
+  "web architecture"
+ ],
+ "technologies": [
+  "MySQL",
+  "Node.js",
+  "Nginx",
+  "Akamai",
+  "CloudFront"
+ ],
+ "questions": [
+  "Where is the best place to implement caching in a modern web application stack?",
+  "Why are query-string cache-killers considered a bad practice?",
+  "How should static asset versioning be handled during continuous deployments?"
+ ],
+ "id": "2013/02-b-Lt5SI72cM",
+ "year": 2013,
+ "title": "I want to cache it. Now",
+ "speaker": "Dimitri Krassovski & Eugene Olshenbaum",
+ "youtube": "https://www.youtube.com/watch?v=b-Lt5SI72cM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00206
+}

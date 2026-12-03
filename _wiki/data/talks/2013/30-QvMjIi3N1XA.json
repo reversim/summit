@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the mathematical and analytical side of measuring and improving user happiness in software products. The speaker argues that the ultimate goal is not to make the service look cool, but to make the users feel awesome when they use it. By leveraging the Net Promoter Score (NPS) framework, product teams can quantify user sentiment and correlate it with product usage metrics. Ultimately, listeners learn how to implement feedback tools and run experiments to drive customer love and long-term engagement.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 140,
+   "point": "Product teams should be organized around key performance indicators rather than technical layers like backend or frontend."
+  },
+  {
+   "sec": 265,
+   "point": "The true goal of a service is not to make users think the company is cool, but to make the users feel awesome about themselves."
+  },
+  {
+   "sec": 519,
+   "point": "Net Promoter Score (NPS) is a simple metric calculated by asking users how likely they are to recommend the service on a scale of 0 to 10."
+  },
+  {
+   "sec": 707,
+   "point": "Analyzing user actions, such as performing tasks directly from email notifications, reveals that higher engagement correlates with better NPS."
+  },
+  {
+   "sec": 955,
+   "point": "Correlating activity metrics with NPS helps identify non-obvious user behaviors that drive satisfaction, such as the number of devices supported."
+  },
+  {
+   "sec": 1084,
+   "point": "Tools like Qualaroo and SurveyMonkey can be integrated inside the application and via email to collect concise NPS feedback without annoying users."
+  },
+  {
+   "sec": 1881,
+   "point": "NPS is a refinement tool that only works if the underlying product is already great; it cannot fix a fundamentally bad product."
+  }
+ ],
+ "takeaways": [
+  "Focus product efforts on making the user feel successful and awesome rather than boasting about the product's features.",
+  "Implement Net Promoter Score (NPS) surveys to establish a reliable metric for user happiness and satisfaction.",
+  "Combine quantitative NPS data with qualitative text feedback to uncover unexpected insights about how users experience your product."
+ ],
+ "tags": [
+  "analytics",
+  "customer satisfaction",
+  "feedback",
+  "metrics",
+  "product management",
+  "user experience"
+ ],
+ "technologies": [
+  "SurveyMonkey",
+  "Qualaroo",
+  "Email Vision",
+  "Facebook",
+  "Twitter"
+ ],
+ "questions": [
+  "How can software teams effectively measure user happiness and satisfaction?",
+  "What is Net Promoter Score (NPS) and how is it calculated?",
+  "How can in-app surveys be utilized without harming the user experience?"
+ ],
+ "id": "2013/30-QvMjIi3N1XA",
+ "year": 2013,
+ "title": "The Mathematical Side of User Happiness",
+ "speaker": "Roee Adler",
+ "youtube": "https://www.youtube.com/watch?v=QvMjIi3N1XA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00255
+}

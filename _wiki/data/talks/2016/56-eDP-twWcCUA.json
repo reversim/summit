@@ -1,0 +1,64 @@
+{
+ "summary": "This talk features a lighthearted session where multiple speakers share their most embarrassing professional mishaps and engineering failures. The stories range from massive code deletions that broke core functionality to configuration mistakes that caused severe network outages. Through these humorous confessions, the audience learns valuable lessons about production safety, humility, and the importance of reading documentation.",
+ "language": "he",
+ "talk_type": "session",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "The first speaker describes how upgrading a large virtualization product presented an opportunity to clean up years of legacy code."
+  },
+  {
+   "sec": 260,
+   "point": "The speaker bypassed standard code review practices by submitting a massive pull request that inadvertently removed critical fiber channel support."
+  },
+  {
+   "sec": 327,
+   "point": "The second speaker shares how blunt improvisation techniques in the workplace damaged professional relationships and career opportunities."
+  },
+  {
+   "sec": 522,
+   "point": "The third speaker recounts a chaotic military story involving a heavy tractor sinking deep into the sea during a landscaping competition."
+  },
+  {
+   "sec": 669,
+   "point": "The fourth speaker discusses an operations nightmare where a suspected network issue turned out to be a bandwidth limit exhaustion."
+  },
+  {
+   "sec": 881,
+   "point": "The final speaker explains how ignoring router documentation and misconfiguring a firewall locked the entire company out of its primary network."
+  }
+ ],
+ "takeaways": [
+  "Always read the documentation thoroughly before configuring networking equipment or firewalls.",
+  "Avoid making massive, monolithic code changes without rigorous review, even when cleaning up legacy code.",
+  "Keep emergency access methods, such as serial console connections, properly tested and functional."
+ ],
+ "tags": [
+  "career growth",
+  "devops",
+  "humor",
+  "legacy code",
+  "networking",
+  "postmortems"
+ ],
+ "technologies": [
+  "Kafka",
+  "AWS",
+  "Cisco",
+  "Juniper",
+  "Linux"
+ ],
+ "questions": [
+  "How can large-scale legacy code cleanup be managed safely without breaking critical production features?",
+  "What are the best practices for setting up firewall rules to prevent accidental lockouts?",
+  "How should operations teams systematically troubleshoot intermittent network and bandwidth anomalies?"
+ ],
+ "id": "2016/56-eDP-twWcCUA",
+ "year": 2016,
+ "title": "The Hall of Shame",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=eDP-twWcCUA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00148
+}

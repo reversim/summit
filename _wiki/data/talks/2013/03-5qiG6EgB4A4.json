@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares a humorous and candid retrospective of multiple startup failures, near-miss acquisitions, and unexpected successes throughout a career in software development. Through stories of ventures like FeedMe and the viral mobile game Pa, the speaker illustrates that failure is an inevitable and educational part of the entrepreneurial journey. The talk encourages developers and founders to embrace risk, build quickly, and act on their ideas immediately rather than waiting for the perfect moment. Ultimately, the audience learns that persistence through repeated setbacks is the key to eventual success.",
+ "language": "en",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 394,
+   "point": "The speaker introduces the overarching theme of the talk by admitting to a long history of startup failures and missed opportunities."
+  },
+  {
+   "sec": 518,
+   "point": "The first startup, FeedMe, started as a spontaneous food-sharing idea on Twitter and gained early traction before facing fierce competition."
+  },
+  {
+   "sec": 1061,
+   "point": "A previous startup, Nuconomy, suffered from prolonged acquisition negotiations that ultimately drained resources and fell through."
+  },
+  {
+   "sec": 1677,
+   "point": "Another promising multi-million dollar acquisition deal fell apart at the very last minute due to leadership changes at the acquiring company."
+  },
+  {
+   "sec": 1872,
+   "point": "During a game jam weekend, the team rapidly built Pa, a voice-activated mobile game developed in just a few hours."
+  },
+  {
+   "sec": 2007,
+   "point": "After launch, the game unexpectedly went viral in China despite being heavily pirated, turning piracy into an effective marketing tool."
+  },
+  {
+   "sec": 2411,
+   "point": "Drawing from past lessons, the speaker moved on to new ventures including educational tablet software and a software-based cellular provider."
+  },
+  {
+   "sec": 2411,
+   "point": "The speaker concludes that aspiring entrepreneurs should stop waiting for the future and start building their ideas right now."
+  }
+ ],
+ "takeaways": [
+  "Treat product piracy as potential marketing and reach rather than purely as a loss.",
+  "Do not drag out acquisition negotiations indefinitely while burning through your remaining runway.",
+  "Pursue your ideas immediately rather than waiting for ideal conditions that may never arrive."
+ ],
+ "tags": [
+  "acquisition",
+  "bootstrapping",
+  "entrepreneurship",
+  "failure",
+  "mobile games",
+  "startups"
+ ],
+ "technologies": [
+  "iOS",
+  "Android",
+  "Flash"
+ ],
+ "questions": [
+  "How should a startup handle prolonged acquisition negotiations without running out of money?",
+  "Can software piracy be leveraged as a positive growth and marketing strategy for mobile apps?",
+  "What is the best mindset for dealing with repeated failures as an entrepreneur?"
+ ],
+ "id": "2013/03-5qiG6EgB4A4",
+ "year": 2013,
+ "title": "How To Fuckup",
+ "speaker": "Yosi Taguri",
+ "youtube": "https://www.youtube.com/watch?v=5qiG6EgB4A4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00279
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker shares insights and strategies on improving search engine optimization (SEO) for large-scale platforms like Facebook and Instagram. The talk covers five main pillars: finding the right focus, leveraging unique value, maintaining fresh content, providing a great user experience, and running reliable A/B tests. The audience learns practical engineering approaches to measure, experiment, and succeed in the complex world of SEO.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "SEO involves optimizing HTML delivery so search engines can easily crawl, index, and rank pages higher."
+  },
+  {
+   "sec": 11,
+   "point": "The first step in SEO is finding your focus by distinguishing between branded traffic and non-branded traffic."
+  },
+  {
+   "sec": 603,
+   "point": "Leveraging unique value, such as social content or specific metadata, helps websites stand out from competitors."
+  },
+  {
+   "sec": 861,
+   "point": "Search engines increasingly favor fresh content, requiring precise timestamps and smart crawling strategies."
+  },
+  {
+   "sec": 1048,
+   "point": "User experience metrics like performance, time spent, and session depth directly influence search rankings."
+  },
+  {
+   "sec": 1387,
+   "point": "Running SEO A/B tests by mapping groups to specific URLs enables data-driven decision making."
+  },
+  {
+   "sec": 2228,
+   "point": "Accurate SEO experiments require a large scale, sufficient traffic, and templates across multiple pages."
+  },
+  {
+   "sec": 2528,
+   "point": "SEO experiments take significantly longer than traditional tests and should run for weeks or months to account for algorithm changes."
+  }
+ ],
+ "takeaways": [
+  "Focus your SEO efforts primarily on non-branded content rather than trying to optimize your homepage.",
+  "Use Schema.org to provide search engines with valuable metadata that does not need to be displayed directly in the user interface.",
+  "Implement URL-based A/B testing to measure the exact impact of your SEO changes over time.",
+  "Run experiments for at least a few weeks or months to get statistically significant results."
+ ],
+ "tags": [
+  "ab testing",
+  "analytics",
+  "content strategy",
+  "performance",
+  "seo",
+  "web development"
+ ],
+ "technologies": [
+  "HTML",
+  "Google Search Console",
+  "Lighthouse",
+  "Schema.org"
+ ],
+ "questions": [
+  "How can you run A/B tests for SEO when search engine crawlers do not behave like regular users?",
+  "What is the best way to determine which pages on a large website are worth optimizing for SEO?",
+  "How do search engines evaluate user experience, and how can engineers measure these metrics?"
+ ],
+ "id": "2022/09-Z2Zf7H316Kw",
+ "year": 2022,
+ "title": "Winning with SEO on Facebook and Instagram",
+ "speaker": "Noam Elboim",
+ "youtube": "https://www.youtube.com/watch?v=Z2Zf7H316Kw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00237
+}

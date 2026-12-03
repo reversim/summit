@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses how a large web development company scaled its R&D department while maintaining high product quality and development velocity. The organization adopted a hybrid matrix model inspired by Spotify, combining cross-functional product teams known as gangs with skill-based communities known as guilds. To preserve engineering standards during rapid growth, the company implements continuous delivery, developer-centric operations, and dedicated weekly guild days for learning and code quality. The main takeaway is that scaling successfully requires a strong engineering culture, high autonomy combined with accountability, and meticulous hiring practices that protect company values.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 67,
+   "point": "The R&D department doubles in size every year, scaling from 15 people years ago to hundreds and projecting rapid future growth."
+  },
+  {
+   "sec": 346,
+   "point": "The organization combines functional guilds for skill sharing with business-focused gangs for product delivery, drawing inspiration from Spotify."
+  },
+  {
+   "sec": 898,
+   "point": "The development culture follows a developer-centric model where engineers take ownership of product definition, coding, testing, and production operations."
+  },
+  {
+   "sec": 1156,
+   "point": "Every Thursday is dedicated to guild activities rather than regular feature delivery, fostering cross-team collaboration and continuous learning."
+  },
+  {
+   "sec": 1349,
+   "point": "Guilds conduct regular bug hunts and retrospective sessions using monitoring tools and internal social platforms to identify and fix production issues."
+  },
+  {
+   "sec": 2207,
+   "point": "Achieving organizational scale relies on granting high autonomy to independent product gangs while removing architectural and human dependencies."
+  },
+  {
+   "sec": 2395,
+   "point": "New gangs should grow organically from within by deploying experienced cultural ambassadors rather than forming groups solely of new hires."
+  }
+ ],
+ "takeaways": [
+  "Balance product delivery speed and technical quality by giving technical refactoring and feature development equal priority in the backlog.",
+  "Dedicate regular time away from feature work, such as a weekly guild day, for code quality improvements, bug hunting, and technical discussions.",
+  "Scale engineering teams by seeding new product squads with experienced internal employees who already embody the company culture.",
+  "Enforce rigorous hiring standards by avoiding compromise, prioritizing cultural and technical fit over headcount growth."
+ ],
+ "tags": [
+  "agile",
+  "continuous delivery",
+  "devops",
+  "engineering culture",
+  "organizational structure",
+  "scaling",
+  "team management"
+ ],
+ "technologies": [
+  "New Relic",
+  "Java",
+  "JUnit",
+  "Mockito"
+ ],
+ "questions": [
+  "How can an engineering organization scale its headcount rapidly without dropping software quality and development velocity?",
+  "What is the structural difference between guilds and gangs in a Spotify-inspired R&D matrix organization?",
+  "How do you maintain architectural independence and ownership across multiple autonomous product teams?"
+ ],
+ "id": "2014/11-XCI_-PRJIM4",
+ "year": 2014,
+ "title": "Scaling the R&D While Maintaining Quality",
+ "speaker": "Aviran Mordo",
+ "youtube": "https://www.youtube.com/watch?v=XCI_-PRJIM4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00269
+}

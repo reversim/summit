@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker discusses the challenges of building machine learning pipelines for medical coding when labeled data is scarce and high accuracy is critical. The talk highlights the importance of moving beyond simple classification to context and dependency understanding using a hybrid approach of linguistic rules and language models. The audience learns how combining grammatical dependency graphs with model training enables reliable, production-ready pipelines in high-stakes domains.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "Free-text medical records must be translated into structured medical codes for research, hospitals, and insurance."
+  },
+  {
+   "sec": 190,
+   "point": "Medical coding errors have asymmetric and severe real-world consequences, requiring extremely high accuracy."
+  },
+  {
+   "sec": 380,
+   "point": "Medical datasets suffer from a long-tail distribution where rare conditions appear very infrequently."
+  },
+  {
+   "sec": 642,
+   "point": "The pipeline is split into stages including anchor detection, context understanding, and terminology linking."
+  },
+  {
+   "sec": 896,
+   "point": "Linguistic rules based on sentence syntax can outperform human annotators and raw models in specific assertion tasks."
+  },
+  {
+   "sec": 957,
+   "point": "Dependency graphs capture relationships between words to determine whether a symptom is present or denied."
+  },
+  {
+   "sec": 1272,
+   "point": "Combining fine-tuned models with a rule-based layer in production pushes accuracy up to 99.2 percent."
+  }
+ ],
+ "takeaways": [
+  "Use a hybrid approach combining linguistic rules and machine learning models when labeled data is scarce.",
+  "Analyze syntactic dependencies using dependency graphs to accurately capture semantic context like negation.",
+  "In high-stakes domains, integrating post-inference rules helps catch long-tail edge cases and boosts production reliability."
+ ],
+ "tags": [
+  "classification",
+  "data pipelines",
+  "healthcare",
+  "machine learning",
+  "nlp",
+  "production",
+  "supervised learning"
+ ],
+ "technologies": [
+  "BERT",
+  "OpenAI"
+ ],
+ "questions": [
+  "How can you train accurate ML models when labeled data in your domain is extremely scarce?",
+  "What is the advantage of using linguistic rules alongside language models for clinical text processing?",
+  "How do you handle long-tail distributions and rare classes in classification tasks?"
+ ],
+ "id": "2025/25-eQRWhX4ou2U",
+ "year": 2025,
+ "title": "When Labels Are Missing: Building ML Pipelines Without Annotated Data",
+ "speaker": "Amit Avni Yaccobi",
+ "youtube": "https://www.youtube.com/watch?v=eQRWhX4ou2U",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00206
+}

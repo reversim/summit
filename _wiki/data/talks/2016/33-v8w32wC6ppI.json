@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker discusses the challenges of implementing search and text analysis in Hebrew due to its complex morphology, lack of vowels, and ambiguous prefixes and suffixes. To solve this, the speaker developed an open-source morphology analyzer that reduces words to their base forms (lemmas) before indexing. This solution integrates with popular search engines and helps bridge the gap between human understanding and computer limitations. The audience learns how natural language processing techniques can be applied to make Hebrew text searchable and retrievable.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces an open-source project dealing with Hebrew text analysis and demonstrates how context is crucial for human readers to understand unvocalized Hebrew text."
+  },
+  {
+   "sec": 71,
+   "point": "Hebrew is easy for humans because of contextual learning, but computers lack this intuition and struggle with unvocalized text and grammar variations."
+  },
+  {
+   "sec": 154,
+   "point": "The speaker introduces their background in search engines and presents a custom plugin developed for search platforms to handle complex text processing."
+  },
+  {
+   "sec": 214,
+   "point": "An explanation of standard inverted index creation is provided, showing how text is tokenized and mapped to document IDs for efficient retrieval."
+  },
+  {
+   "sec": 282,
+   "point": "Hebrew introduces severe complexities to search engines because of prefixes, suffixes, root variations, and ambiguity without vowel pointing."
+  },
+  {
+   "sec": 352,
+   "point": "The proposed solution relies on lemmatization rather than simple stemming, mapping different word forms to a standardized base dictionary form."
+  },
+  {
+   "sec": 420,
+   "point": "The open-source tool, available for both .NET and Java environments, integrates directly with major search engines to solve Hebrew search challenges."
+  },
+  {
+   "sec": 485,
+   "point": "The project is licensed under AGPL3 to support commercial sustainability while keeping non-commercial and open-source usage free."
+  }
+ ],
+ "takeaways": [
+  "Use lemmatization instead of basic stemming when building search solutions for morphologically rich languages like Hebrew.",
+  "Account for prefixes, suffixes, and spelling variations by standardizing terms to a dictionary base form during indexing.",
+  "Leverage open-source natural language processing tools to enhance search relevance and recall in non-English applications."
+ ],
+ "tags": [
+  "hebrew",
+  "indexing",
+  "morphology",
+  "natural language processing",
+  "open source",
+  "search engines"
+ ],
+ "technologies": [
+  "Elasticsearch",
+  "Solr",
+  "Lucene",
+  "Java",
+  ".NET"
+ ],
+ "questions": [
+  "How does lemmatization improve Hebrew search relevance compared to standard stemming?",
+  "How can I integrate Hebrew morphological analysis into an existing search engine like Elasticsearch?",
+  "What are the licensing implications of using copyleft open-source software in commercial applications?"
+ ],
+ "id": "2016/33-v8w32wC6ppI",
+ "year": 2016,
+ "title": "Open Source / HebMorph - Hebrew made searchable",
+ "speaker": "Itamar Syn-Hershko",
+ "youtube": "https://www.youtube.com/watch?v=v8w32wC6ppI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0015
+}

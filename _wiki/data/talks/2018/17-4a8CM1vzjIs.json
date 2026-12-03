@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores the evolution and limitations of REST APIs, arguing that REST is an architectural style rather than a strict standard and often falls short for complex use cases. The speaker examines the challenges of resource modeling and HTTP verbs, and presents alternative approaches such as JSON API, JSON Patch, GraphQL, RPC, and message queues. Ultimately, the audience learns how to evaluate API trade-offs and choose the right technology for their specific system architecture.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "The SOAP protocol was introduced as an early complex standard with all semantics embedded in the message body."
+  },
+  {
+   "sec": 143,
+   "point": "The rise of lightweight web stacks and browsers led to the widespread adoption of REST as an architectural concept."
+  },
+  {
+   "sec": 270,
+   "point": "REST relies on modeling APIs around resources using URLs and standard CRUD operations mapped to HTTP verbs."
+  },
+  {
+   "sec": 455,
+   "point": "Modeling complex domains with REST often causes over-fetching and requires excessive round-trip requests."
+  },
+  {
+   "sec": 780,
+   "point": "Developers can improve REST implementations by adhering to community standards like JSON API and JSON Patch."
+  },
+  {
+   "sec": 975,
+   "point": "GraphQL provides a query-based alternative that empowers clients to request exact data structures and reduces over-fetching."
+  },
+  {
+   "sec": 1505,
+   "point": "Remote Procedure Call (RPC) technologies like gRPC offer performance benefits and easy extensibility for microservices."
+  }
+ ],
+ "takeaways": [
+  "Recognize that REST is an architectural guideline rather than a strict standard, helping avoid endless theological design debates.",
+  "Consider GraphQL when client applications require high flexibility in querying data to prevent over-fetching and minimize network requests.",
+  "Utilize existing ecosystem standards like JSON Patch and JSON API to handle partial updates and pagination cleanly."
+ ],
+ "tags": [
+  "api design",
+  "architecture",
+  "graphql",
+  "microservices",
+  "rest apis",
+  "rpc"
+ ],
+ "technologies": [
+  "SOAP",
+  "HTTP",
+  "JSON",
+  "GraphQL",
+  "gRPC",
+  "Kafka"
+ ],
+ "questions": [
+  "When should a team choose GraphQL over REST for their API architecture?",
+  "How does REST handle partial updates, and what standards can simplify this process?",
+  "What are the main performance and architectural trade-offs between REST and RPC in microservices?"
+ ],
+ "id": "2018/17-4a8CM1vzjIs",
+ "year": 2018,
+ "title": "REST in peace? - cause APIs are much more than REST",
+ "speaker": "Yonatan Maman",
+ "youtube": "https://www.youtube.com/watch?v=4a8CM1vzjIs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0021
+}

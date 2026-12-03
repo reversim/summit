@@ -1,0 +1,56 @@
+{
+ "summary": "The speaker reflects on four decades of software development, comparing the constrained environment of mainframe computing 40 years ago with modern software engineering practices. The talk highlights how hardware evolved exponentially while the developer's toolbox grew massively, yet software quality and debugging time worsened. The speaker argues that returning to rigorous upfront design, careful planning, and thoughtful algorithmic work can dramatically reduce bugs and improve overall quality. Audience members learn valuable lessons on balancing modern tooling with disciplined engineering mindsets.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker started their career 40 years ago at Mamram using paper and pencils while working with a massive IBM mainframe with very limited memory."
+  },
+  {
+   "sec": 80,
+   "point": "Code was written on coding sheets, punched into cards, and debugging relied on analyzing massive hexadecimal memory dumps on continuous printer paper."
+  },
+  {
+   "sec": 150,
+   "point": "Early programming languages included Assembly, Fortran, Cobol, and PL/1, requiring extreme diligence in upfront design and dry runs."
+  },
+  {
+   "sec": 214,
+   "point": "According to Moore's law, hardware capacities grew exponentially, making modern smartphones vastly more powerful than historical mainframes."
+  },
+  {
+   "sec": 290,
+   "point": "Despite having countless modern tools and frameworks, developers today spend half their time fixing bugs, whereas older constraints forced higher upfront quality."
+  }
+ ],
+ "takeaways": [
+  "Do not rush straight to the keyboard; invest heavily in planning, top-down design, and data structures before coding.",
+  "Treat programming not just as a rigid engineering process, but as a craft that demands creative and careful thought.",
+  "Mindful preparation and dry-run simulations can drastically reduce the number of bugs introduced into production."
+ ],
+ "tags": [
+  "career growth",
+  "history of computing",
+  "legacy systems",
+  "software design",
+  "software quality"
+ ],
+ "technologies": [
+  "Assembly",
+  "Fortran",
+  "Cobol"
+ ],
+ "questions": [
+  "How can modern software developers apply lessons from mainframe-era constraints to write better code today?",
+  "Why do developers spend so much time debugging despite having advanced tools and massive hardware power?"
+ ],
+ "id": "2019/16-ZkapfiszoVE",
+ "year": 2019,
+ "title": "Computerstones - lessons from 40 years of programming",
+ "speaker": "Atzmon Ghilai",
+ "youtube": "https://www.youtube.com/watch?v=ZkapfiszoVE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00105
+}

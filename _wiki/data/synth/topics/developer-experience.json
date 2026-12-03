@@ -1,0 +1,83 @@
+{
+ "overview": "The Reversim community views developer experience (DX) as a holistic approach encompassing tools, documentation, internal platforms, and workflows designed to reduce cognitive load and friction in software development. Across the years, talks emphasized that treating developer infrastructure and internal tools as polished products yields massive organizational dividends. Main lessons include prioritizing developer happiness, automating repetitive tasks, establishing clear safety nets, and ensuring that tools have low floors for entry and high ceilings for complex projects.",
+ "evolution": "Discussions on developer experience have shifted significantly across the years. In 2013 and 2014, talks focused heavily on foundational workflow tools like Git branching models, simple proxies, and basic open-source contributions. By 2017 to 2019, the focus expanded toward browser automation, Abstract Syntax Trees, custom IDE extensions, and the rise of internal developer platforms to manage microservices. Between 2021 and 2025, the conversation matured into addressing cognitive load, database schema deployments, and integrating AI coding tools and autonomous agents into developer workflows.",
+ "themes": [
+  {
+   "name": "Internal Platforms and Tooling",
+   "description": "Building internal self-service platforms, custom CLI tools, and unified dashboards to streamline infrastructure and reduce operational bottlenecks.",
+   "talks": [
+    "2013/01-p12xEOD4d5w",
+    "2015/11-AzM1U8NmGV0",
+    "2016/34-v3mRfkLKYNw",
+    "2017/61-hsNxTW8v_bc",
+    "2019/23-vnwovI3C3V8",
+    "2019/45-GXx2Fl2AtzA",
+    "2019/47-uxEX5Bopufs",
+    "2021/04-zcKnUhlyC2s",
+    "2025/23-bnlavNPLz5A"
+   ]
+  },
+  {
+   "name": "Automation and Workflow Optimization",
+   "description": "Leveraging scripts, bots, ASTs, and CI/CD integrations to eliminate repetitive manual work and accelerate daily development tasks.",
+   "talks": [
+    "2014/18-UEcs_Ih3qlI",
+    "2017/47-vLvhilFjGq0",
+    "2017/51-Nh8BOemNs8s",
+    "2018/18-4TeRRxxAhUI",
+    "2019/31-4hhRDiWVOg0",
+    "2024/07-Aq0GgPUUH90",
+    "2024/39-PmyBgLckW8A",
+    "2024/50-ruAbh31MePo",
+    "2024/51-tanetBVMefc",
+    "2025/53-l9Tez1wEkow"
+   ]
+  },
+  {
+   "name": "Cognitive Load and Developer Happiness",
+   "description": "Managing the heavy mental fatigue of software engineering through second brains, optimized onboarding, and prioritizing developer well-being.",
+   "talks": [
+    "2013/23-Y-IfitsRbqc",
+    "2014/43-pfru6Oflx5I",
+    "2018/28-Pr9ZHZvcAFY",
+    "2019/11-XBobcMjH6t0",
+    "2022/35-bTMVk22FCkA",
+    "2022/37-uNq2Inls1J4",
+    "2024/37-O4GuA7KQhKM"
+   ]
+  },
+  {
+   "name": "Collaboration and Code Reviews",
+   "description": "Improving interpersonal dynamics, empathy, and gamification during code reviews and cross-functional team interactions.",
+   "talks": [
+    "2015/37-_V1T8-AS0EA",
+    "2017/07-AgExa5dpjLg",
+    "2021/18-jS6FxOteQdI",
+    "2021/39-FlCP2zWThpI",
+    "2024/41-Vwu3Nu2SdFA"
+   ]
+  },
+  {
+   "name": "AI Integration in Development",
+   "description": "Adopting AI coding tools, assistant workflows, and autonomous agents in a human-centric manner to scale productivity safely.",
+   "talks": [
+    "2025/20-N2kqMbAB0io",
+    "2025/30-ZyFmScTLLM0",
+    "2025/38-kusesp7q1KY"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2022/10-QTg8ZBXNri8",
+  "2022/37-uNq2Inls1J4",
+  "2025/23-bnlavNPLz5A"
+ ],
+ "related": [
+  "productivity",
+  "engineering-culture",
+  "devops",
+  "infrastructure"
+ ],
+ "n_talks": 77
+}

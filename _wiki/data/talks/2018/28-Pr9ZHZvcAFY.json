@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker explores strategies for accelerating professional growth and continuous learning in the software industry. The talk addresses the challenge of information overload and outlines a practical framework for curating content through industry influencers, optimizing reading habits, and utilizing spaced repetition. Ultimately, the audience learns how to efficiently consume technical material, filter out noise, and retain valuable knowledge for long-term career development.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 186,
+   "point": "The speaker introduces the concept of hyper-growth mindset, driven by the abundance of software engineering roles and the incentive to continuously learn."
+  },
+  {
+   "sec": 734,
+   "point": "A structured learning framework is proposed, consisting of following influencers, intentional content consumption, and knowledge retention."
+  },
+  {
+   "sec": 888,
+   "point": "The speaker explains how to find reliable content sources by identifying top-tier tech companies and tracking their engineering staff."
+  },
+  {
+   "sec": 1173,
+   "point": "A practical method for using social media to discover relevant engineering blogs and thought leaders is demonstrated."
+  },
+  {
+   "sec": 1289,
+   "point": "Content consumption strategies are discussed, emphasizing that skipping through uninteresting parts of articles or reading multiple books in parallel helps maintain momentum."
+  },
+  {
+   "sec": 1419,
+   "point": "The speaker suggests using spaced repetition tools and gradually increasing playback speeds for audio content to improve learning efficiency."
+  },
+  {
+   "sec": 1494,
+   "point": "Information is categorized into distinct buckets such as new perspectives, pragmatic tactics, and framing concepts."
+  },
+  {
+   "sec": 1627,
+   "point": "The talk concludes with techniques for priming the brain against confirmation bias and extracting actionable takeaways to share with a team."
+  }
+ ],
+ "takeaways": [
+  "Curate your learning sources by following top engineers from leading technology companies rather than searching randomly for content.",
+  "Adopt flexible reading habits, such as reading multiple books simultaneously and skipping irrelevant paragraphs to maintain engagement.",
+  "Utilize spaced repetition software like Anki to retain technical knowledge over the long term.",
+  "Increase the playback speed of audio content incrementally to train your brain to process information faster."
+ ],
+ "tags": [
+  "career growth",
+  "continuous learning",
+  "information filtering",
+  "knowledge management",
+  "productivity",
+  "software engineering",
+  "study habits"
+ ],
+ "technologies": [
+  "Python",
+  "Kubernetes"
+ ],
+ "questions": [
+  "How can software developers effectively filter out noise and manage information overload in tech?",
+  "What is a systematic approach to finding reliable technical content and industry influencers?",
+  "How can spaced repetition and speed-listening techniques be applied to technical learning?"
+ ],
+ "id": "2018/28-Pr9ZHZvcAFY",
+ "year": 2018,
+ "title": "How to Find Growth Material & Learn x2 Faster",
+ "speaker": "Oren Ellenbogen",
+ "youtube": "https://www.youtube.com/watch?v=Pr9ZHZvcAFY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00268
+}

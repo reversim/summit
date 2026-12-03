@@ -1,0 +1,61 @@
+{
+ "summary": "The speaker shares insights on how to prototype new applications and features efficiently without extensive initial coding. By adopting a product-developer mindset, the speaker demonstrates how to use creative techniques like fake doors and fake experiences to validate user demand and gather feedback. The audience learns practical strategies to maximize learning and impact during the early stages of product development.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "The speaker introduces the topic of prototyping from a product perspective using fake doors and creative concepts."
+  },
+  {
+   "sec": 276,
+   "point": "The main goal of prototyping is to maximize learning about user needs and validate assumptions quickly."
+  },
+  {
+   "sec": 408,
+   "point": "The team used Google Slides as a rapid prototyping tool to test concepts and run user testing sessions within a single day."
+  },
+  {
+   "sec": 542,
+   "point": "The first concept is using fake doors to measure user interest and intent without fully implementing a feature."
+  },
+  {
+   "sec": 975,
+   "point": "The second concept encourages reusing existing tools and environments in the surroundings to simulate experiences cheaply."
+  },
+  {
+   "sec": 1248,
+   "point": "The third concept is fake it until you make it, focusing on building fake experiences rather than partial lean features to test value."
+  }
+ ],
+ "takeaways": [
+  "Use non-code prototypes like presentation slides to test user flows and ideas within hours instead of weeks.",
+  "Implement fake doors to measure user demand for potential features before investing in development.",
+  "Leverage existing third-party tools like video call chat features to simulate human-in-the-loop interactions during testing."
+ ],
+ "tags": [
+  "mvp",
+  "product development",
+  "product management",
+  "prototyping",
+  "user testing",
+  "ux research"
+ ],
+ "technologies": [
+  "Google Slides",
+  "Zoom"
+ ],
+ "questions": [
+  "How can developers validate product ideas and feature demand before writing any code?",
+  "What are fake doors and how can they be used safely in user testing?",
+  "How do you balance user experience degradation when running fake door experiments?"
+ ],
+ "id": "2024/14-QSZb576i5RI",
+ "year": 2024,
+ "title": "The art of fake doors",
+ "speaker": "Shlomi Cohen",
+ "youtube": "https://www.youtube.com/watch?v=QSZb576i5RI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

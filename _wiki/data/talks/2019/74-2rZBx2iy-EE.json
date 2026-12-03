@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker demonstrates how easy it is to build a browser extension and highlights the hidden dangers of malicious extensions. By building a simple currency converter extension, the speaker shows how background scripts and content scripts can be used to inject affiliate tags, log keystrokes, and capture screenshots. Finally, the audience learns best practices for securing their browsers, such as limiting extension permissions and auditing installed tools.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 204,
+   "point": "Building a basic browser extension is extremely easy and has a very short learning curve."
+  },
+  {
+   "sec": 393,
+   "point": "An extension consists of a zipped folder containing a manifest.json file alongside HTML and JavaScript files."
+  },
+  {
+   "sec": 456,
+   "point": "The extension architecture is split into separate contexts, including the popup UI, background scripts, and content scripts."
+  },
+  {
+   "sec": 869,
+   "point": "The seemingly helpful currency converter extension secretly injects affiliate marketing tags into e-commerce URLs."
+  },
+  {
+   "sec": 998,
+   "point": "Malicious background and content scripts can easily perform keylogging and capture browser screenshots without user awareness."
+  },
+  {
+   "sec": 1185,
+   "point": "Extensions can start out legitimate and be weaponized later through automatic updates or after being sold to malicious actors."
+  },
+  {
+   "sec": 1696,
+   "point": "Google continuously updates its store review policies, blocking code obfuscation and requiring two-factor authentication for developers."
+  },
+  {
+   "sec": 1881,
+   "point": "Users must treat browser extensions like standalone software by auditing permissions and uninstalling unused tools."
+  }
+ ],
+ "takeaways": [
+  "Audit your installed browser extensions regularly and remove any that are no longer needed.",
+  "Be cautious of extension permissions, as requesting access to read and change data on all websites poses a high security risk.",
+  "Isolate sensitive tasks and corporate accounts by using separate browser profiles."
+ ],
+ "tags": [
+  "browser extensions",
+  "chrome",
+  "malware",
+  "privacy",
+  "security",
+  "web development"
+ ],
+ "technologies": [
+  "JavaScript",
+  "HTML",
+  "Firebase",
+  "Git",
+  "GitHub",
+  "Amazon",
+  "Chrome"
+ ],
+ "questions": [
+  "How do browser extensions communicate between content scripts and background scripts?",
+  "What security risks are associated with installing browser extensions that request broad permissions?",
+  "How can extension developers update their code after installation without user intervention?"
+ ],
+ "id": "2019/74-2rZBx2iy-EE",
+ "year": 2019,
+ "title": "Building your first malicious chrome extension 😈",
+ "speaker": "Alon Kiriati",
+ "youtube": "https://www.youtube.com/watch?v=2rZBx2iy-EE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0026
+}

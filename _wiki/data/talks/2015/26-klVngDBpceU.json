@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares insights and lessons learned from building interactive deep analytics dashboards for marketing and advertising data. The talk explores the engineering challenges of combining different data streams, high cardinality, and real-time updates while maintaining low latency and good user experience. The speaker advocates for designing around product and user requirements first, using a mix of database architectures, caching, and approximations rather than relying on a single silver bullet. Finally, the speaker introduces an open-source tool developed to share business logic and caching across different dashboard and reporting interfaces.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 153,
+   "point": "Building good dashboards requires balancing rendering speed, pre-processing, storage, redundancy, and infrastructure costs."
+  },
+  {
+   "sec": 505,
+   "point": "Joining datasets with vastly different arrival speeds and SLAs at query time can heavily overload analytical databases, making Lambda-style streaming architectures necessary."
+  },
+  {
+   "sec": 697,
+   "point": "Pre-joining entities that arrive on the same stream can significantly speed up data retrieval and improve compression when using column stores."
+  },
+  {
+   "sec": 943,
+   "point": "High dimensionality and cardinality can break dashboards, but techniques like record limiting, sorting by metric, and exporting help maintain performance."
+  },
+  {
+   "sec": 1197,
+   "point": "Massive Parallel Processing (MPP) databases struggle with high query concurrency, so query locality caching and backend sharing are essential."
+  },
+  {
+   "sec": 1388,
+   "point": "Real-time UI elements like live counters can be efficiently approximated using periodic backend fetches combined with client-side extrapolation to reduce load."
+  },
+  {
+   "sec": 1609,
+   "point": "An open-source tool called Hydro was created in Python to centralize business logic, multi-level caching, and data transformations across different reporting and dashboard engines."
+  }
+ ],
+ "takeaways": [
+  "Design analytics systems by starting from product and user experience requirements rather than forcing a single technology stack.",
+  "Use a combination of streaming and batch architectures (Lambda architecture) to handle data sources with mismatched update frequencies.",
+  "Do not aim for 100% exactness everywhere; use approximations, sampling, and extrapolations where they do not impact business value.",
+  "Implement query caching and data sharing between widgets and pages to protect analytical databases from high concurrency loads."
+ ],
+ "tags": [
+  "analytics",
+  "big data",
+  "caching",
+  "dashboards",
+  "data architecture",
+  "performance optimization"
+ ],
+ "technologies": [
+  "Vertica",
+  "Python",
+  "Cassandra",
+  "HBase",
+  "Hadoop"
+ ],
+ "questions": [
+  "How do you handle joining fast-moving spend data and slower revenue data without overloading your analytical database?",
+  "What strategies can be used to maintain sub-second dashboard response times when dealing with high cardinality dimensions?",
+  "When is it acceptable to use client-side extrapolation instead of querying the backend for real-time dashboard metrics?"
+ ],
+ "id": "2015/26-klVngDBpceU",
+ "year": 2015,
+ "title": "Interactive Deep Analytics Dashboard",
+ "speaker": "Yaniv Shalev",
+ "youtube": "https://www.youtube.com/watch?v=klVngDBpceU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00259
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "This is a short introductory clip welcoming attendees to the Reversim Summit 2024 conference. The speaker humorously compares a generic, meaningless statement to an ungrounded language model. The audience is welcomed to the event with a brief opening remark.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker welcomes the audience to the Reversim 2024 conference."
+  },
+  {
+   "sec": 75,
+   "point": "The speaker compares an empty statement to a language model that knows all the words but says nothing meaningful."
+  }
+ ],
+ "takeaways": [
+  "Conferences often begin with brief introductory remarks.",
+  "AI models can sometimes produce fluent text that lacks actual substance."
+ ],
+ "tags": [
+  "ai",
+  "conference",
+  "humor",
+  "introduction"
+ ],
+ "technologies": [],
+ "questions": [
+  "What event does this clip introduce?",
+  "How does the speaker describe ungrounded language models?"
+ ],
+ "id": "2024/01-gbcaCFO65Bo",
+ "year": 2024,
+ "title": "Reversim 2024 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=gbcaCFO65Bo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00036
+}

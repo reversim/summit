@@ -1,0 +1,73 @@
+{
+ "summary": "The speaker discusses how distributed tracing can replace traditional logging to help developers debug complex microservices and cloud systems more efficiently. The talk covers the core concepts of telemetry, introduces Open Telemetry as a vendor-neutral standard, and shares practical approaches used in production to implement full tracing. The audience learns how to design systems with end-to-end traces, automate span creation, and overcome challenges related to high traffic loads.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "Debugging modern distributed systems and microservices is difficult due to system complexity and inadequate monitoring tools."
+  },
+  {
+   "sec": 206,
+   "point": "Telemetry consists of three pillars: logs, metrics, and traces, with traces offering a holistic view of request flows."
+  },
+  {
+   "sec": 405,
+   "point": "Open Telemetry provides an open-source, vendor-neutral collection of APIs, SDKs, and protocols for generating telemetry data."
+  },
+  {
+   "sec": 608,
+   "point": "Implementing full system tracing helps reduce mean time to detect and mean time to recover from production incidents."
+  },
+  {
+   "sec": 923,
+   "point": "Standardization and automation, such as automatically extracting span names from the call stack, reduce developer friction."
+  },
+  {
+   "sec": 1301,
+   "point": "Distributed tracing introduces challenges regarding storage costs and performance overhead, which can be managed with sampling techniques."
+  },
+  {
+   "sec": 1711,
+   "point": "Combining traces and metrics can often eliminate the need for traditional logs entirely."
+  }
+ ],
+ "takeaways": [
+  "Adopt Open Telemetry for vendor-neutral telemetry data collection.",
+  "Automate span naming using runtime call stack inspection to save developers time.",
+  "Use trace sampling and metrics when dealing with high-throughput systems to reduce overhead."
+ ],
+ "tags": [
+  "distributed tracing",
+  "logging",
+  "microservices",
+  "monitoring",
+  "observability",
+  "open source"
+ ],
+ "technologies": [
+  "OpenTelemetry",
+  "Go",
+  "Elasticsearch",
+  "Kibana",
+  "Prometheus",
+  "Jaeger",
+  "Datadog",
+  "New Relic",
+  "AWS",
+  "Semgrep"
+ ],
+ "questions": [
+  "How can I implement distributed tracing in a microservices architecture without vendor lock-in?",
+  "What are the best strategies to handle performance overhead and storage costs when collecting traces at scale?",
+  "How can we automate span creation and error reporting to minimize boilerplate code for developers?"
+ ],
+ "id": "2021/25-tLc0OGrNRbI",
+ "year": 2021,
+ "title": "Goodbye Logs, Hello Distributed Tracing!",
+ "speaker": "Ilai Fallach",
+ "youtube": "https://www.youtube.com/watch?v=tLc0OGrNRbI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00237
+}

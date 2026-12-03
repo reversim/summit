@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker shares the journey of building an Apple II computer clone from scratch on an affordable FPGA board, primarily driven by a desire to learn digital hardware design. By studying historical data sheets and designing custom test harnesses, the speaker implemented a 6502 processor core and basic I/O interfaces. The talk highlights the immense learning value of tackling seemingly irrational and overly ambitious engineering projects. Ultimately, the speaker demonstrates that hands-on hardware exploration is a deeply rewarding way to master a new technical domain.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 208,
+   "point": "The speaker decided to build an Apple II computer from scratch using an FPGA instead of using existing emulators or purchasing original hardware."
+  },
+  {
+   "sec": 268,
+   "point": "An FPGA is a blank-slate chip with programmable logic gates that allows developers to implement custom hardware designs."
+  },
+  {
+   "sec": 577,
+   "point": "A basic 1980s computer architecture consists of a CPU connected via a bus to memory and I/O devices."
+  },
+  {
+   "sec": 704,
+   "point": "The speaker chose to implement the MOS 6502 microprocessor, which powered most popular 8-bit computers of that era."
+  },
+  {
+   "sec": 898,
+   "point": "Using simulation tools like Vivado, the speaker tested the processor design cycle-by-cycle before deploying it to hardware."
+  },
+  {
+   "sec": 1026,
+   "point": "An Arduino Mega was utilized as a bridge to interface with physical 6502 chips and verify behavior via Python scripts."
+  },
+  {
+   "sec": 1503,
+   "point": "The speaker successfully booted AppleSoft BASIC on the custom FPGA setup with a terminal interface and audio output."
+  }
+ ],
+ "takeaways": [
+  "Choose ambitious, seemingly crazy projects as a vehicle for mastering completely new technical domains.",
+  "Use hardware simulation tools to test and debug designs before deploying them to physical chips.",
+  "Rely on historical data sheets and open-source specifications when attempting to recreate legacy computer architectures."
+ ],
+ "tags": [
+  "assembly",
+  "embedded systems",
+  "fpga",
+  "hardware design",
+  "retro computing",
+  "reverse engineering"
+ ],
+ "technologies": [
+  "FPGA",
+  "Apple II",
+  "Arduino",
+  "Python",
+  "Vivado",
+  "DDR3",
+  "USB",
+  "UART",
+  "HDMI"
+ ],
+ "questions": [
+  "How can you test and verify an FPGA processor design against a physical CPU?",
+  "What are the steps to implement a retro 8-bit CPU on a modern budget FPGA board?",
+  "How do you handle I/O mapping and memory address spaces when cloning legacy hardware?"
+ ],
+ "id": "2022/55-_ajfVpwXdTA",
+ "year": 2022,
+ "title": "Glueing bits by hand: Building an Apple 2 clone on FPGA from scratch",
+ "speaker": "Shachar Shemesh",
+ "youtube": "https://www.youtube.com/watch?v=_ajfVpwXdTA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

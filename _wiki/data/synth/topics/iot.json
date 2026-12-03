@@ -1,0 +1,59 @@
+{
+ "overview": "The Reversim community treats Internet of Things (IoT), embedded systems, and hardware hacking as an exciting frontier where software engineers can bridge the digital and physical worlds. Through passionate personal projects—such as building smart home devices, retro arcade dashboards, custom keyboards, and robotic lunar missions—speakers emphasize that tinkering with hardware fosters deep technical learning. Main lessons include managing resource constraints, understanding physical limitations like power consumption and signal frequencies, and accepting that physical APIs require creative workarounds.",
+ "evolution": "Talks on this topic have evolved from early 2014 hobbyist explorations of simple quadcopters and low-power Raspberry Pi daemons into more advanced, specialized domains by 2022 and 2025. While early years focused on basic Python scripts and simple maker kits, later years (2022-2025) expanded to complex topics like hardware-software co-design, FPGA implementations, custom printed circuit boards, and Zero Trust edge security in untrusted environments.",
+ "themes": [
+  {
+   "name": "DIY Home Automation and Gadgets",
+   "description": "Speakers share personal journeys of building overly complex or humorous home automation and monitoring systems using microcontrollers, sensors, and custom software scripts.",
+   "talks": [
+    "2014/19-02c0z_ErW1E",
+    "2022/29-LhenT8G5hVc",
+    "2022/54-ib6Tz7JbRDs",
+    "2025/07-6olanhgSjAk"
+   ]
+  },
+  {
+   "name": "Hardware Hacking and Reverse Engineering",
+   "description": "Explorations into breaking down, decrypting, or modifying the physical and firmware layers of consumer electronics, printers, and locks.",
+   "talks": [
+    "2017/24-VNvv825eaAM",
+    "2018/33-ai-q50AB-9M",
+    "2022/32-OHtIJ8rliZs",
+    "2024/44-b2w26PUy3HA"
+   ]
+  },
+  {
+   "name": "Physical Computing and Custom Devices",
+   "description": "Building custom hardware solutions from scratch, ranging from mechanical keyboards and digital chess boards to retro arcade cabinets and drones.",
+   "talks": [
+    "2014/03-dzN88byWM-0",
+    "2022/53-x8Fd5qpIogM",
+    "2024/29-5o7UNB4eptk"
+   ]
+  },
+  {
+   "name": "Advanced Silicon and Aerospace Engineering",
+   "description": "Deep dives into hardware-software co-design, chip verification, FPGA implementations, and resource-constrained aerospace missions.",
+   "talks": [
+    "2019/07-mNz0IL2g7eo",
+    "2022/24-gPBwtckdHL4",
+    "2022/55-_ajfVpwXdTA",
+    "2024/41-Vwu3Nu2SdFA"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2014/03-dzN88byWM-0",
+  "2022/54-ib6Tz7JbRDs",
+  "2024/29-5o7UNB4eptk"
+ ],
+ "related": [
+  "security",
+  "infrastructure",
+  "networking",
+  "open-source",
+  "performance"
+ ],
+ "n_talks": 23
+}

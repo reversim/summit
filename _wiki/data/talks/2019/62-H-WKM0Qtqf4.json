@@ -1,0 +1,54 @@
+{
+ "summary": "This humorous talk, delivered in song format, explores the emotional and technical dynamics between developers, a growing startup, and their CI system. It illustrates how teams become overly dependent on CI infrastructure and how fragile a pipeline can become when a key team member leaves. Ultimately, the performance and organizational pressures lead to a point where the CI system is replaced by a newer service.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "A star developer joins a startup and sets up a CI system to automate builds and testing for every commit."
+  },
+  {
+   "sec": 90,
+   "point": "The CI system keeps the builds green and sings warning songs to developers when tests fail."
+  },
+  {
+   "sec": 151,
+   "point": "When the lead developer is tragically hit by a bus, the build immediately breaks and chaos ensues in the team."
+  },
+  {
+   "sec": 236,
+   "point": "The CI system struggles alone, dealing with constant build failures and mourning its lost creator."
+  },
+  {
+   "sec": 308,
+   "point": "A DevOps engineer intervenes and decides to replace the aging CI tool with Travis CI."
+  }
+ ],
+ "takeaways": [
+  "Avoid creating a single point of failure around the person who maintains the CI infrastructure.",
+  "Build failures should be owned collectively by the entire team rather than just a single developer or system.",
+  "Infrastructure scaling issues can lead to severe system overload during company growth."
+ ],
+ "tags": [
+  "automation",
+  "ci cd",
+  "devops",
+  "startups",
+  "team culture"
+ ],
+ "technologies": [
+  "Travis CI"
+ ],
+ "questions": [
+  "How can a team prevent single points of failure in their CI/CD pipeline?",
+  "When is the right time to migrate from one CI platform to another?"
+ ],
+ "id": "2019/62-H-WKM0Qtqf4",
+ "year": 2019,
+ "title": "CI גברת עם",
+ "speaker": "Iftach Bar & Yoni Tsafir",
+ "youtube": "https://www.youtube.com/watch?v=H-WKM0Qtqf4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00083
+}

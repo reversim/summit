@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares the journey of designing and building a scalable, available, and searchable email marketing system to replace an aging SQL table architecture. The talk breaks down the high costs and engineering challenges of using modern distributed technologies like Cassandra and Elasticsearch. Ultimately, the speaker highlights that the true price of such a system is not paid in raw performance, but in increased development complexity and a steeper learning curve for new team members. The audience learns about the architectural trade-offs involved in distributed databases and schema design.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces a project to build a scalable, available, searchable, and near-real-time system for email marketing."
+  },
+  {
+   "sec": 83,
+   "point": "The legacy system relied on a single, heavily indexed SQL table that struggled to scale alongside a growing customer base."
+  },
+  {
+   "sec": 230,
+   "point": "The new tech stack combines Cassandra as the primary source of truth and Elasticsearch for complex querying capabilities."
+  },
+  {
+   "sec": 489,
+   "point": "Building with Cassandra requires understanding partitions and bucketing to prevent oversized partitions from degrading cluster performance."
+  },
+  {
+   "sec": 746,
+   "point": "Choosing availability over strict consistency in distributed systems means accepting that data is eventually consistent."
+  },
+  {
+   "sec": 882,
+   "point": "Handling relationships between different document types in Elasticsearch requires careful consideration of application-side joins, denormalization, or nested objects."
+  },
+  {
+   "sec": 1271,
+   "point": "Handling Personally Identifiable Information (PII) forces engineering teams to comply strictly with regulations like GDPR."
+  },
+  {
+   "sec": 1336,
+   "point": "The true hidden cost of this distributed architecture is measured in development time, schema rigidity, and onboarding complexity."
+  }
+ ],
+ "takeaways": [
+  "Understand the underlying storage mechanics and partitioning strategies of NoSQL databases before adopting them.",
+  "Expect a trade-off between flexible querying capabilities and data synchronization overhead when combining multiple data stores.",
+  "Factor in the long-term impact on development velocity and developer onboarding when choosing complex distributed architectures."
+ ],
+ "tags": [
+  "architecture",
+  "database design",
+  "distributed systems",
+  "gdpr",
+  "scalability"
+ ],
+ "technologies": [
+  "Cassandra",
+  "Elasticsearch",
+  "SQL"
+ ],
+ "questions": [
+  "How do you choose between Cassandra and Elasticsearch for different types of queries in a distributed system?",
+  "What are the best strategies for handling data relationships and joins in a non-relational database like Elasticsearch?",
+  "How can you effectively manage partition sizes in Cassandra when dealing with massive amounts of tenant data?"
+ ],
+ "id": "2019/53-_KQCLIwa5qM",
+ "year": 2019,
+ "title": "A scalable, available, searchable and near realtime system. but at what cost?",
+ "speaker": "Tamar Rucham",
+ "youtube": "https://www.youtube.com/watch?v=_KQCLIwa5qM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00202
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "The speaker explores the symmetry of problems across different actors within the content discovery marketplace. The talk covers the dynamics between users, publishers, and content promoters, highlighting how optimization challenges for paid recommendations mirror those for organic traffic and traffic shaping. The audience learns how algorithmic approaches like click-through rate prediction and conversion modeling can be applied uniformly to these various roles.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "Content recommendation widgets on publisher sites consist of both internal organic recommendations and external sponsored recommendations."
+  },
+  {
+   "sec": 128,
+   "point": "The content discovery ecosystem involves three main actors: end users, content publishers, and content buyers, connected by a content discovery service."
+  },
+  {
+   "sec": 321,
+   "point": "The economic model relies on content promoters paying per click, with a share of that revenue being paid back to the host publisher."
+  },
+  {
+   "sec": 514,
+   "point": "Optimizing revenue per page involves estimating the probability of a user clicking an item and multiplying it by the promoter's bid."
+  },
+  {
+   "sec": 777,
+   "point": "Traffic shaping helps publishers direct users to higher-value sections of their site by adapting recommendation algorithms."
+  },
+  {
+   "sec": 1302,
+   "point": "Conversion funnels extend beyond sponsored links, as publishers also optimize for actions like social shares and time spent on page."
+  }
+ ],
+ "takeaways": [
+  "Apply similar algorithmic solutions to different sides of a marketplace by recognizing structural symmetries in business problems.",
+  "Balance revenue maximization with user experience to maintain long-term ecosystem health.",
+  "Utilize conversion tracking and APIs to optimize campaigns beyond simple click-through rates."
+ ],
+ "tags": [
+  "algorithms",
+  "content discovery",
+  "marketplace",
+  "monetization",
+  "optimization",
+  "recommendation systems"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can recommendation engines optimize traffic distribution to meet publisher-guaranteed delivery goals?",
+  "What are the best modeling techniques to handle sparse data when predicting conversion rates?",
+  "How do content discovery platforms balance organic content engagement with sponsored revenue generation?"
+ ],
+ "id": "2015/21-EgB5OTfF9Do",
+ "year": 2015,
+ "title": "Same Problems, Different Actors- Symmetry in the Content Discovery Marketplace",
+ "speaker": "Ronny Lempel",
+ "youtube": "https://www.youtube.com/watch?v=EgB5OTfF9Do",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00226
+}

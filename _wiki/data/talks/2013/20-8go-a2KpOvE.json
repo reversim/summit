@@ -1,0 +1,66 @@
+{
+ "summary": "This talk features a panel of experienced founders discussing the critical challenges of scaling a tech startup beyond its early stages. The speakers share insights on finding product-market fit, managing remote versus local teams, building company culture, and securing funding. The audience learns practical strategies for navigating the complexities of growth and maintaining alignment between engineering and business goals.",
+ "language": "mixed",
+ "talk_type": "panel",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 394,
+   "point": "The discussion begins by exploring the pivotal moments when a startup transitions from a small team to a growing company."
+  },
+  {
+   "sec": 455,
+   "point": "Achieving product-market fit requires careful management of both the product itself and the distribution system."
+  },
+  {
+   "sec": 682,
+   "point": "Landing major enterprise deals can serve as a massive catalyst, launching a startup into the big leagues and simplifying future validation."
+  },
+  {
+   "sec": 1041,
+   "point": "The speakers debate the operational challenges of maintaining tight internal communication when R&D is located in Israel and the market is abroad."
+  },
+  {
+   "sec": 1887,
+   "point": "Company culture is driven by the founding team's DNA, emphasizing trust, diversity, and aggressive goal-setting."
+  },
+  {
+   "sec": 2488,
+   "point": "Raising capital is about buying runway to make mistakes and iterate quickly until key metrics take off."
+  },
+  {
+   "sec": 3155,
+   "point": "The panel offers advice on finding early adopters and the importance of validating ideas with the market before writing code."
+  }
+ ],
+ "takeaways": [
+  "Focus heavily on designing and managing your distribution system alongside your product.",
+  "Keep internal communication tight by fostering deep collaboration between engineering, marketing, and sales.",
+  "Validate your product with the market early, ideally before writing a single line of code."
+ ],
+ "tags": [
+  "b2b",
+  "company culture",
+  "fundraising",
+  "product market fit",
+  "sales",
+  "scaling",
+  "startups"
+ ],
+ "technologies": [
+  "WebEx",
+  "HTML"
+ ],
+ "questions": [
+  "How do you achieve product-market fit when your engineering team is in one country and your market is in another?",
+  "When is the right time to raise capital, and how should early-stage startups manage their runway?",
+  "What strategies can startups use to find and secure their very first enterprise customers?"
+ ],
+ "id": "2013/20-8go-a2KpOvE",
+ "year": 2013,
+ "title": "Panel Startups, moderated",
+ "speaker": "Danny Cohen",
+ "youtube": "https://www.youtube.com/watch?v=8go-a2KpOvE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00328
+}

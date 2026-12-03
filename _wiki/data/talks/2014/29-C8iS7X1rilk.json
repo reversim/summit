@@ -1,0 +1,54 @@
+{
+ "summary": "This talk explores the concept of the end-to-end software engineer, arguing that technical skills alone are not enough in modern development. The speaker emphasizes that engineers should also master product aspects and ensure high quality through automation rather than traditional manual testing. Listeners learn about the benefits and challenges of this multidisciplinary approach and how organizations can adapt to support it.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "Job descriptions often focus heavily on technical requirements, but modern software engineers need broader multidisciplinary skills."
+  },
+  {
+   "sec": 92,
+   "point": "Engineers can bridge the gap into product management by continuously asking questions, challenging assumptions, and understanding the business value."
+  },
+  {
+   "sec": 152,
+   "point": "While multidisciplinary engineers bring massive value, organizations must watch out for the risk of pushing features that do not align with the business."
+  },
+  {
+   "sec": 152,
+   "point": "Dedicated manual QA teams are becoming less relevant, and the main focus should shift toward automation like unit tests and BDD."
+  },
+  {
+   "sec": 232,
+   "point": "Adopting an end-to-end engineering model requires a new organizational state of mind, mentorship, and investment in the employees."
+  }
+ ],
+ "takeaways": [
+  "Involve yourself in product discussions and ask why features are being built to understand the broader business value.",
+  "Replace reliance on manual QA with robust test automation strategies.",
+  "Take ownership of tasks from the requirements phase all the way through to final quality assurance."
+ ],
+ "tags": [
+  "continuous deployment",
+  "developer lifecycle",
+  "product management",
+  "qa automation",
+  "software engineering",
+  "team culture"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can a software engineer get more involved in product decisions without overstepping boundaries?",
+  "How do you transition an organization away from manual QA towards full test automation?",
+  "What are the main risks when developers drive the product roadmap?"
+ ],
+ "id": "2014/29-C8iS7X1rilk",
+ "year": 2014,
+ "title": "Ignites - The E2E SE Engineer",
+ "speaker": "Lior Cohen",
+ "youtube": "https://www.youtube.com/watch?v=C8iS7X1rilk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00102
+}

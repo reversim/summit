@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores how software design is an emergent property of coding rather than a separate planning phase, drawing parallels to gardening rather than traditional engineering. The speaker argues that test-driven development and outside-in design enable software to grow organically while adapting to changing product requirements. Listeners learn practical strategies for building maintainable codebases by starting with small, test-driven increments and focusing heavily on refactoring. Ultimately, the audience discovers how to avoid over-engineering and deliver cleaner, more cohesive systems.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 161,
+   "point": "Software engineering is less about upfront planning and more like gardening, where software grows and evolves iteratively."
+  },
+  {
+   "sec": 222,
+   "point": "Source code and tests act as the detailed design of a system, while compilers and interpreters serve as the construction crew."
+  },
+  {
+   "sec": 469,
+   "point": "Outside-in development encourages coding to interfaces rather than implementations, starting from the call site to build cohesive systems."
+  },
+  {
+   "sec": 536,
+   "point": "Adhering to the YAGNI principle prevents unnecessary abstractions and future-proofing that ultimately damage product flexibility."
+  },
+  {
+   "sec": 1114,
+   "point": "Test-driven development operates in small, meditative iterations involving failing tests, minimal code implementation, and refactoring."
+  },
+  {
+   "sec": 1437,
+   "point": "Refactoring is not an optional phase but the core job of a software engineer, aimed at eliminating code smells."
+  },
+  {
+   "sec": 1620,
+   "point": "Test code requires just as much refactoring and abstraction as production code to remain readable and maintainable over time."
+  }
+ ],
+ "takeaways": [
+  "Write code from the outside in by starting with the call site or user flow rather than internal implementations.",
+  "Avoid building premature abstractions or speculative features for hypothetical future needs.",
+  "Treat refactoring as a continuous, mandatory part of the development process rather than an afterthought.",
+  "Keep end-to-end tests minimal, abstract, and focused on high-level system flows rather than edge cases."
+ ],
+ "tags": [
+  "clean code",
+  "outside-in development",
+  "refactoring",
+  "software design",
+  "tdd",
+  "testing"
+ ],
+ "technologies": [
+  "Java",
+  "Scala",
+  "JavaScript",
+  "iOS",
+  "Android"
+ ],
+ "questions": [
+  "How can I design software iteratively without a comprehensive upfront architecture plan?",
+  "What is the correct balance between unit tests and end-to-end tests in a test-driven workflow?",
+  "How do I handle refactoring safely without breaking existing external interfaces?"
+ ],
+ "id": "2015/19-kN7PglOtSC0",
+ "year": 2015,
+ "title": "Putting the 'D' in TDD",
+ "speaker": "Shai Yalin",
+ "youtube": "https://www.youtube.com/watch?v=kN7PglOtSC0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00259
+}

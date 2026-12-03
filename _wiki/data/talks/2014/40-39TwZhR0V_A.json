@@ -1,0 +1,67 @@
+{
+ "summary": "This talk introduces Random Hacks of Kindness, a global community where software developers gather to build applications that solve humanitarian problems. The speaker shares personal experiences from participating in previous hackathons, highlighting the opportunity to collaborate with diverse industry professionals and learn new technologies. Additionally, the talk showcases real-world projects born from these hackathons, such as wildfire tracking and emergency distress apps. Listeners learn how they can contribute their coding skills to make a social impact.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Developers have unique skills that they can choose to use for the betterment of humanity."
+  },
+  {
+   "sec": 0,
+   "point": "Random Hacks of Kindness is a global community of programmers who meet annually to write code that solves humanitarian issues."
+  },
+  {
+   "sec": 73,
+   "point": "Participants gather for a weekend to work on predefined problems or new ideas, dividing into organic teams to code."
+  },
+  {
+   "sec": 73,
+   "point": "Past hackathons have successfully produced useful tools like mapping systems and wildfire reporting applications."
+  },
+  {
+   "sec": 138,
+   "point": "Participating in these events offers a great chance to network and learn from diverse industry peers including developers, QA, and product people."
+  },
+  {
+   "sec": 138,
+   "point": "The speaker shares their experience developing an Android panic button application called I'm not okay."
+  },
+  {
+   "sec": 204,
+   "point": "The emergency app allows users to notify pre-configured contacts via SMS, email, or phone calls, and features a silent alarm option."
+  },
+  {
+   "sec": 264,
+   "point": "The audience is encouraged to participate, help organize, or host future hackathon events in their workplaces."
+  }
+ ],
+ "takeaways": [
+  "Use your software engineering skills to contribute to open-source or humanitarian projects.",
+  "Participate in hackathons to learn new technologies and collaborate with professionals from different disciplines.",
+  "Engage with community initiatives by organizing or hosting events at your workplace."
+ ],
+ "tags": [
+  "community",
+  "hackathon",
+  "mobile development",
+  "open source",
+  "social impact"
+ ],
+ "technologies": [
+  "Android"
+ ],
+ "questions": [
+  "What is Random Hacks of Kindness and how does it work?",
+  "What kind of projects and applications are typically built during these hackathons?",
+  "How can developers get involved in humanitarian coding initiatives?"
+ ],
+ "id": "2014/40-39TwZhR0V_A",
+ "year": 2014,
+ "title": "Ignites - Random Hacks of kindness",
+ "speaker": "Lital Hassine",
+ "youtube": "https://www.youtube.com/watch?v=39TwZhR0V_A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00112
+}

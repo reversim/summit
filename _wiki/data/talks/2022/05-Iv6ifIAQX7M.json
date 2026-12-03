@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker explores the intersection of machine learning and music, focusing on how data science solves challenges in the music industry like matching songs with audiences. The talk demonstrates various feature extraction techniques combining domain knowledge in music theory and linguistics with technical approaches like natural language processing and digital signal processing. Attendees learn how to extract lyric repetition, embedding, spectral features, and harmonic data to build recommendation and classification systems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "The massive volume of existing songs creates a major challenge for connecting tracks with the right audience through recommendations, searches, or licensing."
+  },
+  {
+   "sec": 157,
+   "point": "Songs are traditionally categorized using manual tags and genres, but machine learning can automate classification to handle larger catalogs efficiently."
+  },
+  {
+   "sec": 295,
+   "point": "Feature extraction combines domain knowledge from music theory and linguistics with technical methods from natural language processing and digital signal processing."
+  },
+  {
+   "sec": 355,
+   "point": "Lyric repetition and choruses can be automatically detected using string distance metrics like Levenshtein distance."
+  },
+  {
+   "sec": 619,
+   "point": "Word embeddings and Doc to Vec allow text data to be converted into numerical vectors to capture semantic and syntactic meaning for similarity analysis."
+  },
+  {
+   "sec": 944,
+   "point": "Digital signal processing utilizes Fourier transforms to convert audio files from the time domain to the frequency domain for spectral and rhythm analysis."
+  },
+  {
+   "sec": 1310,
+   "point": "Source separation techniques isolate harmonic elements and percussion from an audio mix to enable deeper musicological analysis."
+  }
+ ],
+ "takeaways": [
+  "Combine domain knowledge in music theory with machine learning techniques to extract meaningful features from audio and text.",
+  "Use existing open-source libraries like Librosa in Python to easily process audio files and extract spectral and rhythmic features.",
+  "Apply embedding models such as Word to Vec and Doc to Vec to compute similarity metrics between song lyrics."
+ ],
+ "tags": [
+  "audio processing",
+  "embeddings",
+  "feature extraction",
+  "machine learning",
+  "music recommendation",
+  "natural language processing"
+ ],
+ "technologies": [
+  "Python",
+  "Librosa",
+  "FFmpeg",
+  "Word2Vec"
+ ],
+ "questions": [
+  "How can machine learning be used to automatically recommend or search for songs in a large catalog?",
+  "What are the best methods to extract features from both song lyrics and audio signals?",
+  "How do you separate harmonic elements from percussion in an audio file for analysis?"
+ ],
+ "id": "2022/05-Iv6ifIAQX7M",
+ "year": 2022,
+ "title": "Living in Perfect Harmony - Where Music and Machine Learning Meet",
+ "speaker": "Yama Anin Aminof",
+ "youtube": "https://www.youtube.com/watch?v=Iv6ifIAQX7M",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00202
+}

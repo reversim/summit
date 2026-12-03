@@ -1,0 +1,53 @@
+{
+ "summary": "This talk is a humorous musical performance satirizing the tech industry's hiring process, CV exaggerations, and common interview tropes. Through a song, the speakers mock unrealistic job requirements, buzzword-heavy resumes, and toxic startup culture expectations. The audience enjoys a lighthearted take on the absurdities applicants and hiring managers face in software engineering.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speakers introduce themselves and start a humorous song about a standard job interview."
+  },
+  {
+   "sec": 64,
+   "point": "The candidate in the song exaggerates experience and lists impossible timeline claims regarding modern and legacy technologies."
+  },
+  {
+   "sec": 133,
+   "point": "The perspective shifts to the company side, mocking toxic startup cultures, obsession with seniors, and overworking."
+  },
+  {
+   "sec": 194,
+   "point": "The song concludes by poking fun at tedious take-home assignments, low-value stock options, and recruitment pitches."
+  }
+ ],
+ "takeaways": [
+  "Recognize and laugh at the absurdities found in typical tech interview processes.",
+  "Be aware of red flags in startup culture during interviews, such as demands for excessive overtime."
+ ],
+ "tags": [
+  "career",
+  "hiring",
+  "humor",
+  "interviewing",
+  "startup culture"
+ ],
+ "technologies": [
+  "Angular",
+  "Kotlin",
+  "Swift",
+  "Git",
+  "SVN"
+ ],
+ "questions": [
+  "How can companies improve their interview processes to avoid common tech hiring clichés?",
+  "What are some red flags to watch out for when evaluating a startup's culture during an interview?"
+ ],
+ "id": "2017/14-lUubm2B4VIU",
+ "year": 2017,
+ "title": "The Interview Song",
+ "speaker": "Iftach Bar & Yoni Tsafir",
+ "youtube": "https://www.youtube.com/watch?v=lUubm2B4VIU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00078
+}

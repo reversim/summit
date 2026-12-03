@@ -1,0 +1,75 @@
+{
+ "summary": "The speaker shares a personal story about starting a new job where the first assignment was not a standard production feature, but rather building a simple browser game using React and JavaScript. This approach allowed the speaker to experiment with new technologies like TypeScript and Vim without the pressure of typical onboarding deadlines. The talk explores the poor state of online casual gaming platforms, which are often filled with ads, malware, and privacy risks, and introduces an open-source alternative platform. Ultimately, the speaker encourages developers to build their own games to break routine, learn new skills, and bring joy to users.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces the main message of the talk, which is to encourage developers to start building games using JavaScript and React."
+  },
+  {
+   "sec": 72,
+   "point": "The speaker describes receiving an unconventional first task at a new job: building a minesweeper game in JavaScript and React instead of working on production code immediately."
+  },
+  {
+   "sec": 141,
+   "point": "The onboarding period provided a stress-free environment to learn new technologies like TypeScript, practice TDD, and experiment with Vim."
+  },
+  {
+   "sec": 324,
+   "point": "The speaker critiques the standard industry practice of rushing new hires to push code to production on their first day, noting the hidden stress it causes."
+  },
+  {
+   "sec": 387,
+   "point": "An investigation into average online casual gaming sites reveals significant security risks, intrusive pop-ups, malware, and aggressive monetization."
+  },
+  {
+   "sec": 686,
+   "point": "To solve these issues, the speaker created an open-source, free gaming platform hosted on GitHub where developers can safely share browser games."
+  },
+  {
+   "sec": 926,
+   "point": "Building games offers developers a great way to break routine, experiment with sound and animations, and test new tools outside of standard CRUD applications."
+  },
+  {
+   "sec": 1406,
+   "point": "The speaker demonstrates how easy it is to add audio effects to a React application using dedicated libraries with simple JSX tags."
+  }
+ ],
+ "takeaways": [
+  "Use low-pressure onboarding tasks like building small games to help new developers learn unfamiliar tech stacks safely.",
+  "Break daily development routines by building side projects that incorporate animations, sound effects, and creative UI elements.",
+  "Contribute to open-source gaming platforms to showcase your skills and provide safe, ad-free entertainment for users."
+ ],
+ "tags": [
+  "developer experience",
+  "game development",
+  "onboarding",
+  "open source",
+  "react",
+  "side projects"
+ ],
+ "technologies": [
+  "React",
+  "Redux",
+  "TypeScript",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "GitHub",
+  "Vim"
+ ],
+ "questions": [
+  "How can companies improve developer onboarding without putting early pressure on new hires?",
+  "What are the benefits of building small games as a professional developer?",
+  "How can you integrate audio and animations into a modern React application?"
+ ],
+ "id": "2018/09-T-vJvtGnC6k",
+ "year": 2018,
+ "title": "Your Next Game - Built by React",
+ "speaker": "Eyal Eizenberg",
+ "youtube": "https://www.youtube.com/watch?v=T-vJvtGnC6k",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00185
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker introduces Redash, an open-source tool created to solve data visualization and sharing challenges within companies dealing with billions of events. Born out of an internal hackathon, the tool provides a web interface for writing SQL queries, sharing them via URLs, and building collaborative dashboards. The audience learns how open-sourcing internal tools can address common organizational pain points around data accessibility.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker introduces Redash, an open-source project created at their company and released to the world a few months prior."
+  },
+  {
+   "sec": 8,
+   "point": "The company processes billions of events monthly into Redshift, which handles storage and querying well but leaves a gap in data sharing and visualization."
+  },
+  {
+   "sec": 91,
+   "point": "Traditional enterprise BI tools were discarded because they tried to run heavy queries like select-star on massive datasets and had too steep a learning curve."
+  },
+  {
+   "sec": 159,
+   "point": "Redash was originally conceived during a company hackathon to provide a simpler web interface for writing SQL, since most employees already knew basic SQL."
+  },
+  {
+   "sec": 222,
+   "point": "Every query in Redash gets a unique URL, allowing team members to share live data queries instead of static CSV or Excel files."
+  },
+  {
+   "sec": 222,
+   "point": "Users can fork existing queries, build visualizations like charts and graphs easily, and assemble them into shared dashboards."
+  },
+  {
+   "sec": 283,
+   "point": "Beyond Redshift, the tool now supports other databases like PostgreSQL and MySQL through community contributions, with room for more."
+  }
+ ],
+ "takeaways": [
+  "Build internal tools during hackathons to solve real organizational bottlenecks.",
+  "Leverage existing SQL skills across the company instead of forcing complex proprietary BI software.",
+  "Share queries using unique URLs to improve transparency and collaboration instead of passing static files."
+ ],
+ "tags": [
+  "business intelligence",
+  "dashboards",
+  "data visualization",
+  "open source",
+  "sql"
+ ],
+ "technologies": [
+  "Redash",
+  "Amazon Redshift",
+  "PostgreSQL",
+  "MySQL",
+  "Graphite"
+ ],
+ "questions": [
+  "How can companies make large datasets accessible to non-engineers without complex BI tools?",
+  "What are the benefits of using URL-based query sharing over traditional spreadsheet exports?",
+  "How can an internal hackathon project successfully transition into an open-source project?"
+ ],
+ "id": "2014/24-41TgPVkmJqA",
+ "year": 2014,
+ "title": "Open Source in Israel - re:dash",
+ "speaker": "Arik Fraimovitch",
+ "youtube": "https://www.youtube.com/watch?v=41TgPVkmJqA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00122
+}

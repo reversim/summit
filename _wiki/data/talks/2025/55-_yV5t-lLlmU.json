@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker explores the evolution of designing a data access layer by comparing it to surrealist art, specifically the works of Salvador Dali. The talk details a real-world journey from a simple ORM-based repository pattern to handling complex analytical queries using raw SQL with advanced patterns like query builders and strategy patterns. Through these examples, the audience learns how to balance clean architecture principles with the practical realities of growing a backend system and managing databases efficiently.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "The speaker introduces the core concept of a data access layer, separating business logic from database interactions to allow independent evolution."
+  },
+  {
+   "sec": 332,
+   "point": "A well-designed data access layer consists of four main ingredients: data storage representation, a business interface, query building and data processing, and connection management."
+  },
+  {
+   "sec": 525,
+   "point": "The team initially started with the classic repository pattern using an ORM to map database tables directly to application code without writing raw SQL."
+  },
+  {
+   "sec": 664,
+   "point": "Using hexagonal architecture with fake adapters instead of mocks allowed the team to run fast, reliable tests in-memory without spinning up heavy database infrastructure."
+  },
+  {
+   "sec": 1005,
+   "point": "As the system transitioned to analytical workloads that standard ORMs could not support, the team shifted to writing raw SQL queries."
+  },
+  {
+   "sec": 1275,
+   "point": "Managing dozens of raw SQL queries for different data cuts and percentiles proved unmaintainable when schema migrations occurred."
+  },
+  {
+   "sec": 1342,
+   "point": "The team introduced query builders and fluent interfaces to reuse query logic and simplify database interactions."
+  },
+  {
+   "sec": 1477,
+   "point": "A strategy pattern was implemented to dynamically select the most efficient database table or materialized view based on the specific request context."
+  }
+ ],
+ "takeaways": [
+  "Start with simple patterns like the repository pattern and ORMs when building a new system, but be ready to adapt as complexity grows.",
+  "Implement fake adapters instead of database mocks to write fast, maintainable unit tests.",
+  "Use design patterns like query builders and strategy patterns to reduce code duplication when dealing with complex raw SQL queries.",
+  "Choose your data storage technology based on your analytical requirements, keeping in mind the trade-offs in development cost."
+ ],
+ "tags": [
+  "architecture",
+  "backend",
+  "data access layer",
+  "design patterns",
+  "orm",
+  "sql",
+  "testing"
+ ],
+ "technologies": [
+  "PostgreSQL",
+  "Prisma",
+  "ClickHouse",
+  "Kafka",
+  "SQS"
+ ],
+ "questions": [
+  "When should a backend system transition from an ORM-based repository pattern to raw SQL and OLAP databases?",
+  "How can you implement fast in-memory tests for database-heavy applications using hexagonal architecture?",
+  "What design patterns can help manage and reuse complex raw SQL queries across multiple analytical views?"
+ ],
+ "id": "2025/55-_yV5t-lLlmU",
+ "year": 2025,
+ "title": "Dali's DAL - Designing a Data Access Layer Like an Artist",
+ "speaker": "Inbal Levy",
+ "youtube": "https://www.youtube.com/watch?v=_yV5t-lLlmU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00214
+}

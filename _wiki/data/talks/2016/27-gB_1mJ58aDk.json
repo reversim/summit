@@ -1,0 +1,69 @@
+{
+ "summary": "This talk explores the engineering and algorithmic challenges of building a content chatbot for media publishers. The speaker discusses how to combine push-based content recommendations with pull-based search to deliver personalized news inside messaging platforms. The audience learns about natural language processing techniques, intent classification, entity extraction, and handling spelling mistakes in user inputs. Additionally, the presentation reviews usage statistics gathered from hundreds of thousands of real user interactions.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 204,
+   "point": "The speaker introduces the company's background in content discovery and recommendations across major news sites."
+  },
+  {
+   "sec": 331,
+   "point": "Content chatbots combine pull-based search queries with push-based personalized recommendations into a single conversational interface."
+  },
+  {
+   "sec": 458,
+   "point": "An analysis of one hundred thousand user inputs reveals user behavior patterns, query lengths, and unexpected non-search interactions."
+  },
+  {
+   "sec": 775,
+   "point": "Natural language processing for chatbots requires focusing on a specific domain rather than attempting general-purpose semantic understanding."
+  },
+  {
+   "sec": 901,
+   "point": "Intent classification uses regular expressions and pattern matching to map user messages to predefined conversational goals."
+  },
+  {
+   "sec": 1030,
+   "point": "Entity extraction identifies specific people, locations, and topics by matching user input against a dynamic dictionary of article entities."
+  },
+  {
+   "sec": 1154,
+   "point": "Elasticsearch is utilized as the underlying search and indexing infrastructure to retrieve relevant articles quickly."
+  },
+  {
+   "sec": 1360,
+   "point": "Historical query logs help solve the vocabulary gap where articles lack explicit keywords by linking past successful user searches to documents."
+  }
+ ],
+ "takeaways": [
+  "Combine search and recommendation engines to provide both user-driven discovery and automated personalized suggestions.",
+  "Limit natural language processing scope to the specific domain of your application to achieve higher accuracy.",
+  "Use smart spell correction focused specifically on domain entities rather than full dictionary corrections."
+ ],
+ "tags": [
+  "chatbots",
+  "data analysis",
+  "elastic search",
+  "nlp",
+  "recommendation systems",
+  "search engines"
+ ],
+ "technologies": [
+  "Elasticsearch",
+  "Lucene"
+ ],
+ "questions": [
+  "How can you combine search functionality with recommendation systems inside a chatbot?",
+  "What strategies can be used for entity extraction and intent classification in domain-specific chat applications?",
+  "How do you handle spelling errors and missing keywords in user search queries?"
+ ],
+ "id": "2016/27-gB_1mJ58aDk",
+ "year": 2016,
+ "title": "Rise of the (content) chat bots - how NLP, search and recommendations play together",
+ "speaker": "Shaked Bar",
+ "youtube": "https://www.youtube.com/watch?v=gB_1mJ58aDk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00228
+}

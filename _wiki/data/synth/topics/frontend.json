@@ -1,0 +1,87 @@
+{
+ "overview": "The Reversim community has extensively explored frontend development, evolving from building basic web applications and managing browser performance to architecting complex, data-rich user interfaces and scalable component systems. Key lessons emphasize that performance optimization, such as reducing bundle sizes and improving Core Web Vitals, must be planned from the outset rather than treated as an afterthought. Furthermore, community discussions highlight the importance of separation of concerns, component-driven development, and leveraging modern web standards over brittle global state or unnecessary abstractions.",
+ "evolution": "In the early years around 2013-2015, talks focused on foundational web standards, early single-page application frameworks like Ember.js, and basic performance optimizations such as handling latency and HTTP/1.1 limitations. By 2016-2019, the scope broadened to test automation, micro frontends, isomorphic JavaScript, and advanced performance tools. In the 2020-2025 period, discussions shifted toward design systems, serverless architectures, WebAssembly and shaders, component encapsulation, and cutting-edge paradigms like Generative UI and the fragmented web powered by AI protocols.",
+ "themes": [
+  {
+   "name": "Frameworks and Architecture",
+   "description": "Explores how to structure large-scale web applications, manage state, and decouple monolithic frontends using modular patterns.",
+   "talks": [
+    "2013/05-0R8omuCREMw",
+    "2014/16-BoTP_EruJHE",
+    "2016/30-XtHCs2odiec",
+    "2017/49-_Q3yUb3yADc",
+    "2019/06-Q5p2L-gVR04",
+    "2022/06-r2Sdvo4E3Do"
+   ]
+  },
+  {
+   "name": "Performance and Optimization",
+   "description": "Focuses on measuring and improving client-side performance, network latency, bundling strategies, and rendering speeds.",
+   "talks": [
+    "2013/12-f-C9BJtkfbU",
+    "2014/55-pBRK578RVeM",
+    "2015/09-fJ0C4zN5uOQ",
+    "2016/50-f2u0w0n64Z8",
+    "2019/30-PF2Hj2zPveM",
+    "2019/44-OvHsP5bUmMY",
+    "2024/17-SKyHuxl92ZQ"
+   ]
+  },
+  {
+   "name": "Component Design and Modularity",
+   "description": "Discusses building reusable UI components, applying design principles, and developing design systems with tools like Storybook.",
+   "talks": [
+    "2016/11-fZy1tO3SGW4",
+    "2018/11-OlYURxvOReI",
+    "2020/08-5xfKDrmCL4k",
+    "2021/09-qNn01T1xV8o",
+    "2024/19-V2W_D2s_0bw",
+    "2024/25-uHj5e7Hmfeo"
+   ]
+  },
+  {
+   "name": "Browser APIs and Advanced Graphics",
+   "description": "Covers leveraging native browser capabilities, Web Audio, Web Bluetooth, shaders, 3D graphics, and experimental styling features.",
+   "talks": [
+    "2013/01-p12xEOD4d5w",
+    "2017/52-rjvmdwOogqY",
+    "2024/09-EIj8WwqHgFU",
+    "2024/27-yxdIw6-PaK4",
+    "2025/08-9uon3gU7JrE"
+   ]
+  },
+  {
+   "name": "Testing and Monitoring",
+   "description": "Examines methodologies and tools for automated end-to-end testing, visual regression testing, and production monitoring.",
+   "talks": [
+    "2016/08-JZ_KMkHOR7M",
+    "2016/38-EA-Cd0ZHt6M",
+    "2019/36-zjmo3u7-Gig",
+    "2024/20-ZPDgqJKocvs",
+    "2025/24-bKfjnMmcQzU"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Disagreement on the necessity of global state management, where some talks advocate for centralized stores in data-rich applications while others argue that global state should be avoided in favor of local state and component encapsulation.",
+   "talks": [
+    "2022/06-r2Sdvo4E3Do",
+    "2022/07-48nIJc1ek8o"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/16-BoTP_EruJHE",
+  "2019/30-PF2Hj2zPveM",
+  "2024/17-SKyHuxl92ZQ"
+ ],
+ "related": [
+  "javascript",
+  "architecture",
+  "performance",
+  "developer-experience",
+  "ux-design"
+ ],
+ "n_talks": 71
+}

@@ -1,0 +1,64 @@
+{
+ "summary": "This talk explores the intersection of computer science and human behavior through the lens of plan recognition research. The speaker shares how incorporating human cognitive limitations and tendencies into algorithm design can dramatically improve performance and make real-time systems practical. By understanding human behavior, software can better predict user intent in domains ranging from financial security to educational software. Ultimately, the audience learns that considering human factors is essential for building meaningful and useful software systems.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The speaker introduces plan recognition research, which aims to determine what a user is trying to do and how they are trying to achieve it based on observed actions."
+  },
+  {
+   "sec": 72,
+   "point": "Initial academic plan recognition algorithms were theoretically sound and complete, but they were computationally too heavy to run in real-time with real users."
+  },
+  {
+   "sec": 133,
+   "point": "By leveraging cognitive science findings—such as the human limit of holding seven items in mind and the tendency to focus on the current task—researchers can filter out implausible explanations."
+  },
+  {
+   "sec": 133,
+   "point": "The speaker introduces Cradle, an algorithm that uses human-centric filtering to drastically improve runtime speeds without sacrificing solution quality."
+  },
+  {
+   "sec": 199,
+   "point": "Applying Cradle in a large financial company enabled the real-time detection of complex processes like illicit trading by defining user goals and actions."
+  },
+  {
+   "sec": 263,
+   "point": "A human-subject experiment demonstrated that gaze direction plays a significant role in signaling walking direction and avoiding collisions."
+  },
+  {
+   "sec": 263,
+   "point": "Software developers are encouraged to actively integrate human psychology and behavior into their systems to make them significantly more meaningful."
+  }
+ ],
+ "takeaways": [
+  "Integrate human cognitive limitations into algorithmic design to reduce computational complexity.",
+  "Use behavioral heuristics to filter out irrelevant data and improve real-time system performance.",
+  "Actively consider human users during the software development process to build more useful and impactful systems."
+ ],
+ "tags": [
+  "algorithms",
+  "artificial intelligence",
+  "cognitive science",
+  "human computer interaction",
+  "performance optimization",
+  "security"
+ ],
+ "technologies": [
+  "Cradle"
+ ],
+ "questions": [
+  "How can cognitive science principles be used to optimize heavy algorithms?",
+  "What is plan recognition and how does it apply to real-time systems?",
+  "How can understanding human behavior improve software performance and usability?"
+ ],
+ "id": "2018/54-OXFqzzqImLg",
+ "year": 2018,
+ "title": "I did a PhD in computer science in order to work with human beings",
+ "speaker": "Reuth Mirsky",
+ "youtube": "https://www.youtube.com/watch?v=OXFqzzqImLg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00116
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the hidden security risks lurking within open-source AI models and traditional software supply chains. The speaker demonstrates how attackers can exploit vulnerabilities like Python's pickle serialization format to execute arbitrary code or poison training data to create malicious coding assistants. Ultimately, the audience learns practical strategies to vet open-source components and AI models before integrating them into production environments.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces software supply chain security and explains how attackers target open-source dependencies."
+  },
+  {
+   "sec": 286,
+   "point": "Modern applications rely heavily on transitive dependencies, creating a massive web of code from hundreds of contributors."
+  },
+  {
+   "sec": 361,
+   "point": "Real-world attacks like node-ipc showed that open-source packages could be weaponized for political protest or data theft."
+  },
+  {
+   "sec": 707,
+   "point": "Social engineering and typosquatting campaigns are increasingly used by threat actors to compromise developers and steal credentials."
+  },
+  {
+   "sec": 1031,
+   "point": "Many open-source AI models rely on Python's pickle format, which is inherently insecure and allows remote code execution."
+  },
+  {
+   "sec": 1409,
+   "point": "Attackers can poison training datasets to create malicious AI models that subtly inject vulnerable code during autocompletion."
+  },
+  {
+   "sec": 1680,
+   "point": "Developers can mitigate these risks by using safer formats like safe tensors, scanning tools like pickle-scan, and browser extensions for open-source vetting."
+  }
+ ],
+ "takeaways": [
+  "Avoid being among the first to adopt brand-new open-source packages or model versions to minimize exposure to zero-day supply chain attacks.",
+  "Use safer alternatives to pickle, such as safe tensors, when working with machine learning models.",
+  "Implement automated scanning tools like pickle-scan and browser extensions to vet open-source libraries and dependencies."
+ ],
+ "tags": [
+  "ai security",
+  "machine learning",
+  "open source",
+  "python",
+  "supply chain security",
+  "vulnerabilities"
+ ],
+ "technologies": [
+  "Python",
+  "Node.js",
+  "Hugging Face",
+  "PyTorch",
+  "Visual Studio Code"
+ ],
+ "questions": [
+  "How can attackers execute malicious code through open-source AI models?",
+  "What are transitive dependencies and why do they increase supply chain risk?",
+  "How can developers safely evaluate open-source packages and AI models before installation?"
+ ],
+ "id": "2024/06-8XysLIq-e3s",
+ "year": 2024,
+ "title": "The Dark Side of AI: The Hidden Risks in Open-Source AI Models",
+ "speaker": "Jossef Harush Kadouri",
+ "youtube": "https://www.youtube.com/watch?v=8XysLIq-e3s",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00217
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "The speaker explores how developers can solve everyday annoyances in tools like Jira, GitHub, Gmail, IDEs, and log viewers by writing their own plugins and extensions. Through five practical examples, the speaker demonstrates different approaches ranging from user scripts and browser extensions to IDE extension points. The main argument is that developers have the power to hack their workflow and improve their environment instead of just complaining. Attendees learn the core principles of extending software, including manifests, event listeners, and leveraging existing extension points.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "The speaker introduces common developer grievances, such as accidental edits in Jira tickets and repetitive GitHub code review configurations."
+  },
+  {
+   "sec": 202,
+   "point": "The core concept of plugins is explained through the register, condition, invoke principle and the use of configuration manifests."
+  },
+  {
+   "sec": 271,
+   "point": "Browser user scripts and Tampermonkey are used to prevent unwanted click behaviors in Jira by overriding event listeners."
+  },
+  {
+   "sec": 526,
+   "point": "GitHub's single-page application behavior requires mutation observers to reliably inject query parameters and hide whitespace changes."
+  },
+  {
+   "sec": 735,
+   "point": "A proper Chrome extension with a dedicated background script and storage is built to automatically add specific email addresses to CC in Gmail."
+  },
+  {
+   "sec": 803,
+   "point": "An IDE plugin for JetBrains Rider is developed using extension points to visually group C# interfaces and their implementation classes in the solution explorer."
+  },
+  {
+   "sec": 1274,
+   "point": "VS Code is utilized to host a custom React-based web application for querying and reading complex Google Cloud logs natively."
+  }
+ ],
+ "takeaways": [
+  "Identify repetitive workflow frustrations and evaluate if a simple script or plugin can automate them away.",
+  "Understand the distinction between injecting quick user scripts via tools like Tampermonkey and building robust extensions with official manifests.",
+  "Leverage existing extension points and open-source plugin templates provided by modern tools and IDEs to accelerate development."
+ ],
+ "tags": [
+  "automation",
+  "browser extensions",
+  "developer tools",
+  "ide plugins",
+  "javascript",
+  "productivity"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Chrome",
+  "Jira",
+  "GitHub",
+  "Gmail",
+  "C#",
+  ".NET",
+  "Java",
+  "Kotlin",
+  "IntelliJ IDEA",
+  "VS Code",
+  "React",
+  "Google Cloud"
+ ],
+ "questions": [
+  "How can I automatically modify the behavior of third-party web applications without having access to their source code?",
+  "When should I use a simple browser user script versus a full browser extension?",
+  "How do I find and utilize extension points in modern IDEs like JetBrains or VS Code?"
+ ],
+ "id": "2024/50-ruAbh31MePo",
+ "year": 2024,
+ "title": "Embrace the power of a Sourcerer: Writing plugins and extensions for your favorite tools/ Liri Sokol",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=ruAbh31MePo",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00215
+}

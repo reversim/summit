@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores how attackers can manipulate input data to fool machine learning and computer vision models. The speaker demonstrates various real-world attack vectors, including adversarial patches, image corruption, and audio tampering. The main argument is that machine learning inputs must be treated with the same skepticism as traditional software inputs. Ultimately, the audience learns how these attacks work in practice and why fundamental engineering principles still apply in the age of AI.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 147,
+   "point": "The speaker introduces the topic of attacking machine learning algorithms as opposed to working with standard LLMs."
+  },
+  {
+   "sec": 285,
+   "point": "A practical experiment involving a smart sink demonstrates how simple image classification can be spoofed in the physical world."
+  },
+  {
+   "sec": 552,
+   "point": "The core premise of the talk is established: machine learning inputs are still just inputs and can be manipulated."
+  },
+  {
+   "sec": 683,
+   "point": "The speaker discusses how OCR can be exploited via prompt injection attacks hidden within images."
+  },
+  {
+   "sec": 933,
+   "point": "The Fast Gradient Sign Method (FGSM) technique is explained as a way to introduce subtle pixel noise that confuses machine models while remaining imperceptible to humans."
+  },
+  {
+   "sec": 1205,
+   "point": "Adversarial patches are demonstrated as physical stickers or objects that drastically misguide object detection and image classification models."
+  },
+  {
+   "sec": 1412,
+   "point": "The discussion expands to audio attacks and how smart speakers can be tricked by hidden audio payloads or laser manipulation."
+  },
+  {
+   "sec": 1622,
+   "point": "Potential defenses such as safeguards, compression, and multi-model validation are reviewed alongside the reminder that basic engineering validation rules remain vital."
+  }
+ ],
+ "takeaways": [
+  "Treat all machine learning inputs with extreme skepticism, just like traditional user-provided data.",
+  "Understand that physical world objects, prints, and patches can easily trick computer vision systems.",
+  "Implement validation layers and preprocessing steps like compression to mitigate adversarial noise attacks."
+ ],
+ "tags": [
+  "adversarial attacks",
+  "ai safety",
+  "computer vision",
+  "image classification",
+  "input validation",
+  "machine learning security"
+ ],
+ "technologies": [
+  "Python",
+  "GPT",
+  "ImageNet",
+  "Raspberry Pi"
+ ],
+ "questions": [
+  "How can adversarial patches trick object detection models in autonomous systems?",
+  "What is the Fast Gradient Sign Method (FGSM) and how does it affect image classification?",
+  "How should developers secure applications that rely on machine learning outputs from the physical world?"
+ ],
+ "id": "2025/41-yr1iVeDyEBw",
+ "year": 2025,
+ "title": "Attacks on Machine Learning Models",
+ "speaker": "Ran Bar-Zik",
+ "youtube": "https://www.youtube.com/watch?v=yr1iVeDyEBw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00243
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker shares insights and lessons learned from years of building Android and mobile applications, focusing on common mistakes and anti-patterns. Through humorous examples, the speaker explores technical flaws, poor UX decisions, and product management traps that ruin user experience. The audience learns how small design and architectural choices significantly impact app adoption and user satisfaction.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 431,
+   "point": "Asking for unnecessary permissions upfront frustrates users and damages trust."
+  },
+  {
+   "sec": 689,
+   "point": "Failing to handle loading states and network drops leaves users confused about whether the app is working."
+  },
+  {
+   "sec": 813,
+   "point": "Not preserving screen state during orientation changes or interruptions causes data loss and user rage."
+  },
+  {
+   "sec": 1011,
+   "point": "Unoptimized assets and massive image resources bloat app size and hurt downloads in regions with limited connectivity."
+  },
+  {
+   "sec": 1265,
+   "point": "Ignoring established design guidelines and standard navigation patterns confuses users who expect familiar behaviors."
+  },
+  {
+   "sec": 1460,
+   "point": "Forcing lengthy, unskippable onboarding tutorials creates friction instead of helping users learn the app."
+  },
+  {
+   "sec": 1900,
+   "point": "Supporting older OS versions requires extra testing effort but may be essential depending on your target audience."
+  },
+  {
+   "sec": 2036,
+   "point": "Internal debates between product and design should be resolved using data and A/B testing rather than guesswork."
+  }
+ ],
+ "takeaways": [
+  "Always preserve user input and view state across configuration changes like screen rotations.",
+  "Minimize app size by using vector graphics and optimizing media assets instead of relying on raw PNGs and GIFs.",
+  "Implement proper A/B testing and staged rollouts to validate product changes safely."
+ ],
+ "tags": [
+  "ab testing",
+  "android",
+  "anti patterns",
+  "app performance",
+  "mobile development",
+  "ux design"
+ ],
+ "technologies": [
+  "Android",
+  "iOS",
+  "Firebase"
+ ],
+ "questions": [
+  "How can I handle configuration changes in Android without losing user input?",
+  "What are the best practices for reducing APK size in mobile applications?",
+  "How do I implement effective A/B testing for mobile apps?"
+ ],
+ "id": "2016/28-N65__L1rTm0",
+ "year": 2016,
+ "title": "Good rules for building a bad Android app",
+ "speaker": "Shem Magnezi",
+ "youtube": "https://www.youtube.com/watch?v=N65__L1rTm0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00278
+}

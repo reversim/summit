@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker discusses the challenges of writing and maintaining complex data flows in Apache Spark using Python. To solve issues with non-linear code execution and lack of intuitive mental models in Spark, the speaker developed a custom graph computation framework. This framework wraps data flow logic into boxes and automatically generates a visual dependency graph. Ultimately, the framework simplifies debugging, improves code readability, and helps developers manage large-scale data processing pipelines more effectively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker started working as a data scientist at a startup, dealing with complex and hard-to-maintain data flows in Spark."
+  },
+  {
+   "sec": 76,
+   "point": "The startup uses Spark for tasks like record linking, such as matching GitHub profiles with LinkedIn profiles across hundreds of millions of records."
+  },
+  {
+   "sec": 142,
+   "point": "Spark is not intuitive because its code is non-linear, lacking the explicit execution models found in multi-threading or GPU programming environments."
+  },
+  {
+   "sec": 207,
+   "point": "The speaker built a framework on top of Python that enforces clear rules for data flow in Spark by encapsulating logic inside functional boxes."
+  },
+  {
+   "sec": 207,
+   "point": "The framework automatically generates a visual directed graph representing the data pipeline, which aids in documentation and understanding."
+  },
+  {
+   "sec": 276,
+   "point": "Comparing standard linear Spark code with the framework reveals how the framework preserves causal relationships and simplifies debugging."
+  }
+ ],
+ "takeaways": [
+  "Use visual dependency graphs to make complex distributed data pipelines easier to understand and maintain.",
+  "Encapsulate data transformation logic into modular components to avoid side-effect confusion in non-linear execution engines.",
+  "Build abstractions over low-level distributed frameworks when native APIs lack intuitive mental models for your team."
+ ],
+ "tags": [
+  "apache spark",
+  "data engineering",
+  "data pipelines",
+  "framework design",
+  "python",
+  "software architecture"
+ ],
+ "technologies": [
+  "Apache Spark",
+  "Python",
+  "GitHub",
+  "LinkedIn"
+ ],
+ "questions": [
+  "How can you make complex Apache Spark data flows more maintainable and easier to debug?",
+  "What are the main differences between programming for standard Python and programming for distributed engines like Spark?",
+  "How can you automatically generate and visualize data dependencies in a large-scale data processing pipeline?"
+ ],
+ "id": "2017/39-ariZeH1QUZA",
+ "year": 2017,
+ "title": "Graph computation framework for SPARK",
+ "speaker": "Elior Malul",
+ "youtube": "https://www.youtube.com/watch?v=ariZeH1QUZA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00111
+}

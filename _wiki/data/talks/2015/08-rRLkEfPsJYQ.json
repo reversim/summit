@@ -1,0 +1,65 @@
+{
+ "summary": "The speaker discusses how to learn the true opinions of users who abandon a product early, focusing on the dark side of product management rather than relying solely on metrics or speaking only to power users. By using personalized automated emails, contextual chat prompts, and short open-ended surveys, product teams can uncover why the vast majority of users leave. The audience learns actionable strategies to increase response rates and gather valuable qualitative feedback from churned users.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "Most startups and products fail because 90 to 95 percent of users leave the product very quickly, and traditional metrics do not explain why they abandoned it."
+  },
+  {
+   "sec": 62,
+   "point": "Product managers often rely on talking to heavy users who already love the product, which creates a blind spot regarding the users who churn early."
+  },
+  {
+   "sec": 274,
+   "point": "Automated emails sent to users who registered or installed the product but did not use it can achieve a high reply rate if designed correctly."
+  },
+  {
+   "sec": 408,
+   "point": "Making automated emails look personal by using individual sender names, photos, and personal details significantly increases response rates."
+  },
+  {
+   "sec": 601,
+   "point": "Optimizing welcome email subject lines away from generic templates toward intriguing or utility-driven text doubles open rates."
+  },
+  {
+   "sec": 890,
+   "point": "Placing contextual buttons inside the app where users encounter errors or issues allows teams to initiate instant conversations and understand problems."
+  },
+  {
+   "sec": 1563,
+   "point": "Short, honest, and open-ended surveys sent to churned users are highly effective at capturing qualitative feedback if they remind users what the product does."
+  }
+ ],
+ "takeaways": [
+  "Send personalized automated emails to users who abandon the product shortly after signing up to ask why they left.",
+  "A/B test email subject lines focusing on curiosity or utility rather than generic greetings.",
+  "Embed contextual trigger buttons inside the application to capture user issues right when they occur.",
+  "Keep exit surveys short with open-ended questions to gather deep qualitative insights without annoying the user."
+ ],
+ "tags": [
+  "customer churn",
+  "email marketing",
+  "product management",
+  "startups",
+  "user engagement",
+  "user feedback"
+ ],
+ "technologies": [
+  "Intercom"
+ ],
+ "questions": [
+  "How can I get responses from users who abandon my product after a few minutes and refuse to talk to me?",
+  "What makes an automated email get a 30 percent reply rate instead of being ignored?",
+  "How should I design exit surveys to ensure developers and technical users actually fill them out?"
+ ],
+ "id": "2015/08-rRLkEfPsJYQ",
+ "year": 2015,
+ "title": "The ugly truth - 11 ways to learn what users really think about your product",
+ "speaker": "Iris Shoor",
+ "youtube": "https://www.youtube.com/watch?v=rRLkEfPsJYQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00258
+}

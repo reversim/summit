@@ -1,0 +1,70 @@
+{
+ "summary": "The speaker presents a software development model that eliminates the traditional QA organization and places full responsibility for quality on developers. The main argument is that separate QA teams create organizational walls, communication overhead, and delayed feedback loops that ultimately harm software quality. Through practices like behavior-driven development, continuous integration, and a zero-bugs mindset, developers can deliver reliable products faster. The audience learns how to shorten feedback loops and foster a culture of shared quality ownership without dedicated testers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 267,
+   "point": "The speaker introduces the concept of developing software entirely without a dedicated QA organization."
+  },
+  {
+   "sec": 332,
+   "point": "A separate QA organization creates absurd management layers and a psychological wall between building and testing software."
+  },
+  {
+   "sec": 733,
+   "point": "Traditional bug tracking often leads to inflation, where low-priority bugs accumulate and are frequently ignored or artificially closed."
+  },
+  {
+   "sec": 927,
+   "point": "Implementing a zero-bug policy means fixing all bugs immediately, prioritizing them over new features, or simply deleting minor edge-case issues."
+  },
+  {
+   "sec": 1546,
+   "point": "Behavior-Driven Development and Test-Driven Development facilitate early discussions and rapid feedback directly from requirements."
+  },
+  {
+   "sec": 1863,
+   "point": "Pair programming and code reviews provide immediate human feedback that catches issues before code reaches production."
+  },
+  {
+   "sec": 2077,
+   "point": "Dark launches and gradual rollouts allow teams to test features safely in production with minimal risk to end users."
+  }
+ ],
+ "takeaways": [
+  "Remove organizational walls between developers and testing by making developers fully responsible for software quality.",
+  "Adopt a zero-bug mindset to prevent bug backlogs from growing out of control.",
+  "Shorten feedback loops by integrating testing into the earliest stages of requirements definition and development."
+ ],
+ "tags": [
+  "behavior driven development",
+  "pair programming",
+  "qa without qa",
+  "short feedback loops",
+  "test driven development",
+  "zero bug policy"
+ ],
+ "technologies": [
+  "Ruby on Rails",
+  "Cucumber",
+  "Capybara",
+  "Selenium",
+  "Jenkins",
+  "Git",
+  "Apache Solr"
+ ],
+ "questions": [
+  "How can a development team maintain high software quality without dedicated QA engineers?",
+  "What is a zero-bug policy and how do you practically maintain it in a fast-paced environment?",
+  "How do automated testing and short feedback loops replace traditional manual regression testing?"
+ ],
+ "id": "2013/14-1l4bKhoPnjs",
+ "year": 2013,
+ "title": "QA without QA",
+ "speaker": "Uri Nativ",
+ "youtube": "https://www.youtube.com/watch?v=1l4bKhoPnjs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00315
+}

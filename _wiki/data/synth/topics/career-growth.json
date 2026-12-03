@@ -1,0 +1,89 @@
+{
+ "overview": "The Reversim community explores career growth through the lens of continuous learning, proactive problem-solving, and personal alignment. Across numerous talks, engineers and leaders emphasize that career progression extends far beyond writing code or chasing titles, requiring developers to embrace autonomy, build supportive communities, and develop essential human-centric skills like mentorship and communication. Discussions highlight that navigating the tech industry involves balancing technical passion with business impact, managing stress, and overcoming psychological barriers such as imposter syndrome.",
+ "evolution": "Over the years, talks on career growth evolved from addressing foundational industry practices and traditional hiring concerns in 2013 and 2014 toward more holistic perspectives on work-life balance, developer mental health, and the changing nature of seniority with the rise of modern automation and generative AI by 2025.",
+ "themes": [
+  {
+   "name": "Mentorship and Junior Integration",
+   "description": "Strategies for supporting newcomers, scaling mentorship, and bridging the gap between education and productive software engineering.",
+   "talks": [
+    "2014/34-bBZz-a_wwoI",
+    "2019/11-XBobcMjH6t0",
+    "2019/12-bitmoAahAJ0",
+    "2022/30-GVnXg4eGcPY"
+   ]
+  },
+  {
+   "name": "Interviews and Hiring",
+   "description": "Critiques of traditional technical testing and practical frameworks for assessing culture fit, evaluating talent, and negotiating compensation.",
+   "talks": [
+    "2015/47-UdBwK1iRpa4",
+    "2017/54-pzq37L4UBUU",
+    "2018/04-z7O1DMzncLE",
+    "2018/47-SXe4Ryf3SFo",
+    "2019/40-xMk4V2pvWVQ",
+    "2019/42-aydH3Rr4GSs"
+   ]
+  },
+  {
+   "name": "Personal Growth and Productivity",
+   "description": "Methods for accelerating professional development, managing time, retaining technical knowledge, and maintaining motivation.",
+   "talks": [
+    "2014/04-vAltVK7aMEw",
+    "2015/36-Qekpo0GJh-Y",
+    "2017/08-7YD2cK1SJ1o",
+    "2017/23-nIjwwRko6Ls",
+    "2017/34-A0OBs3kl9Rs",
+    "2018/28-Pr9ZHZvcAFY",
+    "2018/41-PuA-1DvQ6qU",
+    "2024/10-ImZ0dJVusms",
+    "2024/57-gkih0021ZN0"
+   ]
+  },
+  {
+   "name": "Management and Leadership",
+   "description": "Insights on transitioning into management, leading without authority, and empowering smart engineering teams.",
+   "talks": [
+    "2015/25-tZ3A81f89GI",
+    "2016/31-35NTHa8ocCE",
+    "2017/53-ddN-t4j0LNU",
+    "2019/10-h884h8JzV0A",
+    "2019/57-aVDSBQSUIDM",
+    "2021/38-4cCluLk4Ni4",
+    "2022/34-3Kz5YgXmRjQ",
+    "2024/16-RKbEZHAt33U"
+   ]
+  },
+  {
+   "name": "Well-being and Mindset",
+   "description": "Approaches for dealing with stress, avoiding burnout, combating imposter syndrome, and finding personal happiness in tech.",
+   "talks": [
+    "2018/02-Lckris5U5iw",
+    "2019/55-TspN1NLcabM",
+    "2019/58-kttJ7js7uC8",
+    "2022/18-jKJeA7eqavM",
+    "2025/21-gBSwzsZuCFU"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Talks differ on whether developers should pursue specialized independent contributor tracks or move into management, with some advising to optimize for personal happiness and avoid management status traps, while others outline structured paths into senior staff engineering roles.",
+   "talks": [
+    "2019/55-TspN1NLcabM",
+    "2024/16-RKbEZHAt33U"
+   ]
+  }
+ ],
+ "start_here": [
+  "2018/41-PuA-1DvQ6qU",
+  "2019/58-kttJ7js7uC8",
+  "2025/21-gBSwzsZuCFU"
+ ],
+ "related": [
+  "engineering-management",
+  "engineering-culture",
+  "soft-skills",
+  "productivity"
+ ],
+ "n_talks": 86
+}

@@ -87,6 +87,7 @@ def insert_image_text(body):
 
 
 TRANSCRIPTS_DIR = ROOT / "_transcripts"
+WIKI_DIR = ROOT / "_wiki"
 SKILL_PATH = "skills/transcriptions/SKILL.md"
 
 
@@ -191,6 +192,15 @@ def main():
             idx.append("- [%d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
         write("transcripts/index.md", "\n".join(idx) + "\n")
 
+    # The talk wiki (made by scripts/build_wiki.py). Publish the pages and talks.jsonl, not data/.
+    wiki = []
+    if (WIKI_DIR / "index.md").is_file():
+        for f in sorted(WIKI_DIR.rglob("*")):
+            rel = f.relative_to(WIKI_DIR)
+            if f.is_file() and rel.parts[0] != "data" and f.suffix in (".md", ".jsonl"):
+                write("wiki/%s" % rel.as_posix(), f.read_text(encoding="utf-8"))
+                wiki.append(rel.as_posix())
+
     home = media = None
     years = []
     for p in pages:
@@ -234,6 +244,18 @@ def main():
                   "- [All transcripts](%s/transcripts/index.md): Machine transcripts of the talk videos, one Markdown file per talk" % base]
         for year in sorted(transcripts, reverse=True):
             lines.append("- [Transcripts %d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
+    if wiki:
+        topics = re.findall(r"^- \[([^\]]+)\]\(/wiki/topics/([\w-]+)\.md\): (.*)$",
+                            (WIKI_DIR / "index.md").read_text(encoding="utf-8"), re.M)
+        lines += ["", "## Talk wiki", "",
+                  "An LLM-written wiki over the transcripts: summaries, topics, speakers, technologies. "
+                  "Start here for questions about what was said at Reversim Summit.", "",
+                  "- [Wiki index](%s/wiki/index.md): Topics, years, speakers, technologies" % base,
+                  "- [Speakers](%s/wiki/speakers/index.md): Every speaker and their talks" % base,
+                  "- [Technologies](%s/wiki/technologies.md): Technologies and the talks that discuss them" % base,
+                  "- [Talk data](%s/wiki/talks.jsonl): One JSON record per talk (topics, tags, summary, key points), for analytics" % base]
+        for name, s, desc in topics:
+            lines.append("- [%s](%s/wiki/topics/%s.md): %s" % (name, base, s, desc))
     header = "\n".join(lines) + "\n"
     write("llms.txt", header)
 

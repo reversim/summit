@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker explores the limitations of Version Control Systems in understanding code at the function level rather than merely as plain text and files. By combining Git commit history with Abstract Syntax Trees using an incremental parsing library, developers can gain deeper insights into code evolution and dependencies. The talk demonstrates how this combination allows for advanced queries about function changes, impact analysis, and better contextual awareness for development tools and AI. Attendees learn how bridging syntax trees and file history can solve common collaboration and maintenance challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 121,
+   "point": "The speaker introduces the core question of what defines a function and outlines the discussion around Git, abstract syntax trees, and functions."
+  },
+  {
+   "sec": 405,
+   "point": "Git tracks changes in terms of lines and files rather than semantic code constructs like functions, making it difficult to analyze true code evolution."
+  },
+  {
+   "sec": 653,
+   "point": "Abstract Syntax Trees parsing allows development tools to interpret code structure beyond plain text, enabling features like syntax highlighting."
+  },
+  {
+   "sec": 978,
+   "point": "Incremental parsing algorithms allow efficient updating of ASTs in real time as the developer types without parsing the entire file from scratch."
+  },
+  {
+   "sec": 1039,
+   "point": "Tree-sitter is introduced as a fast, language-agnostic, open-source library that generates ASTs and supports query mechanisms."
+  },
+  {
+   "sec": 1571,
+   "point": "Combining Git history with Tree-sitter ASTs enables querying the database of code changes at the function level rather than just file level."
+  },
+  {
+   "sec": 1870,
+   "point": "This combined approach opens up possibilities for smarter AI coding assistants, precise function ownership, and targeted notifications when critical code is modified."
+  }
+ ],
+ "takeaways": [
+  "Understand that traditional version control systems operate on plain text and files, lacking semantic awareness of functions and code constructs.",
+  "Leverage abstract syntax trees and incremental parsing libraries to analyze code structure and changes programmatically.",
+  "Combine version history with syntax analysis to track function-level evolution, dependencies, and ownership accurately."
+ ],
+ "tags": [
+  "ast",
+  "code analysis",
+  "developer tools",
+  "git",
+  "parser",
+  "refactoring",
+  "version control"
+ ],
+ "technologies": [
+  "Git",
+  "JavaScript",
+  "Rust",
+  "Python",
+  "SQL",
+  "Tree-sitter",
+  "VS Code"
+ ],
+ "questions": [
+  "How can I track the exact change history of a specific function rather than an entire file?",
+  "How does incremental parsing work to maintain performance in modern code editors?",
+  "How can I combine version control data with syntax trees for advanced code analysis?"
+ ],
+ "id": "2024/07-Aq0GgPUUH90",
+ "year": 2024,
+ "title": "Harmony Unleashed: Combining Git Trees and Syntax Trees for Fun and Profit",
+ "speaker": "May Walter",
+ "youtube": "https://www.youtube.com/watch?v=Aq0GgPUUH90",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00221
+}

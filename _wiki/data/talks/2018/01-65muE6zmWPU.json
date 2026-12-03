@@ -1,0 +1,48 @@
+{
+ "summary": "This short promotional clip celebrates the tenth anniversary of the Reversim podcast and highlights the atmosphere of the Reversim Summit 2018. The speaker reflects on internet and industry culture, advocating for kindness and collaboration over shaming and fear. Attendees and participants share brief positive feedback about the event's deeply technical focus and lack of marketing fluff. Ultimately, the clip serves as a nostalgic and encouraging welcome highlighting the community-driven spirit of the conference.",
+ "language": "mixed",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker celebrates the tenth anniversary of the Reversim podcast."
+  },
+  {
+   "sec": 0,
+   "point": "The speaker critiques industry culture driven by fear and shaming, encouraging kindness instead."
+  },
+  {
+   "sec": 0,
+   "point": "Data engineers are humorously compared to witnesses of Cthulhu, deserving empathy and rest."
+  },
+  {
+   "sec": 70,
+   "point": "Attendees express enjoyment of the conference's second day and its strong focus on technical content."
+  }
+ ],
+ "takeaways": [
+  "Foster a supportive and kind culture within tech communities instead of one based on shaming.",
+  "Appreciate the hard work and mental toll experienced by data engineers managing complex data pipelines.",
+  "Attend community-driven technical conferences to connect with peers and learn without marketing distraction."
+ ],
+ "tags": [
+  "community",
+  "conference",
+  "culture",
+  "data engineering",
+  "podcasts"
+ ],
+ "technologies": [],
+ "questions": [
+  "What is the cultural ethos promoted by the Reversim podcast and summit?",
+  "Why do attendees appreciate the content style of the Reversim Summit?"
+ ],
+ "id": "2018/01-65muE6zmWPU",
+ "year": 2018,
+ "title": "Reversim Summit 2018 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=65muE6zmWPU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00068
+}

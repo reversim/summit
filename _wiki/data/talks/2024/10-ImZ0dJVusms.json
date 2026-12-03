@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker addresses the challenge software engineers face when trying to articulate their value during job interviews or performance reviews, especially after working on fragmented tasks rather than architecting a system from scratch. To overcome the human memory's limitation in recalling technical details, the speaker introduces the concept of pocket stories—short, impactful anecdotes of daily engineering experiences. By taking five minutes at the end of each day to document challenges, bugs, and solutions, developers build a searchable repository of professional achievements. Ultimately, this practice equips engineers to ace interviews, strengthen their negotiating position, write blogs, and combat impostor syndrome with concrete proof of their impact.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "Interviewers often ask engineers to describe a project and its impact, which is easy when building a system from scratch but hard when working on scattered features."
+  },
+  {
+   "sec": 96,
+   "point": "Human memory is poor at retaining and retrieving old technical details on demand, making it difficult to prove one's value."
+  },
+  {
+   "sec": 160,
+   "point": "Pocket stories are short, significant events and experiences that can be retrieved instantly to support an argument."
+  },
+  {
+   "sec": 160,
+   "point": "Engineers can collect these stories by spending five minutes at the end of every day doing a short retrospective and logging technical details and impact."
+  },
+  {
+   "sec": 223,
+   "point": "Having a repository of pocket stories helps not only in job interviews, but also in design meetings, retrospectives, performance reviews, and technical writing."
+  },
+  {
+   "sec": 223,
+   "point": "Reviewing a growing list of significant achievements directly helps combat internal impostor syndrome and interview anxiety."
+  }
+ ],
+ "takeaways": [
+  "Dedicate five minutes at the end of each workday to log technical challenges, solutions, and project impacts.",
+  "Use narrative-driven technical stories instead of vague claims during interviews and performance reviews to prove your value.",
+  "Maintain a tagged repository of your daily engineering experiences to easily prepare for design meetings, talks, and blog posts."
+ ],
+ "tags": [
+  "career growth",
+  "impostor syndrome",
+  "interview preparation",
+  "productivity",
+  "software engineering",
+  "storytelling"
+ ],
+ "technologies": [
+  "Azure",
+  "Cosmos DB",
+  "Kafka",
+  "Redis"
+ ],
+ "questions": [
+  "How can I articulate my engineering impact during a job interview if I only worked on small features instead of building a system from scratch?",
+  "What is the best way to remember and retrieve past technical accomplishments for performance reviews?",
+  "How can I combat impostor syndrome and interview anxiety using my daily work experience?"
+ ],
+ "id": "2024/10-ImZ0dJVusms",
+ "year": 2024,
+ "title": "My awesome collection of pocket stories",
+ "speaker": "Boris Cherkasky",
+ "youtube": "https://www.youtube.com/watch?v=ImZ0dJVusms",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00121
+}

@@ -1,0 +1,85 @@
+{
+ "overview": "The Reversim community views debugging, monitoring, and incident response not merely as technical chores, but as vital pillars of resilient software engineering and developer culture. Across numerous talks, engineers share hard-earned lessons about the limits of traditional debugging tools and the dangers of relying on superficial green dashboards or raw averages that mask underlying system degradation. The overarching theme is that complex distributed systems and human factors are deeply intertwined; true observability requires tracking behavioral signals, statistical percentiles, and request trajectories rather than just isolated technical logs.",
+ "evolution": "Discussions on debugging and monitoring have evolved significantly from early operational challenges to modern observability and resilience engineering. In 2014 and 2015, talks focused on early open-source monitoring daemons, basic JVM garbage collection logs, and humorous retellings of production disasters. By 2016 and 2017, the scope expanded to advanced Linux kernel tracing with eBPF, client-side performance monitoring, and the shift toward proactive anomaly detection. Into the 2020s, talks heavily emphasized standardized distributed tracing via Open Telemetry, the psychological biases of incident response, chaos engineering, and addressing the limitations of traditional frontend monitoring in favor of user-centric business metrics.",
+ "themes": [
+  {
+   "name": "Production Failures and Post-Mortems",
+   "description": "Engineers share humbling stories of catastrophic production bugs, accidental database deletions, and system outages, extracting valuable lessons on human error, safety practices, and resilience.",
+   "talks": [
+    "2014/52-JgEXPmkL5pg",
+    "2015/07-Cu6YrySKX9U",
+    "2017/60-wC_GIP_C4fc",
+    "2018/40-UfvrBBLLmUQ",
+    "2019/33-vueK_1Gm93c",
+    "2022/40-pb-8jChZAsE"
+   ]
+  },
+  {
+   "name": "Observability, Metrics, and Tracing",
+   "description": "Explorations of how to gain deep visibility into complex systems by moving beyond basic logs and green dashboards to adopt distributed tracing, telemetry standards, and performance profiling.",
+   "talks": [
+    "2015/39-ATj3lCpjrU8",
+    "2018/32-R03hGovUvpw",
+    "2019/34-bOs9jr2dlrY",
+    "2021/25-tLc0OGrNRbI",
+    "2022/15-uzy3exRq-v4",
+    "2025/15-PpF3gOQoRiQ",
+    "2025/24-bKfjnMmcQzU"
+   ]
+  },
+  {
+   "name": "Kernel Tracing and Low-Level Debugging",
+   "description": "Advanced techniques for investigating software performance, system internals, and network behavior using kernel technologies like eBPF and low-level instrumentation.",
+   "talks": [
+    "2016/06-2_ueSCacllY",
+    "2021/14-0EgZrL7hxSM",
+    "2025/06-3szsVuuMrFw"
+   ]
+  },
+  {
+   "name": "Incident Response and Human Factors",
+   "description": "Examining how psychological biases, cognitive traps, and team culture influence high-pressure troubleshooting and outage management.",
+   "talks": [
+    "2017/42-vhYiL9xxwuE",
+    "2019/75-JG37q97YDWM",
+    "2021/26-mrYfZVsjXFs",
+    "2021/31-WIOZDQY71AY",
+    "2022/41-CKQ5hIUVano"
+   ]
+  },
+  {
+   "name": "Anomaly Detection and Stream Processing",
+   "description": "Applying statistical models, machine learning, and stream processing frameworks to detect unexpected anomalies and performance deviations in large datasets.",
+   "talks": [
+    "2016/57-dedGFA5WGNE",
+    "2019/43-YxRNT_8yeFc",
+    "2019/73-FOoLZwN-wMQ",
+    "2025/37-rOiINwgpdYs"
+   ]
+  },
+  {
+   "name": "Chaos Engineering and Resilience",
+   "description": "Proactively testing system reliability by intentionally injecting failures, managing traffic queues, and implementing automated throttling to prevent catastrophic crashes.",
+   "talks": [
+    "2017/28-Jecwwd_xoiI",
+    "2024/18-TMoIEX_0DiI",
+    "2024/24-teloyUxPAyc",
+    "2025/44-wGf2Y6wkESw"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2017/20-NgSxx-JO5Xo",
+  "2021/25-tLc0OGrNRbI",
+  "2022/15-uzy3exRq-v4"
+ ],
+ "related": [
+  "devops",
+  "distributed-systems",
+  "scalability",
+  "infrastructure",
+  "performance"
+ ],
+ "n_talks": 69
+}

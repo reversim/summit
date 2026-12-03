@@ -1,0 +1,58 @@
+{
+ "summary": "The speaker shares their journey of creating a social football betting web application for friends and colleagues during major tournaments like the World Cup and Euro. Starting from a simple Excel sheet, the project evolved into a full-stack application built with C# and Angular, featuring one-click deployment to Azure. The talk highlights the challenges of side projects, the evolution of the software, and future plans to turn it into a broader service. Ultimately, the audience learns how personal passions can drive software side projects and the architectural trade-offs encountered along the way.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "The speaker introduces a side project for managing football prediction competitions among friends."
+  },
+  {
+   "sec": 85,
+   "point": "Growing popularity and the hassle of manual Excel management during tournaments led to the decision to build an automated web application."
+  },
+  {
+   "sec": 167,
+   "point": "The application is built with a C# backend and an Angular frontend, supporting one-click deployment to Azure from GitHub."
+  },
+  {
+   "sec": 229,
+   "point": "The platform has been successfully used for three major tournaments, and future plans include evolving it into a centralized service."
+  },
+  {
+   "sec": 356,
+   "point": "Match results are currently updated manually by tournament admins through a simple interface, keeping development overhead low."
+  }
+ ],
+ "takeaways": [
+  "Combine personal hobbies with software development to stay motivated on side projects.",
+  "Automate repetitive manual tasks, such as tracking scores in spreadsheets, by building simple custom tools.",
+  "Leverage cloud platform integrations and one-click deployment templates to make open-source projects easy for others to use."
+ ],
+ "tags": [
+  "automation",
+  "football",
+  "open source",
+  "side projects",
+  "web application"
+ ],
+ "technologies": [
+  "C#",
+  "Angular",
+  "Microsoft Azure",
+  "GitHub"
+ ],
+ "questions": [
+  "How can I build a simple full-stack side project that is easy to deploy for non-technical friends?",
+  "What are the trade-offs between a decentralized self-hosted side project versus a centralized SaaS application?",
+  "How do you manage the balance between adding complex automated features and keeping maintenance overhead low for a hobby project?"
+ ],
+ "id": "2016/10-JxdYo_X-H_A",
+ "year": 2016,
+ "title": "Social Soccer Betting Application",
+ "speaker": "Roi Ezra",
+ "youtube": "https://www.youtube.com/watch?v=JxdYo_X-H_A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00114
+}

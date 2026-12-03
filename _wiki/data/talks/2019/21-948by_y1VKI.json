@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker introduces Deno, a modern runtime for JavaScript and TypeScript created by the original author of Node.js to address historical design flaws. The talk covers the motivations behind Deno, such as better security via sandboxing, native TypeScript support, and strict Promise error handling. The speaker explains that while Deno is not yet ready for production use, it represents an exciting experimental shift in backend JavaScript development.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker introduces Deno as a new runtime for JavaScript and shares their background in the Node.js core and open-source ecosystems."
+  },
+  {
+   "sec": 79,
+   "point": "A brief history of backend JavaScript is provided, explaining why Node.js was originally created to handle asynchronous I/O and high concurrency."
+  },
+  {
+   "sec": 442,
+   "point": "The creator of Node.js returned to a conference after years away to reflect on the architectural mistakes made in Node's early days, which sparked the creation of Deno."
+  },
+  {
+   "sec": 696,
+   "point": "Deno handles Promises and unhandled rejections much more aggressively than Node.js, crashing the application immediately if an error is uncaught."
+  },
+  {
+   "sec": 884,
+   "point": "Security is addressed in Deno by running scripts inside a strict sandbox where explicit permissions are required to access the file system or network."
+  },
+  {
+   "sec": 1150,
+   "point": "Deno natively executes TypeScript out of the box, aiming to prevent common runtime errors caused by missing type safety."
+  },
+  {
+   "sec": 1718,
+   "point": "The speaker advises that Deno is still experimental and not yet ready for production, but encourages developers to experiment with it for fun and learning."
+  }
+ ],
+ "takeaways": [
+  "Deno is designed from the ground up to support TypeScript natively without external build configurations.",
+  "Security in Deno relies on a sandboxed execution model where file system and network access must be explicitly granted.",
+  "Unhandled Promise rejections in Deno cause the program to crash immediately to enforce strict error handling."
+ ],
+ "tags": [
+  "backend",
+  "deno",
+  "javascript",
+  "nodejs",
+  "runtime",
+  "security",
+  "typescript"
+ ],
+ "technologies": [
+  "Deno",
+  "Node.js",
+  "TypeScript",
+  "JavaScript",
+  "Rust",
+  "V8",
+  "NPM"
+ ],
+ "questions": [
+  "How does Deno differ architecturally from Node.js?",
+  "How does Deno handle security and module permissions compared to traditional Node.js applications?",
+  "Is Deno currently recommended for production-grade software projects?"
+ ],
+ "id": "2019/21-948by_y1VKI",
+ "year": 2019,
+ "title": "Deno",
+ "speaker": "Benjamin Gruenbaum",
+ "youtube": "https://www.youtube.com/watch?v=948by_y1VKI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00253
+}

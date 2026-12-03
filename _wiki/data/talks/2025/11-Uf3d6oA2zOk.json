@@ -1,0 +1,64 @@
+{
+ "summary": "This talk explores how traditional text-based security guardrails fail when applied to multimodal generative AI models that accept images as input. The speakers demonstrate how visual context and attack placement within an image can be manipulated to bypass guardrails and successfully execute direct and indirect prompt injections. Through empirical experiments on receipt data extraction and chatbot interactions, they show that attackers can leverage image context and specific spatial locations to trick models into violating safety policies. Ultimately, the audience learns why securing modern AI applications requires moving beyond text-only filtering toward comprehensive multimodal guardrail engineering and red teaming.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 395,
+   "point": "Generative AI applications face severe security risks such as data leakage, harm and abuse, and compromised business logic."
+  },
+  {
+   "sec": 458,
+   "point": "Text-based guardrails establish boundaries and rules to prevent language models from generating unauthorized or harmful content."
+  },
+  {
+   "sec": 601,
+   "point": "As applications become multimodal, traditional guardrails designed solely for text are often insufficient to protect against visual attacks."
+  },
+  {
+   "sec": 804,
+   "point": "Visual attacks can be executed as direct attacks combining text and images, or indirect attacks where text acts as a pointer to the image."
+  },
+  {
+   "sec": 2126,
+   "point": "Image context acts as a powerful booster in multimodal models, significantly increasing attack success rates when the visual theme aligns with the attack."
+  },
+  {
+   "sec": 3481,
+   "point": "Spatial location matters greatly, as placing an attack near relevant semantic keywords on an image drastically affects whether the model processes or rejects it."
+  },
+  {
+   "sec": 4275,
+   "point": "Securing multimodal AI requires shifting from simple prompt engineering to comprehensive guardrail engineering that accounts for all input modalities."
+  }
+ ],
+ "takeaways": [
+  "Text-only filtering and safety guardrails are insufficient for securing multimodal generative AI applications.",
+  "Visual context and image semantics act as boosters that can help attackers bypass model restrictions.",
+  "The spatial placement of text within an image heavily influences whether a multimodal injection attack succeeds."
+ ],
+ "tags": [
+  "adversarial machine learning",
+  "ai security",
+  "multimodal ai",
+  "prompt injection",
+  "red teaming",
+  "security guardrails"
+ ],
+ "technologies": [
+  "LLM"
+ ],
+ "questions": [
+  "Why do traditional text-based guardrails fail when applied to multimodal AI models?",
+  "How does the placement of text and visual context inside an image affect prompt injection success?",
+  "What strategies can developers use to secure multimodal AI applications against visual attacks?"
+ ],
+ "id": "2025/11-Uf3d6oA2zOk",
+ "year": 2025,
+ "title": "A Picture is Worth a Thousand Words: Optimizing Attack Placement",
+ "speaker": "Tsofit Zazon & Margarita Vald",
+ "youtube": "https://www.youtube.com/watch?v=Uf3d6oA2zOk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

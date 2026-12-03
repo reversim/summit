@@ -1,0 +1,91 @@
+{
+ "overview": "The Reversim community views software architecture as a dynamic, context-driven discipline rooted in real-world constraints such as runtime, data flows, build processes, and organizational structures rather than static diagrams. A central theme across talks is that architectural choices involve heavy trade-offs between speed, cost, scalability, and complexity. Whether scaling a web platform from a monolith to modular services, evaluating NoSQL versus relational databases, or adopting microservices and serverless architectures, engineers emphasize that no single pattern or silver bullet fits all use cases. True architectural success requires balancing system resilience against operational overhead, respecting distributed systems physics, and aligning technical design with business goals.",
+ "evolution": "Discussions on architecture evolved significantly from 2013 to 2025. In 2013 and 2014, talks focused on scaling early web applications, breaking down monolithic Java architectures, transitioning to service-oriented systems, and exploring early NoSQL solutions or native JSON support in relational databases. By 2016 through 2018, the conversation shifted toward microservices patterns, container orchestration, event-driven architectures, messaging systems like Kafka and NATS, and managing distributed complexity. From 2019 onward, talks matured into critical retrospectives on distributed systems, addressing the hidden financial costs of microservices, managing cloud infrastructure failures, refactoring legacy systems, and integrating generative AI and data mesh paradigms.",
+ "themes": [
+  {
+   "name": "Monolith to Distributed Systems",
+   "description": "Strategies and retrospective lessons on breaking down large monolithic applications into microservices, service-oriented systems, or modular architectures while managing distributed complexity.",
+   "talks": [
+    "2013/18-C5XRptocF90",
+    "2014/12-VPaKFBQxIBI",
+    "2015/23-AKuCYI7pKt0",
+    "2016/30-XtHCs2odiec",
+    "2017/10-k16gXpiQNjc",
+    "2019/69-cZnlssdwG4Y",
+    "2020/04-3DzAqfUcp-4",
+    "2025/54-n53OrKRjHUI"
+   ]
+  },
+  {
+   "name": "Data Architecture and Storage",
+   "description": "Evaluating database selection, NoSQL versus relational models, caching layers, streaming data pipelines, and data access patterns under high-scale constraints.",
+   "talks": [
+    "2013/29-Yo5EKwpGLto",
+    "2014/14-WUhM13j2aCk",
+    "2015/26-klVngDBpceU",
+    "2016/26-kuJ--_yWKYM",
+    "2018/37-iL8GUwvUqqw",
+    "2018/46-65yjjYfUPVE",
+    "2019/53-_KQCLIwa5qM",
+    "2021/13-VIJmFlkUVMU",
+    "2022/12-MKnc31NWIOs",
+    "2025/55-_yV5t-lLlmU"
+   ]
+  },
+  {
+   "name": "Resilience and Production Stability",
+   "description": "Designing robust production systems using stability patterns, graceful degradation, chaos engineering, disaster recovery plans, and proper management of queues, timeouts, and retries.",
+   "talks": [
+    "2015/06-zcqcZ_0d5Lk",
+    "2017/41-oYZu2u76otk",
+    "2019/50-ap5QD9yeqss",
+    "2021/02-dEjeS2avtis",
+    "2022/23-zX8kXNW0Vn0",
+    "2022/41-CKQ5hIUVano",
+    "2024/36-MVkIplMDDSk",
+    "2024/54-wY3GHppd4l0",
+    "2025/44-wGf2Y6wkESw"
+   ]
+  },
+  {
+   "name": "Organizational Alignment and Conway's Law",
+   "description": "Examining how organizational structures, communication patterns, and team dynamics directly influence software architecture and system design.",
+   "talks": [
+    "2014/09-HoiLV_6b_qg",
+    "2016/16-3tqCXNJg1Nk",
+    "2017/03-Qa25xSpYGb4",
+    "2018/55-lsJUQuGngVw",
+    "2019/19-cR0d0hIpkxI",
+    "2022/49-7Yi9uBe-LMg"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "description": "Some talks advocate for early adoption of specialized distributed databases and cloud-native managed services to achieve rapid scalability, while others warn that these tools introduce extreme operational overhead, complex debugging, and hidden financial costs.",
+   "talks": [
+    "2019/53-_KQCLIwa5qM",
+    "2025/54-n53OrKRjHUI"
+   ]
+  },
+  {
+   "description": "While several talks recommend breaking down systems into microservices to maximize team autonomy and scalability, others emphasize that modular monoliths or simplified service architectures can achieve similar agility with significantly lower operational complexity.",
+   "talks": [
+    "2020/04-3DzAqfUcp-4",
+    "2021/35-0q74ehl0AXI"
+   ]
+  }
+ ],
+ "start_here": [
+  "2014/09-HoiLV_6b_qg",
+  "2019/19-cR0d0hIpkxI",
+  "2022/49-7Yi9uBe-LMg"
+ ],
+ "related": [
+  "microservices",
+  "scalability",
+  "distributed-systems",
+  "cloud"
+ ],
+ "n_talks": 120
+}

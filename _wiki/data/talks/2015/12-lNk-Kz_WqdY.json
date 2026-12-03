@@ -1,0 +1,64 @@
+{
+ "summary": "The speaker introduces an open-source project designed to make building web dashboards faster, easier, and more enjoyable using Ember.js. The talk highlights the challenges of developing modern B2B SaaS single-page applications and explains how combining Ember CLI with an existing popular admin template solves them. The audience learns how this integrated open-source solution provides a complete foundation, including built-in components and easy deployment to Heroku. Ultimately, developers gain a practical approach to kickstarting rich data dashboards with real-time Twitter data integration.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces a new open-source project aimed at making web dashboard development faster and more enjoyable using Ember.js."
+  },
+  {
+   "sec": 73,
+   "point": "Developing modern B2B SaaS single-page applications involves significant challenges, including performance issues and project management overhead."
+  },
+  {
+   "sec": 147,
+   "point": "Ember provides a mature front-end framework, and Ember CLI standardizes asset pipelines and boosts performance."
+  },
+  {
+   "sec": 215,
+   "point": "Admin templates save design time, and the speaker created an open-source project that converts a popular static HTML/CSS admin template into a fully functioning Ember application."
+  },
+  {
+   "sec": 289,
+   "point": "The open-source project includes pre-built components, such as date pickers and selectors, along with one-click deployment to Heroku and real-time Twitter data streaming."
+  },
+  {
+   "sec": 352,
+   "point": "The speaker concludes by showcasing the live dashboard pulling real-time data through sockets and encourages the audience to contribute via GitHub."
+  }
+ ],
+ "takeaways": [
+  "Use mature front-end frameworks like Ember.js to structure large single-page applications and avoid architectural chaos.",
+  "Leverage existing admin templates and convert them into dynamic components to save time on UI design and grid alignment.",
+  "Automate deployment and asset minification early in a project using tools that support one-click deployment to cloud platforms like Heroku."
+ ],
+ "tags": [
+  "dashboards",
+  "ember",
+  "frontend",
+  "open source",
+  "single page applications",
+  "web development"
+ ],
+ "technologies": [
+  "Ember.js",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Heroku"
+ ],
+ "questions": [
+  "How can I speed up the initial setup of a web dashboard project using existing design templates?",
+  "What are the benefits of using Ember.js and Ember CLI for building single-page applications compared to other frameworks?",
+  "How does integrating pre-built components and one-click deployment streamline the workflow for a new B2B SaaS product?"
+ ],
+ "id": "2015/12-lNk-Kz_WqdY",
+ "year": 2015,
+ "title": "open source, Build a big data dashboard with Ember",
+ "speaker": "Shai (Tutango)",
+ "youtube": "https://www.youtube.com/watch?v=lNk-Kz_WqdY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0012
+}

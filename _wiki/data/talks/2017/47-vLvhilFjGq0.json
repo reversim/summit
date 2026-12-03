@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker demonstrates how to leverage Headless Chrome and the Chrome DevTools Protocol to build advanced web automation tools beyond simple UI testing. The talk covers the evolution of headless browsers, the benefits of using Puppeteer for Node.js automation, and how to communicate directly with the DevTools Protocol. The audience learns how to build custom performance and code quality monitors, such as an unused CSS percentage calculator.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "The speaker introduces Chrome DevTools as a powerful tool not just for debugging, but as a foundation for modern web automation."
+  },
+  {
+   "sec": 262,
+   "point": "The limitations of traditional headless browsers like PhantomJS are discussed, paving the way for Headless Chrome introduced in version 59."
+  },
+  {
+   "sec": 387,
+   "point": "The speaker introduces Puppeteer, a Node.js library by Google that provides a high-level API to control Headless Chrome."
+  },
+  {
+   "sec": 785,
+   "point": "The architecture of Chrome DevTools is explained, showing that it is essentially a web application communicating with the browser via the DevTools Protocol over WebSockets."
+  },
+  {
+   "sec": 1096,
+   "point": "The speaker demonstrates how to launch and control Headless Chrome manually using command-line flags and raw DevTools Protocol commands."
+  },
+  {
+   "sec": 1436,
+   "point": "A practical use case is presented: building a custom script to measure and monitor unused CSS in a web application after simulating user interactions."
+  }
+ ],
+ "takeaways": [
+  "Use Headless Chrome and Puppeteer for reliable, modern web automation instead of outdated tools like PhantomJS.",
+  "Leverage the Chrome DevTools Protocol to build custom automation and monitoring tools tailored to your application's unique needs.",
+  "Combine generic automation wrappers with custom interaction scripts to test specific user experiences and performance metrics."
+ ],
+ "tags": [
+  "css coverage",
+  "dev tools protocol",
+  "headless chrome",
+  "performance",
+  "puppeteer",
+  "testing",
+  "web automation"
+ ],
+ "technologies": [
+  "Chrome",
+  "Headless Chrome",
+  "Chrome DevTools",
+  "Node.js",
+  "Puppeteer",
+  "PhantomJS",
+  "Firefox",
+  "Selenium",
+  "JavaScript",
+  "HTML",
+  "CSS"
+ ],
+ "questions": [
+  "How can I automate browser interactions without needing a visible graphical user interface?",
+  "What is the difference between using Puppeteer and interacting directly with the Chrome DevTools Protocol?",
+  "How can I programmatically measure unused CSS in my web application during automated user flows?"
+ ],
+ "id": "2017/47-vLvhilFjGq0",
+ "year": 2017,
+ "title": "DevTools and Headless Chrome - The Automation Power-Couple",
+ "speaker": "Yonatan Mevorach",
+ "youtube": "https://www.youtube.com/watch?v=vLvhilFjGq0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00254
+}

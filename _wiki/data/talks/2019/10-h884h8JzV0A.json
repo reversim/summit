@@ -1,0 +1,65 @@
+{
+ "summary": "This talk explores a management approach that involves treating software developers like managers by granting them greater responsibility and leadership opportunities within their teams. The speaker highlights that top reasons for employee turnover include a lack of professional growth and poor management quality, rather than just salary. By actively looking for ways to empower developers and trusting them with end-to-end projects, engineering teams can increase productivity and career satisfaction. Ultimately, the audience learns how to shift their mindset to mentor developers, set high expectations, and embrace mistakes as part of the learning process.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "High employee turnover in the tech industry is primarily driven by a lack of professional growth and poor management quality, rather than salary."
+  },
+  {
+   "sec": 94,
+   "point": "Applying a management mindset to developers means giving them more responsibility and autonomy, moving beyond single Jira tickets to end-to-end project ownership."
+  },
+  {
+   "sec": 155,
+   "point": "Examples of developer empowerment include leading cross-team technical infrastructure initiatives and organizing onboarding programs."
+  },
+  {
+   "sec": 155,
+   "point": "Managers should actively listen to developers' initiatives and help them build concrete plans to reach their career goals."
+  },
+  {
+   "sec": 239,
+   "point": "Setting high expectations and encouraging developers to push beyond their current comfort zones fosters professional growth."
+  },
+  {
+   "sec": 239,
+   "point": "Creating a safe environment where making mistakes is acceptable is crucial when developers take on unfamiliar leadership responsibilities."
+  },
+  {
+   "sec": 239,
+   "point": "Mentoring developers on project planning, timeline management, and status reporting ensures accountability and project success."
+  }
+ ],
+ "takeaways": [
+  "Empower developers by assigning them end-to-end ownership of projects rather than isolated tasks.",
+  "Actively listen to developer initiatives and create structured plans to support their professional growth.",
+  "Act as a mentor rather than an overseer, creating a safe space for developers to make and learn from mistakes."
+ ],
+ "tags": [
+  "career growth",
+  "developer experience",
+  "leadership",
+  "management",
+  "mentorship",
+  "retention",
+  "team empowerment"
+ ],
+ "technologies": [
+  "Jira"
+ ],
+ "questions": [
+  "How can engineering managers reduce team turnover without relying solely on salary increases or formal title changes?",
+  "What practical steps can a manager take to delegate project leadership to developers effectively?",
+  "How do you balance giving developers autonomy and leadership responsibilities with maintaining proper team oversight and quality control?"
+ ],
+ "id": "2019/10-h884h8JzV0A",
+ "year": 2019,
+ "title": "Manage your Engineers as Managers",
+ "speaker": "Rotem Haber",
+ "youtube": "https://www.youtube.com/watch?v=h884h8JzV0A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00116
+}

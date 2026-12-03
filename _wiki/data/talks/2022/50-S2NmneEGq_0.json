@@ -1,0 +1,67 @@
+{
+ "summary": "This talk explores the fundamental challenge of measuring performance in fraud detection models when ground truth is missing for declined transactions. The speaker explains the limitations of relying solely on random control groups due to financial costs and customer friction, as well as the biases inherent in using domain experts alone. To solve this, the speaker introduces a hybrid approach that combines expert labeling with a targeted, non-random control group near the decision threshold. The audience learns how to mathematically weight expert labels and optimize control group sizing to accurately evaluate precision and recall while drastically reducing costs.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 11,
+   "point": "The biggest challenge in fraud detection is measuring model performance when ground truth is missing for declined transactions."
+  },
+  {
+   "sec": 528,
+   "point": "Declined transactions lack a feedback loop, making it impossible to directly calculate precision and recall."
+  },
+  {
+   "sec": 646,
+   "point": "Random control groups provide accurate performance metrics but are prohibitively expensive and create customer friction."
+  },
+  {
+   "sec": 794,
+   "point": "Using domain experts to manually label transactions is cheaper than a control group, but introduces unquantified human bias."
+  },
+  {
+   "sec": 1055,
+   "point": "A hybrid approach combines expert labeling with a targeted control group to model and correct expert bias affordably."
+  },
+  {
+   "sec": 1394,
+   "point": "By selecting transactions near the decision threshold for the control group, the system can model expert accuracy without major financial loss."
+  },
+  {
+   "sec": 2024,
+   "point": "Grid-based bootstrapping or Bayesian approaches help determine optimal control group sizes and labeling quantities."
+  },
+  {
+   "sec": 2435,
+   "point": "Practical implementation must account for behavioral changes, expert variance, and confounding variables like transaction amounts."
+  }
+ ],
+ "takeaways": [
+  "Combine human expert labeling with a targeted control group near the decision threshold to evaluate model performance cost-effectively.",
+  "Model human labeling bias by assigning weights based on feedback loops from controlled approvals.",
+  "Use Bayesian or bootstrapping methods to optimize the size of control groups and minimize business exposure."
+ ],
+ "tags": [
+  "cost optimization",
+  "data science",
+  "domain experts",
+  "fraud detection",
+  "machine learning",
+  "model evaluation",
+  "precision and recall"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can you measure precision and recall for machine learning models when you lack ground truth for rejected outputs?",
+  "What are the financial and operational trade-offs between random control groups and domain expert labeling in fraud detection?",
+  "How do you mathematically model and correct for human bias in manual transaction labeling?"
+ ],
+ "id": "2022/50-S2NmneEGq_0",
+ "year": 2022,
+ "title": "Handling the (Ground) Truth in the Fraud Detection domain",
+ "speaker": "Amir Dolev",
+ "youtube": "https://www.youtube.com/watch?v=S2NmneEGq_0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00183
+}

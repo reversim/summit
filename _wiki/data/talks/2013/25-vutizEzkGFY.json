@@ -1,0 +1,75 @@
+{
+ "summary": "This talk provides an introduction to Storm, a distributed stream processing framework designed to handle real-time big data computations with low latency. The speaker explains the limitations of traditional batch processing tools like Hadoop and complex worker-queue setups, demonstrating how Storm provides higher-level abstractions like spouts, bolts, and topologies. The audience learns how to design, configure, and deploy real-time streaming topologies using guarantees such as at-least-once processing and Trident for transactional states.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 6,
+   "point": "The speaker introduces Storm as a solution for real-time computation amidst the rise of big data."
+  },
+  {
+   "sec": 66,
+   "point": "Batch processing tools like Hadoop are powerful but lack low latency, making them unsuitable for immediate results."
+  },
+  {
+   "sec": 186,
+   "point": "Storm offers high-level abstractions for distributed computations across streaming processing, continuous computation, and distributed RPC."
+  },
+  {
+   "sec": 370,
+   "point": "Storm's data model revolves around tuples, streams, spouts as data sources, and bolts as data processors organized into topologies."
+  },
+  {
+   "sec": 561,
+   "point": "The classic word count example illustrates how simple it is to write business logic using spouts and bolts."
+  },
+  {
+   "sec": 874,
+   "point": "Stream groupings like field groupings determine how tuples are routed and ensure accurate data aggregation across distributed tasks."
+  },
+  {
+   "sec": 996,
+   "point": "A Storm cluster relies on Zookeeper for communication coordination, Nimbus for job management, and supervisors to execute worker tasks."
+  },
+  {
+   "sec": 1619,
+   "point": "Trident provides a higher-level abstraction over Storm for functional operations, grouping, and managing state transactions."
+  }
+ ],
+ "takeaways": [
+  "Use Storm when your application requires low-latency, real-time data streaming rather than heavy batch processing.",
+  "Design topologies using spouts and bolts to decouple data generation from business logic and processing.",
+  "Leverage field groupings to ensure stateful operations and aggregations route correctly to specific tasks in a distributed cluster."
+ ],
+ "tags": [
+  "big data",
+  "data engineering",
+  "distributed systems",
+  "real-time data",
+  "stream processing"
+ ],
+ "technologies": [
+  "Storm",
+  "Hadoop",
+  "Java",
+  "Clojure",
+  "Python",
+  "Ruby",
+  "ZooKeeper",
+  "Cassandra",
+  "Redis"
+ ],
+ "questions": [
+  "When should I choose Storm over Hadoop for data processing?",
+  "How does Storm guarantee message processing and handle node failures?",
+  "How do I manage state and transactional updates in streaming topologies using Trident?"
+ ],
+ "id": "2013/25-vutizEzkGFY",
+ "year": 2013,
+ "title": "Introduction to Storm",
+ "speaker": "Shay Elkin",
+ "youtube": "https://www.youtube.com/watch?v=vutizEzkGFY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0029
+}

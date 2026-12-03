@@ -1,0 +1,63 @@
+{
+ "summary": "This talk explores how the speaker used gamification to improve the code review process within their team. Developers often resist code reviews because they prefer writing new code or feel uncomfortable giving and receiving criticism. By leveraging human psychology and the desire to win, the speaker introduced a tool that counts GitHub comments and displays a leaderboard. This simple, point-based system significantly increased participation and review volume without offering any monetary rewards.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "Code reviews are widely acknowledged as important, but developers generally prefer writing new code over reviewing others."
+  },
+  {
+   "sec": 81,
+   "point": "Human psychology is highly responsive to point systems and leaderboards, even when there are no real prizes or financial incentives."
+  },
+  {
+   "sec": 149,
+   "point": "To gamify code reviews effectively, the process needs to be quantified automatically rather than tracked manually."
+  },
+  {
+   "sec": 149,
+   "point": "An open-source tool called GitHub comment counter was developed to track and count review comments as a proxy for review activity."
+  },
+  {
+   "sec": 217,
+   "point": "Displaying the leaderboard publicly in the office kitchen successfully drove healthy competition and increased engagement."
+  },
+  {
+   "sec": 217,
+   "point": "The introduction of the leaderboard resulted in a dramatic increase of 170 percent more comments and 200 percent more reviews."
+  },
+  {
+   "sec": 282,
+   "point": "Gamification naturally introduces side effects like playful trash-talking and occasional gaming of the system for points."
+  }
+ ],
+ "takeaways": [
+  "Use automated metrics like comment counts to quantify and track developer activities like code reviews.",
+  "Introduce public leaderboards to harness natural human competitiveness and boost team engagement.",
+  "Keep gamification simple and frictionless, relying on intrinsic motivation and recognition rather than financial rewards."
+ ],
+ "tags": [
+  "code review",
+  "developer productivity",
+  "engineering management",
+  "gamification",
+  "team culture"
+ ],
+ "technologies": [
+  "GitHub"
+ ],
+ "questions": [
+  "How can we encourage developers to participate more actively in code reviews?",
+  "What is an effective way to measure code review activity without manual tracking?",
+  "How does gamification influence team culture and software engineering processes?"
+ ],
+ "id": "2015/37-_V1T8-AS0EA",
+ "year": 2015,
+ "title": "Ignites, Developers like winning: use gamification to promote code reviews",
+ "speaker": "Tzach Zohar",
+ "youtube": "https://www.youtube.com/watch?v=_V1T8-AS0EA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00114
+}

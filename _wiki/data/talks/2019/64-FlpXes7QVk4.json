@@ -1,0 +1,70 @@
+{
+ "summary": "This talk demystifies the Git version control system by breaking it down into three foundational concepts: trees, objects, and pointers. The speaker explains that understanding these underlying principles helps developers move away from blindly copying terminal commands and enables them to troubleshoot errors effectively. Through practical explanations of the working directory, staging area, commit objects, and references, the audience learns how Git manages state and history. Ultimately, the talk equips developers with the mental model needed to perform advanced operations like interactive rebase and reflog recovery with confidence.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 87,
+   "point": "The speaker shares personal struggles with cryptic Git error messages and documentation, leading to the realization that Git is built on three simple foundational concepts: trees, objects, and pointers."
+  },
+  {
+   "sec": 174,
+   "point": "Trees in Git represent directory structures, existing in three places: the working directory, the staging area, and committed snapshots."
+  },
+  {
+   "sec": 323,
+   "point": "Git stores all data as immutable objects including blobs for files, trees for directories, and commits which act as complete snapshots accompanied by metadata and parent hashes."
+  },
+  {
+   "sec": 651,
+   "point": "Pointers and references like branches and HEAD give human-readable names to specific commit hashes without duplicating file data."
+  },
+  {
+   "sec": 845,
+   "point": "A detached HEAD state simply means HEAD points directly to a commit hash instead of a branch, which can be resolved by creating a new branch."
+  },
+  {
+   "sec": 973,
+   "point": "Common daily mishaps like accidental commits to master or lost commits can be easily resolved using reflog and resetting references."
+  },
+  {
+   "sec": 1141,
+   "point": "Code integration between diverging branches can be handled via merge commits to preserve historical reality or via rebase to maintain a linear history."
+  },
+  {
+   "sec": 1301,
+   "point": "Interactive rebase allows developers to clean up their commit history before sharing code with the team by squashing intermediate states and editing commit messages."
+  }
+ ],
+ "takeaways": [
+  "Learn the internal structure of Git trees, objects, and references to replace trial-and-error debugging with a solid mental model.",
+  "Use git reflog to safely recover lost commits and fix mistaken resets.",
+  "Master interactive rebase to clean up local WIP commits and present a clean, linear history to your team."
+ ],
+ "tags": [
+  "best practices",
+  "command line",
+  "developer tools",
+  "git",
+  "version control",
+  "workflow"
+ ],
+ "technologies": [
+  "Git",
+  "GitHub",
+  "Linux"
+ ],
+ "questions": [
+  "What actually happens under the hood when I create a commit or a branch in Git?",
+  "How can I recover a commit that I accidentally lost after a hard reset?",
+  "What is the difference between git merge and git rebase in terms of repository history?"
+ ],
+ "id": "2019/64-FlpXes7QVk4",
+ "year": 2019,
+ "title": "Demystifying git: from SHA to interactive rebase",
+ "speaker": "Adam Matan",
+ "youtube": "https://www.youtube.com/watch?v=FlpXes7QVk4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

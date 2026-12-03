@@ -1,0 +1,60 @@
+{
+ "overview": "The Reversim community approaches testing as a fundamental engineering responsibility rather than a task delegated to separate QA teams. Across multiple years, speakers emphasize that traditional gatekeeping and dedicated manual QA organizations create bottlenecks and organizational walls, whereas shifting testing and quality ownership directly to developers enables rapid, continuous delivery. Key ideas include balancing feedback time with test coverage, adopting test-driven development, and automating end-to-end and visual checks.",
+ "evolution": "In 2013 and 2014, talks focused on eliminating dedicated QA teams, establishing continuous integration pipelines, and practicing language-specific TDD. By 2015 and 2016, discussions expanded into open-source performance load testing tools, mobile test automation, and front-end test stability. From 2018 through 2024, the focus matured toward advanced automation techniques like headless browsers, visual regression testing, model-based testing, and property-based testing. By 2025, the conversation extended into evaluating complex AI agents and trajectories.",
+ "themes": [
+  {
+   "name": "Test-Driven Development and Unit Testing",
+   "description": "Practices and design patterns for writing effective unit tests, leveraging strongly typed languages for TDD, and refactoring legacy code safely.",
+   "talks": [
+    "2013/13-CiJCZpuG6WE",
+    "2013/14-1l4bKhoPnjs",
+    "2014/54-kl0BOJ8xu3U",
+    "2015/19-kN7PglOtSC0",
+    "2015/48-pN40_0waGVw",
+    "2019/63-UpY3P1MmwMg"
+   ]
+  },
+  {
+   "name": "Automation and Continuous Integration",
+   "description": "Building robust CI pipelines, automating mobile and backend test suites, and scaling continuous deployment without false negatives.",
+   "talks": [
+    "2014/49-ABxbam-C99c",
+    "2015/28-Sww6TSYRcgo",
+    "2016/19-R9CfZlbkd2g",
+    "2016/21-Rc1K1CXjb7s",
+    "2017/47-vLvhilFjGq0"
+   ]
+  },
+  {
+   "name": "UI and Visual Regression Testing",
+   "description": "Techniques for automating front-end, visual, and framework-agnostic UI tests using headless browsers and snapshot testing to prevent regressions.",
+   "talks": [
+    "2016/08-JZ_KMkHOR7M",
+    "2019/36-zjmo3u7-Gig",
+    "2024/20-ZPDgqJKocvs"
+   ]
+  },
+  {
+   "name": "Advanced Testing Strategies",
+   "description": "Advanced methodologies such as property-based testing and model-based testing to automatically generate diverse scenarios and catch edge cases.",
+   "talks": [
+    "2021/52-ahGLUdW3cqk",
+    "2024/42-WWbdSvEr-Tg"
+   ]
+  }
+ ],
+ "contrasts": [],
+ "start_here": [
+  "2013/14-1l4bKhoPnjs",
+  "2019/63-UpY3P1MmwMg",
+  "2024/20-ZPDgqJKocvs"
+ ],
+ "related": [
+  "software-engineering",
+  "devops",
+  "agile",
+  "technical-debt",
+  "debugging"
+ ],
+ "n_talks": 33
+}

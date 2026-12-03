@@ -1,0 +1,54 @@
+{
+ "summary": "This talk explores the cultural and communication differences between Israeli and American business environments. The speaker highlights how seemingly polite American phrases can mask critical feedback and emphasizes the importance of punctuality, small talk, and proper introductions. The audience learns actionable strategies for navigating cross-cultural meetings, including how to interrupt politely and when to express gratitude.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "American business communication often uses polite phrasing that can mask critical underlying messages."
+  },
+  {
+   "sec": 87,
+   "point": "Punctuality and small talk are crucial components of American meetings that help build professional relationships."
+  },
+  {
+   "sec": 150,
+   "point": "Proper self-introductions including titles are expected when meeting Americans for the first time."
+  },
+  {
+   "sec": 219,
+   "point": "Unlike the direct and interruptive Israeli communication style, American discussions follow a structured turn-taking format."
+  },
+  {
+   "sec": 292,
+   "point": "Expressing gratitude frequently and in various contexts is a fundamental expectation in American business culture."
+  }
+ ],
+ "takeaways": [
+  "Always arrive early to American meetings to align with their concept of punctuality.",
+  "Engage in light small talk and properly introduce your role before diving into business.",
+  "Use polite framing, such as apologizing before interrupting, when speaking with Americans.",
+  "Incorporate expressions of gratitude regularly into your professional interactions."
+ ],
+ "tags": [
+  "business culture",
+  "communication",
+  "international collaboration",
+  "meetings",
+  "soft skills"
+ ],
+ "technologies": [],
+ "questions": [
+  "How should I decode polite American feedback in meetings?",
+  "What is the correct way to interrupt an American colleague during a discussion?",
+  "Why is small talk important in remote or international work environments?"
+ ],
+ "id": "2019/13-YZf_h_dUXNs",
+ "year": 2019,
+ "title": "How to speak American",
+ "speaker": "Yaara Wertheim",
+ "youtube": "https://www.youtube.com/watch?v=YZf_h_dUXNs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00091
+}

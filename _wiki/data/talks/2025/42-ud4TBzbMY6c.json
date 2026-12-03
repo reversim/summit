@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses how their engineering team built a self-serve marketing stack to stop acting as babysitters for the company's marketing website. By combining a static framework, a headless CMS, and a visual editor, they empowered the marketing team to independently create and edit pages without sacrificing brand standards or performance. The talk highlights architectural decisions, scaffolding tools, and visual regression testing that keep developers out of the loop for routine content changes. Ultimately, this approach freed up engineering time while giving marketing full creative control.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 127,
+   "point": "The engineering team took responsibility for the marketing website to ensure high performance and strict brand standards."
+  },
+  {
+   "sec": 312,
+   "point": "The website is built using Next.js and deployed on Vercel, leveraging static compilation for optimal speed."
+  },
+  {
+   "sec": 438,
+   "point": "A headless CMS is introduced to manage content models and allow editors to handle the content lifecycle."
+  },
+  {
+   "sec": 572,
+   "point": "Pages are modeled as an array of modular blocks, with each block containing customizable properties and components."
+  },
+  {
+   "sec": 708,
+   "point": "A visual editor allows the marketing team to click on elements in the live page and edit content directly."
+  },
+  {
+   "sec": 1033,
+   "point": "A scaffolding tool automates the boilerplate generation of new website blocks for engineers."
+  },
+  {
+   "sec": 1282,
+   "point": "Storybook and Chromatic are integrated into the CI pipeline to catch visual regressions automatically."
+  }
+ ],
+ "takeaways": [
+  "Separate content management from code by using a headless CMS combined with a visual editor.",
+  "Model your website pages as a collection of reusable, modular blocks rather than monolithic templates.",
+  "Use automated scaffolding tools like Plop to reduce repetitive boilerplate when creating new components.",
+  "Implement visual regression testing in your CI pipeline to prevent UI breaks when components change."
+ ],
+ "tags": [
+  "automation",
+  "cms",
+  "developer experience",
+  "frontend",
+  "next.js",
+  "visual regression testing"
+ ],
+ "technologies": [
+  "Next.js",
+  "Vercel",
+  "React",
+  "GitHub",
+  "Storybook"
+ ],
+ "questions": [
+  "How can you give non-technical marketing teams the ability to edit a production website without risking code stability?",
+  "What is the best architectural approach for structuring pages in a headless CMS using modular blocks?",
+  "How do you automate visual regression testing and component scaffolding in a modern frontend stack?"
+ ],
+ "id": "2025/42-ud4TBzbMY6c",
+ "year": 2025,
+ "title": "How We Handed the Keys to Marketing - Building a Self-Serve Marketing Stack",
+ "speaker": "Yonatan Bergman",
+ "youtube": "https://www.youtube.com/watch?v=ud4TBzbMY6c",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00207
+}

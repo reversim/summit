@@ -1,0 +1,78 @@
+{
+ "summary": "The talk explores how integrating DevOps practices into day-to-day R&D empowers developers to own their systems from end to end. The speaker argues that bridging the gap between development and operations leads to more resilient systems, faster feature delivery, and better handling of production incidents. Through practical examples, the audience learns how shared responsibility, comprehensive monitoring, and blameless post-mortems improve both software quality and engineering culture.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 67,
+   "point": "The speaker highlights the common disconnect between development environments and production realities."
+  },
+  {
+   "sec": 193,
+   "point": "The organization decided to form a joint team of developers and operations instead of maintaining separate silos."
+  },
+  {
+   "sec": 458,
+   "point": "Ownership begins and ends with developers taking full responsibility for their systems from design to production."
+  },
+  {
+   "sec": 736,
+   "point": "Comprehensive monitoring across infrastructure, applications, and end-to-end user experience is critical."
+  },
+  {
+   "sec": 865,
+   "point": "Developers must have the autonomy to evolve and replace technology stacks when business and scale demands require it."
+  },
+  {
+   "sec": 1325,
+   "point": "Blameless post-mortems help teams analyze failures and improve system resilience without instilling fear."
+  },
+  {
+   "sec": 1451,
+   "point": "Automation and robust alerting allow teams to sleep peacefully instead of relying on a traditional Network Operations Center."
+  },
+  {
+   "sec": 2907,
+   "point": "Even without full organizational DevOps adoption, teams can improve quality through monitoring, joint design, and infrastructure education."
+  }
+ ],
+ "takeaways": [
+  "Encourage developers to own their code in production and participate in on-call rotations.",
+  "Treat failures as learning opportunities by conducting blameless post-mortems.",
+  "Invest heavily in multi-layered monitoring and eliminate false alerts to maintain system health."
+ ],
+ "tags": [
+  "devops",
+  "engineering culture",
+  "monitoring",
+  "ownership",
+  "production support",
+  "system architecture"
+ ],
+ "technologies": [
+  "Python",
+  "Clojure",
+  "Docker",
+  "Redis",
+  "MongoDB",
+  "CouchDB",
+  "RabbitMQ",
+  "Kafka",
+  "AWS",
+  "Node.js",
+  "MySQL"
+ ],
+ "questions": [
+  "How can an R&D organization successfully transition from isolated development and operations teams to a shared ownership model?",
+  "What strategies can be used to handle high-traffic production incidents while keeping developers connected to operational stability?",
+  "How do you design a monitoring strategy that detects real issues early while minimizing false positives and alert fatigue?"
+ ],
+ "id": "2016/25-nEu8zAIqTRQ",
+ "year": 2016,
+ "title": "DevOps paradigm in R&D day-to-day",
+ "speaker": "Adi Shacham-Shavit",
+ "youtube": "https://www.youtube.com/watch?v=nEu8zAIqTRQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00278
+}

@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker shares a personal story about building an AI agent to simulate user personas when early customer feedback is missing. By creating conversational AI agents based on product personas, the speaker and the team could test ideas and gather early feedback before launch. The talk demonstrates how non-developers can leverage AI tools to build practical solutions and validate product directions. Ultimately, the audience learns how to integrate AI-driven persona simulations into the product development lifecycle to avoid costly mistakes.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker describes the dilemma of preparing an important management presentation while feeling unsure about the chosen product direction."
+  },
+  {
+   "sec": 60,
+   "point": "Faced with static persona documents that cannot answer back, the speaker conceives the idea of building an AI agent to simulate conversations with personas."
+  },
+  {
+   "sec": 150,
+   "point": "Early iterations yielded generic and unhelpful answers, requiring careful prompt engineering and refinement of persona pain points."
+  },
+  {
+   "sec": 240,
+   "point": "Without a traditional development background, the speaker built a working prototype within hours using AI guidance, LangChain, and an API."
+  },
+  {
+   "sec": 320,
+   "point": "The speaker invites the audience to check out the code on GitHub and use persona agents to test ideas before allocating heavy resources."
+  }
+ ],
+ "takeaways": [
+  "Use AI-powered persona agents to gain early feedback when real users are not yet available.",
+  "Iterate on system prompts and explicitly define user pain points to move away from generic AI responses.",
+  "Non-developers can build functional tools and prototypes rapidly by leveraging generative AI for guidance."
+ ],
+ "tags": [
+  "ai agents",
+  "early feedback",
+  "persona development",
+  "product management",
+  "prompt engineering",
+  "prototyping"
+ ],
+ "technologies": [
+  "LangChain",
+  "GPT"
+ ],
+ "questions": [
+  "How can product managers use AI agents to simulate user feedback before writing code?",
+  "What prompt engineering techniques help make AI personas give realistic and useful answers?",
+  "How can non-technical team members build functional prototypes using generative AI?"
+ ],
+ "id": "2025/16-OhxRa3MI6WY",
+ "year": 2025,
+ "title": "Me, Myself and (A)I - Deploying a Persona-Based Agent When Real Users Don’t Exist",
+ "speaker": "Reut Beker",
+ "youtube": "https://www.youtube.com/watch?v=OhxRa3MI6WY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.001
+}

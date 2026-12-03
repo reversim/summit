@@ -1,0 +1,67 @@
+{
+ "summary": "The speaker shares a personal project about reverse-engineering the encrypted firmware of a faulty 3D printer. Using Python, data science techniques, and pattern recognition, the speaker systematically rebuilt the decryption table byte by byte. This journey involved overcoming dead ends, searching for strings, finding a matching code snippet on Stack Overflow, and using interpolation. Ultimately, the speaker achieved a 100% decryption rate, demonstrating how unconventional tools can solve reverse engineering challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "The speaker bought a new 3D printer on Kickstarter that arrived full of bugs and required an updated firmware."
+  },
+  {
+   "sec": 281,
+   "point": "The control software was written in .NET, allowing the speaker to extract the encrypted firmware files using available tools."
+  },
+  {
+   "sec": 464,
+   "point": "Python and Jupyter Notebooks were used to plot histograms of byte frequencies, helping guess common characters like null bytes."
+  },
+  {
+   "sec": 855,
+   "point": "Borrowing a byte-swapping trick from an open-source project for the company's previous printer model was the breakthrough needed to start finding known strings."
+  },
+  {
+   "sec": 1495,
+   "point": "Searching Google for specific byte patterns led to a Stack Overflow snippet containing the exact table used in the firmware, jumping progress to 70%."
+  },
+  {
+   "sec": 1619,
+   "point": "SciPy interpolation functions in Python were used to guess missing floating-point numbers in mystery tables, raising progress to 85%."
+  },
+  {
+   "sec": 1754,
+   "point": "Standard reverse engineering tools like IDA were used to decode the remaining assembly instructions and complete the decryption key."
+  }
+ ],
+ "takeaways": [
+  "Look for patterns and repetitions in data when attempting to break unknown encryptions or formats.",
+  "Python and data science libraries like SciPy can be powerful tools for tasks outside of machine learning, such as interpolation and puzzle-solving.",
+  "Persistence is crucial in reverse engineering, as progress often comes in sudden leaps after hours of dead ends."
+ ],
+ "tags": [
+  "data science",
+  "firmware",
+  "python",
+  "reverse engineering",
+  "security"
+ ],
+ "technologies": [
+  "Python",
+  ".NET",
+  "Jupyter",
+  "SciPy",
+  "IDA"
+ ],
+ "questions": [
+  "How can you identify if a file is encrypted using histogram analysis?",
+  "What role can data science tools like interpolation play in reverse engineering binary files?",
+  "How do you approach breaking a substitution cipher or custom encryption scheme without knowing the key?"
+ ],
+ "id": "2018/33-ai-q50AB-9M",
+ "year": 2018,
+ "title": "Breaking into my 3D Printer's Firmware",
+ "speaker": "Uri Shaked",
+ "youtube": "https://www.youtube.com/watch?v=ai-q50AB-9M",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0024
+}

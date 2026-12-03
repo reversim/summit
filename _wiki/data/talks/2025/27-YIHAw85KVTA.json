@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores how to properly evaluate AI agents before deploying them to production. The speaker demonstrates the evaluation process using a real-world example of a wine-pairing agent. The main argument is that evaluation is not just a single accuracy number, but an iterative process that requires end-to-end testing, trajectory evaluation, and rigorous error analysis. The audience learns best practices for building evaluation sets, using LLMs as judges, and aligning judge models with human experts.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 146,
+   "point": "Evaluating AI agents is more complex than standard LLMs because you must evaluate the entire process and trajectory, not just the final output."
+  },
+  {
+   "sec": 337,
+   "point": "Building an evaluation set requires creating a golden set of diverse scenarios, features, and personas to approximate real production traffic."
+  },
+  {
+   "sec": 536,
+   "point": "Agent evaluation covers three main pillars: end-to-end performance, trajectory optimization, and individual component evaluation."
+  },
+  {
+   "sec": 733,
+   "point": "While code-based and human evaluations have limitations, LLM-as-a-judge provides a scalable and cost-effective alternative despite inherent biases."
+  },
+  {
+   "sec": 931,
+   "point": "To ensure reliable automatic evaluation, judge models must undergo an alignment process with human experts using train and test splits."
+  },
+  {
+   "sec": 1365,
+   "point": "Evaluation does not end with an accuracy score; error analysis is essential to understand why the agent fails and how to improve it."
+  }
+ ],
+ "takeaways": [
+  "Build a diverse evaluation set covering multiple features, scenarios, and user personas before production deployment.",
+  "Evaluate agents across three dimensions: end-to-end results, execution trajectory, and individual component behavior.",
+  "Implement an alignment process for LLM-as-a-judge models by comparing their results against human expert evaluations.",
+  "Perform detailed error analysis on failing test cases to identify root causes and systematically improve the agent."
+ ],
+ "tags": [
+  "ai agents",
+  "error analysis",
+  "llm as a judge",
+  "llm evaluation",
+  "production readiness"
+ ],
+ "technologies": [
+  "LangFuse",
+  "GPT-4",
+  "OpenAI"
+ ],
+ "questions": [
+  "How do you evaluate the trajectory and intermediate steps of an AI agent rather than just its final response?",
+  "What are the best practices for mitigating biases when using an LLM as a judge for evaluation?",
+  "How can you systematically perform error analysis on an AI agent to fix specific production failures?"
+ ],
+ "id": "2025/27-YIHAw85KVTA",
+ "year": 2025,
+ "title": "Evaluating Your AI Agent: How Do You Properly Measure Performance?",
+ "speaker": "Linoy Cohen",
+ "youtube": "https://www.youtube.com/watch?v=YIHAw85KVTA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0023
+}

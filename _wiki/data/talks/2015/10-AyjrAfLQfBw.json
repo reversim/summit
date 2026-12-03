@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker introduces Accord, an open-source validation library for Scala developed to address limitations in existing tools. The library provides a clean and simple Domain Specific Language (DSL) to define validation rules separately from domain objects. It aims to solve issues found in standard Java validation mechanisms and complex Scala type-class libraries by offering type-safe, composable, and readable validations. The audience learns about the design choices behind Accord, including its use of Scala macros for rule introspection and error description generation.",
+ "language": "he",
+ "talk_type": "ignite",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces the need for a data validation library in Scala, motivated by RPC domain object validation requirements."
+  },
+  {
+   "sec": 85,
+   "point": "Accord is presented as an open-source, Apache-licensed Scala validation library hosted on GitHub that returns success or a set of failures."
+  },
+  {
+   "sec": 148,
+   "point": "Java's Bean Validation is criticized for polluting domain objects with annotations, being ugly in Scala, and lacking proper composition."
+  },
+  {
+   "sec": 210,
+   "point": "Accord uses a clean DSL for validation, whereas alternative Scala solutions like Scalaz Validation require complex category theory knowledge."
+  },
+  {
+   "sec": 271,
+   "point": "Scala macros are used in Accord for rule introspection and automatic generation of rule descriptions at compile time."
+  },
+  {
+   "sec": 333,
+   "point": "Accord is fully type-safe with no runtime dependencies, supports multiple Scala versions, and integrates with testing frameworks and Spring."
+  }
+ ],
+ "takeaways": [
+  "Separate validation logic from domain objects to keep code clean and maintainable.",
+  "Choose validation libraries that fit your team's familiarity with functional programming concepts rather than overly complex type-class frameworks.",
+  "Leverage Scala macros for compile-time introspection and automatic error description generation."
+ ],
+ "tags": [
+  "dsl",
+  "macros",
+  "open source",
+  "scala",
+  "software design",
+  "validation"
+ ],
+ "technologies": [
+  "Scala",
+  "Java",
+  "Spring"
+ ],
+ "questions": [
+  "How does Accord compare to Java's Bean Validation framework when used in Scala projects?",
+  "Why does Accord use Scala macros for its validation implementation?",
+  "How does Accord handle the composition of validation rules for collections and optional fields?"
+ ],
+ "id": "2015/10-AyjrAfLQfBw",
+ "year": 2015,
+ "title": "open source, Accord: A sane validation library for Scala",
+ "speaker": "Tomer Gabel",
+ "youtube": "https://www.youtube.com/watch?v=AyjrAfLQfBw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00113
+}

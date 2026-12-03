@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores how the rise of generative AI is fundamentally changing the role of a senior software engineer. The speaker argues that while AI drastically accelerates code generation and building speed, getting projects to 100% production readiness remains difficult. Consequently, senior engineers must shift their focus from purely technical execution to human-centric skills like mentorship, architectural vision, and business alignment. The audience learns how to adapt to this new landscape by becoming hybrid product engineers who own business outcomes rather than just subsystems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "The speaker raises the question of how software engineering will change in the next five to ten years given our ability to build much faster."
+  },
+  {
+   "sec": 143,
+   "point": "The speaker introduces himself and transitions into discussing what defines a senior engineer and how the role is evolving."
+  },
+  {
+   "sec": 270,
+   "point": "While AI can automate much of the coding process, achieving the final 20 percent of a project to reach production readiness is extremely difficult."
+  },
+  {
+   "sec": 589,
+   "point": "Traditional technical skills that once defined seniority are increasingly being handled by AI agents."
+  },
+  {
+   "sec": 654,
+   "point": "Senior engineers must cultivate essential soft skills such as passion, vision, mentoring, and making non-binary decisions."
+  },
+  {
+   "sec": 919,
+   "point": "As AI generates vast amounts of code, traditional code reviews risk becoming a bottleneck, necessitating new engineering standards."
+  },
+  {
+   "sec": 1119,
+   "point": "To remain relevant, engineers must focus on accelerated learning, developing unique ideas, mastering timeless architectures, and becoming product-oriented."
+  },
+  {
+   "sec": 1437,
+   "point": "The speaker defines the product hybrid engineer as someone whose primary ownership is a business product and KPI rather than a specific technical subsystem."
+  }
+ ],
+ "takeaways": [
+  "Focus on developing human-centric soft skills like leadership, mentorship, and collaboration that AI cannot replicate.",
+  "Shift from owning narrow technical subsystems to taking ownership of broader business outcomes and product KPIs.",
+  "Invest your time in understanding timeless architectural patterns rather than short-lived frameworks."
+ ],
+ "tags": [
+  "ai coding tools",
+  "career growth",
+  "future of work",
+  "generative ai",
+  "product engineering",
+  "senior engineer",
+  "software architecture"
+ ],
+ "technologies": [
+  "ChatGPT",
+  "OpenAI",
+  "MCP"
+ ],
+ "questions": [
+  "How does generative AI change the daily responsibilities and definition of a senior software engineer?",
+  "What skills should a developer focus on to remain relevant in an AI-driven industry?",
+  "How can engineering teams handle code reviews and quality control when AI generates massive amounts of code?"
+ ],
+ "id": "2025/30-ZyFmScTLLM0",
+ "year": 2025,
+ "title": "You Are No Longer a Senior Engineer",
+ "speaker": "Tal Salmona",
+ "youtube": "https://www.youtube.com/watch?v=ZyFmScTLLM0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00201
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the practical implications of Conway's Law on software architecture and organizational design. The speaker argues that software systems inevitably mirror the communication structures and politics of the organizations that build them. The audience learns how to identify poor communication patterns, align expectations, and use strategies like demos and face-to-face meetings to build better systems despite organizational constraints.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 9,
+   "point": "Software design decisions are often influenced by organizational politics and structure rather than pure engineering."
+  },
+  {
+   "sec": 83,
+   "point": "Conway's Law states that organizations will produce systems that are copies of their communication structures."
+  },
+  {
+   "sec": 83,
+   "point": "Good organizational communication correlates with well-structured software systems, while poor communication leads to poorly built systems."
+  },
+  {
+   "sec": 145,
+   "point": "Improving team communication requires setting clear expectations, ensuring backwards compatibility, and establishing feedback loops."
+  },
+  {
+   "sec": 145,
+   "point": "Building trust through quality metrics like unit tests and holding regular demos helps bridge gaps between teams."
+  },
+  {
+   "sec": 212,
+   "point": "Face-to-face meetings, even across international companies, remain a powerful tool for improving team alignment."
+  },
+  {
+   "sec": 212,
+   "point": "Frequent company reorganizations driven by non-technical leadership directly impact and reshape software architecture."
+  },
+  {
+   "sec": 282,
+   "point": "Software development is fundamentally about human collaboration and the people building the system."
+  }
+ ],
+ "takeaways": [
+  "Recognize that software architecture is a reflection of your organization's communication channels.",
+  "Improve cross-team collaboration by setting clear interface expectations and maintaining backwards compatibility.",
+  "Use regular demos and face-to-face meetings to build trust and alignment across distributed teams."
+ ],
+ "tags": [
+  "collaboration",
+  "conways law",
+  "engineering management",
+  "organizational structure",
+  "software architecture",
+  "team communication"
+ ],
+ "technologies": [],
+ "questions": [
+  "How does Conway's Law affect software architecture in growing companies?",
+  "What practical steps can developers take to improve communication and overcome poor organizational structure?",
+  "How should teams handle architectural changes when the company undergoes frequent reorganizations?"
+ ],
+ "id": "2016/16-3tqCXNJg1Nk",
+ "year": 2016,
+ "title": "Dealing with \"Conway law\"",
+ "speaker": "Guy Doulberg",
+ "youtube": "https://www.youtube.com/watch?v=3tqCXNJg1Nk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00109
+}

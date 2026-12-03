@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the journey of building a brand-new open-source operating system designed specifically for the cloud. The speaker discusses the strategic decision to adopt an open-source model from day one to ensure global collaboration, fast validation, and long-term viability. Furthermore, the talk covers practical aspects of running a distributed open-source project, including licensing, hiring top global talent, and utilizing asynchronous and synchronous workflows. Finally, the audience learns how open-source dynamics can accelerate innovation and drive community-led contributions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 7,
+   "point": "The speaker introduces their startup which was built from inception with an open-source-first strategy."
+  },
+  {
+   "sec": 94,
+   "point": "The project involves building OSV, a new operating system written from scratch optimized for cloud environments."
+  },
+  {
+   "sec": 245,
+   "point": "Choosing the right open-source license is a critical and complex legal decision that requires careful planning."
+  },
+  {
+   "sec": 313,
+   "point": "Hiring global superstars and evaluating candidates by reviewing their existing open-source code contributions is highly effective."
+  },
+  {
+   "sec": 380,
+   "point": "Distributed teams require structured communication channels such as daily video check-ins and open community calls."
+  },
+  {
+   "sec": 527,
+   "point": "Open-source collaboration enables rapid, unexpected innovations and community-driven ports like supporting new architectures."
+  }
+ ],
+ "takeaways": [
+  "Design projects as open-source from day one to foster global collaboration and validation.",
+  "Evaluate developer candidates by reviewing their public code contributions rather than traditional interviews alone.",
+  "Use a combination of task management boards and regular video syncs to manage distributed teams effectively."
+ ],
+ "tags": [
+  "cloud infrastructure",
+  "community management",
+  "distributed teams",
+  "licensing",
+  "open source",
+  "operating systems"
+ ],
+ "technologies": [
+  "Linux",
+  "KVM",
+  "Java",
+  "Cassandra",
+  "JBoss",
+  "C++",
+  "Docker"
+ ],
+ "questions": [
+  "Why should a startup choose an open-source business model from its inception?",
+  "How do you manage a distributed engineering team across multiple time zones?",
+  "What are the key considerations when selecting an open-source license for a new project?"
+ ],
+ "id": "2014/23-oOQ0XQZK0WY",
+ "year": 2014,
+ "title": "Open Source in Israel - The making of a new open OS",
+ "speaker": "Dor Laor",
+ "youtube": "https://www.youtube.com/watch?v=oOQ0XQZK0WY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00126
+}

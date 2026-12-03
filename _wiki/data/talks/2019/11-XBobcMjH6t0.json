@@ -1,0 +1,59 @@
+{
+ "summary": "The speaker explores how insights gained from teaching nine-year-olds programming can be applied to software onboarding. By observing children learning to use a visual programming platform, the speaker identified key principles for effective tool introduction, such as balancing simplicity with power. The talk demonstrates that users need low floors to start easily, high ceilings for complex projects, and wide walls for diverse creations. Ultimately, the audience learns how to design flexible scaffolding and inspiring examples that empower users to control their own learning pace.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "The speaker shares experience working on a research project involving children learning to code with Scratch."
+  },
+  {
+   "sec": 72,
+   "point": "Educational tools should have a low floor for easy entry, a high ceiling for complex projects, and wide walls for versatility."
+  },
+  {
+   "sec": 146,
+   "point": "To prevent users from feeling overwhelmed by a blank canvas, developers must simplify the initial experience without removing creative power."
+  },
+  {
+   "sec": 146,
+   "point": "Providing flexible scaffolding allows users to choose when and how to access advanced features based on their personal learning style."
+  },
+  {
+   "sec": 218,
+   "point": "Showing diverse and inspiring examples helps users imagine possibilities and broadens their creative horizons."
+  },
+  {
+   "sec": 278,
+   "point": "These onboarding principles for children apply equally to adult users and complex professional software tools."
+  }
+ ],
+ "takeaways": [
+  "Design onboarding with a low entry barrier while keeping advanced capabilities accessible.",
+  "Provide flexible guidance that lets users control their own learning progression rather than forcing a strict linear path.",
+  "Use diverse examples to inspire users and show them the breadth of what is possible with the tool."
+ ],
+ "tags": [
+  "developer experience",
+  "learning",
+  "onboarding",
+  "product design",
+  "ux design"
+ ],
+ "technologies": [
+  "Scratch"
+ ],
+ "questions": [
+  "How can we design an onboarding experience that is simple for beginners yet powerful enough for advanced users?",
+  "How do we give users control over their learning pace during product adoption?",
+  "What role do examples play in overcoming the initial intimidation of a new software tool?"
+ ],
+ "id": "2019/11-XBobcMjH6t0",
+ "year": 2019,
+ "title": "What I Learned From 9 Year Olds About Onboarding",
+ "speaker": "Moran Tsur",
+ "youtube": "https://www.youtube.com/watch?v=XBobcMjH6t0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00108
+}

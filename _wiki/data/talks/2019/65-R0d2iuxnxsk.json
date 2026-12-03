@@ -1,0 +1,71 @@
+{
+ "summary": "This talk tells the 10-year story of the Reversim podcast and the community conference that grew from it. The speakers describe how they started recording shows in 2008 when the local tech scene was closed off and dominated by proprietary software. Over the years, the podcast expanded into panel discussions, cloud reviews, and eventually a massive annual developer conference. The audience learns how grassroots knowledge-sharing and community building transformed the local software engineering industry.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 77,
+   "point": "The speakers noticed a lack of Hebrew technology podcasts and decided to launch one themselves in late 2008."
+  },
+  {
+   "sec": 143,
+   "point": "They named the podcast Reversim, inspired by the difficult agricultural task of reversing a two-axle wagon, combining software platform and reverse engineering."
+  },
+  {
+   "sec": 269,
+   "point": "Ten years ago, the local tech industry was heavily dominated by Microsoft and Oracle, and companies rarely shared technical knowledge openly."
+  },
+  {
+   "sec": 582,
+   "point": "A turning point occurred when an academic professor enthusiastically joined the podcast, proving that quality content can unite communities."
+  },
+  {
+   "sec": 795,
+   "point": "Inspired by a talk on continuous deployment, the creators decided to organize their first community conference with 200 attendees at a Google campus."
+  },
+  {
+   "sec": 1049,
+   "point": "The conference selection process involves reviewing hundreds of talk submissions, public voting, and working closely with speakers to curate high-quality content."
+  },
+  {
+   "sec": 1500,
+   "point": "Running the podcast and conference has provided the creators with deep personal connections, business opportunities, and exposure to new technologies."
+  }
+ ],
+ "takeaways": [
+  "Sharing technical knowledge openly helps build a strong professional network and elevates the entire industry.",
+  "Community-driven initiatives can start small as side projects and grow into major industry events through persistence and passion.",
+  "Mentoring speakers and carefully curating content are essential for running a successful technical conference."
+ ],
+ "tags": [
+  "community building",
+  "conference organization",
+  "open source",
+  "podcasting",
+  "public speaking",
+  "software engineering culture"
+ ],
+ "technologies": [
+  "Linux",
+  "Microsoft",
+  "Oracle",
+  "Java",
+  ".NET",
+  "AWS",
+  "Google Cloud",
+  "Azure"
+ ],
+ "questions": [
+  "How can software engineers start and sustain a technical podcast or community meetup?",
+  "What is the behind-the-scenes process for reviewing talk submissions and curating a large tech conference?",
+  "How has the local software engineering industry shifted from closed corporate silos to an open knowledge-sharing culture?"
+ ],
+ "id": "2019/65-R0d2iuxnxsk",
+ "year": 2019,
+ "title": "The Reversim Story",
+ "speaker": "Ran Tavory & Ori Lahav",
+ "youtube": "https://www.youtube.com/watch?v=R0d2iuxnxsk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00216
+}

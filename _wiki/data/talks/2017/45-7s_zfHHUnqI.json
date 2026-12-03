@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker discusses how to perform effective software design, criticizing common time-wasting practices like over-engineering, getting stuck on implementation details, and designing in a vacuum. Instead, the speaker advocates for a balanced approach combining exploration, prototyping, and just-enough design to maximize learning and achieve architectural breakthroughs early. The audience learns practical techniques to make software design sessions more focused, iterative, and impactful without wasting valuable development time.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "Traditional software design often involves expensive steps such as hours of thinking, document writing, large review meetings, and endless arguments over minor details."
+  },
+  {
+   "sec": 261,
+   "point": "Common anti-patterns in design include picking the first working solution, obsessing over database schemas, and polishing implementation details too early."
+  },
+  {
+   "sec": 450,
+   "point": "The not-smart-enough syndrome and bringing overly polished documents to review meetings lead to unhelpful feedback focused on trivial matters rather than core architecture."
+  },
+  {
+   "sec": 697,
+   "point": "Over-designing systems with complex frameworks or custom domain-specific languages often results in wasted effort for features that are rarely used."
+  },
+  {
+   "sec": 944,
+   "point": "Exploration and prototyping help developers discover architectural breakthroughs early, allowing them to defer major decisions until they have better domain knowledge."
+  },
+  {
+   "sec": 1208,
+   "point": "When starting a new feature or project with high uncertainty, developers should begin with the hardest parts and use simple code instead of starting with comfortable tasks like database setup."
+  },
+  {
+   "sec": 1461,
+   "point": "Choosing libraries and frameworks should be done carefully, preferring simple or custom initial implementations over heavy frameworks to maintain flexibility."
+  },
+  {
+   "sec": 2007,
+   "point": "Effective software design is an ongoing mindset combining exploration and iterative improvement rather than a single upfront ritual."
+  }
+ ],
+ "takeaways": [
+  "Defer major architectural and technical decisions until you gain enough domain understanding through exploration.",
+  "Avoid over-polishing design documents and database schemas before presenting them for peer review.",
+  "Focus your design efforts on the core business logic and difficult flows rather than trivial implementation details."
+ ],
+ "tags": [
+  "agile",
+  "architecture",
+  "best practices",
+  "over engineering",
+  "prototyping",
+  "software design"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can I make software design review meetings more effective and engaging?",
+  "When should I stop exploring and prototyping and start writing production code?",
+  "How do I prevent over-engineering when designing complex enterprise systems?"
+ ],
+ "id": "2017/45-7s_zfHHUnqI",
+ "year": 2017,
+ "title": "Effective Software Design (ESD)",
+ "speaker": "Lior Bar On",
+ "youtube": "https://www.youtube.com/watch?v=7s_zfHHUnqI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00266
+}

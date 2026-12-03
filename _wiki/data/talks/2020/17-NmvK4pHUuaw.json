@@ -1,0 +1,75 @@
+{
+ "summary": "This talk explores architectural patterns and trade-offs for sharing data between microservices using in-memory data grids. The speaker discusses how to balance the need for fast data access and high performance against the coupling introduced by shared state. Through a Q&A session, the audience learns about out-of-heap memory management, serialization overhead, and alternatives like message queues and actor models.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker explains that off-heap memory resides in the JVM's memory space but is managed outside of the garbage collection mechanism."
+  },
+  {
+   "sec": 62,
+   "point": "Managing memory off-heap avoids garbage collection pauses, but it introduces overhead due to serialization and deserialization."
+  },
+  {
+   "sec": 125,
+   "point": "Sharing data structures across microservices creates tight coupling, trading traditional database independence for performance gains."
+  },
+  {
+   "sec": 192,
+   "point": "Services share Java libraries and maintain backward compatibility to handle data structures, similar to how they manage other dependencies."
+  },
+  {
+   "sec": 252,
+   "point": "Data can be ingested into the in-memory grid either by querying the source system directly via REST or RPC, or by consuming from a message broker."
+  },
+  {
+   "sec": 391,
+   "point": "Actor models like Akka provide concurrency without locks, but they are not designed to serve as in-memory data grids or general-purpose databases."
+  },
+  {
+   "sec": 516,
+   "point": "Entity version upgrades require shared client libraries that are capable of supporting multiple previous versions across microservices."
+  },
+  {
+   "sec": 699,
+   "point": "Distributed data grids synchronize data across separate JVM instances running in different containers using built-in discovery mechanisms."
+  }
+ ],
+ "takeaways": [
+  "Evaluate whether performance requirements justify the tight coupling of sharing data structures between microservices.",
+  "Understand the trade-offs of using off-heap memory to avoid garbage collection overhead at the cost of serialization complexity.",
+  "Use shared client libraries and backward compatibility strategies when evolving data schemas across distributed services."
+ ],
+ "tags": [
+  "data sharing",
+  "distributed systems",
+  "jvm",
+  "memory management",
+  "microservices",
+  "performance"
+ ],
+ "technologies": [
+  "Java",
+  "JVM",
+  "Kafka",
+  "Redis",
+  "Akka",
+  "Cassandra",
+  "Docker",
+  "Hazelcast"
+ ],
+ "questions": [
+  "How does using an in-memory data grid compare to traditional messaging queues or caches like Redis for microservices?",
+  "What are the garbage collection and serialization trade-offs of storing state off-heap in a JVM environment?",
+  "How do you handle schema evolution and version upgrades for shared data structures across multiple independent services?"
+ ],
+ "id": "2020/17-NmvK4pHUuaw",
+ "year": 2020,
+ "title": "QnA: Keep your Logic Close and Your Data Closer - How to Share data Between Services",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=NmvK4pHUuaw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00322
+}

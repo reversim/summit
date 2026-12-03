@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares practical strategies for acquiring tens of thousands of users for a developer-focused product with zero standard marketing budget. Recognizing that developers dislike traditional sales tactics and spammy emails, the team focused on organic engagement and product-led growth. The talk highlights three main approaches: creating free standalone mini-products derived from the main tool, engaging users instantly when they provide feedback, and sending concise, personalized-feeling automated emails at the exact right moment. Ultimately, audience members learn how to build trust and drive engagement by respecting developers' preferences.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 13,
+   "point": "Developers hate being sold to, spammed, or chased with repetitive follow-up emails, requiring a different approach for developer-focused products."
+  },
+  {
+   "sec": 13,
+   "point": "The product was designed to meet users at their point of intent when searching for SQL, database, and performance solutions."
+  },
+  {
+   "sec": 13,
+   "point": "The team extracted small pieces of their main software to create standalone, free mini-products that deliver genuine value."
+  },
+  {
+   "sec": 166,
+   "point": "Feedback was collected directly inside the product using thumbs down or ups rather than annoying popups."
+  },
+  {
+   "sec": 166,
+   "point": "When a user gave negative feedback, the team immediately initiated a semi-automated personal chat to build trust and understand the issue."
+  },
+  {
+   "sec": 235,
+   "point": "Automated follow-up emails were redesigned to be short, tweet-sized, text-only messages focused entirely on the user's problem."
+  },
+  {
+   "sec": 235,
+   "point": "Sending the email 15 minutes after the user performed the core action significantly increased engagement."
+  },
+  {
+   "sec": 235,
+   "point": "Adding a promise to reply within 10 minutes skyrocketed response rates by making the automated email feel personal and intriguing."
+  }
+ ],
+ "takeaways": [
+  "Extract valuable features from your core product to create free, standalone mini-products that attract users organically.",
+  "Engage immediately with users who provide in-product feedback to build trust and open conversations.",
+  "Keep automated emails short, text-only, and trigger them at the precise moment of maximum relevance."
+ ],
+ "tags": [
+  "developer marketing",
+  "email marketing",
+  "feedback loops",
+  "product led growth",
+  "saas",
+  "user acquisition"
+ ],
+ "technologies": [
+  "SQL",
+  "PostgreSQL"
+ ],
+ "questions": [
+  "How can you market a developer tool without using traditional sales and spammy email tactics?",
+  "What is the best way to leverage free mini-products to drive user acquisition?",
+  "How can you optimize automated emails to get significantly higher response rates from developers?"
+ ],
+ "id": "2021/48-ud4aKKRjoyw",
+ "year": 2021,
+ "title": "Getting to 60k Users with $0 marketing budget...",
+ "speaker": "Oded Valin",
+ "youtube": "https://www.youtube.com/watch?v=ud4aKKRjoyw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00119
+}

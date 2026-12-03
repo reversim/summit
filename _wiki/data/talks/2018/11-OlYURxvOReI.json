@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares a practical journey of applying the S.O.L.I.D. design principles to front-end component architecture in a large enterprise application. Faced with messy, monolithic components under tight deadlines, the speaker refactored the code by separating responsibilities into modular sub-components, dedicated routers, and specific services. The audience learns how back-end architectural patterns can successfully solve front-end scalability and stability challenges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker introduces the challenge of improving front-end stability and maintainability at scale while keeping up a fast feature release pace."
+  },
+  {
+   "sec": 202,
+   "point": "The main project screen and its core requirements are presented, focusing on a dynamic action menu with conditional permissions and varied actions."
+  },
+  {
+   "sec": 328,
+   "point": "The speaker evaluates a typical monolithic component and explains how mixing multiple responsibilities leads to fragile code."
+  },
+  {
+   "sec": 453,
+   "point": "The single responsibility principle is applied by breaking down the large component into smaller, focused sub-components."
+  },
+  {
+   "sec": 712,
+   "point": "The open-closed principle is demonstrated by using a router to handle navigation while keeping module actions extensible."
+  },
+  {
+   "sec": 844,
+   "point": "Business logic is decoupled from UI components by splitting a general service into focused, action-specific services."
+  },
+  {
+   "sec": 978,
+   "point": "A complex new feature called dual control is successfully introduced into the refactored architecture without breaking existing components."
+  },
+  {
+   "sec": 1328,
+   "point": "The speaker reveals that the applied patterns throughout the refactoring process are the S.O.L.I.D. principles."
+  }
+ ],
+ "takeaways": [
+  "Break down large UI components into smaller ones that have a single, well-defined responsibility.",
+  "Isolate business logic from UI components by moving it into dedicated, action-specific services.",
+  "Use routing mechanisms to keep navigation logic separate from individual feature modules, enabling better lazy loading."
+ ],
+ "tags": [
+  "component design",
+  "front-end architecture",
+  "maintainability",
+  "modular code",
+  "refactoring",
+  "solid principles"
+ ],
+ "technologies": [
+  "Angular"
+ ],
+ "questions": [
+  "How can S.O.L.I.D. principles be applied to front-end component-based frameworks?",
+  "What is the best way to separate business logic from UI components in large applications?",
+  "How do you handle complex dynamic menus and permissions without creating monolithic components?"
+ ],
+ "id": "2018/11-OlYURxvOReI",
+ "year": 2018,
+ "title": "When S.O.L.I.D met front-end components",
+ "speaker": "Shiri Haim",
+ "youtube": "https://www.youtube.com/watch?v=OlYURxvOReI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00181
+}

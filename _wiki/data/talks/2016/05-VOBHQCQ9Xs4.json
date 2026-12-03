@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the performance limitations of React Native and demonstrates how to overcome them by minimizing cross-bridge traffic. The speaker shares insights from rebuilding a massive production mobile application using React Native, highlighting the balance between cross-platform productivity and native performance. The audience learns architectural strategies, such as utilizing declarative animation drivers and keeping business logic in JavaScript while selectively applying native modules. Ultimately, the talk shows that React Native does not replace native development entirely, but rather integrates it where performance is critical.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "The speaker introduces the topic of React Native performance and sets out to analyze whether the cross-platform technology measures up to native apps."
+  },
+  {
+   "sec": 501,
+   "point": "The speaker clarifies that the user interface rendered by React Native is entirely native, while JavaScript runs behind the scenes to manage behavior."
+  },
+  {
+   "sec": 852,
+   "point": "Performance bottlenecks in React Native stem primarily from the bridge that passes serialized data back and forth between the JavaScript and native threads."
+  },
+  {
+   "sec": 1106,
+   "point": "React and React Native mitigate bridge overhead by using a virtual DOM and asynchronous batch updates instead of synchronous frame-by-frame communication."
+  },
+  {
+   "sec": 1293,
+   "point": "Naive implementations of high-frequency interactions like swipe gestures result in excessive bridge traffic that ruins animation performance."
+  },
+  {
+   "sec": 1353,
+   "point": "Developers can overcome performance limits by either implementing critical performance paths in native code or using declarative JavaScript animation drivers."
+  }
+ ],
+ "takeaways": [
+  "Keep the number of data passes across the bridge to an absolute minimum to ensure smooth 60 frames-per-second performance.",
+  "Use declarative animation libraries like Animated to process frames efficiently without triggering synchronous bridge traffic.",
+  "Retain native development skills and engineers within the organization to handle low-level performance bottlenecks when necessary."
+ ],
+ "tags": [
+  "architecture",
+  "cross platform",
+  "javascript",
+  "mobile performance",
+  "react native"
+ ],
+ "technologies": [
+  "React Native",
+  "React",
+  "JavaScript",
+  "iOS",
+  "Android",
+  "Objective-C",
+  "Swift",
+  "Java"
+ ],
+ "questions": [
+  "Why does bridge communication cause performance bottlenecks in React Native applications?",
+  "How do virtual DOM and asynchronous updates prevent UI lag?",
+  "When should a developer drop down to native code instead of relying purely on JavaScript?"
+ ],
+ "id": "2016/05-VOBHQCQ9Xs4",
+ "year": 2016,
+ "title": "Performance Limitations of React Native and How to Overcome Them",
+ "speaker": "Tal Kol",
+ "youtube": "https://www.youtube.com/watch?v=VOBHQCQ9Xs4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00332
+}

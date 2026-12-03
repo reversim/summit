@@ -1,0 +1,66 @@
+{
+ "summary": "This talk explores the intersection of deep learning and traditional software engineering, highlighting how data science teams often struggle with technical debt. The speaker shares her experience cloning a popular object-detection library and discovering poorly structured, tightly coupled code. She argues that software engineers possess the exact skills needed to combat this technical debt by introducing modular architecture and dependency injection. Ultimately, the audience learns how applying standard software design principles to deep learning projects makes them maintainable and scalable.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 12,
+   "point": "The speaker shares her motivation to join the AI revolution by cloning a popular object-detection library, only to encounter severe technical debt and unmaintainable code."
+  },
+  {
+   "sec": 74,
+   "point": "Algorithm-heavy teams often focus entirely on models rather than fighting technical debt, creating an opportunity for experienced software engineers to add immense value."
+  },
+  {
+   "sec": 74,
+   "point": "Deep learning applications can be viewed modularly as lego blocks, consisting of feature extractors acting as brains and task-specific heads."
+  },
+  {
+   "sec": 143,
+   "point": "Because different brains offer trade-offs between accuracy and performance on devices like phones, modularity is crucial for swapping them easily."
+  },
+  {
+   "sec": 143,
+   "point": "The original library tightly coupled the brain component directly into the code, preventing easy integration of new models."
+  },
+  {
+   "sec": 226,
+   "point": "Using dependency injection to pass the brain as a constructor parameter allows switching between different models without altering infrastructure code."
+  },
+  {
+   "sec": 226,
+   "point": "Proper architectural planning prevents code monsters and saves significant time in the long run, even if rushing initial experiments feels faster."
+  },
+  {
+   "sec": 289,
+   "point": "By applying clean code principles, the AI community can avoid repeating architectural mistakes that took traditional software engineering decades to fix."
+  }
+ ],
+ "takeaways": [
+  "Apply dependency injection to deep learning components to decouple models from infrastructure code.",
+  "Design modular architectures so that feature extractors and task-specific heads can be easily swapped or extended.",
+  "Invest time in software design early in AI projects to prevent compounding technical debt."
+ ],
+ "tags": [
+  "deep learning",
+  "dependency injection",
+  "machine learning infrastructure",
+  "modularity",
+  "software architecture",
+  "technical debt"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers contribute effectively to machine learning and algorithm-focused teams?",
+  "How do you implement dependency injection in deep learning pipelines to easily swap model backbones?",
+  "What are the best practices for preventing technical debt in fast-paced AI research projects?"
+ ],
+ "id": "2018/45-958313v1CfY",
+ "year": 2018,
+ "title": "Software engineers - let's crash the Deep Learning party!",
+ "speaker": "Jenny Abramov",
+ "youtube": "https://www.youtube.com/watch?v=958313v1CfY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00118
+}

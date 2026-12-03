@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker provides a deep dive into the architecture of React Native, explaining both how the traditional bridge works and its inherent limitations. The talk then introduces the new architecture, known as Project Fabric, which replaces the bridge with JavaScript Interface (JSI) for shared memory and better performance. Finally, the audience learns about upcoming architectural components like TurboModules and CodeGen, and how these changes will impact developers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 287,
+   "point": "The speaker introduces the foundational concepts of mobile development and where React Native fits in compared to native development and web-based wrappers."
+  },
+  {
+   "sec": 359,
+   "point": "The presentation dives into the current React Native architecture, highlighting the role of the bridge and its eventual limitations discovered over the years."
+  },
+  {
+   "sec": 852,
+   "point": "The speaker explains the application startup flow and the roles of the UI manager, JavaScript thread, and shadow thread utilizing the Yoga layout engine."
+  },
+  {
+   "sec": 1108,
+   "point": "The advantages and disadvantages of the traditional bridge are analyzed, including asynchronous communication bottlenecks and lack of shared memory."
+  },
+  {
+   "sec": 1301,
+   "point": "Project Fabric is introduced as the new architecture designed to eliminate the bridge and address performance and synchronization issues."
+  },
+  {
+   "sec": 1511,
+   "point": "The core elements of the new architecture are detailed, including JavaScript Interface (JSI), Fabric, TurboModules, and CodeGen."
+  },
+  {
+   "sec": 2080,
+   "point": "The speaker discusses how core libraries are being split into separate packages to improve maintainability and application load times."
+  },
+  {
+   "sec": 2701,
+   "point": "Developers are reassured that the transition to the new architecture is mostly transparent to their daily routine and existing codebase."
+  }
+ ],
+ "takeaways": [
+  "Understand the underlying architecture of your frameworks to avoid costly architectural mistakes.",
+  "Prepare for performance improvements in React Native through the elimination of the JSON bridge and the introduction of JSI.",
+  "Leverage lazy loading of native modules using TurboModules to speed up application startup times."
+ ],
+ "tags": [
+  "cross platform",
+  "javascript engine",
+  "mobile architecture",
+  "performance optimization",
+  "react native"
+ ],
+ "technologies": [
+  "React Native",
+  "JavaScript",
+  "C++",
+  "Java",
+  "Swift",
+  "Objective-C"
+ ],
+ "questions": [
+  "How does the new JSI architecture eliminate the performance bottlenecks of the traditional React Native bridge?",
+  "What are the main differences between the old native modules loading mechanism and TurboModules?",
+  "How will migrating to Project Fabric affect existing React Native applications and developer workflows?"
+ ],
+ "id": "2019/76-2eZ4G-loZkY",
+ "year": 2019,
+ "title": "React Native - Under The Bridge",
+ "speaker": "Chen Feldman",
+ "youtube": "https://www.youtube.com/watch?v=2eZ4G-loZkY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00243
+}

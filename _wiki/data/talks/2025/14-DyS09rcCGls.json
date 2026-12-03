@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker discusses the process of fine-tuning open-source large language models for real-world clinical data research when mainstream services cannot be used due to privacy constraints. Because most medical data is locked in unstructured clinical notes containing abbreviations and mixed languages, a specialized approach is required. The speaker explains how they broke down the task into smaller sub-tasks, utilized knowledge distillation, applied LoRA for efficient training, and optimized the model with quantization to run on CPU-only hospital environments. The audience learns a practical, multi-step pipeline combining traditional NLP and tailored LLMs to extract high-precision data for epidemiological research.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 142,
+   "point": "The speaker introduces the company's platform that connects hospital health data with pharmaceutical researchers for epidemiological studies, highlighting that the vast majority of medical data resides in unstructured text."
+  },
+  {
+   "sec": 347,
+   "point": "Public generative models cannot be used for clinical research due to strict patient data privacy requirements, domain gaps in Hebrew medical terminology, and the lack of internet and GPU resources in hospital environments."
+  },
+  {
+   "sec": 411,
+   "point": "Fine-tuning open-source models becomes viable when there is a large proprietary dataset, regulatory approval, and domain experts available to guide the data annotation and evaluation process."
+  },
+  {
+   "sec": 479,
+   "point": "The complex medical text extraction task was decomposed into smaller, binary sub-tasks, separating entity extraction from contextual follow-up questions."
+  },
+  {
+   "sec": 762,
+   "point": "The team selected a compact 8-billion parameter base model and performed continuous pre-training on domain-specific medical data along with tokenizer adaptation for better clinical token recognition."
+  },
+  {
+   "sec": 829,
+   "point": "Knowledge distillation was used, leveraging a larger teacher model and clinical experts to generate high-quality instruction tuning datasets for specific sub-tasks."
+  },
+  {
+   "sec": 892,
+   "point": "LoRA (Low-Rank Adaptation) was implemented to train lightweight adapters on top of the frozen base model, allowing multiple task-specific experts to be created efficiently."
+  },
+  {
+   "sec": 972,
+   "point": "Model quantization reduced weight precision from 32-bit to 8-bit, drastically shrinking the model size and enabling local deployment inside hospitals on standard CPU hardware."
+  }
+ ],
+ "takeaways": [
+  "Decompose complex text-extraction tasks into smaller, manageable sub-questions to make fine-tuning and evaluation much simpler.",
+  "Combine traditional pattern matching or structured database filters with LLMs in a hybrid pipeline to maximize data coverage.",
+  "Use parameter-efficient fine-tuning methods like LoRA and model quantization to successfully run specialized models on resource-constrained hardware."
+ ],
+ "tags": [
+  "healthcare data",
+  "llm fine-tuning",
+  "lora",
+  "model quantization",
+  "nlp",
+  "open source"
+ ],
+ "technologies": [
+  "Llama",
+  "Python"
+ ],
+ "questions": [
+  "How can you adapt an open-source language model for medical text extraction when hospital environments lack GPUs and internet access?",
+  "What is the strategy for breaking down complex clinical queries into smaller sub-tasks for a fine-tuned LLM pipeline?",
+  "How does knowledge distillation help in generating training datasets for specialized domain models using larger teacher models?"
+ ],
+ "id": "2025/14-DyS09rcCGls",
+ "year": 2025,
+ "title": "Beyond Doctor GPT: Fine-Tuning Open-Source LLMs for Real-World Clinical Data Research",
+ "speaker": "Talia Tron",
+ "youtube": "https://www.youtube.com/watch?v=DyS09rcCGls",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00216
+}

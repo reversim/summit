@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares insights from building a side project using a modern serverless stack to accelerate development. The main argument is that developers can bypass tedious configuration and focus on business logic by leveraging third-party managed services. The audience learns how to integrate GraphQL, React, and deployment tools to build and ship applications rapidly.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 151,
+   "point": "Developers often face barriers and spend too much time on configuration when starting new side projects."
+  },
+  {
+   "sec": 352,
+   "point": "The proposed modern tech stack consists of six main tools across the backend, frontend, and deployment."
+  },
+  {
+   "sec": 418,
+   "point": "GraphQL acts as a query language for APIs, allowing clients to request precisely the data they need and nothing more."
+  },
+  {
+   "sec": 551,
+   "point": "GraphQL uses queries to fetch data and mutations to modify data based on a defined data model."
+  },
+  {
+   "sec": 1197,
+   "point": "Apollo client easily connects GraphQL queries and mutations to React components without dealing with raw HTTP requests."
+  },
+  {
+   "sec": 1318,
+   "point": "Netlify provides a streamlined build and deployment workflow directly from a Git repository with minimal configuration."
+  },
+  {
+   "sec": 1568,
+   "point": "Compared to complex cloud provider setups like AWS, serverless third-party tools significantly reduce initial setup overhead."
+  }
+ ],
+ "takeaways": [
+  "Choose a modern, minimalist tech stack to avoid wasting time on boilerplate configuration during side projects.",
+  "Use GraphQL to optimize data fetching between the frontend and backend by requesting only specific object fields.",
+  "Utilize managed deployment platforms like Netlify to achieve automatic continuous deployment straight from a code repository."
+ ],
+ "tags": [
+  "deployment automation",
+  "frontend development",
+  "graphql",
+  "react",
+  "serverless",
+  "side projects"
+ ],
+ "technologies": [
+  "GraphQL",
+  "React",
+  "Apollo",
+  "Netlify",
+  "AWS"
+ ],
+ "questions": [
+  "How can I quickly set up a backend for a side project without managing servers?",
+  "What are the benefits of using GraphQL over REST for frontend development?",
+  "How does deployment with Netlify compare to traditional cloud setups like AWS Lambda and API Gateway?"
+ ],
+ "id": "2017/50-aBnIeAk5Ua8",
+ "year": 2017,
+ "title": "From zero to hero in 30 minutes: Serverless GraphQL/React...",
+ "speaker": "Dafna Rosenblum",
+ "youtube": "https://www.youtube.com/watch?v=aBnIeAk5Ua8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00187
+}

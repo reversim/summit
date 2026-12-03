@@ -1,0 +1,58 @@
+{
+ "summary": "This talk explores the common pitfalls encountered when implementing A/B testing in backend systems, drawing from real experiences at a large-scale recommendation platform. The speaker outlines five major mistakes, ranging from ignoring statistical significance and running tests for insufficient durations to introducing overlaps and side effects between variants. Through these examples, the audience learns how to properly design, monitor, and evaluate backend experiments without corrupting data. Ultimately, the talk demonstrates how proper A/B testing can serve as a powerful tool for safe feature rollouts and data-driven engineering decisions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "Relying on initial positive lifts without checking statistical significance can lead to false conclusions."
+  },
+  {
+   "sec": 213,
+   "point": "A/B testing is not just for marketing and UI; it is a valuable tool for backend engineering to measure system changes safely."
+  },
+  {
+   "sec": 780,
+   "point": "Running tests for too short a time fails to account for temporal biases like weekly or hourly user behavior patterns."
+  },
+  {
+   "sec": 971,
+   "point": "Unintentional overlap between different active tests in the system can cross-contaminate results and skew metrics."
+  },
+  {
+   "sec": 1236,
+   "point": "Choosing the wrong metrics makes it difficult to understand the true global impact of an experiment."
+  },
+  {
+   "sec": 1373,
+   "point": "Shared backend components can create hidden side effects between control and variant groups, invalidating the experiment."
+  }
+ ],
+ "takeaways": [
+  "Always calculate statistical significance and ensure you have gathered enough data before declaring a test successful.",
+  "Run experiments for at least a full week to account for daily and weekly behavioral variations in user traffic.",
+  "Implement clear visibility dashboards and share organizational best practices to prevent overlapping test configurations and shared-state side effects."
+ ],
+ "tags": [
+  "ab testing",
+  "backend development",
+  "data analysis",
+  "experimentation",
+  "software engineering best practices",
+  "statistics"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can backend engineers integrate A/B testing into their infrastructure safely without hurting performance?",
+  "What are the best practices for avoiding test overlap and side effects when running multiple experiments simultaneously?",
+  "How do you determine the correct sample size and duration for a backend A/B test?"
+ ],
+ "id": "2022/22-Lh4c2Pp5wW8",
+ "year": 2022,
+ "title": "5 Mistakes We Made in A/B Testing (We Made Them so You Don’t Have To!)",
+ "speaker": "Nurit Moscovici",
+ "youtube": "https://www.youtube.com/watch?v=Lh4c2Pp5wW8",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0021
+}
