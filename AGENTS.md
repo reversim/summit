@@ -64,6 +64,15 @@ The script finds new year pages by itself. Do not edit the script when you add a
 The workflow runs the script after the Jekyll build.
 The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does not publish it.
 
+### Talk transcripts
+
+`_transcripts/<year>/<NN>-<video_id>.md` holds one machine transcript per talk video.
+`NN` is the position of the video in the year's YouTube playlist.
+Each file starts with `# <title>` and the lines `- Speaker:` and `- YouTube:`.
+The script copies the files to `/transcripts/<year>/` without change.
+It also writes `/transcripts/index.md` and `/transcripts/<year>/index.md`, and adds links in `llms.txt` and in the year page `.md` copies.
+The HTML pages do not link to the transcripts.
+
 To run it locally, build the site first:
 
 ```sh

@@ -86,6 +86,38 @@ def insert_image_text(body):
     return IMAGE_LINE_RE.sub(repl, body)
 
 
+TRANSCRIPTS_DIR = ROOT / "_transcripts"
+
+
+def n_talks(talks):
+    return "1 talk" if len(talks) == 1 else "%d talks" % len(talks)
+
+
+def read_transcripts():
+    """Return {year: [talk, ...]} from _transcripts/<year>/*.md (machine transcripts of the talk videos)."""
+    years = {}
+    if not TRANSCRIPTS_DIR.is_dir():
+        return years
+    for ydir in sorted(TRANSCRIPTS_DIR.iterdir()):
+        if not (ydir.is_dir() and re.fullmatch(r"\d{4}", ydir.name)):
+            continue
+        talks = []
+        for f in sorted(ydir.glob("*.md")):
+            text = f.read_text(encoding="utf-8")
+            title = re.search(r"^# (.+)$", text, re.M)
+            speaker = re.search(r"^- Speaker: (.*)$", text, re.M)
+            youtube = re.search(r"^- YouTube: (\S+)$", text, re.M)
+            talks.append({
+                "file": f, "name": f.name, "text": text,
+                "title": title.group(1).strip() if title else f.stem,
+                "speaker": speaker.group(1).strip() if speaker else "",
+                "youtube": youtube.group(1) if youtube else "",
+            })
+        if talks:
+            years[int(ydir.name)] = talks
+    return years
+
+
 def transform(title, permalink, body, base, is_home):
     body = COMMENT_RE.sub("", body)
     body = BR_RE.sub("", body)
@@ -135,10 +167,31 @@ def main():
         dest.write_text(content, encoding="utf-8")
         written.append(str(dest))
 
+    transcripts = read_transcripts()
+    for year, talks in transcripts.items():
+        idx = ["# Reversim Summit %d: talk transcripts" % year, "",
+               "Machine transcripts of the talk videos (Gemini Flash-Lite). They can contain errors.",
+               "Most talks are in Hebrew. English terms are in Latin script.", ""]
+        for t in talks:
+            write("transcripts/%d/%s" % (year, t["name"]), t["text"])
+            extra = " by %s" % t["speaker"] if t["speaker"] else ""
+            yt = " ([video](%s))" % t["youtube"] if t["youtube"] else ""
+            idx.append("- [%s](%s/transcripts/%d/%s)%s%s" % (t["title"], base, year, t["name"], extra, yt))
+        write("transcripts/%d/index.md" % year, "\n".join(idx) + "\n")
+    if transcripts:
+        idx = ["# Reversim Summit: talk transcripts", "",
+               "Machine transcripts of the talk videos, one Markdown file per talk. They can contain errors.", ""]
+        for year in sorted(transcripts, reverse=True):
+            idx.append("- [%d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
+        write("transcripts/index.md", "\n".join(idx) + "\n")
+
     home = media = None
     years = []
     for p in pages:
         p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
+        ym = re.fullmatch(r"/(\d{4})/?", p["permalink"])
+        if ym and int(ym.group(1)) in transcripts:
+            p["md"] += "\n## Talk transcripts\n\n%s/transcripts/%s/index.md\n" % (base, ym.group(1))
         p["twin"] = twin_path(p["permalink"])
         write(p["twin"], p["md"])
         if p["permalink"] == "/":
@@ -172,6 +225,11 @@ def main():
     lines += ["", "## Summits by year", ""]
     for p in years:
         lines.append("- [Reversim Summit %d](%s): Website, photos, YouTube playlist, team, sponsors, and agenda" % (p["year"], url(p)))
+    if transcripts:
+        lines += ["", "## Talk transcripts", "",
+                  "- [All transcripts](%s/transcripts/index.md): Machine transcripts of the talk videos, one Markdown file per talk" % base]
+        for year in sorted(transcripts, reverse=True):
+            lines.append("- [Transcripts %d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
     header = "\n".join(lines) + "\n"
     write("llms.txt", header)
 
