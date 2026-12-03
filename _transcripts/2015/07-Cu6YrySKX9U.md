@@ -1,5 +1,6 @@
 # The Hall of Shame
 
+- Speaker: Multiple speakers
 - Event: Reversim Summit 2015
 - YouTube: https://www.youtube.com/watch?v=Cu6YrySKX9U
 - Model: gemini-3.5-flash-lite

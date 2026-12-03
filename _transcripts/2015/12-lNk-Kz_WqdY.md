@@ -1,5 +1,6 @@
 # open source, Build a big data dashboard with Ember
 
+- Speaker: Shai (Tutango)
 - Event: Reversim Summit 2015
 - YouTube: https://www.youtube.com/watch?v=lNk-Kz_WqdY
 - Model: gemini-3.5-flash-lite

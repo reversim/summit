@@ -1,5 +1,6 @@
-# Ignites, Loop into the Javascript Event Loop, Yonatan M
+# Ignites, Loop into the Javascript Event Loop
 
+- Speaker: Yonatan Mevorach
 - Event: Reversim Summit 2015
 - YouTube: https://www.youtube.com/watch?v=uWg8Vuz_k94
 - Model: gemini-3.5-flash-lite

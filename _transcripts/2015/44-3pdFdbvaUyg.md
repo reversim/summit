@@ -1,5 +1,6 @@
-# Confessions of a Java developer that fell in love with the Groovy language,
+# Confessions of a Java developer that fell in love with the Groovy language
 
+- Speaker: Victor Trakhtenberg
 - Event: Reversim Summit 2015
 - YouTube: https://www.youtube.com/watch?v=3pdFdbvaUyg
 - Model: gemini-3.5-flash-lite
