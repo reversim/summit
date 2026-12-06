@@ -31,7 +31,7 @@ Focuses on writing clean code, applying solid architectural principles, avoiding
 - [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
 - [Putting the 'D' in TDD](/wiki/talks/2015/19-kN7PglOtSC0.md) — Shai Yalin (2015)
 - [Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md) — Lior Bar-On (2016)
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — ALLON MUREINIK (2016)
+- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik (2016)
 - [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman (2016)
 - [It ain't necessarily so!](/wiki/talks/2017/44-TW3X7i4-QYM.md) — Victor Bronstein (2017)
 - [Effective Software Design (ESD)](/wiki/talks/2017/45-7s_zfHHUnqI.md) — Lior Bar On (2017)
@@ -137,7 +137,7 @@ Examines developer habits, learning techniques, cognitive psychology, deep work,
 - [Explain It Like I’m 5: Discovering the Joy of Coding with Cramel](/wiki/talks/2025/45-yZr381RxHbg.md) — Moran Weber
 - [From Spacecraft Docking to API Hacking: Integration Lessons Across 50 Years](/wiki/talks/2025/46-xLBB0utzYs0.md) — Robert Barron
 - [The Dev Team Has New Teammates (and They’re Autonomous)](/wiki/talks/2025/53-l9Tez1wEkow.md) — Michael Arenzon
-- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levy
+- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levi
 
 ### 2024
 
@@ -268,9 +268,9 @@ Examines developer habits, learning techniques, cognitive psychology, deep work,
 - [Good rules for building a bad Android app](/wiki/talks/2016/28-N65__L1rTm0.md) — Shem Magnezi
 - [Open Source / Open Source Newbie: An Amazing Story of Overcoming Very Minor Obstacles](/wiki/talks/2016/34-v3mRfkLKYNw.md) — Eyal Allweil
 - [How to make kids excited about programming](/wiki/talks/2016/40-8uAnfE3LfTY.md) — Iftach Bar
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — ALLON MUREINIK
+- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik
 - [Coderetreat - What, Why and How](/wiki/talks/2016/51-4GIkPRsSzhQ.md) — Erez Lotan
-- [self.reproduce!](/wiki/talks/2016/53-Di3t9uWgpjA.md) — Inbal Galai
+- [self.reproduce!](/wiki/talks/2016/53-Di3t9uWgpjA.md) — Inbal Gilai
 - [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman
 
 ### 2015
@@ -293,9 +293,9 @@ Examines developer habits, learning techniques, cognitive psychology, deep work,
 - [Panel- Moving fast in big companies](/wiki/talks/2014/15-z9UjaNQl7mE.md)
 - [Open Source in Israel - MEAN](/wiki/talks/2014/16-BoTP_EruJHE.md) — Lior Kisos
 - [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch
-- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nachum
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik
+- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nahum
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik
 - [Ignites - Top video lectures that every developer should see](/wiki/talks/2014/30-TNpQzMX30yQ.md) — Yoav Rubin
 - [Ignites - Monads in 5 minutes!](/wiki/talks/2014/31--GJq0sAqOOY.md) — Shay Elkin
 - [How To Make Your Kids Love Programming](/wiki/talks/2014/32-cpK1VN3A8xY.md) — Ran Levi

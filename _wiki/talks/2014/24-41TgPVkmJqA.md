@@ -1,6 +1,6 @@
 # Open Source in Israel - re:dash
 
-- Speaker: [Arik Fraimovitch](/wiki/speakers/arik-fraimovitch.md)
+- Speaker: [Arik Fraimovich](/wiki/speakers/arik-fraimovich.md)
 - Event: [Reversim Summit 2014](/wiki/years/2014.md)
 - Video: https://www.youtube.com/watch?v=41TgPVkmJqA
 - Transcript: [/transcripts/2014/24-41TgPVkmJqA.md](/transcripts/2014/24-41TgPVkmJqA.md)

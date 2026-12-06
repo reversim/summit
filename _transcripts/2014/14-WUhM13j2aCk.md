@@ -1,6 +1,6 @@
 # PostgreSQL + JSON -- the best of both worlds
 
-- Speaker: Hadar Davidovitch
+- Speaker: Hadar Davidovich
 - Event: Reversim Summit 2014
 - YouTube: https://www.youtube.com/watch?v=WUhM13j2aCk
 - Model: gemini-3.5-flash-lite

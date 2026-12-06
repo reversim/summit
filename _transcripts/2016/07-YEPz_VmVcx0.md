@@ -1,6 +1,6 @@
 # Digital Information Preservation
 
-- Speaker: Ran Levy
+- Speaker: Ran Levi
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=YEPz_VmVcx0
 - Model: gemini-3.5-flash-lite

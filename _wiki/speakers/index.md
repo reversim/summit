@@ -1,6 +1,6 @@
 # Speakers
 
-449 speakers. Sorted by the number of talks.
+439 speakers. Sorted by the number of talks.
 
 - [Iftach Bar](/wiki/speakers/iftach-bar.md): 10 talks, 2016–2025
 - [Tomer Gabel](/wiki/speakers/tomer-gabel.md): 8 talks, 2014–2025
@@ -14,6 +14,7 @@
 - [Shlomi Noach](/wiki/speakers/shlomi-noach.md): 5 talks, 2014–2025
 - [Yoav Abrahami](/wiki/speakers/yoav-abrahami.md): 5 talks, 2013–2020
 - [Yonatan Mevorach](/wiki/speakers/yonatan-mevorach.md): 5 talks, 2015–2025
+- [Dotan Nahum](/wiki/speakers/dotan-nahum.md): 4 talks, 2014–2021
 - [Lital Hassine](/wiki/speakers/lital-hassine.md): 4 talks, 2014–2022
 - [Omri Fima](/wiki/speakers/omri-fima.md): 4 talks, 2017–2022
 - [Oren Ellenbogen](/wiki/speakers/oren-ellenbogen.md): 4 talks, 2014–2022
@@ -26,6 +27,7 @@
 - [Benjamin Gruenbaum](/wiki/speakers/benjamin-gruenbaum.md): 3 talks, 2018–2020
 - [Chen Feldman](/wiki/speakers/chen-feldman.md): 3 talks, 2019–2021
 - [Eyal Gruss](/wiki/speakers/eyal-gruss.md): 3 talks, 2016–2022
+- [Gal Bar](/wiki/speakers/gal-bar.md): 3 talks, 2019–2024
 - [Gil Tayar](/wiki/speakers/gil-tayar.md): 3 talks, 2016–2021
 - [Guy Wiener](/wiki/speakers/guy-wiener.md): 3 talks, 2022–2025
 - [Itay Maman](/wiki/speakers/itay-maman.md): 3 talks, 2016–2022
@@ -39,6 +41,9 @@
 - [Shem Magnezi](/wiki/speakers/shem-magnezi.md): 3 talks, 2016–2021
 - [בועז קץ](/wiki/speakers/x.md): 3 talks, 2014–2019
 - [Al Yaros](/wiki/speakers/al-yaros.md): 2 talks, 2014–2018
+- [Allon Mureinik](/wiki/speakers/allon-mureinik.md): 2 talks, 2014–2016
+- [Ariel Moskovich](/wiki/speakers/ariel-moskovich.md): 2 talks, 2015–2016
+- [Arik Fraimovich](/wiki/speakers/arik-fraimovich.md): 2 talks, 2014–2016
 - [Aviran Mordo](/wiki/speakers/aviran-mordo.md): 2 talks, 2014–2015
 - [Bar Vinograd](/wiki/speakers/bar-vinograd.md): 2 talks, 2018–2019
 - [Barak Yoresh](/wiki/speakers/barak-yoresh.md): 2 talks, 2021–2024
@@ -51,13 +56,10 @@
 - [Danny Grander](/wiki/speakers/danny-grander.md): 2 talks, 2018–2019
 - [Dima Goldenberg](/wiki/speakers/dima-goldenberg.md): 2 talks, 2019–2021
 - [Dor Laor](/wiki/speakers/dor-laor.md): 2 talks, 2014
-- [Dotan Nachum](/wiki/speakers/dotan-nachum.md): 2 talks, 2014
-- [Dotan Nahum](/wiki/speakers/dotan-nahum.md): 2 talks, 2018–2021
 - [Dvir Volk](/wiki/speakers/dvir-volk.md): 2 talks, 2014–2017
 - [Eran Harel](/wiki/speakers/eran-harel.md): 2 talks, 2015–2017
 - [Erik Zaadi](/wiki/speakers/erik-zaadi.md): 2 talks, 2019–2024
 - [Eynav Dagan](/wiki/speakers/eynav-dagan.md): 2 talks, 2017–2019
-- [Gal Bar](/wiki/speakers/gal-bar.md): 2 talks, 2019–2022
 - [Gil Fink](/wiki/speakers/gil-fink.md): 2 talks, 2021–2024
 - [Gil Hoffer](/wiki/speakers/gil-hoffer.md): 2 talks, 2014–2019
 - [Gilad Ben Yossef](/wiki/speakers/gilad-ben-yossef.md): 2 talks, 2018–2019
@@ -65,7 +67,10 @@
 - [Gili Nachum](/wiki/speakers/gili-nachum.md): 2 talks, 2013–2015
 - [Guy Erez](/wiki/speakers/guy-erez.md): 2 talks, 2022–2024
 - [Guy Gadon](/wiki/speakers/guy-gadon.md): 2 talks, 2024–2025
+- [Hadar Davidovich](/wiki/speakers/hadar-davidovich.md): 2 talks, 2014–2016
 - [Hagai Levin](/wiki/speakers/hagai-levin.md): 2 talks, 2015–2016
+- [Inbal Gilai](/wiki/speakers/inbal-gilai.md): 2 talks, 2014–2016
+- [Inbal Levi](/wiki/speakers/inbal-levi.md): 2 talks, 2024–2025
 - [Itai Friendinger](/wiki/speakers/itai-friendinger.md): 2 talks, 2017
 - [Jenny Abramov](/wiki/speakers/jenny-abramov.md): 2 talks, 2017–2018
 - [Josef Goldstein](/wiki/speakers/josef-goldstein.md): 2 talks, 2021–2022
@@ -87,8 +92,10 @@
 - [Ori Hoch](/wiki/speakers/ori-hoch.md): 2 talks, 2015
 - [Orit Wasserman](/wiki/speakers/orit-wasserman.md): 2 talks, 2018–2024
 - [Pavel Brodsky](/wiki/speakers/pavel-brodsky.md): 2 talks, 2017–2021
+- [Ran Levi](/wiki/speakers/ran-levi.md): 2 talks, 2014–2016
 - [Rina Artstain](/wiki/speakers/rina-artstain.md): 2 talks, 2019–2021
 - [Ronen Narkis](/wiki/speakers/ronen-narkis.md): 2 talks, 2013–2014
+- [Royi Benyossef](/wiki/speakers/royi-benyossef.md): 2 talks, 2013–2017
 - [Sasha Goldshtein](/wiki/speakers/sasha-goldshtein.md): 2 talks, 2016–2017
 - [Shay Elkin](/wiki/speakers/shay-elkin.md): 2 talks, 2013–2014
 - [Shay Palachy](/wiki/speakers/shay-palachy.md): 2 talks, 2017
@@ -99,7 +106,6 @@
 - [Yoel Zeldes](/wiki/speakers/yoel-zeldes.md): 2 talks, 2018–2020
 - [Yossi Shmueli](/wiki/speakers/yossi-shmueli.md): 2 talks, 2019–2022
 - [Yuval Kaminka](/wiki/speakers/yuval-kaminka.md): 2 talks, 2016–2019
-- [ALLON MUREINIK](/wiki/speakers/allon-mureinik.md): 1 talk, 2016
 - [Ada Sharoni](/wiki/speakers/ada-sharoni.md): 1 talk, 2017
 - [Adam Matan](/wiki/speakers/adam-matan.md): 1 talk, 2019
 - [Adi Belan](/wiki/speakers/adi-belan.md): 1 talk, 2017
@@ -113,7 +119,6 @@
 - [Alon Becker](/wiki/speakers/alon-becker.md): 1 talk, 2015
 - [Alon Carmel](/wiki/speakers/alon-carmel.md): 1 talk, 2025
 - [Alon Kiriati](/wiki/speakers/alon-kiriati.md): 1 talk, 2019
-- [Alon Mureinik](/wiki/speakers/alon-mureinik.md): 1 talk, 2014
 - [Alon Nativ](/wiki/speakers/alon-nativ.md): 1 talk, 2025
 - [Alon Nisser](/wiki/speakers/alon-nisser.md): 1 talk, 2022
 - [Alon Wolenitz](/wiki/speakers/alon-wolenitz.md): 1 talk, 2025
@@ -128,12 +133,8 @@
 - [Anat Heilper](/wiki/speakers/anat-heilper.md): 1 talk, 2022
 - [Andrew Skiba](/wiki/speakers/andrew-skiba.md): 1 talk, 2013
 - [Arad Seroussi](/wiki/speakers/arad-seroussi.md): 1 talk, 2021
-- [Ariel M. Moskovich](/wiki/speakers/ariel-m-moskovich.md): 1 talk, 2016
-- [Ariel Moskovich](/wiki/speakers/ariel-moskovich.md): 1 talk, 2015
 - [Ariel Pisetzky](/wiki/speakers/ariel-pisetzky.md): 1 talk, 2021
 - [Ariel Shaqed Scolnicov](/wiki/speakers/ariel-shaqed-scolnicov.md): 1 talk, 2021
-- [Arik Fraimovich](/wiki/speakers/arik-fraimovich.md): 1 talk, 2016
-- [Arik Fraimovitch](/wiki/speakers/arik-fraimovitch.md): 1 talk, 2014
 - [Asaf Mesika](/wiki/speakers/asaf-mesika.md): 1 talk, 2015
 - [Assaf Dayan](/wiki/speakers/assaf-dayan.md): 1 talk, 2022
 - [Asya Frumkin](/wiki/speakers/asya-frumkin.md): 1 talk, 2021
@@ -206,7 +207,6 @@
 - [Eyal Eizenberg](/wiki/speakers/eyal-eizenberg.md): 1 talk, 2018
 - [Eyal Trabelsi](/wiki/speakers/eyal-trabelsi.md): 1 talk, 2024
 - [Eyal Yavor](/wiki/speakers/eyal-yavor.md): 1 talk, 2016
-- [Gal Barak](/wiki/speakers/gal-barak.md): 1 talk, 2024
 - [Galia Ruppin](/wiki/speakers/galia-ruppin.md): 1 talk, 2022
 - [Gil Bahat](/wiki/speakers/gil-bahat.md): 1 talk, 2024
 - [Gil Eckstein](/wiki/speakers/gil-eckstein.md): 1 talk, 2024
@@ -220,8 +220,6 @@
 - [Guy Louzon](/wiki/speakers/guy-louzon.md): 1 talk, 2025
 - [Guy Smoilovsky](/wiki/speakers/guy-smoilovsky.md): 1 talk, 2019
 - [Gwen Shapira](/wiki/speakers/gwen-shapira.md): 1 talk, 2025
-- [Hadar Davidovich](/wiki/speakers/hadar-davidovich.md): 1 talk, 2016
-- [Hadar Davidovitch](/wiki/speakers/hadar-davidovitch.md): 1 talk, 2014
 - [Hadar Rosenwald](/wiki/speakers/hadar-rosenwald.md): 1 talk, 2022
 - [Haggai Philip Zagury](/wiki/speakers/haggai-philip-zagury.md): 1 talk, 2025
 - [Haggai Sachar](/wiki/speakers/haggai-sachar.md): 1 talk, 2013
@@ -241,10 +239,6 @@
 - [Igal Tabachnik](/wiki/speakers/igal-tabachnik.md): 1 talk, 2013
 - [Ilai Fallach](/wiki/speakers/ilai-fallach.md): 1 talk, 2021
 - [Ilay Azulay](/wiki/speakers/ilay-azulay.md): 1 talk, 2021
-- [Inbal Galai](/wiki/speakers/inbal-galai.md): 1 talk, 2016
-- [Inbal Gilai](/wiki/speakers/inbal-gilai.md): 1 talk, 2014
-- [Inbal Levi](/wiki/speakers/inbal-levi.md): 1 talk, 2024
-- [Inbal Levy](/wiki/speakers/inbal-levy.md): 1 talk, 2025
 - [Inbal Zilberman Kubovsky](/wiki/speakers/inbal-zilberman-kubovsky.md): 1 talk, 2018
 - [Inbar Naor](/wiki/speakers/inbar-naor.md): 1 talk, 2019
 - [Inga Cherny](/wiki/speakers/inga-cherny.md): 1 talk, 2025
@@ -349,8 +343,6 @@
 - [Ram Rachum](/wiki/speakers/ram-rachum.md): 1 talk, 2022
 - [Rami Stern](/wiki/speakers/rami-stern.md): 1 talk, 2022
 - [Ran Ben Aharon](/wiki/speakers/ran-ben-aharon.md): 1 talk, 2015
-- [Ran Levi](/wiki/speakers/ran-levi.md): 1 talk, 2014
-- [Ran Levy](/wiki/speakers/ran-levy.md): 1 talk, 2016
 - [Ran Mizrahi](/wiki/speakers/ran-mizrahi.md): 1 talk, 2013
 - [Ran Nachmani](/wiki/speakers/ran-nachmani.md): 1 talk, 2013
 - [Ran Tavory](/wiki/speakers/ran-tavory.md): 1 talk, 2019
@@ -374,10 +366,8 @@
 - [Rotem Haber](/wiki/speakers/rotem-haber.md): 1 talk, 2019
 - [Rotem Hermon](/wiki/speakers/rotem-hermon.md): 1 talk, 2019
 - [Rotem Tamir](/wiki/speakers/rotem-tamir.md): 1 talk, 2024
-- [Roy Benyosef](/wiki/speakers/roy-benyosef.md): 1 talk, 2013
 - [Roy Osherove](/wiki/speakers/roy-osherove.md): 1 talk, 2024
 - [Roy Sasson](/wiki/speakers/roy-sasson.md): 1 talk, 2022
-- [Royi Benyossef](/wiki/speakers/royi-benyossef.md): 1 talk, 2017
 - [Sella Rafaeli](/wiki/speakers/sella-rafaeli.md): 1 talk, 2015
 - [Shachar Langbeheim](/wiki/speakers/shachar-langbeheim.md): 1 talk, 2021
 - [Shachar Shemesh](/wiki/speakers/shachar-shemesh.md): 1 talk, 2022

@@ -1,6 +1,6 @@
 # self.reproduce!
 
-- Speaker: Inbal Galai
+- Speaker: Inbal Gilai
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=Di3t9uWgpjA
 - Model: gemini-3.5-flash-lite

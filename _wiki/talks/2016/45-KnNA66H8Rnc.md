@@ -1,6 +1,6 @@
 # The Subtle Dynamics Of Leading Without Authority As A Technical Lead
 
-- Speaker: [OREN ELLENBOGEN](/wiki/speakers/oren-ellenbogen.md)
+- Speaker: [Oren Ellenbogen](/wiki/speakers/oren-ellenbogen.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=KnNA66H8Rnc
 - Transcript: [/transcripts/2016/45-KnNA66H8Rnc.md](/transcripts/2016/45-KnNA66H8Rnc.md)

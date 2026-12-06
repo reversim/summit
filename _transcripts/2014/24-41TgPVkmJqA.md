@@ -1,6 +1,6 @@
 # Open Source in Israel - re:dash
 
-- Speaker: Arik Fraimovitch
+- Speaker: Arik Fraimovich
 - Event: Reversim Summit 2014
 - YouTube: https://www.youtube.com/watch?v=41TgPVkmJqA
 - Model: gemini-3.5-flash-lite

@@ -171,7 +171,7 @@ Analyzes the friction and communication gaps between developers, product manager
 - [DevOps paradigm in R&D day-to-day](/wiki/talks/2016/25-nEu8zAIqTRQ.md) — Adi Shacham-Shavit
 - [THIS _IS_ YOUR JOB](/wiki/talks/2016/31-35NTHa8ocCE.md) — Shai Kfir
 - [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum
-- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — OREN ELLENBOGEN
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen
 - [How to Build a Micro-services Infrastructure In 7 Days](/wiki/talks/2016/49-RjNV6Iw6uME.md) — Gil Tayar
 - [Coderetreat - What, Why and How](/wiki/talks/2016/51-4GIkPRsSzhQ.md) — Erez Lotan
 - [How I learned to speak Vulcan](/wiki/talks/2016/54-doFsrSL6iho.md) — Michal Tirosh
@@ -189,7 +189,7 @@ Analyzes the friction and communication gaps between developers, product manager
 - [Why Aren't There More Female Entrepreneurs](/wiki/talks/2014/05-SgjKT42tgOU.md) — Dafna Mordechai
 - [Scaling the R&D While Maintaining Quality](/wiki/talks/2014/11-XCI_-PRJIM4.md) — Aviran Mordo
 - [Open Source in Israel - The making of a new open OS](/wiki/talks/2014/23-oOQ0XQZK0WY.md) — Dor Laor
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik
 - [Ignites - Rails Girls in Tel Aviv](/wiki/talks/2014/34-bBZz-a_wwoI.md) — Inbal Gilai
 - [Ignites - Tools and Tricks for building a remote friendly team](/wiki/talks/2014/37-thdowZQuwV8.md) — Joey Simhon
 - [Ignites - Drop your weapons](/wiki/talks/2014/38-UtQS2vsFClM.md) — Moran Shimron

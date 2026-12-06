@@ -1,6 +1,6 @@
 # 10 Real problems and solutions for your Build & Deploy process
 
-- Speaker: Ariel M. Moskovich
+- Speaker: Ariel Moskovich
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=H5Yo5a8SG6g
 - Model: gemini-3.5-flash-lite

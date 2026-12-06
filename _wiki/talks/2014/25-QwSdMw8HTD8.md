@@ -1,6 +1,6 @@
 # Open Source in Israel - A closed source developer's journy into open source
 
-- Speaker: [Alon Mureinik](/wiki/speakers/alon-mureinik.md)
+- Speaker: [Allon Mureinik](/wiki/speakers/allon-mureinik.md)
 - Event: [Reversim Summit 2014](/wiki/years/2014.md)
 - Video: https://www.youtube.com/watch?v=QwSdMw8HTD8
 - Transcript: [/transcripts/2014/25-QwSdMw8HTD8.md](/transcripts/2014/25-QwSdMw8HTD8.md)

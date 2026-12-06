@@ -187,7 +187,7 @@ Adopting AI coding tools, assistant workflows, and autonomous agents in a human-
 ### 2014
 
 - [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik
 - [Ignites - The E2E SE Engineer](/wiki/talks/2014/29-C8iS7X1rilk.md) — Lior Cohen
 - [Coding marketing- How I converted our dev team into marketers](/wiki/talks/2014/33-A8XBLLCA6MU.md) — Iris Shoor
 - [Ignites - Tools and Tricks for building a remote friendly team](/wiki/talks/2014/37-thdowZQuwV8.md) — Joey Simhon

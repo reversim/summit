@@ -28,11 +28,11 @@ Explores non-blocking execution models, actor systems, and hardware-level multi-
 
 - [Introduction to node.js](/wiki/talks/2013/19-hVyHwU1gfjg.md) — Ran Mizrahi (2013)
 - [Scale up your thinking- Reactive programming with Scala and Akka](/wiki/talks/2014/13-hi1pz0IPkr0.md) — Yardena Meiman and Lior Shapsa (2014)
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum (2014)
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum (2014)
 - [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid (2014)
 - [Ignites, Loop into the Javascript Event Loop](/wiki/talks/2015/40-uWg8Vuz_k94.md) — Yonatan Mevorach (2015)
 - [Handling millions of connections in Cowboy using Elixir](/wiki/talks/2016/18-Tck4DQkL-Us.md) — Joey Feldberg (2016)
-- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — URI SHAMAY (2016)
+- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — Uri Shamay (2016)
 
 ### Microservices and Event-Driven Architecture
 
@@ -156,7 +156,7 @@ Analyzes distributed database consistency models, CAP theorem, cross-region repl
 - [Handling millions of connections in Cowboy using Elixir](/wiki/talks/2016/18-Tck4DQkL-Us.md) — Joey Feldberg
 - [Cloud Patterns](/wiki/talks/2016/29-fQjshljdEdA.md) — Tamir Dresher
 - [Functional Programming Paradigms in Software Architecture](/wiki/talks/2016/37-mBTv4g7xdgU.md) — Nir Rubinstein
-- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — URI SHAMAY
+- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — Uri Shamay
 
 ### 2015
 
@@ -177,7 +177,7 @@ Analyzes distributed database consistency models, CAP theorem, cross-region repl
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami
 - [Scaling Extending and Expanding your application through messaging](/wiki/talks/2014/12-VPaKFBQxIBI.md) — Avi Tzurel
 - [Scale up your thinking- Reactive programming with Scala and Akka](/wiki/talks/2014/13-hi1pz0IPkr0.md) — Yardena Meiman and Lior Shapsa
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum
 - [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid
 - [10 Reasons to be excited about Go](/wiki/talks/2014/50-qvbBSpjbf7o.md) — Dvir Volk
 

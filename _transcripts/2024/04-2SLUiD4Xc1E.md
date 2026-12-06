@@ -1,6 +1,6 @@
 # Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture
 
-- Speaker: Gal Barak
+- Speaker: Gal Bar
 - Event: Reversim Summit 2024
 - YouTube: https://www.youtube.com/watch?v=2SLUiD4Xc1E
 - Model: gemini-3.5-flash-lite

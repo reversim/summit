@@ -167,12 +167,12 @@ Proactively testing system reliability by intentionally injecting failures, mana
 - [The Next Linux Superpower: eBPF Primer](/wiki/talks/2016/06-2_ueSCacllY.md) — Sasha Goldshtein
 - [A Brand new Immune System for a Brand New Google Product](/wiki/talks/2016/19-R9CfZlbkd2g.md) — Itay Maman
 - ["Operations" - you keep using that word, but I don’t think it means ...](/wiki/talks/2016/23-PfCeK6bxmoA.md) — Avishai Ish-Shalom
-- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel M. Moskovich
+- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel Moskovich
 - [DevOps paradigm in R&D day-to-day](/wiki/talks/2016/25-nEu8zAIqTRQ.md) — Adi Shacham-Shavit
 - [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum
 - [From Quality Assurance to Quality Enablement](/wiki/talks/2016/43-pRBrQW_Slo8.md) — Amit Roseberger
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — ALLON MUREINIK
-- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — YONATAN MEVORACH
+- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik
+- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — Yonatan Mevorach
 - [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman
 - [Anomaly detection in big data sets](/wiki/talks/2016/57-dedGFA5WGNE.md) — David Gruzman
 
@@ -185,6 +185,6 @@ Proactively testing system reliability by intentionally injecting failures, mana
 ### 2014
 
 - [Open Source in Israel - Celestial](/wiki/talks/2014/17-h02GppHlZQg.md) — Ronen Narkis
-- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nachum
+- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nahum
 - [Open Source in Israel - Codein](/wiki/talks/2014/21-4I4O4n0jOg8.md) — Ohad Shai
 - [The Hall of Shame](/wiki/talks/2014/52-JgEXPmkL5pg.md)

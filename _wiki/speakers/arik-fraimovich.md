@@ -1,9 +1,10 @@
 # Arik Fraimovich
 
-1 talk at Reversim Summit.
+2 talks at Reversim Summit.
 
-Topics: [Startups](/wiki/topics/startups.md), [Data Science](/wiki/topics/data-science.md), [Open Source](/wiki/topics/open-source.md)
+Topics: [Data Science](/wiki/topics/data-science.md), [Open Source](/wiki/topics/open-source.md), [Startups](/wiki/topics/startups.md), [Databases](/wiki/topics/databases.md)
 
 ## Talks
 
 - [Open Source / Re:dash - from a side project to business](/wiki/talks/2016/35-j5elkjovzj4.md) (2016)
+- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) (2014)

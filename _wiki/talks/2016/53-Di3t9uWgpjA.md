@@ -1,6 +1,6 @@
 # self.reproduce!
 
-- Speaker: [Inbal Galai](/wiki/speakers/inbal-galai.md)
+- Speaker: [Inbal Gilai](/wiki/speakers/inbal-gilai.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=Di3t9uWgpjA
 - Transcript: [/transcripts/2016/53-Di3t9uWgpjA.md](/transcripts/2016/53-Di3t9uWgpjA.md)

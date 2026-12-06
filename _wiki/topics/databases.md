@@ -12,7 +12,7 @@ The Reversim community has extensively explored databases, data persistence, and
 
 ## Start here
 
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch (2014)
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
 - [An Abridged Guide to Event Sourcing](/wiki/talks/2017/57-AvRnY9pDmSw.md) — Tomer Gabel (2017)
 - [A Brief History of Data](/wiki/talks/2021/46-Tz9pbW8E4PE.md) — Josef Goldstein (2021)
 
@@ -27,7 +27,7 @@ In 2013, talks focused on foundational scaling challenges, monolithic architectu
 Explores scaling, optimizing, and managing schema changes in relational databases like PostgreSQL and MySQL.
 
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch (2014)
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
 - [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg (2016)
 - [Orchestrator: MySQL high availability and management](/wiki/talks/2017/25-dd4p8V8C1Ak.md) — Shlomi Noach (2017)
 - [After analyzing 30,000 SQL queries, these are the top mistakes developers make](/wiki/talks/2018/46-65yjjYfUPVE.md) — Tomer Shay Shimshi (2018)
@@ -94,11 +94,11 @@ Focuses on extending key-value stores with custom search modules, text morpholog
 - [Iceberg Lakehouses: Scaling Data & AI Without Breaking the Bank](/wiki/talks/2025/34-psiqrVjyurM.md) — Guy Gadon
 - [Uncovering My Holocaust Legacy: Using LLMs for Historical Exploration](/wiki/talks/2025/48-iclyuci2P4A.md) — Dean Langsam
 - [Curiosity Driven Development](/wiki/talks/2025/50-a2djnPt4gsY.md) — Gwen Shapira
-- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levy
+- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levi
 
 ### 2024
 
-- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Barak
+- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Bar
 - [Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md) — Rotem Tamir
 - [Chaos Engineering and How to Manage Data Stages in Large-Scale Complex Data Flow](/wiki/talks/2024/18-TMoIEX_0DiI.md) — Einat Orr
 - [Why you should never use Local Storage](/wiki/talks/2024/52-uzNambAk9DU.md) — Ron Hagafny
@@ -151,7 +151,7 @@ Focuses on extending key-value stores with custom search modules, text morpholog
 
 ### 2016
 
-- [Digital Information Preservation](/wiki/talks/2016/07-YEPz_VmVcx0.md) — Ran Levy
+- [Digital Information Preservation](/wiki/talks/2016/07-YEPz_VmVcx0.md) — Ran Levi
 - [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg
 - [Rise of the (content) chat bots - how NLP, search and recommendations play together](/wiki/talks/2016/27-gB_1mJ58aDk.md) — Shaked Bar
 - [Open Source / HebMorph - Hebrew made searchable](/wiki/talks/2016/33-v8w32wC6ppI.md) — Itamar Syn-Hershko
@@ -166,12 +166,12 @@ Focuses on extending key-value stores with custom search modules, text morpholog
 
 - [Software Architecture](/wiki/talks/2014/09-HoiLV_6b_qg.md) — Yoav Abrahami
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch
-- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovitch
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich
+- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovich
 - [Ignites - The query which is the peak of my career](/wiki/talks/2014/36-CuBmC5IfOy4.md) — Shlomi Noach
 
 ### 2013
 
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami
 - [Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) — Lior Harel
-- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Roy Benyosef
+- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Royi Benyossef

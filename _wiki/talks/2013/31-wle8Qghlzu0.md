@@ -1,6 +1,6 @@
 # To provide & serve...content
 
-- Speaker: [Roy Benyosef](/wiki/speakers/roy-benyosef.md)
+- Speaker: [Royi Benyossef](/wiki/speakers/royi-benyossef.md)
 - Event: [Reversim Summit 2013](/wiki/years/2013.md)
 - Video: https://www.youtube.com/watch?v=wle8Qghlzu0
 - Transcript: [/transcripts/2013/31-wle8Qghlzu0.md](/transcripts/2013/31-wle8Qghlzu0.md)

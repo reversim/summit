@@ -1,6 +1,6 @@
 # PostgreSQL + JSON -- the best of both worlds
 
-- Speaker: [Hadar Davidovitch](/wiki/speakers/hadar-davidovitch.md)
+- Speaker: [Hadar Davidovich](/wiki/speakers/hadar-davidovich.md)
 - Event: [Reversim Summit 2014](/wiki/years/2014.md)
 - Video: https://www.youtube.com/watch?v=WUhM13j2aCk
 - Transcript: [/transcripts/2014/14-WUhM13j2aCk.md](/transcripts/2014/14-WUhM13j2aCk.md)

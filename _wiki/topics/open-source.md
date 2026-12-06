@@ -12,7 +12,7 @@ The Reversim community approaches open source not only as a technical vehicle fo
 
 ## Start here
 
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik (2014)
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik (2014)
 - [open source, How to build a succesful opensource community](/wiki/talks/2015/13-T1ocj2NL_m8.md) — Ohad Levy (2015)
 - [Open-source: A Love/Hate Relationship](/wiki/talks/2018/20-ZvP0uLjy8dQ.md) — Uri Shamay (2018)
 
@@ -36,7 +36,7 @@ Projects and initiatives where developers use open source, open data, and grassr
 
 The emotional, practical, and organizational realities of managing open-source projects, handling user requests, and scaling communities.
 
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik (2014)
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik (2014)
 - [open source, How to build a succesful opensource community](/wiki/talks/2015/13-T1ocj2NL_m8.md) — Ohad Levy (2015)
 - [Open Source Maintainership: musing and ranting](/wiki/talks/2017/11-bwP1_lIlHPg.md) — Shlomi Noach (2017)
 - [Open-source: A Love/Hate Relationship](/wiki/talks/2018/20-ZvP0uLjy8dQ.md) — Uri Shamay (2018)
@@ -47,7 +47,7 @@ The emotional, practical, and organizational realities of managing open-source p
 Building and open-sourcing technical libraries, workflow engines, deployment tools, and developer utilities.
 
 - [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch (2014)
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum (2014)
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum (2014)
 - [Open Source in Israel - Codein](/wiki/talks/2014/21-4I4O4n0jOg8.md) — Ohad Shai (2014)
 - [open source, CloudSlang – open source workflow engine to automate your docker process](/wiki/talks/2015/05-KT1blvwXzL8.md) — Meir Wahnon (2015)
 - [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
@@ -164,12 +164,12 @@ Risks associated with open-source dependencies, malicious package injection, vul
 - [Open Source in Israel - Open Knesset](/wiki/talks/2014/02-PN1QACoC1Ng.md) — Ofri Raviv
 - [Open Source in Israel - MEAN](/wiki/talks/2014/16-BoTP_EruJHE.md) — Lior Kisos
 - [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum
 - [Open Source in Israel - Codein](/wiki/talks/2014/21-4I4O4n0jOg8.md) — Ohad Shai
 - [Open Source in Israel - Tipa.li](/wiki/talks/2014/22-hiKA9ZnH62w.md) — Nir Yariv
 - [Open Source in Israel - The making of a new open OS](/wiki/talks/2014/23-oOQ0XQZK0WY.md) — Dor Laor
-- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovitch
-- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Alon Mureinik
+- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovich
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik
 - [Retrospective to the Hummus Manifesto](/wiki/talks/2014/26-oz8_k2aMpOE.md) — Michael Eisenberg
 - [Coding marketing- How I converted our dev team into marketers](/wiki/talks/2014/33-A8XBLLCA6MU.md) — Iris Shoor
 - [Ignites - Rails Girls in Tel Aviv](/wiki/talks/2014/34-bBZz-a_wwoI.md) — Inbal Gilai

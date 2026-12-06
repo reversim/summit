@@ -1,6 +1,6 @@
 # Hardware Transactional Memory - Why You Should Care
 
-- Speaker: URI SHAMAY
+- Speaker: Uri Shamay
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=gRUXJRTvjqM
 - Model: gemini-3.5-flash-lite

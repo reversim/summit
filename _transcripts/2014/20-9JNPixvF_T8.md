@@ -1,6 +1,6 @@
 # Open Source in Israel - Sneakers
 
-- Speaker: Dotan Nachum
+- Speaker: Dotan Nahum
 - Event: Reversim Summit 2014
 - YouTube: https://www.youtube.com/watch?v=9JNPixvF_T8
 - Model: gemini-3.5-flash-lite

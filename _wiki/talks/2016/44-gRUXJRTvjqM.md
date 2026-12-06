@@ -1,6 +1,6 @@
 # Hardware Transactional Memory - Why You Should Care
 
-- Speaker: [URI SHAMAY](/wiki/speakers/uri-shamay.md)
+- Speaker: [Uri Shamay](/wiki/speakers/uri-shamay.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=gRUXJRTvjqM
 - Transcript: [/transcripts/2016/44-gRUXJRTvjqM.md](/transcripts/2016/44-gRUXJRTvjqM.md)

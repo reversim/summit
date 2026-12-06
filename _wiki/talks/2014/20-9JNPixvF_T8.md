@@ -1,6 +1,6 @@
 # Open Source in Israel - Sneakers
 
-- Speaker: [Dotan Nachum](/wiki/speakers/dotan-nachum.md)
+- Speaker: [Dotan Nahum](/wiki/speakers/dotan-nahum.md)
 - Event: [Reversim Summit 2014](/wiki/years/2014.md)
 - Video: https://www.youtube.com/watch?v=9JNPixvF_T8
 - Transcript: [/transcripts/2014/20-9JNPixvF_T8.md](/transcripts/2014/20-9JNPixvF_T8.md)

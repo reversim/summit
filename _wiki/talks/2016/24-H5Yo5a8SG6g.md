@@ -1,6 +1,6 @@
 # 10 Real problems and solutions for your Build & Deploy process
 
-- Speaker: [Ariel M. Moskovich](/wiki/speakers/ariel-m-moskovich.md)
+- Speaker: [Ariel Moskovich](/wiki/speakers/ariel-moskovich.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=H5Yo5a8SG6g
 - Transcript: [/transcripts/2016/24-H5Yo5a8SG6g.md](/transcripts/2016/24-H5Yo5a8SG6g.md)

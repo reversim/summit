@@ -32,7 +32,7 @@ Techniques for minimizing client-side JavaScript bundle sizes, leveraging modern
 - [Isomorphic Javascript - The Next Big Thing in Web Development](/wiki/talks/2015/27-XGo-GjbaL9U.md) — Elad Levy (2015)
 - [How to Create a Native-Like experience in the Mobile Web](/wiki/talks/2015/33-aFL33q2U7eM.md) — Amit Zur (2015)
 - [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum (2016)
-- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — YONATAN MEVORACH (2016)
+- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — Yonatan Mevorach (2016)
 - [DevTools and Headless Chrome - The Automation Power-Couple](/wiki/talks/2017/47-vLvhilFjGq0.md) — Yonatan Mevorach (2017)
 - [My Website is Slow, Now What?](/wiki/talks/2019/30-PF2Hj2zPveM.md) — Dan Shappir (2019)
 - [Bundling at scale: How Javascript bundling works at Facebook](/wiki/talks/2019/44-OvHsP5bUmMY.md) — Noam Elboim (2019)
@@ -52,7 +52,7 @@ Understanding garbage collection, memory allocation, weak references, data struc
 - [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid (2014)
 - [Ignites, JVM Garbage Collection logs, you do not want to ignore them](/wiki/talks/2015/39-ATj3lCpjrU8.md) — Haim Yadid (2015)
 - [Ignites, Loop into the Javascript Event Loop](/wiki/talks/2015/40-uWg8Vuz_k94.md) — Yonatan Mevorach (2015)
-- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — URI SHAMAY (2016)
+- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — Uri Shamay (2016)
 - [Clarizen adventures with the wild GC in the holiday season](/wiki/talks/2019/34-bOs9jr2dlrY.md) — Tamir Dresher (2019)
 - [“Show Me the Garbage!”, Understanding Garbage Collection](/wiki/talks/2019/52--nGvI8NFrS8.md) — Haim Yadid (2019)
 - [Strength in weakness: JavaScript memory management and weak references](/wiki/talks/2021/06-XwV9H3_m4lY.md) — Dan Shappir (2021)
@@ -68,8 +68,8 @@ Understanding garbage collection, memory allocation, weak references, data struc
 Strategies for efficient caching, database optimization, and avoiding architectural flaws caused by quick-fix cache implementations.
 
 - [I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) — Dimitri Krassovski & Eugene Olshenbaum (2013)
-- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Roy Benyosef (2013)
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch (2014)
+- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Royi Benyossef (2013)
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
 - [Redis Modules and The Joy of specificity](/wiki/talks/2017/06-_EUMawqEfyc.md) — Adam Lev Libfeld (2017)
 - [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
 - [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
@@ -79,7 +79,7 @@ Strategies for efficient caching, database optimization, and avoiding architectu
 Building high-throughput, low-latency distributed architectures, message queues, and load balancing mechanisms.
 
 - [Taboola's experience with Apache Spark](/wiki/talks/2014/08-vtNecC94nb8.md) — Tal Sliwowicz (2014)
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum (2014)
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum (2014)
 - [Storm in under a second](/wiki/talks/2015/06-zcqcZ_0d5Lk.md) — Reem Bensimhon (2015)
 - [Build a High-Performance Microservices Architecture with NATS.io & Golang](/wiki/talks/2017/04-kvc6fE9yPr8.md) — Uri Shamay (2017)
 - [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
@@ -208,8 +208,8 @@ Optimizing generative AI, compressing language models, and reducing deployment c
 - [How to make a Lisp interpreter in 56 languages](/wiki/talks/2016/17-VzI0CIqT6s8.md) — Dov Murik
 - [Cloud Patterns](/wiki/talks/2016/29-fQjshljdEdA.md) — Tamir Dresher
 - [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum
-- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — URI SHAMAY
-- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — YONATAN MEVORACH
+- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — Uri Shamay
+- [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — Yonatan Mevorach
 
 ### 2015
 
@@ -227,8 +227,8 @@ Optimizing generative AI, compressing language models, and reducing deployment c
 
 - [Ignites - How to Increase Your Brain's Cache Hits?](/wiki/talks/2014/04-vAltVK7aMEw.md) — Yaron Wittenstein
 - [Taboola's experience with Apache Spark](/wiki/talks/2014/08-vtNecC94nb8.md) — Tal Sliwowicz
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nachum
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich
+- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum
 - [Functional programming in Javascript](/wiki/talks/2014/41-bU_apDqC5fM.md) — Yoav Rubin
 - [Evolutionary & Genetic Algorithms](/wiki/talks/2014/42-qNY7QNJEM6U.md) — Tzofia Shiftan
 - [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid
@@ -242,4 +242,4 @@ Optimizing generative AI, compressing language models, and reducing deployment c
 - [Ember.js for Large Scale Applications](/wiki/talks/2013/05-0R8omuCREMw.md) — Oren Rubin
 - [Android App to the challenge](/wiki/talks/2013/12-f-C9BJtkfbU.md) — Udi Cohen
 - [Building Network and Battery Efficient Apps](/wiki/talks/2013/16-EHgtBq2zz4Q.md) — Ran Nachmani
-- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Roy Benyosef
+- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Royi Benyossef

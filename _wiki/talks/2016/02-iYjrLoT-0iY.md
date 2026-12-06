@@ -1,6 +1,6 @@
 # Mobile Development in 2016 - A song
 
-- Speaker: [YONI TSAFIR](/wiki/speakers/yoni-tsafir.md)
+- Speaker: [Yoni Tsafir](/wiki/speakers/yoni-tsafir.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=iYjrLoT-0iY
 - Transcript: [/transcripts/2016/02-iYjrLoT-0iY.md](/transcripts/2016/02-iYjrLoT-0iY.md)

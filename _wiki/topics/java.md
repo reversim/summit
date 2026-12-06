@@ -45,7 +45,7 @@ Analysis of memory allocation across stacks and heaps, garbage collection overhe
 Deep dives into how the JVM executes code, low-level instrumentation using Java Agents, debugging internals, and systematic strategies for refactoring legacy code.
 
 - [Refactoring of Legacy Code](/wiki/talks/2015/48-pN40_0waGVw.md) — Avi Etzioni (2015)
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — ALLON MUREINIK (2016)
+- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik (2016)
 - [Understanding Java’s Debugging Internals](/wiki/talks/2021/14-0EgZrL7hxSM.md) — Liran Haimovitch (2021)
 
 ## Related topics
@@ -71,7 +71,7 @@ Deep dives into how the JVM executes code, low-level instrumentation using Java 
 
 ### 2016
 
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — ALLON MUREINIK
+- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik
 
 ### 2015
 

@@ -26,7 +26,7 @@ Talks on this topic have evolved from early 2014 hobbyist explorations of simple
 
 Speakers share personal journeys of building overly complex or humorous home automation and monitoring systems using microcontrollers, sensors, and custom software scripts.
 
-- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nachum (2014)
+- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nahum (2014)
 - [The Golem Turns On His Creator - How I took home automation too far](/wiki/talks/2022/29-LhenT8G5hVc.md) — Gilad Shoham (2022)
 - [Mmm... smells like Chips!](/wiki/talks/2022/54-ib6Tz7JbRDs.md) — Diana Gastrin (2022)
 - [Hacking the quarantine with a Raspberry Pi & Electronics](/wiki/talks/2025/07-6olanhgSjAk.md) — Yonatan Mevorach (2025)
@@ -114,4 +114,4 @@ Deep dives into hardware-software co-design, chip verification, FPGA implementat
 ### 2014
 
 - [Ignites - Making Drones Dance](/wiki/talks/2014/03-dzN88byWM-0.md) — Aviv Cnaan
-- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nachum
+- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nahum

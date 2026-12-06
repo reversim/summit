@@ -1,6 +1,6 @@
 # Dali's DAL - Designing a Data Access Layer Like an Artist
 
-- Speaker: [Inbal Levy](/wiki/speakers/inbal-levy.md)
+- Speaker: [Inbal Levi](/wiki/speakers/inbal-levi.md)
 - Event: [Reversim Summit 2025](/wiki/years/2025.md)
 - Video: https://www.youtube.com/watch?v=_yV5t-lLlmU
 - Transcript: [/transcripts/2025/55-_yV5t-lLlmU.md](/transcripts/2025/55-_yV5t-lLlmU.md)

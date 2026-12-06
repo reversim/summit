@@ -76,7 +76,7 @@ Addressing the challenges of distributed systems, such as debugging, telemetry, 
 
 ### 2024
 
-- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Barak
+- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Bar
 
 ### 2022
 

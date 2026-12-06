@@ -73,7 +73,7 @@ Applying NLP, embeddings, and generative large language models to extract struct
 Techniques and open-source tools for building interactive dashboards, visualizing complex datasets, and sharing metrics across organizations.
 
 - [Data, Design, Meaning](/wiki/talks/2013/09-Iuiy283SZvU.md) — Idan Gazit (2013)
-- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovitch (2014)
+- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovich (2014)
 - [Ignites - The query which is the peak of my career](/wiki/talks/2014/36-CuBmC5IfOy4.md) — Shlomi Noach (2014)
 - [open source, Batyam - a simple, stronger, collaborative dashboard](/wiki/talks/2015/11-AzM1U8NmGV0.md) — Sella Rafaeli (2015)
 - [open source, Build a big data dashboard with Ember](/wiki/talks/2015/12-lNk-Kz_WqdY.md) — Shai (Tutango) (2015)
@@ -224,7 +224,7 @@ Real-world data science applications across urban planning, fraud detection, fin
 
 - [Open Source in Israel - Open Knesset](/wiki/talks/2014/02-PN1QACoC1Ng.md) — Ofri Raviv
 - [Taboola's experience with Apache Spark](/wiki/talks/2014/08-vtNecC94nb8.md) — Tal Sliwowicz
-- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovitch
+- [Open Source in Israel - re:dash](/wiki/talks/2014/24-41TgPVkmJqA.md) — Arik Fraimovich
 - [Coding marketing- How I converted our dev team into marketers](/wiki/talks/2014/33-A8XBLLCA6MU.md) — Iris Shoor
 - [Ignites - The query which is the peak of my career](/wiki/talks/2014/36-CuBmC5IfOy4.md) — Shlomi Noach
 - [Creative Thinking in KPI Definitions](/wiki/talks/2014/45-WFl7hQjkHf4.md) — Danya Shwartz

@@ -105,7 +105,7 @@ Utilizing unit tests, static code analysis, and model-based testing to catch def
 
 ### 2016
 
-- [Digital Information Preservation](/wiki/talks/2016/07-YEPz_VmVcx0.md) — Ran Levy
+- [Digital Information Preservation](/wiki/talks/2016/07-YEPz_VmVcx0.md) — Ran Levi
 - [Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md) — Lior Bar-On
 - [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg
 - [MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) — Yonatan Maman

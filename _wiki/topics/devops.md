@@ -28,7 +28,7 @@ Automating the path from code commit to production through continuous integratio
 - [Continuous Deployment at scale](/wiki/talks/2013/15-phFcnLfB2fY.md) — Itai Hochman (2013)
 - [A real life continuous integration war story](/wiki/talks/2014/49-ABxbam-C99c.md) — Gil Hoffer (2014)
 - [The way to unified CI/CD using Ansible](/wiki/talks/2016/20-AT1M_MDDJKo.md) — Hadar Davidovich (2016)
-- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel M. Moskovich (2016)
+- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel Moskovich (2016)
 - [DRYing up your CI/CD with Git Rebase](/wiki/talks/2024/51-tanetBVMefc.md) — Erik Zaadi (2024)
 
 ### Containerization and Infrastructure Automation
@@ -178,7 +178,7 @@ Developing robust disaster recovery plans, embracing blameless incident cultures
 - [The way to unified CI/CD using Ansible](/wiki/talks/2016/20-AT1M_MDDJKo.md) — Hadar Davidovich
 - [Simple, Battle Proven, Microservices Strategy](/wiki/talks/2016/21-Rc1K1CXjb7s.md) — Erez Lotan
 - ["Operations" - you keep using that word, but I don’t think it means ...](/wiki/talks/2016/23-PfCeK6bxmoA.md) — Avishai Ish-Shalom
-- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel M. Moskovich
+- [10 Real problems and solutions for your Build & Deploy process](/wiki/talks/2016/24-H5Yo5a8SG6g.md) — Ariel Moskovich
 - [DevOps paradigm in R&D day-to-day](/wiki/talks/2016/25-nEu8zAIqTRQ.md) — Adi Shacham-Shavit
 - [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum
 - [From Quality Assurance to Quality Enablement](/wiki/talks/2016/43-pRBrQW_Slo8.md) — Amit Roseberger

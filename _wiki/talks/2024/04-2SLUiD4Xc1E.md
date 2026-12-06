@@ -1,6 +1,6 @@
 # Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture
 
-- Speaker: [Gal Barak](/wiki/speakers/gal-barak.md)
+- Speaker: [Gal Bar](/wiki/speakers/gal-bar.md)
 - Event: [Reversim Summit 2024](/wiki/years/2024.md)
 - Video: https://www.youtube.com/watch?v=2SLUiD4Xc1E
 - Transcript: [/transcripts/2024/04-2SLUiD4Xc1E.md](/transcripts/2024/04-2SLUiD4Xc1E.md)

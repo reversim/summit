@@ -1,6 +1,6 @@
 # Digital Information Preservation
 
-- Speaker: [Ran Levy](/wiki/speakers/ran-levy.md)
+- Speaker: [Ran Levi](/wiki/speakers/ran-levi.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=YEPz_VmVcx0
 - Transcript: [/transcripts/2016/07-YEPz_VmVcx0.md](/transcripts/2016/07-YEPz_VmVcx0.md)

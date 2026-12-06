@@ -90,7 +90,7 @@ Leveraging modern mobile hardware capabilities like LiDAR and native AR framewor
 
 ### 2016
 
-- [Mobile Development in 2016 - A song](/wiki/talks/2016/02-iYjrLoT-0iY.md) — YONI TSAFIR
+- [Mobile Development in 2016 - A song](/wiki/talks/2016/02-iYjrLoT-0iY.md) — Yoni Tsafir
 - [Performance Limitations of React Native and How to Overcome Them](/wiki/talks/2016/05-VOBHQCQ9Xs4.md) — Tal Kol
 - [Farmers application (מהחקלאי)](/wiki/talks/2016/09-2LdUi6RlJvU.md) — Shlomi Zadok
 - [Good rules for building a bad Android app](/wiki/talks/2016/28-N65__L1rTm0.md) — Shem Magnezi
@@ -115,4 +115,4 @@ Leveraging modern mobile hardware capabilities like LiDAR and native AR framewor
 - [How To Fuckup](/wiki/talks/2013/03-5qiG6EgB4A4.md) — Yosi Taguri
 - [Android App to the challenge](/wiki/talks/2013/12-f-C9BJtkfbU.md) — Udi Cohen
 - [Building Network and Battery Efficient Apps](/wiki/talks/2013/16-EHgtBq2zz4Q.md) — Ran Nachmani
-- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Roy Benyosef
+- [To provide & serve...content](/wiki/talks/2013/31-wle8Qghlzu0.md) — Royi Benyossef

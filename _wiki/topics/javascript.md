@@ -139,7 +139,7 @@ Leveraging native browser capabilities, audio and hardware APIs, functional prog
 ### 2014
 
 - [The unbearable lightness of Meteor web apps development](/wiki/talks/2014/06-7bi7Khov8Zs.md) — Udi Bauman
-- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovitch
+- [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich
 - [Open Source in Israel - MEAN](/wiki/talks/2014/16-BoTP_EruJHE.md) — Lior Kisos
 - [Ignites - Top video lectures that every developer should see](/wiki/talks/2014/30-TNpQzMX30yQ.md) — Yoav Rubin
 - [Functional programming in Javascript](/wiki/talks/2014/41-bU_apDqC5fM.md) — Yoav Rubin

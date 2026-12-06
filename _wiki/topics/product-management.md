@@ -93,7 +93,7 @@ Designing products that resonate emotionally with users, solve real problems, an
 ### 2024
 
 - [A Small Pod to Win the World](/wiki/talks/2024/02-UewAtdxY4-Y.md) — Eran Efrat
-- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Barak
+- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Bar
 - [From Sprints to Cycles: Revolutionizing Agile with Empathy](/wiki/talks/2024/08-AupRgDNGavw.md) — Yonatan Bergman
 - [The art of fake doors](/wiki/talks/2024/14-QSZb576i5RI.md) — Shlomi Cohen
 - [Unlocking the Staff Engineer Achievement: Leveling Up from IC](/wiki/talks/2024/16-RKbEZHAt33U.md) — Orit Wasserman

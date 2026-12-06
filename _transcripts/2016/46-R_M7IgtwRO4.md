@@ -1,6 +1,6 @@
 # Ja-WAT?
 
-- Speaker: ALLON MUREINIK
+- Speaker: Allon Mureinik
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=R_M7IgtwRO4
 - Model: gemini-3.5-flash-lite

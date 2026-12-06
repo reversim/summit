@@ -1,6 +1,6 @@
 # Ja-WAT?
 
-- Speaker: [ALLON MUREINIK](/wiki/speakers/allon-mureinik.md)
+- Speaker: [Allon Mureinik](/wiki/speakers/allon-mureinik.md)
 - Event: [Reversim Summit 2016](/wiki/years/2016.md)
 - Video: https://www.youtube.com/watch?v=R_M7IgtwRO4
 - Transcript: [/transcripts/2016/46-R_M7IgtwRO4.md](/transcripts/2016/46-R_M7IgtwRO4.md)

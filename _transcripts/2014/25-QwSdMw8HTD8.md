@@ -1,6 +1,6 @@
 # Open Source in Israel - A closed source developer's journy into open source
 
-- Speaker: Alon Mureinik
+- Speaker: Allon Mureinik
 - Event: Reversim Summit 2014
 - YouTube: https://www.youtube.com/watch?v=QwSdMw8HTD8
 - Model: gemini-3.5-flash-lite

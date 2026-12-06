@@ -1,6 +1,6 @@
 # Mobile Development in 2016 - A song
 
-- Speaker: YONI TSAFIR
+- Speaker: Yoni Tsafir
 - Event: Reversim Summit 2016
 - YouTube: https://www.youtube.com/watch?v=iYjrLoT-0iY
 - Model: gemini-3.5-flash-lite

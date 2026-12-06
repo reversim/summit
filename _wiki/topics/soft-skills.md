@@ -156,12 +156,12 @@ Discusses rethinking work-life balance, evaluating career trajectories for perso
 
 ### 2016
 
-- [Mobile Development in 2016 - A song](/wiki/talks/2016/02-iYjrLoT-0iY.md) — YONI TSAFIR
+- [Mobile Development in 2016 - A song](/wiki/talks/2016/02-iYjrLoT-0iY.md) — Yoni Tsafir
 - [How to (really) create transparency](/wiki/talks/2016/03-zc3zSSl_a_s.md) — Iris Shoor
 - [Get a life - Rethinking work life balance](/wiki/talks/2016/15-eQkH684Y994.md) — Michal Brosh
 - [You're great at writing code. You need to be greater at telling stories](/wiki/talks/2016/22-bFnrdPsmoGQ.md) — Boaz Gaon
 - [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum
-- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — OREN ELLENBOGEN
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen
 - [How I learned to speak Vulcan](/wiki/talks/2016/54-doFsrSL6iho.md) — Michal Tirosh
 - [The Hall of Shame](/wiki/talks/2016/56-eDP-twWcCUA.md)
 

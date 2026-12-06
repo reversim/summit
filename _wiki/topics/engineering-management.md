@@ -159,7 +159,7 @@ Examines flaws in traditional interviewing, strategies for assessing culture fit
 - [Dealing with "Conway law"](/wiki/talks/2016/16-3tqCXNJg1Nk.md) — Guy Doulberg
 - [The way to unified CI/CD using Ansible](/wiki/talks/2016/20-AT1M_MDDJKo.md) — Hadar Davidovich
 - [THIS _IS_ YOUR JOB](/wiki/talks/2016/31-35NTHa8ocCE.md) — Shai Kfir
-- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — OREN ELLENBOGEN
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen
 - [How I learned to speak Vulcan](/wiki/talks/2016/54-doFsrSL6iho.md) — Michal Tirosh
 
 ### 2015

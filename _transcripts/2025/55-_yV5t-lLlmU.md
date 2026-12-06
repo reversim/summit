@@ -1,6 +1,6 @@
 # Dali's DAL - Designing a Data Access Layer Like an Artist
 
-- Speaker: Inbal Levy
+- Speaker: Inbal Levi
 - Event: Reversim Summit 2025
 - YouTube: https://www.youtube.com/watch?v=_yV5t-lLlmU
 - Model: gemini-3.5-flash-lite

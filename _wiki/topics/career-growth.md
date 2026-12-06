@@ -181,7 +181,7 @@ Approaches for dealing with stress, avoiding burnout, combating imposter syndrom
 - [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum
 - [User Research: Digging for Gold](/wiki/talks/2016/39-11LH06WpqwA.md) — Kaleb Loosbrock
 - [How to make kids excited about programming](/wiki/talks/2016/40-8uAnfE3LfTY.md) — Iftach Bar
-- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — OREN ELLENBOGEN
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen
 - [The Hall of Shame](/wiki/talks/2016/56-eDP-twWcCUA.md)
 
 ### 2015
