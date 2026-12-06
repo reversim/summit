@@ -143,5 +143,11 @@ What share of the talks were in Hebrew, in English, or in both, per year?
 * [Wiki index](/wiki/), [technologies](/wiki/technologies/), [speakers](/wiki/speakers/). Each wiki page also has a Markdown version for agents: add `.md` to the path, for example [/wiki/index.md](/wiki/index.md).
 * [llms.txt](/llms.txt): the index of the whole site for agents.
 
+## Also: the Reversim podcast
+
+The Hebrew podcast [רברס עם פלטפורמה](https://www.reversim.com/) has more than 500 episodes since 2009.
+Agents can search its episodes and transcripts with its [MCP server](https://www.reversim.com/mcp.html) (`https://mcp.reversim.com/mcp`, no login).
+Many summit speakers are also podcast guests.
+
 The transcripts and the wiki are machine-made (Gemini Flash-Lite), so names and details can be wrong.
 Before you quote a talk, check the transcript or the video.

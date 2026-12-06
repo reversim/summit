@@ -108,6 +108,11 @@ uv run --with google-genai python3 scripts/build_wiki.py synth
 python3 scripts/build_wiki.py render
 ```
 
+`_wiki/talks.jsonl` is a public data contract. The podcast site (`../podcast`, www.reversim.com) reads it
+to link summit talks to their transcript and wiki pages, by the `youtube` URL. Do not rename or remove its
+fields (`id`, `year`, `title`, `speaker`, `youtube`, `wiki`, `transcript`, and the others). Adding fields is safe.
+`llms.txt`, the skill, and the Explore page link to the podcast (its llms.txt and MCP server).
+
 Talk pages call the speaker "the speaker" and do not name other people. Speaker names come only from the
 transcript header. Keep it so: transcripts misspell names.
 

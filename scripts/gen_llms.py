@@ -287,7 +287,13 @@ def main():
                   "- [Talk data](%s/wiki/talks.jsonl): One JSON record per talk (topics, tags, summary, key points), for analytics" % base]
         for name, s, desc in topics:
             lines.append("- [%s](%s/wiki/topics/%s.md): %s" % (name, base, s, desc))
-    header = "\n".join(lines) + "\n"
+    lines += ["", "## Related: Reversim podcast", "",
+              "The Hebrew podcast \"רברס עם פלטפורמה\" (since 2009) is a separate source by the same community. "
+              "Use it for podcast episodes; use this site for conference talks.", "",
+              "- [Podcast llms.txt](https://www.reversim.com/llms.txt): Index of the podcast site for agents",
+              "- [Podcast MCP server](https://mcp.reversim.com/mcp): Search episodes and transcripts (Streamable HTTP, no login)",
+              "- [Podcast episode list](https://www.reversim.com/episodes.json): Number, title, date, and URL of each episode"]
+    header ="\n".join(lines) + "\n"
     write("llms.txt", header)
 
     ordered = [p for p in (home, media, explore) if p] + years

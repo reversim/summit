@@ -88,4 +88,10 @@ A transcript file has a header and a body:
 
 ## Related
 
-Reversim also has a Hebrew podcast ("רברס עם פלטפורמה"). It is a different source. This skill covers the summit only.
+Reversim also has a Hebrew podcast ("רברס עם פלטפורמה", since 2009, 500+ episodes). It is a different source.
+This skill covers the summit only. For the podcast:
+
+- Index for agents: https://www.reversim.com/llms.txt
+- MCP server (search episodes and transcripts, no login): https://mcp.reversim.com/mcp
+- Many speakers are also podcast guests. To find both, search the speaker name in the wiki and in the podcast.
+- Cite each source with its own link. Do not mix a talk and an episode in one citation.
