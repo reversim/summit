@@ -1,6 +1,6 @@
 # You (probably) Don't Need Global State Management
 
-- Speaker: [Shai Yallin](/wiki/speakers/shai-yallin.md)
+- Speaker: [Shai Yalin](/wiki/speakers/shai-yalin.md)
 - Event: [Reversim Summit 2022](/wiki/years/2022.md)
 - Video: https://www.youtube.com/watch?v=48nIJc1ek8o
 - Transcript: [/transcripts/2022/07-48nIJc1ek8o.md](/transcripts/2022/07-48nIJc1ek8o.md)

@@ -1,6 +1,6 @@
 # You (probably) Don't Need Global State Management
 
-- Speaker: Shai Yallin
+- Speaker: Shai Yalin
 - Event: Reversim Summit 2022
 - YouTube: https://www.youtube.com/watch?v=48nIJc1ek8o
 - Model: gemini-3.5-flash-lite

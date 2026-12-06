@@ -108,7 +108,7 @@ Examines methodologies and tools for automated end-to-end testing, visual regres
 ### 2022
 
 - [The Unique Challenges of Data-rich UI Applications](/wiki/talks/2022/06-r2Sdvo4E3Do.md) — Hava Babay-Adi
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin
 - [My Browser can be a Musical Instrument?](/wiki/talks/2022/08-BzkV-9pvpaA.md) — Marik Shnitman
 - [ZTML - Extreme inline text compression for HTML/JS](/wiki/talks/2022/17-7rz_MfAIJnY.md) — Eyal Gruss
 - [Build a 3D Solar System with Hand Recognition and Three.js](/wiki/talks/2022/56-_ajyx6ry22A.md) — Liad Yosef

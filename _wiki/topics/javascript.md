@@ -40,7 +40,7 @@ Strategies for structuring client-side code, building scalable single-page apps,
 - [The unbearable lightness of Meteor web apps development](/wiki/talks/2014/06-7bi7Khov8Zs.md) — Udi Bauman (2014)
 - [open source, Build a big data dashboard with Ember](/wiki/talks/2015/12-lNk-Kz_WqdY.md) — Shai (Tutango) (2015)
 - [Micro Frontends Architecture & in practice](/wiki/talks/2018/13-wRiIXm-Z2ck.md) — Idan Levin (2018)
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin (2022)
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin (2022)
 
 ### Performance, Concurrency, and Memory
 
@@ -92,7 +92,7 @@ Leveraging native browser capabilities, audio and hardware APIs, functional prog
 
 ### 2022
 
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin
 - [My Browser can be a Musical Instrument?](/wiki/talks/2022/08-BzkV-9pvpaA.md) — Marik Shnitman
 
 ### 2021

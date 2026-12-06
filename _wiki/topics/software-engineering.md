@@ -157,7 +157,7 @@ Examines developer habits, learning techniques, cognitive psychology, deep work,
 
 - [What’s Next, or, how we messed up the WWW, and how to fix it!](/wiki/talks/2022/02-pCY09FDvC5I.md) — Joel Spolsky
 - [SourceCodeAI - NOT yet another NLP](/wiki/talks/2022/03-XXmTXMPD7j4.md) — Ori Abramovsky
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin
 - [A Gentle Introduction To Developer Experience](/wiki/talks/2022/10-QTg8ZBXNri8.md) — Michael Arenzon
 - [One Platform to Serve Them All - From Service Duplication to Platform Architecture](/wiki/talks/2022/11-3XK7JOLNomY.md) — Daphna Regev
 - [Behind the scenes of the most famous bot in Israel](/wiki/talks/2022/14-0wNS3Ux3kX8.md) — Shilo Magen

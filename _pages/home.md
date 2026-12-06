@@ -98,6 +98,7 @@ Reversim Summit 2026 took place on Nov 30 and Dec 1, 2026.
 
 <!-- * [Website](https://summit2015.reversim.com/) -->
 <!-- * [Photos]() -->
+* [More »](/2015)
 
 <iframe width="300" height="200" src="https://www.youtube.com/embed/videoseries?list=PLp33GadmS4eWzZ6ju1x2msWEUl4NdLOGY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <br/>
@@ -107,6 +108,7 @@ Reversim Summit 2026 took place on Nov 30 and Dec 1, 2026.
 
 <!-- * [Website](https://summit2014.reversim.com/) -->
 <!-- * [Photos]() -->
+* [More »](/2014)
 
 <iframe width="300" height="200" src="https://www.youtube.com/embed/videoseries?list=PLp33GadmS4eW5tlupTkS2uzSb024ig1iB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <br/>
@@ -115,6 +117,7 @@ Reversim Summit 2026 took place on Nov 30 and Dec 1, 2026.
 
 <!-- * [Website](https://summit2013.reversim.com/) -->
 <!-- * [Photos]() -->
+* [More »](/2013)
 
 <iframe width="300" height="200" src="https://www.youtube.com/embed/videoseries?list=PLp33GadmS4eWYy52JKAvuaiovQA9i_qzU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <br/>

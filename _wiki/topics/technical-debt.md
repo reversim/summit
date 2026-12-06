@@ -40,7 +40,7 @@ Applying design principles, component architecture, and refactoring tools to pre
 - [When S.O.L.I.D met front-end components](/wiki/talks/2018/11-OlYURxvOReI.md) — Shiri Haim (2018)
 - [Master the Art of the AST (and Take Control of Your JS!)](/wiki/talks/2018/18-4TeRRxxAhUI.md) — Yonatan Mevorach (2018)
 - [Refactoring React code with Glean](/wiki/talks/2019/31-4hhRDiWVOg0.md) — Boris Litvinsky (2019)
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin (2022)
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin (2022)
 - [Losing your Components' Head](/wiki/talks/2024/19-V2W_D2s_0bw.md) — Gil Fink (2024)
 
 ### Testing and Static Analysis
@@ -68,7 +68,7 @@ Utilizing unit tests, static code analysis, and model-based testing to catch def
 
 ### 2022
 
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yallin
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin
 - [This Place is a Mess, Rewrite Everything!](/wiki/talks/2022/38-X3dGfpK8Ey4.md) — Josef Goldstein
 - [יוני ויפתח - ככה לא כותבים קוד](/wiki/talks/2022/46-OjA5sxDzz0Y.md)
 

@@ -95,7 +95,7 @@ What did Tomer Gabel talk about at Reversim, over the years?
 ```
 
 The [speaker page](/wiki/speakers/tomer-gabel/) lists 8 talks from 2014 to 2025: from "DevOps Redux" (2014) and Scala adoption (2015), through event sourcing (2017) and a microservices retrospective (2019), to computer preservation (2025).
-The [speakers list](/wiki/speakers/) has all 450 speakers.
+The [speakers list](/wiki/speakers/) lists every speaker, with their talks.
 
 ## 6. Analytics: the rise of AI and LLMs
 

@@ -1,6 +1,6 @@
 # Speakers
 
-450 speakers. Sorted by the number of talks.
+449 speakers. Sorted by the number of talks.
 
 - [Iftach Bar](/wiki/speakers/iftach-bar.md): 10 talks, 2016–2025
 - [Tomer Gabel](/wiki/speakers/tomer-gabel.md): 8 talks, 2014–2025
@@ -34,6 +34,7 @@
 - [Nir Rubinstein](/wiki/speakers/nir-rubinstein.md): 3 talks, 2015–2017
 - [Ohad Shai](/wiki/speakers/ohad-shai.md): 3 talks, 2014–2021
 - [Ori Lahav](/wiki/speakers/ori-lahav.md): 3 talks, 2013–2019
+- [Shai Yalin](/wiki/speakers/shai-yalin.md): 3 talks, 2013–2022
 - [Shay Davidson](/wiki/speakers/shay-davidson.md): 3 talks, 2019–2025
 - [Shem Magnezi](/wiki/speakers/shem-magnezi.md): 3 talks, 2016–2021
 - [בועז קץ](/wiki/speakers/x.md): 3 talks, 2014–2019
@@ -89,7 +90,6 @@
 - [Rina Artstain](/wiki/speakers/rina-artstain.md): 2 talks, 2019–2021
 - [Ronen Narkis](/wiki/speakers/ronen-narkis.md): 2 talks, 2013–2014
 - [Sasha Goldshtein](/wiki/speakers/sasha-goldshtein.md): 2 talks, 2016–2017
-- [Shai Yalin](/wiki/speakers/shai-yalin.md): 2 talks, 2013–2015
 - [Shay Elkin](/wiki/speakers/shay-elkin.md): 2 talks, 2013–2014
 - [Shay Palachy](/wiki/speakers/shay-palachy.md): 2 talks, 2017
 - [Shira Navot](/wiki/speakers/shira-navot.md): 2 talks, 2022–2025
@@ -385,7 +385,6 @@
 - [Shahar Kedar](/wiki/speakers/shahar-kedar.md): 1 talk, 2018
 - [Shai Geva](/wiki/speakers/shai-geva.md): 1 talk, 2021
 - [Shai Kfir](/wiki/speakers/shai-kfir.md): 1 talk, 2016
-- [Shai Yallin](/wiki/speakers/shai-yallin.md): 1 talk, 2022
 - [Shaked Bar](/wiki/speakers/shaked-bar.md): 1 talk, 2016
 - [Shani Brusilovsky](/wiki/speakers/shani-brusilovsky.md): 1 talk, 2018
 - [Sharon Rones-Makmal](/wiki/speakers/sharon-rones-makmal.md): 1 talk, 2024
