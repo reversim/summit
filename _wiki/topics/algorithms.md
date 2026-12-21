@@ -47,7 +47,7 @@ Examining the realities, software engineering workflows, error correction, and p
 
 - [How I became the world's first Quantum DevOps engineer](/wiki/talks/2022/25-D15eKbqqmDc.md) — Shahak Lahav (2022)
 - [The conspiracy of Quantum Computing](/wiki/talks/2024/35-KDs9ykZ2IMs.md) — Yotam Vaknin (2024)
-- [Do quantum computers try everything at once?](/wiki/talks/2026/42-F3xQVdhJu7I.md) — Iftach Yakar (2026)
+- [Do quantum computers try everything at once?](/wiki/talks/2026/42-oCs3ardG2-A.md) — Iftach Yakar (2026)
 
 ### Procedural Generation and Search Algorithms
 
@@ -66,7 +66,7 @@ Using mathematics, trigonometry, sequence alignment, and word embeddings to gene
 ### 2026
 
 - [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen
-- [Do quantum computers try everything at once?](/wiki/talks/2026/42-F3xQVdhJu7I.md) — Iftach Yakar
+- [Do quantum computers try everything at once?](/wiki/talks/2026/42-oCs3ardG2-A.md) — Iftach Yakar
 
 ### 2025
 

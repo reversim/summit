@@ -2,7 +2,7 @@
 
 - Speaker: Iftach Yakar
 - Event: Reversim Summit 2026
-- YouTube: https://www.youtube.com/watch?v=F3xQVdhJu7I
+- YouTube: https://www.youtube.com/watch?v=oCs3ardG2-A
 - Model: gemini-3.5-flash-lite
 
 > Machine transcript, may contain errors.

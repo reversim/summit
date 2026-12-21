@@ -2,8 +2,8 @@
 
 - Speaker: [Iftach Yakar](/wiki/speakers/iftach-yakar.md)
 - Event: [Reversim Summit 2026](/wiki/years/2026.md)
-- Video: https://www.youtube.com/watch?v=F3xQVdhJu7I
-- Transcript: [/transcripts/2026/42-F3xQVdhJu7I.md](/transcripts/2026/42-F3xQVdhJu7I.md)
+- Video: https://www.youtube.com/watch?v=oCs3ardG2-A
+- Transcript: [/transcripts/2026/42-oCs3ardG2-A.md](/transcripts/2026/42-oCs3ardG2-A.md)
 - Language: Hebrew · Type: talk · Level: intermediate
 - Topics: [Algorithms](/wiki/topics/algorithms.md)
 
@@ -15,12 +15,12 @@ The speaker addresses the popular misconception that quantum computers simply te
 
 ## Key points
 
-- [0:15](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=15s) The popular explanation of quantum computers is that they test all possibilities at once using superposition.
-- [1:11](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=71s) Searching for a 6-digit lock code demonstrates the limits of both classical brute-force search and the naive quantum parallelism explanation.
-- [2:08](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=128s) Superposition assigns weights called amplitudes to multiple states, but measuring a quantum state collapses it into a single random outcome.
-- [3:05](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=185s) Quantum algorithms use interference, similar to waves, to either reinforce or cancel out amplitudes and adjust the probability of outcomes.
-- [4:03](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=243s) Grover's algorithm uses iterative quantum operations to progressively increase the weight of the correct answer until it can be measured with high probability.
-- [5:00](https://www.youtube.com/watch?v=F3xQVdhJu7I&t=300s) Quantum computers do not just magically compute everything at once; they require precise algorithms to amplify the desired result before measurement.
+- [0:15](https://www.youtube.com/watch?v=oCs3ardG2-A&t=15s) The popular explanation of quantum computers is that they test all possibilities at once using superposition.
+- [1:11](https://www.youtube.com/watch?v=oCs3ardG2-A&t=71s) Searching for a 6-digit lock code demonstrates the limits of both classical brute-force search and the naive quantum parallelism explanation.
+- [2:08](https://www.youtube.com/watch?v=oCs3ardG2-A&t=128s) Superposition assigns weights called amplitudes to multiple states, but measuring a quantum state collapses it into a single random outcome.
+- [3:05](https://www.youtube.com/watch?v=oCs3ardG2-A&t=185s) Quantum algorithms use interference, similar to waves, to either reinforce or cancel out amplitudes and adjust the probability of outcomes.
+- [4:03](https://www.youtube.com/watch?v=oCs3ardG2-A&t=243s) Grover's algorithm uses iterative quantum operations to progressively increase the weight of the correct answer until it can be measured with high probability.
+- [5:00](https://www.youtube.com/watch?v=oCs3ardG2-A&t=300s) Quantum computers do not just magically compute everything at once; they require precise algorithms to amplify the desired result before measurement.
 
 ## Takeaways
 

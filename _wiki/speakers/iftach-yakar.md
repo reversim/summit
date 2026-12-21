@@ -6,4 +6,4 @@ Topics: [Algorithms](/wiki/topics/algorithms.md)
 
 ## Talks
 
-- [Do quantum computers try everything at once?](/wiki/talks/2026/42-F3xQVdhJu7I.md) (2026)
+- [Do quantum computers try everything at once?](/wiki/talks/2026/42-oCs3ardG2-A.md) (2026)

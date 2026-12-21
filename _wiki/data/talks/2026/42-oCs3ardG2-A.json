@@ -47,11 +47,11 @@
   "Why does measuring a quantum state cause it to collapse into a single random result?",
   "How do quantum algorithms like Grover's use interference to find the correct answer faster than classical computers?"
  ],
- "id": "2026/42-F3xQVdhJu7I",
+ "id": "2026/42-oCs3ardG2-A",
  "year": 2026,
  "title": "Do quantum computers try everything at once?",
  "speaker": "Iftach Yakar",
- "youtube": "https://www.youtube.com/watch?v=F3xQVdhJu7I",
+ "youtube": "https://www.youtube.com/watch?v=oCs3ardG2-A",
  "model": "gemini-3.5-flash-lite",
  "cost_usd": 0.00218
 }
