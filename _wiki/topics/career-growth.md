@@ -2,92 +2,96 @@
 
 Professional development, mentorship, hiring, interviews, and navigating the tech industry.
 
-86 talks, 2013–2025.
+94 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community explores career growth through the lens of continuous learning, proactive problem-solving, and personal alignment. Across numerous talks, engineers and leaders emphasize that career progression extends far beyond writing code or chasing titles, requiring developers to embrace autonomy, build supportive communities, and develop essential human-centric skills like mentorship and communication. Discussions highlight that navigating the tech industry involves balancing technical passion with business impact, managing stress, and overcoming psychological barriers such as imposter syndrome.
+The Reversim community views career growth in the tech industry not as a rigid corporate ladder, but as a continuous journey requiring proactive problem-solving, lifelong curiosity, mentorship, and alignment with personal happiness. Across numerous talks, speakers emphasize that professional development involves moving beyond passive task execution to find organizational challenges, take ownership, build personal brands, and cultivate deep technical and human skills. Whether through side projects, open-source contributions, or mastering new domains, developers are encouraged to treat their careers methodically while maintaining perspective against industry hype and burnout.
 
 ## Start here
 
 - [Career growth hack: See what other don't, Fix what other fear!](/wiki/talks/2018/41-PuA-1DvQ6qU.md) — Itiel Shwartz (2018)
-- [Artificial Insanity - How to Keep Calm & Combat Imposter Syndrome](/wiki/talks/2019/58-kttJ7js7uC8.md) — Sharone Revah Zitzman (2019)
-- [From Outside In to Inside Out: Owning Your Success](/wiki/talks/2025/21-gBSwzsZuCFU.md) — Hila Elkayam (2025)
+- [The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md) — Shem Magnezi (2021)
+- [My awesome collection of pocket stories](/wiki/talks/2024/10-ImZ0dJVusms.md) — Boris Cherkasky (2024)
 
 ## How it changed over the years
 
-Over the years, talks on career growth evolved from addressing foundational industry practices and traditional hiring concerns in 2013 and 2014 toward more holistic perspectives on work-life balance, developer mental health, and the changing nature of seniority with the rise of modern automation and generative AI by 2025.
+Discussions on professional development have evolved significantly from early 2013-2015 talks focusing on basic industry entry, foundational open-source contributions, local tech community building, and fundamental productivity habits like flashcards and personal logs. By the late 2010s, talks expanded toward structured mentorship programs, hiring innovations, the transition from individual contributor to leadership tracks, and managing career choices as optimization problems. In the 2020s, the conversation shifted dramatically to address complex workplace dynamics, burnout prevention, expectation management, the rise of remote and hybrid work models, and ultimately navigating the existential and productivity shifts brought by generative AI and coding agents.
 
 ## Themes
 
-### Mentorship and Junior Integration
+### Mentorship and Onboarding
 
-Strategies for supporting newcomers, scaling mentorship, and bridging the gap between education and productive software engineering.
+Strategies and community-driven initiatives for integrating junior developers, scaling mentorship, and designing effective onboarding experiences.
 
 - [Ignites - Rails Girls in Tel Aviv](/wiki/talks/2014/34-bBZz-a_wwoI.md) — Inbal Gilai (2014)
 - [What I Learned From 9 Year Olds About Onboarding](/wiki/talks/2019/11-XBobcMjH6t0.md) — Moran Tsur (2019)
 - [Painless mentorship that solves understaffing](/wiki/talks/2019/12-bitmoAahAJ0.md) — Max C Reuveni (2019)
 - [Incorporate Juniors to a Corporate: How We Built Microsoft’s Jr Developers Community](/wiki/talks/2022/30-GVnXg4eGcPY.md) — Shay Ben Haim (2022)
 
-### Interviews and Hiring
+### Hiring and Interview Processes
 
-Critiques of traditional technical testing and practical frameworks for assessing culture fit, evaluating talent, and negotiating compensation.
+Critiques of traditional technical interviews and proposals for more humane, practical, and effective ways to evaluate candidates.
 
 - [Ignites, Yall don't know how to interview developers](/wiki/talks/2015/47-UdBwK1iRpa4.md) — Ori Hoch (2015)
-- [Let's talk about your salary](/wiki/talks/2017/54-pzq37L4UBUU.md) — Iftach Bar (2017)
-- [Let's talk about THEIR salaries](/wiki/talks/2018/04-z7O1DMzncLE.md) — Shahar Kedar (2018)
 - [Keep interviewing and nobody explodes: How WeWork uses games as part of our hiring](/wiki/talks/2018/47-SXe4Ryf3SFo.md) — Yonatan Bergman (2018)
 - [C̶r̶a̶c̶k̶i̶n̶g̶ Fixing the coding interview](/wiki/talks/2019/40-xMk4V2pvWVQ.md) — Omri Fima & Yossi Shmueli (2019)
 - [Lessons from hiring engineers and how to screen for culture](/wiki/talks/2019/42-aydH3Rr4GSs.md) — Kfir Amitai (2019)
+- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum (2026)
 
-### Personal Growth and Productivity
+### Personal Growth and Initiative
 
-Methods for accelerating professional development, managing time, retaining technical knowledge, and maintaining motivation.
+Frameworks for accelerating career progression by taking initiative, tackling unglamorous problems, collecting pocket stories, and building personal brands.
 
-- [Ignites - How to Increase Your Brain's Cache Hits?](/wiki/talks/2014/04-vAltVK7aMEw.md) — Yaron Wittenstein (2014)
-- [Ignites, Captains Log - Applying Kaizen & Scrum to become a ninja developer](/wiki/talks/2015/36-Qekpo0GJh-Y.md) — Asaf Mesika (2015)
-- [Deep Work for programmers](/wiki/talks/2017/08-7YD2cK1SJ1o.md) — Pavel Brodsky (2017)
-- [The Secret Life of Side Projects](/wiki/talks/2017/23-nIjwwRko6Ls.md) — Ofir Dagan (2017)
-- [From 1x to 10x - A personal growth program...](/wiki/talks/2017/34-A0OBs3kl9Rs.md) — Avi Etzioni & Sivan Franko (2017)
-- [How to Find Growth Material & Learn x2 Faster](/wiki/talks/2018/28-Pr9ZHZvcAFY.md) — Oren Ellenbogen (2018)
+- [Developers' Communities: Building your Personal Brand and Creating Real Impact](/wiki/talks/2018/29-SklIgwU-umI.md) — Morad Stern (2018)
 - [Career growth hack: See what other don't, Fix what other fear!](/wiki/talks/2018/41-PuA-1DvQ6qU.md) — Itiel Shwartz (2018)
+- [The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md) — Shem Magnezi (2021)
 - [My awesome collection of pocket stories](/wiki/talks/2024/10-ImZ0dJVusms.md) — Boris Cherkasky (2024)
 - [Beyond Hard Work: Building Your Path to Seniority Through Independence](/wiki/talks/2024/57-gkih0021ZN0.md) — Guy Gadon (2024)
 
-### Management and Leadership
+### Management and Leadership Dynamics
 
-Insights on transitioning into management, leading without authority, and empowering smart engineering teams.
+Navigating the transition from individual contributor to management or advanced IC roles, leading without authority, and managing smart people.
 
-- [Ignites, Technical leadership - more impact in less time](/wiki/talks/2015/25-tZ3A81f89GI.md) — Gili Nachum (2015)
 - [THIS _IS_ YOUR JOB](/wiki/talks/2016/31-35NTHa8ocCE.md) — Shai Kfir (2016)
-- [Managing people? Lead them to engagement. One manager’s journey...](/wiki/talks/2017/53-ddN-t4j0LNU.md) — Lior Lavi (2017)
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen (2016)
 - [Manage your Engineers as Managers](/wiki/talks/2019/10-h884h8JzV0A.md) — Rotem Haber (2019)
-- [Managing for dummies: Managing people smarter than you](/wiki/talks/2019/57-aVDSBQSUIDM.md) — Erik Zaadi (2019)
 - [Individual Contributor Roles Are Actually All About Teamwork](/wiki/talks/2021/38-4cCluLk4Ni4.md) — Tomer Brosh (2021)
-- [How to keep solid engineering skills as an Engineering Manager?](/wiki/talks/2022/34-3Kz5YgXmRjQ.md) — Oren Ellenbogen (2022)
 - [Unlocking the Staff Engineer Achievement: Leveling Up from IC](/wiki/talks/2024/16-RKbEZHAt33U.md) — Orit Wasserman (2024)
 
-### Well-being and Mindset
+### Well-being, Burnout, and Balance
 
-Approaches for dealing with stress, avoiding burnout, combating imposter syndrome, and finding personal happiness in tech.
+Coping with workplace stress, avoiding burnout, redefining work-life balance, and navigating layoffs or industry hype cycles.
 
-- [The Open Source Development Surprise](/wiki/talks/2018/02-Lckris5U5iw.md) — Benjamin Gruenbaum (2018)
-- [We talked about your salary, now let's talk about your career](/wiki/talks/2019/55-TspN1NLcabM.md) — Iftach Bar (2019)
-- [Artificial Insanity - How to Keep Calm & Combat Imposter Syndrome](/wiki/talks/2019/58-kttJ7js7uC8.md) — Sharone Revah Zitzman (2019)
+- [Get a life - Rethinking work life balance](/wiki/talks/2016/15-eQkH684Y994.md) — Michal Brosh (2016)
+- [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum (2016)
 - [How to keep the fire going when you start to feel Burnout](/wiki/talks/2022/18-jKJeA7eqavM.md) — Revital Sirotkin (2022)
-- [From Outside In to Inside Out: Owning Your Success](/wiki/talks/2025/21-gBSwzsZuCFU.md) — Hila Elkayam (2025)
+- [Surviving the Hype - How to Not Let the Success of Your Domain Ruin You](/wiki/talks/2024/23-gJW9HRe2Ayc.md) — Rachel Wities (2024)
+- [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi (2026)
 
 ## Different views
 
-- Talks differ on whether developers should pursue specialized independent contributor tracks or move into management, with some advising to optimize for personal happiness and avoid management status traps, while others outline structured paths into senior staff engineering roles. [2019: We talked about your salary, now let's talk about your career](/wiki/talks/2019/55-TspN1NLcabM.md) [2024: Unlocking the Staff Engineer Achievement: Leveling Up from IC](/wiki/talks/2024/16-RKbEZHAt33U.md)
+- Some speakers argue that moving into management is a natural career progression for experienced professionals, whereas others explicitly warn against rushing into management roles for status without evaluating personal happiness or recommending a focus on advanced individual contributor tracks. [2016: THIS _IS_ YOUR JOB](/wiki/talks/2016/31-35NTHa8ocCE.md) [2019: We talked about your salary, now let's talk about your career](/wiki/talks/2019/55-TspN1NLcabM.md) [2021: The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md)
+- While several talks emphasize relying heavily on side projects and open-source contributions to build skills and personal brands, other speakers argue that side projects and open source are not strictly necessary to become a great programmer. [2017: The Secret Life of Side Projects](/wiki/talks/2017/23-nIjwwRko6Ls.md) [2018: The Open Source Development Surprise](/wiki/talks/2018/02-Lckris5U5iw.md) [2026: I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md)
 
 ## Related topics
 
 [Engineering Management](/wiki/topics/engineering-management.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Soft Skills](/wiki/topics/soft-skills.md), [Productivity](/wiki/topics/productivity.md)
 
 ## All talks
+
+### 2026
+
+- [Agentic Web - Building the Future](/wiki/talks/2026/04-A8fnZhykOBg.md) — Liad Yosef
+- [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi
+- [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi
+- [A Cellist's Path: Three Bets on the Space Between Fields](/wiki/talks/2026/31-r7yCcJ69B1Q.md) — Neta Maimon
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
+- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
 
 ### 2025
 

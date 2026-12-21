@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker introduces Minicloud, a high-fidelity multi-cloud simulator designed to improve local development and continuous integration workflows by mimicking public cloud providers. The project focuses on high accuracy, low cost, and low effort, running on-premises and on developers' laptops without incurring heavy cloud bills. The talk explains how artificial intelligence coding assistants were heavily utilized to build this lightweight, stateless architecture. Ultimately, the audience learns how custom cloud simulators can be efficiently created to streamline testing for distributed software.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "The speaker introduces Minicloud, a simulator for public clouds like Amazon, Google, and Azure, built to improve local testing and development."
+  },
+  {
+   "sec": 77,
+   "point": "The core goals for the simulator are high accuracy, low development effort, low operating cost, and fast performance."
+  },
+  {
+   "sec": 189,
+   "point": "The speaker explains that without artificial intelligence coding tools, building this complex project with low effort would not have been possible."
+  },
+  {
+   "sec": 259,
+   "point": "The background involves testing NoSQL database software and SaaS cloud management environments that require multi-cloud support."
+  },
+  {
+   "sec": 842,
+   "point": "The architectural approach shifted from a multi-process Linux namespace design to a lightweight, single-process model that handles networking in user space."
+  },
+  {
+   "sec": 1382,
+   "point": "High fidelity is achieved by accurately simulating instance metadata, BIOS information, and EBS versus local SSD disk models so the database remains unmodified."
+  },
+  {
+   "sec": 1664,
+   "point": "A brief demonstration shows creating a multi-instance cluster, verifying simulated AWS metadata, and successfully running the database locally."
+  }
+ ],
+ "takeaways": [
+  "Use lightweight, single-process architectures and user-space networking to simplify running complex local infrastructure simulators.",
+  "Leverage AI coding assistants to rapidly implement specifications and debug low-level networking problems in side projects.",
+  "Prioritize high fidelity in specific areas like metadata and disk models so that applications run without requiring code modifications."
+ ],
+ "tags": [
+  "ai-assisted development",
+  "architecture",
+  "ci/cd",
+  "cloud simulation",
+  "testing",
+  "virtualization"
+ ],
+ "technologies": [
+  "AWS",
+  "Google Cloud",
+  "Azure",
+  "Rust",
+  "Linux",
+  "QEMU",
+  "Docker",
+  "macOS"
+ ],
+ "questions": [
+  "How can you simulate public cloud environments locally without incurring high cloud usage costs?",
+  "What architectural patterns help build a lightweight multi-cloud simulator that supports both control plane and data plane operations?",
+  "How can artificial intelligence tools accelerate the development of complex infrastructure and networking tools?"
+ ],
+ "id": "2026/30-uF4O5KnaLUQ",
+ "year": 2026,
+ "title": "Minicloud: a High-Fidelity Multi-Cloud Simulator",
+ "speaker": "Avi Kivity",
+ "youtube": "https://www.youtube.com/watch?v=uF4O5KnaLUQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00418
+}

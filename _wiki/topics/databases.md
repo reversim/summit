@@ -2,90 +2,99 @@
 
 SQL, NoSQL, database design, data persistence, and query optimization.
 
-53 talks, 2013–2025.
+56 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community has extensively explored databases, data persistence, and architecture across more than a decade of talks. A central theme is that choosing and managing data stores requires balancing performance, consistency, and operational complexity. Engineers frequently highlight the trade-offs between traditional relational databases, NoSQL stores, and distributed systems, noting that no single database solves every use case and that premature abstractions often lead to production incidents.
+The Reversim community approaches databases and data persistence with a practical, problem-driven mindset, emphasizing that no single storage engine fits every use case. Engineers across various talks share experiences scaling relational databases like MySQL and PostgreSQL for massive throughput, adopting NoSQL or specialized columnar databases for analytical workloads, and building event-driven architectures backed by Kafka and distributed stores like Cassandra and Elasticsearch. A recurring lesson is that premature optimization, heavy reliance on ORMs for complex schemas, and blindly adopting trendy storage engines often lead to severe performance bottlenecks, operational overhead, and production incidents. Instead, successful data management requires careful attention to schema design, clear boundaries, and understanding the physical trade-offs of disk versus memory storage.
 
 ## Start here
 
 - [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
-- [An Abridged Guide to Event Sourcing](/wiki/talks/2017/57-AvRnY9pDmSw.md) — Tomer Gabel (2017)
+- [Cross Region Data Replication - Design Considerations](/wiki/talks/2017/12-6q2nZq8mEfE.md) — Itai Friendinger (2017)
 - [A Brief History of Data](/wiki/talks/2021/46-Tz9pbW8E4PE.md) — Josef Goldstein (2021)
 
 ## How it changed over the years
 
-In 2013, talks focused on foundational scaling challenges, monolithic architectures, and transitioning to relational key-value storage or massively parallel processing data warehouses. By 2014 and 2017, the discourse expanded into the CAP theorem, PostgreSQL JSON capabilities, event sourcing, and custom database modules like Redis extensions. The 2019 to 2021 period emphasized microservices data distribution, streaming algorithms, data meshes, and object-storage version control. By 2024 and 2025, discussions matured into declarative database schema management, open table formats like Iceberg, advanced vector search, and consensus systems.
+Talks on databases and data storage evolved significantly from 2013, when teams primarily debated scaling monolithic relational databases and moving to early NoSQL or columnar data warehouses like Greenplum for analytics. By 2017 and 2018, the focus shifted toward advanced distributed data patterns, event sourcing, custom Redis modules, and consensus protocols. In the 2020s, discussions matured into organizational and architectural paradigms like data mesh, lakehouse formats on cloud object storage, data version control, and integrating vector similarity search with modern AI workloads.
 
 ## Themes
 
-### Relational Databases & Schema Management
+### Relational Databases and SQL Optimization
 
-Explores scaling, optimizing, and managing schema changes in relational databases like PostgreSQL and MySQL.
+Explores how to scale, query, and manage relational databases like MySQL and PostgreSQL, avoiding common performance mistakes and ORM pitfalls.
 
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
 - [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
+- [Ignites - The query which is the peak of my career](/wiki/talks/2014/36-CuBmC5IfOy4.md) — Shlomi Noach (2014)
 - [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg (2016)
-- [Orchestrator: MySQL high availability and management](/wiki/talks/2017/25-dd4p8V8C1Ak.md) — Shlomi Noach (2017)
 - [After analyzing 30,000 SQL queries, these are the top mistakes developers make](/wiki/talks/2018/46-65yjjYfUPVE.md) — Tomer Shay Shimshi (2018)
 - [It’s time for relational databases to focus on developers](/wiki/talks/2022/31-4alePSc9DVg.md) — Shlomi Noach (2022)
 - [Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md) — Rotem Tamir (2024)
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker (2026)
 
-### Distributed Systems & NoSQL Data Stores
+### Distributed Databases and Scalable Storage
 
-Covers the complexities of distributed databases, CAP theorem trade-offs, consistency models, and alternative data stores.
+Covers the trade-offs of distributed systems, CAP theorem, cross-region replication, key-value stores, columnar databases, and modern lakehouses.
 
+- [Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) — Lior Harel (2013)
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami (2014)
 - [Cross Region Data Replication - Design Considerations](/wiki/talks/2017/12-6q2nZq8mEfE.md) — Itai Friendinger (2017)
-- [To DB or not to DB, or, Why Databases are like Religions](/wiki/talks/2018/37-iL8GUwvUqqw.md) — Amit Lichtenberg (2018)
+- [Orchestrator: MySQL high availability and management](/wiki/talks/2017/25-dd4p8V8C1Ak.md) — Shlomi Noach (2017)
 - [A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) — Tamar Rucham (2019)
+- [Behind the doors of key-value stores](/wiki/talks/2022/13-PuyuDvWhH4E.md) — Eran Gilad (2022)
 - [Consensus: Quorum, Minority Quorum, Administered Quorum, and Beyond](/wiki/talks/2025/02-DWC1tqvPNJQ.md) — Shlomi Noach (2025)
+- [Iceberg Lakehouses: Scaling Data & AI Without Breaking the Bank](/wiki/talks/2025/34-psiqrVjyurM.md) — Guy Gadon (2025)
 
-### Event Sourcing & Event-Driven Architecture
+### Event Sourcing and Streaming Data
 
-Examines storing immutable facts, CQRS patterns, and handling state synchronization across microservices.
+Focuses on storing immutable facts, managing event-driven architectures, processing real-time streams, and handling time and versioning.
 
+- [Microservices and Event-Driven-Architecture with Clojure and Kafka](/wiki/talks/2015/16-fLLxGJNb8bY.md) — Nir Rubinstein (2015)
 - [An Abridged Guide to Event Sourcing](/wiki/talks/2017/57-AvRnY9pDmSw.md) — Tomer Gabel (2017)
 - [How shit works: Time](/wiki/talks/2018/19-1rD--ADwX3I.md) — Tomer Gabel (2018)
 - [Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) — Michael Feinstein (2018)
-- [Scaling Production data across Microservices @ Fiverr](/wiki/talks/2019/69-cZnlssdwG4Y.md) — Erik Ashepa (2019)
-- [QnA: Successfully Working with Microservices Architectures](/wiki/talks/2020/16-xcI06LHG1k4.md) (2020)
-- [Lessons learned from working with 2000 event-driven microservices](/wiki/talks/2022/21-MqRL2vwRlJg.md) — Natan Silnitsky (2022)
-
-### Big Data, Lakehouses & Analytics
-
-Discusses massively parallel processing databases, streaming algorithms, Spark ETL pipelines, and modern cloud data lakes.
-
-- [Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) — Lior Harel (2013)
 - [Strike gold (and avoid drowning) with streaming algorithms](/wiki/talks/2019/03-0HNr_cB8GEs.md) — Guy Smoilovsky (2019)
 - [Breaking Down Our Billion User Reach with HyperLogLog](/wiki/talks/2019/05-uokr9WbYm10.md) — Daniel Avramson (2019)
-- [Metorikku: spark ETL made super simple](/wiki/talks/2019/46-GicM1h9KVl4.md) — Liran Yogev (2019)
-- [Immutable Rules: Git-like Commits for Data at S3 Scale](/wiki/talks/2021/15-ZeE-JxMZDLk.md) — Ariel Shaqed Scolnicov (2021)
-- [Iceberg Lakehouses: Scaling Data & AI Without Breaking the Bank](/wiki/talks/2025/34-psiqrVjyurM.md) — Guy Gadon (2025)
+- [Lessons learned from working with 2000 event-driven microservices](/wiki/talks/2022/21-MqRL2vwRlJg.md) — Natan Silnitsky (2022)
 
-### Search, Indexing & Caching
+### Search, Vectors, and Data Processing
 
-Focuses on extending key-value stores with custom search modules, text morphology, and vector retrieval.
+Examines full-text search, probabilistic algorithms like HyperLogLog, vector similarity, and natural language processing techniques for data retrieval.
 
 - [Rise of the (content) chat bots - how NLP, search and recommendations play together](/wiki/talks/2016/27-gB_1mJ58aDk.md) — Shaked Bar (2016)
 - [Open Source / HebMorph - Hebrew made searchable](/wiki/talks/2016/33-v8w32wC6ppI.md) — Itamar Syn-Hershko (2016)
-- [Redis Modules and The Joy of specificity](/wiki/talks/2017/06-_EUMawqEfyc.md) — Adam Lev Libfeld (2017)
 - [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
+- [To DB or not to DB, or, Why Databases are like Religions](/wiki/talks/2018/37-iL8GUwvUqqw.md) — Amit Lichtenberg (2018)
 - [Beyond Vector Similarity - Making Your Search Smarter](/wiki/talks/2025/26-eKydsQc6UbM.md) — Guy Wiener (2025)
+
+### Data Architecture and Governance
+
+Addresses organizational data scaling, data mesh, data version control, and designing robust data access layers.
+
+- [Everything You Always Wanted to Know About Data Mesh* (*But Were Afraid to Ask)](/wiki/talks/2021/13-VIJmFlkUVMU.md) — Erez Lotan (2021)
+- [Immutable Rules: Git-like Commits for Data at S3 Scale](/wiki/talks/2021/15-ZeE-JxMZDLk.md) — Ariel Shaqed Scolnicov (2021)
+- [Chaos Engineering and How to Manage Data Stages in Large-Scale Complex Data Flow](/wiki/talks/2024/18-TMoIEX_0DiI.md) — Einat Orr (2024)
+- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levi (2025)
 
 ## Different views
 
-- Some talks recommend using relational databases as high-performance key-value stores or document stores using JSON, while others advocate for specialized NoSQL distributed databases like Cassandra for scale. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2014: PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) [2019: A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md)
-- Certain speakers warn against using ORMs to manage database schemas and recommend separate declarative infrastructure tooling, whereas others discuss integrating ORMs into data access layers. [2024: Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md) [2025: Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md)
+- Some talks argue that relational databases can scale effectively and handle massive throughput when paired with proper indexing or append-only usage, while others claim that relational systems and traditional SQL tables hit severe bottlenecks requiring migration to distributed stores like Cassandra or columnar appliances. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2013: Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) [2019: A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md)
+- Some presenters advocate for using ORMs and built-in database tools to simplify application development, while others strongly warn against using ORMs for managing database schemas or complex analytical queries, recommending raw SQL or declarative schema tools instead. [2014: PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) [2024: Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md)
 
 ## Related topics
 
-[Architecture](/wiki/topics/architecture.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Scalability](/wiki/topics/scalability.md), [Microservices](/wiki/topics/microservices.md), [Data Engineering](/wiki/topics/data-engineering.md)
+[Architecture](/wiki/topics/architecture.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Scalability](/wiki/topics/scalability.md), [Data Engineering](/wiki/topics/data-engineering.md), [Performance](/wiki/topics/performance.md)
 
 ## All talks
+
+### 2026
+
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh
+- [Edut 710's Living Archive of the Present](/wiki/talks/2026/50-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
 
 ### 2025
 

@@ -1,5 +1,5 @@
 ---
-title: Reversim Summit / What can you do with 12 years of talks?
+title: Reversim Summit / What can you do with 13 years of talks?
 permalink: /explore/
 layout: single
 classes: wide
@@ -19,7 +19,7 @@ figure.viz{margin:1em 0 1.5em;overflow-x:auto}
 .viz-table td:first-child,.viz-table th:first-child{text-align:left}
 </style>
 
-629 Reversim Summit talks from 2013 to 2025 now have a transcript, a summary, and a place in a topic wiki.
+685 Reversim Summit talks from 2013 to 2026 now have a transcript, a summary, and a place in a topic wiki.
 People can search it. AI agents can read it. Here is what you can do with it, from a simple search to analytics.
 
 {% include explore/hero.html %}
@@ -53,9 +53,9 @@ The examples below go from simple to advanced. All results are real.
 The [transcripts page](/transcripts/) has a full-text search. It finds the exact paragraph and starts the video there.
 
 Tip: most talks are in Hebrew, so search in both scripts.
-[kafka](/transcripts/?q=kafka) finds 9 talks.
-[קפקא](/transcripts/?q=קפקא) finds 33 talks, because Hebrew speakers say the name in Hebrew.
-Try also [חוב טכני](/transcripts/?q=חוב%20טכני) (technical debt, 17 talks) or [llm](/transcripts/?q=llm) (24 talks).
+[kafka](/transcripts/?q=kafka) finds 10 talks.
+[קפקא](/transcripts/?q=קפקא) finds 34 talks, because Hebrew speakers say the name in Hebrew.
+Try also [חוב טכני](/transcripts/?q=חוב%20טכני) (technical debt, 18 talks) or [llm](/transcripts/?q=llm) (48 talks).
 
 ## 2. Jump to the moment
 
@@ -68,14 +68,14 @@ The agent opens the [Frontend](/wiki/topics/frontend/) topic and the talk page, 
 > Yonatan Mevorach explains it in the 2015 Ignite talk "Loop into the Javascript Event Loop".
 > At [3:18](/transcripts/2015/40-uWg8Vuz_k94/?t=198) he explains the loop that checks again and again for an event to handle, and how to keep a long task from blocking the browser.
 
-## 3. Ask a question across 12 years
+## 3. Ask a question across 13 years
 
 ```
 What did Reversim speakers learn from running microservices in production?
 Cite the talks, with timestamps.
 ```
 
-The agent reads the [Microservices](/wiki/topics/microservices/) topic page (49 talks, 2013–2025), then two talk pages:
+The agent reads the [Microservices](/wiki/topics/microservices/) topic page (50 talks, 2013–2026), then two talk pages:
 
 > The community treats microservices as a tool for organizational scale, and warns that they are not a silver bullet.
 > Tomer Gabel's [Microservices: A retrospective](/transcripts/2019/19-cR0d0hIpkxI/?t=473) (2019) says that the real driver is organizational scaling and inter-team dependencies ([7:53](/transcripts/2019/19-cR0d0hIpkxI/?t=473)), and that observability is an absolute requirement ([22:28](/transcripts/2019/19-cR0d0hIpkxI/?t=1348)).
@@ -83,10 +83,10 @@ The agent reads the [Microservices](/wiki/topics/microservices/) topic page (49 
 
 ## 4. Find where speakers disagree
 
-Each topic page has a "Different views" section. From [Microservices](/wiki/topics/microservices/):
+Each topic page has a "Different views" section. From [Frontend](/wiki/topics/frontend/):
 
-> Some speakers build internal RPC frameworks for service communication. Others standardize on event-driven streaming or REST alternatives.
-> See [Microservices and Event-Driven-Architecture with Clojure and Kafka](/wiki/talks/2015/16-fLLxGJNb8bY/) (2015), [Conjure: simple, polyglot RPC](/wiki/talks/2019/23-vnwovI3C3V8/) (2019), and [Lessons learned from working with 2000 event-driven microservices](/wiki/talks/2022/21-MqRL2vwRlJg/) (2022).
+> While many talks emphasize building feature-rich client-side single-page applications, others advocate returning to server-side apps and minimal JavaScript using tools like HTMX to avoid bundle-size bloat.
+> See [Isomorphic Javascript - The Next Big Thing in Web Development](/wiki/talks/2015/27-XGo-GjbaL9U/) (2015) and [Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o/) (2026).
 
 ## 5. Follow a speaker
 
@@ -104,7 +104,7 @@ Download https://summit.reversim.com/wiki/talks.jsonl.
 Chart the share of talks per year about AI and LLMs, and about machine learning.
 ```
 
-In 2025, 45% of the talks were about AI and LLMs (25 of 56). From 2013 to 2022, it was never more than 7% of a year's talks.
+In 2026, 66% of the talks were about AI and LLMs (37 of 56), up from 45% in 2025 (25 of 56). From 2013 to 2022, it was never more than 7% of a year's talks.
 
 {% include explore/ai.html %}
 

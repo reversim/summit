@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker explores the emerging paradigm of the Agentic Web, where AI agents replace traditional websites and browsers as the primary entry point for users. Through personal anecdotes ranging from analog space missions to co-creating developer tools, the speaker illustrates how disruptive technologies challenge established ecosystems and force companies to adapt. The audience learns why traditional front-end design and human-centric workflows are shifting towards agent-ready architectures and standardized UI interaction protocols. Ultimately, listeners are encouraged to embrace uncertainty, build in public, and seize the massive opportunities in this new technological shift.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "AI agents are rapidly becoming the primary entry point for software development tools, consumer applications, and the broader internet."
+  },
+  {
+   "sec": 183,
+   "point": "The Agentic Web transforms the user experience by moving from static web applications to agent-driven interactions and dynamic UI snippets."
+  },
+  {
+   "sec": 539,
+   "point": "Traditional websites designed for human psychology and limited visual browsing are fundamentally inefficient for AI agents that only require raw data."
+  },
+  {
+   "sec": 600,
+   "point": "A side project converting GitHub repositories into Model Context Protocol servers unexpectedly went viral, highlighting the immense demand for agentic data access."
+  },
+  {
+   "sec": 1018,
+   "point": "Navigating standard wars between major tech companies requires leveraging community support to push for unified interoperability standards."
+  },
+  {
+   "sec": 1373,
+   "point": "Major platforms are shifting from human-first graphical user interfaces to headless, agent-first architectures."
+  },
+  {
+   "sec": 1661,
+   "point": "Younger generations naturally bypass traditional search engines and browsers in favor of conversational AI assistants."
+  }
+ ],
+ "takeaways": [
+  "Design products and services to be agent-ready rather than focusing solely on human-centric web interfaces.",
+  "Share side projects and ideas publicly to build momentum and capitalize on unexpected opportunities.",
+  "Embrace weak ties and unexpected networking moments to drive career growth and collaboration."
+ ],
+ "tags": [
+  "agentic web",
+  "ai agents",
+  "career growth",
+  "developer tools",
+  "frontend development",
+  "innovation",
+  "standards"
+ ],
+ "technologies": [
+  "React",
+  "GitHub",
+  "Cloudflare",
+  "Vercel",
+  "Salesforce",
+  "Shopify",
+  "3JS"
+ ],
+ "questions": [
+  "How should web developers adapt their applications for AI agents instead of human users?",
+  "What is the Model Context Protocol and how does it facilitate agent-driven workflows?",
+  "How can startups and developers compete in standardization wars against tech giants?"
+ ],
+ "id": "2026/04-A8fnZhykOBg",
+ "year": 2026,
+ "title": "Agentic Web - Building the Future",
+ "speaker": "Liad Yosef",
+ "youtube": "https://www.youtube.com/watch?v=A8fnZhykOBg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00522
+}

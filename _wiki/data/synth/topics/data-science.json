@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community has extensively explored data science, covering everything from foundational big data infrastructure and stream processing to modern machine learning, natural language processing, and generative AI. Across the years, talks have emphasized that successful data-driven initiatives require more than just complex algorithms or raw computing power; they demand rigorous data hygiene, thoughtful metrics and KPI definitions, close cross-functional collaboration with domain experts, and scalable architectures. Key lessons highlight that automated tools cannot replace human creative thinking when defining objectives, and that understanding domain nuances is crucial for transforming noisy, unstructured data into actionable insights.",
- "evolution": "Data science talks at Reversim evolved significantly from early discussions in 2013 focusing on foundational big data scaling, cloud adoption, and batch versus stream processing architectures like Hadoop and Storm. By 2014 and 2015, the focus expanded to Apache Spark, collaborative data visualization dashboards, and practical developer-driven data hacking. As the decade progressed toward 2018-2020, talks increasingly addressed machine learning operationalization, anomaly detection, explainability, and the application of DevOps principles to data science. In the 2021-2025 summits, the conversation shifted heavily toward modern data architectures like data mesh, active learning to reduce labelling costs, fine-tuning and structuring text with generative AI and large language models, and multimodal agentic systems.",
+ "overview": "The Reversim community views data science and data engineering as critical disciplines requiring a careful balance between scalable infrastructure, probabilistic modeling, and human-in-the-loop validation. Across the summits, speakers emphasize that raw data is rarely clean or ready for use; turning it into actionable insights, robust models, or reliable analytics demands deliberate engineering choices. Whether dealing with massive data lakes, streaming pipelines, or complex machine learning systems, teams continually grapple with challenges like data drift, the scarcity of labels, and the operational friction of moving models into production.",
+ "evolution": "In the earlier years around 2013-2015, talks on data and analytics focused heavily on scaling big data infrastructure, migrating relational databases to massively parallel processing systems, and introducing foundational real-time streaming tools like Storm, Kafka, and Spark. By 2018-2021, the focus expanded toward data science operations, machine learning reliability, active learning, anomaly detection, and overcoming data labeling bottlenecks. From 2022 to 2026, the discourse shifted decisively toward modern data architectures like data mesh and lakehouses, fine-tuning open-source large language models, agentic AI, and cost-efficient analytics for unstructured text and conversational agents.",
  "themes": [
   {
-   "name": "Big Data Infrastructure and Streaming",
-   "description": "Architectural patterns, frameworks, and probabilistic algorithms for managing high-volume data streams and massive data lakes efficiently.",
+   "name": "Big Data Engineering and Infrastructure",
+   "description": "Architectural patterns, scalable data storage, and processing engines for managing massive volumes of data.",
    "talks": [
     "2013/10-JyyBuDN6Qn0",
     "2013/24-hGF-Y1uFZyE",
@@ -14,102 +14,90 @@
     "2018/03-iLZo2G_3C_Q",
     "2019/03-0HNr_cB8GEs",
     "2019/05-uokr9WbYm10",
-    "2019/43-YxRNT_8yeFc",
     "2019/46-GicM1h9KVl4",
+    "2021/13-VIJmFlkUVMU",
+    "2024/18-TMoIEX_0DiI",
     "2025/34-psiqrVjyurM"
    ]
   },
   {
-   "name": "Machine Learning and Model Reliability",
-   "description": "Practical methodologies for training, testing, monitoring, and explaining machine learning and deep learning models in production environments.",
+   "name": "Machine Learning Operations and Reliability",
+   "description": "Practices, testing strategies, and monitoring techniques to ensure machine learning models remain healthy and reproducible in production.",
    "talks": [
-    "2016/57-dedGFA5WGNE",
     "2019/27-YXGHuWhXrUE",
-    "2019/60-MuETn0bBUZs",
     "2019/61-kMI5TXJ-AwQ",
     "2019/68-TVmfVE3Xc_U",
     "2019/71-JNpbRhaZ3ms",
-    "2021/33-wlRLI1J-nFs",
-    "2021/56-BgfRs3oG2nw",
-    "2022/43-TQ5UuIphdSg",
+    "2022/11-3XK7JOLNomY",
     "2024/55-wlP-e-GMCCw"
    ]
   },
   {
-   "name": "Natural Language Processing and Generative AI",
-   "description": "Applying NLP, embeddings, and generative large language models to extract structured insights and handle unstructured text or audio data.",
+   "name": "Data Labeling and Active Learning",
+   "description": "Techniques for overcoming data scarcity and high labeling costs using semi-supervised learning, active learning, and weak supervision.",
    "talks": [
     "2016/13-H0hiqWJYw8c",
-    "2016/27-gB_1mJ58aDk",
-    "2019/70-L6PnNAmT-4Q",
+    "2019/72-lSrFh4vOno4",
+    "2021/33-wlRLI1J-nFs",
+    "2022/43-TQ5UuIphdSg",
+    "2022/44-GoyqeE-jHT4"
+   ]
+  },
+  {
+   "name": "Data Visualization and Business Intelligence",
+   "description": "Tools, open-source dashboards, and design principles for making data accessible, clear, and actionable across organizations.",
+   "talks": [
+    "2013/09-Iuiy283SZvU",
+    "2014/24-41TgPVkmJqA",
+    "2015/11-AzM1U8NmGV0",
+    "2015/12-lNk-Kz_WqdY",
+    "2015/26-klVngDBpceU",
+    "2016/35-j5elkjovzj4",
+    "2021/57-9K4ZulR_7Ew",
+    "2022/06-r2Sdvo4E3Do"
+   ]
+  },
+  {
+   "name": "Generative AI and Large Language Models",
+   "description": "Fine-tuning, structuring unstructured text, mitigating context degradation, and analyzing data using generative AI models.",
+   "talks": [
     "2024/21-_pQNJ6LecGI",
     "2024/47-kpqYcjoVmoI",
     "2025/14-DyS09rcCGls",
     "2025/17-Ltf7OH-01kA",
     "2025/43-uJy4Z7LAQmo",
     "2025/49-JBXFg0QAQuc",
-    "2025/56-YJRn2jr2hiY"
+    "2026/13-vMvUGXs-0u8",
+    "2026/26-bRCVyTvp-Sw",
+    "2026/28-57BIz7ivOPE",
+    "2026/55-Tgy_gIi0oRA"
    ]
   },
   {
-   "name": "Data Visualization, Dashboards, and Analytics",
-   "description": "Techniques and open-source tools for building interactive dashboards, visualizing complex datasets, and sharing metrics across organizations.",
+   "name": "Anomaly Detection and Analytics",
+   "description": "Statistical methods, streaming algorithms, and unsupervised learning approaches to identify outliers and analyze trends.",
    "talks": [
-    "2013/09-Iuiy283SZvU",
-    "2014/24-41TgPVkmJqA",
-    "2014/36-CuBmC5IfOy4",
-    "2015/11-AzM1U8NmGV0",
-    "2015/12-lNk-Kz_WqdY",
-    "2015/26-klVngDBpceU",
-    "2021/37-eOxBcxiwAEE",
-    "2021/57-9K4ZulR_7Ew"
-   ]
-  },
-  {
-   "name": "KPIs, Product Analytics, and Business Alignment",
-   "description": "Creative metrics definition, user research, experimentation, and leveraging data analysis to drive product growth and user happiness.",
-   "talks": [
-    "2013/30-QvMjIi3N1XA",
-    "2014/45-WFl7hQjkHf4",
-    "2016/39-11LH06WpqwA",
-    "2017/31-wEUuNQ8d808",
-    "2018/08--aDoLgEfJJE",
-    "2019/37-lq6lvIkA5VM",
-    "2021/51-eq8TmKBLVAI",
-    "2022/22-Lh4c2Pp5wW8",
-    "2025/28-fv7WNb1MzSs",
-    "2025/37-rOiINwgpdYs"
-   ]
-  },
-  {
-   "name": "Domain Applications and Specialized Systems",
-   "description": "Real-world data science applications across urban planning, fraud detection, financial credit risk, recommendation engines, and civic technology.",
-   "talks": [
-    "2017/21-u_eX8vW5mM4",
-    "2019/72-lSrFh4vOno4",
+    "2016/57-dedGFA5WGNE",
+    "2019/43-YxRNT_8yeFc",
     "2019/73-FOoLZwN-wMQ",
-    "2021/13-VIJmFlkUVMU",
-    "2021/50-6izoHMO0Bmw",
-    "2022/04-h7x2nyOuAkk",
-    "2022/05-Iv6ifIAQX7M",
-    "2022/44-GoyqeE-jHT4",
-    "2022/45-Q4zC7TqBS_w",
-    "2022/50-S2NmneEGq_0"
+    "2021/56-BgfRs3oG2nw",
+    "2022/50-S2NmneEGq_0",
+    "2025/37-rOiINwgpdYs"
    ]
   }
  ],
  "contrasts": [],
  "start_here": [
   "2013/09-Iuiy283SZvU",
-  "2017/27-qge79roph_E",
-  "2019/27-YXGHuWhXrUE"
+  "2014/24-41TgPVkmJqA",
+  "2019/03-0HNr_cB8GEs"
  ],
  "related": [
+  "data-engineering",
   "machine-learning",
   "generative-ai",
-  "scalability",
-  "databases",
-  "data-engineering"
+  "mlops",
+  "databases"
  ],
- "n_talks": 86
+ "n_talks": 92
 }

@@ -1,72 +1,82 @@
 {
- "overview": "The Reversim community views engineering management and leadership not as a natural extension of writing code, but as a distinct profession requiring specialized skills, empathy, and continuous learning. Throughout the years, the discourse has emphasized that organizational scaling, team culture, and developer engagement cannot be solved with top-down bureaucracy or traditional metrics alone. Instead, speakers consistently champion autonomy, purpose, psychological safety, and decentralized structures like squad-and-pod models to empower individuals and maintain high impact velocity.",
- "evolution": "Between 2013 and 2025, talks on engineering management evolved from exploring foundational remote work and initial startup scaling models to modern examinations of agile frameworks, developer experience, and economic drivers. Early talks in 2013 and 2014 focused on basic survival metrics like open-source culture, distributed teams, and the shock of scaling R&D. By 2017 through 2021, the focus shifted inward toward human elements like junior onboarding, employee engagement, and the dual tracks of individual contributors versus management. In the 2024 and 2025 sessions, discussions matured into sophisticated operational philosophies, replacing rigid agile sprints with cycle-based frameworks, managing management debt, and applying economic principles to technical leadership.",
+ "overview": "The Reversim community views engineering management and leadership not merely as a career promotion, but as a distinct profession requiring dedicated training, psychological safety, and clear expectation setting. Talks emphasize that scaling organizations and maintaining developer happiness require a delicate balance of autonomy, purpose, and mastery, rather than heavy bureaucratic processes. A recurring lesson is that technical leaders and managers must shift from giving direct solutions to empowering others through context, principles, and strategic communication.",
+ "evolution": "Between 2013 and 2026, talks on engineering management evolved from foundational discussions on scaling remote organizations and basic startup culture into mature examinations of organizational debt, psychological barriers in leadership, and systemic workplace dynamics. Early sessions in 2013 and 2014 focused heavily on distributed team models, Conway's Law, and establishing initial engineering culture. By 2019 to 2026, the focus expanded to include nuanced explorations of management debt, structured cycle-based frameworks like Shape Up, and deeper systemic barriers within career progression.",
  "themes": [
   {
-   "name": "Team Structure & Scaling",
-   "description": "Explores how to organize engineering departments, transition from monolithic teams to distributed pods or squads, and scale organizations while preserving culture.",
+   "name": "Culture and Scaling",
+   "description": "Building, maintaining, and scaling organizational culture, team structures, and developer happiness as companies grow.",
    "talks": [
     "2013/07-rH7foZ2WiwY",
-    "2014/11-XCI_-PRJIM4",
+    "2014/43-pfru6Oflx5I",
+    "2014/48-K-Qku6J49ok",
     "2015/22-sHOPesMeAiU",
-    "2017/35-tTmvz_EusjY",
-    "2019/41-AmZT-zr_gMM",
-    "2024/02-UewAtdxY4-Y"
+    "2019/41-AmZT-zr_gMM"
    ]
   },
   {
-   "name": "Leadership & Management Development",
-   "description": "Focuses on the challenges of transitioning into management, avoiding management debt, maintaining technical credibility, and treating developers with autonomy.",
+   "name": "Management and Leadership",
+   "description": "Transitioning into management, navigating leadership responsibilities, mentoring developers, and managing technical talent.",
    "talks": [
     "2016/31-35NTHa8ocCE",
     "2017/53-ddN-t4j0LNU",
     "2019/10-h884h8JzV0A",
     "2019/57-aVDSBQSUIDM",
+    "2022/16-FVnYCE_uGmM",
     "2022/34-3Kz5YgXmRjQ",
     "2024/22-f2amtjZYDaQ",
     "2025/32-sBc13ajeW-A"
    ]
   },
   {
-   "name": "Culture, Communication & Soft Skills",
-   "description": "Addresses human dynamics in the workplace, including transparency, bridging the gap between engineering and other departments, and having difficult conversations.",
+   "name": "Communication and Interpersonal Dynamics",
+   "description": "Navigating workplace conversations, managing expectations, bridging gaps between engineering and business, and personal APIs.",
    "talks": [
-    "2016/03-zc3zSSl_a_s",
-    "2016/54-doFsrSL6iho",
-    "2022/16-FVnYCE_uGmM",
+    "2016/45-KnNA66H8Rnc",
+    "2018/05-St3PbiTc5fM",
     "2022/47-dOr4LxmWAtI",
-    "2024/34-JNQd757r2Kc",
+    "2022/51-AdfjK8qyTI0",
     "2024/43-XbmAXxTRTTY"
    ]
   },
   {
-   "name": "Hiring & Career Progression",
-   "description": "Examines flaws in traditional interviewing, strategies for assessing culture fit, mentorship for juniors, and advancing along the individual contributor track.",
+   "name": "Hiring and Interviewing",
+   "description": "Reinventing recruitment processes, assessing culture fit, evaluating candidates effectively, and navigating salary negotiations.",
    "talks": [
+    "2014/26-oz8_k2aMpOE",
     "2015/47-UdBwK1iRpa4",
-    "2017/34-A0OBs3kl9Rs",
-    "2019/12-bitmoAahAJ0",
+    "2017/54-pzq37L4UBUU",
+    "2018/04-z7O1DMzncLE",
+    "2018/47-SXe4Ryf3SFo",
     "2019/40-xMk4V2pvWVQ",
-    "2019/42-aydH3Rr4GSs",
+    "2019/42-aydH3Rr4GSs"
+   ]
+  },
+  {
+   "name": "Career Growth and Individual Contributor Track",
+   "description": "Advancing as an individual contributor, transitioning to staff engineer, avoiding burnout, and navigating career paths.",
+   "talks": [
+    "2015/25-tZ3A81f89GI",
+    "2017/34-A0OBs3kl9Rs",
+    "2019/55-TspN1NLcabM",
     "2021/19-s2g9Kz6-Vq4",
     "2021/38-4cCluLk4Ni4",
     "2024/16-RKbEZHAt33U",
-    "2024/08-AupRgDNGavw",
-    "2024/57-gkih0021ZN0"
+    "2024/57-gkih0021ZN0",
+    "2026/37-jWubP0bffHQ"
    ]
   }
  ],
  "contrasts": [],
  "start_here": [
-  "2014/43-pfru6Oflx5I",
+  "2016/31-35NTHa8ocCE",
   "2019/10-h884h8JzV0A",
-  "2021/19-s2g9Kz6-Vq4"
+  "2024/16-RKbEZHAt33U"
  ],
  "related": [
-  "engineering-culture",
   "career-growth",
+  "engineering-culture",
   "agile",
-  "product-management"
+  "productivity"
  ],
- "n_talks": 70
+ "n_talks": 72
 }

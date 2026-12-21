@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker introduces a methodology called Paranoia-Driven Development (PDD) for handling production incidents, using a humorous metaphor of an ant farm. The talk breaks down incident management into three phases: pre-incident anticipation, handling the incident during the event without panic, and double-checking afterwards to find the root causes and environmental triggers. The audience learns how to build resilient systems by assuming things will fail and applying layered defenses selectively.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "Paranoia-Driven Development (PDD) consists of three main phases: pre-incident, during the incident, and double-checking."
+  },
+  {
+   "sec": 133,
+   "point": "Pre-incident involves identifying anomalies, such as silent workflow failures, and building automated mechanisms to catch them."
+  },
+  {
+   "sec": 307,
+   "point": "During an incident, panic leads to dangerous actions like blind retries; instead, engineers must isolate the problem, fix the source, and deal with consequences."
+  },
+  {
+   "sec": 419,
+   "point": "Systems should distinguish between mandatory and optional checks to avoid failing an entire user request over minor issues."
+  },
+  {
+   "sec": 532,
+   "point": "Using distributed tracing tools like OpenTelemetry helps track requests and locate system vulnerabilities quickly."
+  },
+  {
+   "sec": 697,
+   "point": "Employing multiple layers of defense ensures that critical operations like financial transactions never result in duplicates or get stuck infinitely."
+  },
+  {
+   "sec": 808,
+   "point": "The double-check phase analyzes three elements after an incident: the bug, the triggering condition, and the environmental change."
+  },
+  {
+   "sec": 1085,
+   "point": "Unchecked paranoia can be harmful if it leads to alert fatigue, endless unmonitored retries, or excessive code complexity."
+  }
+ ],
+ "takeaways": [
+  "Adopt a paranoia-driven mindset to anticipate what can go wrong before an incident occurs.",
+  "Avoid panic-driven reactions during production outages by isolating the problem before applying fixes.",
+  "Distinguish between mandatory and optional validation checks to keep core user flows resilient.",
+  "Analyze the environmental changes and triggers that turned a latent bug into a live production incident."
+ ],
+ "tags": [
+  "best practices",
+  "distributed tracing",
+  "incident management",
+  "production incidents",
+  "resilience",
+  "system architecture"
+ ],
+ "technologies": [
+  "OpenTelemetry"
+ ],
+ "questions": [
+  "How can you detect silent failures where a process hangs indefinitely without throwing an exception?",
+  "What is the best strategy for handling retries safely during a high-load production incident?",
+  "How do you balance defensive programming and multiple layers of validation with code maintainability?"
+ ],
+ "id": "2026/03-ahYEwdChTIw",
+ "year": 2026,
+ "title": "Paranoia Driven Development: Learning from Production Incidents",
+ "speaker": "Karina Nosenko",
+ "youtube": "https://www.youtube.com/watch?v=ahYEwdChTIw",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00367
+}

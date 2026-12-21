@@ -1,0 +1,76 @@
+{
+ "summary": "This talk explores the architectural challenges of building a real-time Data Loss Prevention (DLP) agent and why relying solely on large language models fails due to latency, cost, and unpredictability. The speaker proposes a novel design pattern where AI is used at build time to generate small, sandboxed Lua scripts that handle high-frequency security enforcement at runtime. The audience learns how to combine the intelligence of generative AI with the performance, determinism, and safety of traditional scripting languages. Additionally, the talk covers automated testing strategies using custom virtual machine labs and synthetic application replicas.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "Data Loss Prevention software monitors and blocks sensitive company data from leaving an organization in real time."
+  },
+  {
+   "sec": 189,
+   "point": "The security agent runs locally on employee laptops using the Rust programming language for high performance and low memory consumption."
+  },
+  {
+   "sec": 557,
+   "point": "Directly querying a large language model for every security decision is too slow, expensive, unpredictable, and leaks private data."
+  },
+  {
+   "sec": 726,
+   "point": "The proposed solution uses an AI at build time to generate lightweight Lua scripts that execute inside a sandboxed environment at runtime."
+  },
+  {
+   "sec": 1027,
+   "point": "Runtime scripts are strictly limited by execution timeouts and memory caps to prevent system degradation."
+  },
+  {
+   "sec": 1261,
+   "point": "This design pattern keeps runtime execution fast and deterministic while offloading complex edge cases to dynamically generated scripts."
+  },
+  {
+   "sec": 1382,
+   "point": "A specialized virtual machine lab infrastructure runs automated end-to-end scenarios to test the generated scripts across multiple operating systems."
+  },
+  {
+   "sec": 1683,
+   "point": "When real applications cannot be provisioned in a lab, teams can record production logs and build mock replicas for testing."
+  }
+ ],
+ "takeaways": [
+  "Use AI at build time or deployment time rather than runtime when sub-millisecond response times are required.",
+  "Isolate dynamically generated code inside secure sandboxes with strict resource limits for memory and CPU.",
+  "Build automated testing labs with copy-on-write virtual machine clones to validate AI-generated logic efficiently."
+ ],
+ "tags": [
+  "ai architecture",
+  "automated testing",
+  "design patterns",
+  "lua",
+  "rust",
+  "sandboxing",
+  "security"
+ ],
+ "technologies": [
+  "Rust",
+  "Lua",
+  "Docker",
+  "Windows",
+  "macOS",
+  "Microsoft 365",
+  "SharePoint",
+  "Gmail"
+ ],
+ "questions": [
+  "How can you implement real-time security enforcement without incurring the latency penalties of large language models?",
+  "What is the best way to safely execute untrusted, AI-generated code inside a client-side desktop application?",
+  "How can you automate testing for countless application edge cases when enterprise software cannot easily be spun up in a lab?"
+ ],
+ "id": "2026/34-YH8R9cs1aI0",
+ "year": 2026,
+ "title": "Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security",
+ "speaker": "Elai Eckhaus",
+ "youtube": "https://www.youtube.com/watch?v=YH8R9cs1aI0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00452
+}

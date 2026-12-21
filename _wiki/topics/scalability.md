@@ -2,68 +2,94 @@
 
 High availability, performance optimization, caching, and handling massive traffic growth.
 
-66 talks, 2013–2025.
+71 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-Scalability at the Reversim Summit is approached not merely as a matter of adding hardware or following rigid theoretical rules like Big O notation, but as a holistic discipline encompassing architecture, caching, queuing theory, and operational resilience. The Reversim community consistently emphasizes that scaling requires careful management of trade-offs—such as consistency versus availability in distributed systems, or data freshness versus read speed in caching layers. Speakers repeatedly warn that quick fixes, over-engineered layers, and naive caching often mask underlying architectural flaws rather than solving them.
+The Reversim community approaches scalability through a lens of first principles, mechanical sympathy, and the reality of distributed systems. Rather than relying on silver bullets like quick-fix caching layers, automated scaling, or brute-force cloud elasticity, engineers emphasize deep architectural alignment with business constraints and data flow. Across various domains—from high-throughput financial platforms and event-driven backends to web applications and AI workloads—speakers consistently warn that naive performance optimizations often mask architectural flaws. True scalability requires careful queue management, thoughtful handling of timeouts and retries, and designing for graceful degradation when systems approach capacity.
 
 ## Start here
 
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
-- [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami (2014)
-- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
+- [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
+- [Throttling your service: the good, the bad and the ugly](/wiki/talks/2024/24-teloyUxPAyc.md) — Yonatan Zusman (2024)
 
 ## How it changed over the years
 
-Discussions on scalability evolved significantly from 2013, when early web infrastructure talks focused on basic monolith scaling, database indexing, and avoiding premature caching (2013/02-b-Lt5SI72cM, 2013/18-C5XRptocF90). By 2014 and 2015, the focus shifted heavily toward microservices, reactive programming, container orchestration with Docker, and distributed consensus (2014/10-78PApLdvOQo, 2014/12-VPaKFBQxIBI, 2015/02-9z8safOdyFE). In the late 2010s and early 2020s, talks matured into advanced operational practices, including chaos engineering, multi-tenant architectures, service mesh communication, and load-shedding mechanisms (2017/28-Jecwwd_xoiI, 2019/67-FEMf2prhZ-4, 2021/12-Fi-jIiI6IM0). By 2024 and 2025, engineering concerns had advanced to complex queuing dynamics, statistical percentile monitoring, fine-grained timeout and retry budgeting, and the application of foundational queuing theory over simple algorithmic complexity (2024/36-MVkIplMDDSk, 2025/15-PpF3gOQoRiQ, 2025/44-wGf2Y6wkESw).
+Over the years, the conversation on scalability has expanded from traditional web infrastructure and relational database scaling to encompass modern cloud-native architectures, distributed message queues, and heavy AI workloads. In the early years (2013-2016), talks focused heavily on breaking down monolithic architectures into microservices, database partitioning, and optimizing browser versus server caching. By the late 2010s and early 2020s, the focus shifted toward advanced resilience patterns, event sourcing, chaos engineering, and overcoming cloud-native pitfalls like autoscaling feedback loops. In the most recent period leading up to 2026, the community has grappled with the massive computational demands and cost explosions of generative AI and video generation models, returning to fundamentals like hardware acceleration, prompt optimization, caching, and cost-aware system design.
 
 ## Themes
 
-### Caching and Data Optimization
+### Caching and Early Computation
 
-Explores strategies for effective caching, immutable assets, and managing storage bottlenecks across web applications and databases.
+Strategies for reducing latency and database load through browser caching, immutable assets, background updates, and pre-computed results.
 
 - [I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) — Dimitri Krassovski & Eugene Olshenbaum (2013)
-- [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
-- [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
-
-### Distributed Systems and Architecture
-
-Focuses on breaking down monolithic applications into microservices, managing distributed datastores, and navigating the CAP theorem.
-
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
+- [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
+- [Cheat, Scale, Win](/wiki/talks/2017/59-NSNmwETCCh0.md) — Adam Lev Libfeld (2017)
+- [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
+- [The Second-Fastest Kind of Code](/wiki/talks/2024/39-PmyBgLckW8A.md) — Tal Tiano Einat (2024)
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman (2026)
+
+### Distributed Systems, Consensus, and CAP Theorem
+
+Navigating trade-offs between consistency and availability, managing replication topologies, and designing fault-tolerant consensus systems.
+
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami (2014)
-- [Scaling Extending and Expanding your application through messaging](/wiki/talks/2014/12-VPaKFBQxIBI.md) — Avi Tzurel (2014)
-- [Scaling with microservices architecture and multi-cloud platforms](/wiki/talks/2015/23-AKuCYI7pKt0.md) — Aviran Mordo (2015)
+- [Orchestrator: MySQL high availability and management](/wiki/talks/2017/25-dd4p8V8C1Ak.md) — Shlomi Noach (2017)
+- [Consensus: Quorum, Minority Quorum, Administered Quorum, and Beyond](/wiki/talks/2025/02-DWC1tqvPNJQ.md) — Shlomi Noach (2025)
 
-### Resilience, Throttling, and Recovery
+### Queues, Throttling, and Resilience
 
-Examines techniques for handling extreme traffic spikes, implementing automated throttling, managing timeouts, and recovering from failures.
+Managing asynchronous operations, preventing cascading failures with proper timeouts, retry budgets, and automated load shedding.
 
-- [Chaos Drills FTW - Introducing GomJabbar](/wiki/talks/2017/28-Jecwwd_xoiI.md) — Eran Harel (2017)
+- [Reactive by Example](/wiki/talks/2015/20-IPPoyxSwgC4.md) — Eran Harel (2015)
+- [Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) — Michael Feinstein (2018)
+- [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
 - [Throttling your service: the good, the bad and the ugly](/wiki/talks/2024/24-teloyUxPAyc.md) — Yonatan Zusman (2024)
+- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
+- [Real-time Market Event Notifications: Plus500's Scalable Fanout Architecture](/wiki/talks/2024/04-2SLUiD4Xc1E.md) — Gal Bar (2024)
 - [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
 
-### Queuing Theory and Real-World Performance
+### Monolith Decomposition and Microservices
 
-Analyzes how real-world performance deviates from theoretical Big O bounds by applying queuing theory, statistical percentiles, and Little's law.
+Transitioning from monolithic applications to modular service-oriented architectures, event-driven messaging, and multi-cloud platforms.
 
-- [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
-- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
-- [Not Broken Yet: Observability Beyond the Obvious](/wiki/talks/2025/15-PpF3gOQoRiQ.md) — Oren Efraim (2025)
+- [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
+- [Scaling Extending and Expanding your application through messaging](/wiki/talks/2014/12-VPaKFBQxIBI.md) — Avi Tzurel (2014)
+- [Scaling with microservices architecture and multi-cloud platforms](/wiki/talks/2015/23-AKuCYI7pKt0.md) — Aviran Mordo (2015)
+- [Build a High-Performance Microservices Architecture with NATS.io & Golang](/wiki/talks/2017/04-kvc6fE9yPr8.md) — Uri Shamay (2017)
+- [Keep your Logic Close and Your Data Closer - How to Share data Between Services](/wiki/talks/2020/05-GB1IXhqEn70.md) — Yonatan Maman (2020)
+
+### Scaling AI and Heavy Compute Workloads
+
+Overcoming computational bottlenecks in video generation, large language models, and machine learning pipelines through hardware optimization and cost awareness.
+
+- [Automating Machine Learning from Lab to Production](/wiki/talks/2014/56-nySEJG0ojYE.md) — Ofer Ron (2014)
+- [From a Minute to a Second: Hardcore Engineering Behind Making Video Generation Fast](/wiki/talks/2026/07-ClYXL_LYAGg.md) — Barak Yoresh (2026)
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev (2026)
 
 ## Different views
 
-- While some early scaling strategies advocate for removing application-level caches entirely to avoid complex invalidation and direct traffic straight to the database, other talks emphasize implementing sophisticated multi-tier caching and in-memory structures to reduce latency. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md)
+- Speakers present contrasting views on the efficacy and risks of autoscaling, where some view it as a necessary cloud elasticity mechanism while others argue it acts as a cost optimization trap that introduces harmful feedback loops during outages. [2018: Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) [2026: Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md)
+- Some talks emphasize removing server-side caches entirely to avoid invalidation complexity and direct database bottlenecks, while others advocate for advanced multi-layered caching, eager loading, and in-memory stores to handle extreme traffic. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) [2026: 4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md)
 
 ## Related topics
 
-[Architecture](/wiki/topics/architecture.md), [Microservices](/wiki/topics/microservices.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Performance](/wiki/topics/performance.md)
+[Architecture](/wiki/topics/architecture.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Performance](/wiki/topics/performance.md), [Databases](/wiki/topics/databases.md), [Infrastructure](/wiki/topics/infrastructure.md)
 
 ## All talks
+
+### 2026
+
+- [From a Minute to a Second: Hardcore Engineering Behind Making Video Generation Fast](/wiki/talks/2026/07-ClYXL_LYAGg.md) — Barak Yoresh
+- [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev
 
 ### 2025
 

@@ -2,3 +2,6 @@
 {"date": "2026-12-03", "kind": "ingest", "what": "612 talks (batch), $1.224"}
 {"date": "2026-12-03", "kind": "topics", "what": "40 topics, 1367 tags mapped, $0.078"}
 {"date": "2026-12-03", "kind": "synth", "what": "topic and year pages, $0.386"}
+{"date": "2026-12-21", "kind": "ingest", "what": "56 talks (sync), $0.209"}
+{"date": "2026-12-21", "kind": "topics", "what": "40 topics, 1450 tags mapped, $0.007"}
+{"date": "2026-12-21", "kind": "synth", "what": "topic and year pages, $0.322"}

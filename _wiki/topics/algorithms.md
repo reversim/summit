@@ -2,64 +2,71 @@
 
 Data structures, computational complexity, and fundamental computer science mathematics.
 
-30 talks, 2014–2025.
+32 talks, 2014–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community has explored algorithms and data structures through the lens of fundamental computer science, creative optimization, and unusual implementations. Speakers demonstrate that a deep understanding of mathematical principles and data structures enables engineers to solve complex problems efficiently, whether they are building custom memory-efficient queues, accelerating graph databases with linear algebra, or leveraging evolutionary algorithms to navigate massive search spaces. A recurring lesson is that approximation, probabilistic data structures, and cross-disciplinary inspiration often outperform brute-force exact solutions when scaling systems.
+The Reversim community explores algorithms across fundamental computer science, data structures, probabilistic estimation, and artificial intelligence. The main lessons highlight that a strong grasp of underlying mathematics—ranging from linear algebra and graph theory to genetic algorithms and sequence alignment—allows engineers to solve complex computational problems that traditional brute-force methods cannot handle. Furthermore, balancing performance against accuracy through probabilistic data structures and approximations is key to scaling systems efficiently.
 
 ## Start here
 
 - [Evolutionary & Genetic Algorithms](/wiki/talks/2014/42-qNY7QNJEM6U.md) — Tzofia Shiftan (2014)
 - [Cheat, Scale, Win](/wiki/talks/2017/59-NSNmwETCCh0.md) — Adam Lev Libfeld (2017)
-- [Breaking Down Our Billion User Reach with HyperLogLog](/wiki/talks/2019/05-uokr9WbYm10.md) — Daniel Avramson (2019)
+- [Sequence Alignment for Ride Sharing](/wiki/talks/2018/24-rZSdHKyp55M.md) — Dalya Gartzman (2018)
 
 ## How it changed over the years
 
-Discussions on algorithms have evolved from foundational implementations and classical optimization problems in 2014 and 2018—such as genetic algorithms, graph databases, and Lisp interpreters—toward specialized domains, extreme compression, and modern hardware-software interfaces in the 2020s, including quantum computing, specialized data structures for cloud storage, and source code analysis.
+In 2014 and 2015, talks focused on foundational paradigms such as functional programming in JavaScript, genetic algorithms, and content discovery marketplace dynamics. Between 2017 and 2019, the focus expanded significantly toward swarm intelligence, sequence alignment for ride-sharing, probabilistic data structures like HyperLogLog for big data, and neuroevolution. By 2021 and 2022, talks addressed specialized data structures for cloud-scale storage and extreme text compression. In 2024 through 2026, discussions evolved to cover quantum computing realities, custom memory-efficient ring buffers, procedural geometry, and deterministic word embeddings for games.
 
 ## Themes
 
 ### Evolutionary and Genetic Algorithms
 
-Applying principles of natural selection, populations, fitness functions, and mutation to solve complex optimization and reinforcement learning problems.
+Applying principles of natural selection, mutation, and crossover to solve complex optimization and reinforcement learning problems.
 
+- [Functional programming in Javascript](/wiki/talks/2014/41-bU_apDqC5fM.md) — Yoav Rubin (2014)
 - [Evolutionary & Genetic Algorithms](/wiki/talks/2014/42-qNY7QNJEM6U.md) — Tzofia Shiftan (2014)
 - [What I learned from 10 Yrs of "playing" with Neuroevolution -](/wiki/talks/2018/22-c_oAlYJ6k4s.md) — Al Yaros (2018)
 - [Evolution 3.0 : solve your everyday problems with genetic algorithm](/wiki/talks/2018/30-hNYvEYA5Zx4.md) — Mey Maayan Akiva (2018)
 
-### Probabilistic Data Structures and Scalable Estimation
+### Data Structures and Optimization
 
-Leveraging approximations, hashing, and specialized data structures to handle massive datasets with sub-linear space and time complexity.
-
-- [Cheat, Scale, Win](/wiki/talks/2017/59-NSNmwETCCh0.md) — Adam Lev Libfeld (2017)
-- [Breaking Down Our Billion User Reach with HyperLogLog](/wiki/talks/2019/05-uokr9WbYm10.md) — Daniel Avramson (2019)
-- [Immutable Rules: Git-like Commits for Data at S3 Scale](/wiki/talks/2021/15-ZeE-JxMZDLk.md) — Ariel Shaqed Scolnicov (2021)
-
-### Unconventional Computing and Interpreters
-
-Exploring language interpreters, procedural generation, and alternative computing paradigms like quantum hardware and text compression.
-
-- [How to make a Lisp interpreter in 56 languages](/wiki/talks/2016/17-VzI0CIqT6s8.md) — Dov Murik (2016)
-- [In a galaxy far, far away - A procedural generation tale](/wiki/talks/2019/54-yuKDBN490oQ.md) — Shay Davidson (2019)
-- [ZTML - Extreme inline text compression for HTML/JS](/wiki/talks/2022/17-7rz_MfAIJnY.md) — Eyal Gruss (2022)
-- [How I became the world's first Quantum DevOps engineer](/wiki/talks/2022/25-D15eKbqqmDc.md) — Shahak Lahav (2022)
-
-### Memory and Storage Optimization
-
-Analyzing internal database architectures and custom memory-efficient data structures to overcome hardware and performance constraints.
+Designing specialized memory-efficient data structures and leveraging mathematical concepts like linear algebra and trees to handle massive scale.
 
 - [How I built the fastest graph database on earth](/wiki/talks/2018/21-cAiK8GZdz3s.md) — Roi Lipman (2018)
+- [Breaking Down Our Billion User Reach with HyperLogLog](/wiki/talks/2019/05-uokr9WbYm10.md) — Daniel Avramson (2019)
+- [Immutable Rules: Git-like Commits for Data at S3 Scale](/wiki/talks/2021/15-ZeE-JxMZDLk.md) — Ariel Shaqed Scolnicov (2021)
 - [Behind the doors of key-value stores](/wiki/talks/2022/13-PuyuDvWhH4E.md) — Eran Gilad (2022)
 - [RAM is your friend - implement FIFO wisely](/wiki/talks/2024/32-Gd3NJef7aS0.md) — Ron Klein (2024)
 
+### Quantum Computing
+
+Examining the realities, software engineering workflows, error correction, and probabilistic mechanics behind quantum hardware.
+
+- [How I became the world's first Quantum DevOps engineer](/wiki/talks/2022/25-D15eKbqqmDc.md) — Shahak Lahav (2022)
+- [The conspiracy of Quantum Computing](/wiki/talks/2024/35-KDs9ykZ2IMs.md) — Yotam Vaknin (2024)
+- [Do quantum computers try everything at once?](/wiki/talks/2026/42-F3xQVdhJu7I.md) — Iftach Yakar (2026)
+
+### Procedural Generation and Search Algorithms
+
+Using mathematics, trigonometry, sequence alignment, and word embeddings to generate content and solve game-related pathfinding tasks.
+
+- [Sequence Alignment for Ride Sharing](/wiki/talks/2018/24-rZSdHKyp55M.md) — Dalya Gartzman (2018)
+- [In a galaxy far, far away - A procedural generation tale](/wiki/talks/2019/54-yuKDBN490oQ.md) — Shay Davidson (2019)
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
+
 ## Related topics
 
-[Performance](/wiki/topics/performance.md), [Scalability](/wiki/topics/scalability.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Software Engineering](/wiki/topics/software-engineering.md)
+[Scalability](/wiki/topics/scalability.md), [Performance](/wiki/topics/performance.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Data Engineering](/wiki/topics/data-engineering.md), [Machine Learning](/wiki/topics/machine-learning.md)
 
 ## All talks
+
+### 2026
+
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen
+- [Do quantum computers try everything at once?](/wiki/talks/2026/42-F3xQVdhJu7I.md) — Iftach Yakar
 
 ### 2025
 

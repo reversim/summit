@@ -1,59 +1,41 @@
 {
- "overview": "Talks on distributed systems at Reversim Summit explore the realities of multi-node architectures, concurrency, and network communication. The community emphasizes that while abstractions make it easy to start building scalable systems, they eventually leak and fail when distributed physics—such as CAP theorem, network latency, and clock drift—are ignored. A major recurring lesson is the need for mechanical sympathy: understanding low-level hardware, memory limits, and queuing theory rather than blindly trusting frameworks. Speakers highlight that resilience must be designed intentionally through patterns like backpressure, circuit breakers, proper timeouts, and event-driven architectures.",
- "evolution": "Between 2013 and 2025, talks on distributed systems evolved from foundational introductions on single-node concurrency (like Node.js and Storm) and early big data streaming tools toward complex architectures involving thousands of microservices, global data replication, consensus algorithms, and cost-aware cloud design. While early sessions in 2013-2016 focused on getting asynchronous and event-driven systems running, later talks from 2017 to 2025 grappled with production failures, cloud expenses, disaster recovery, consensus optimizations, and advanced failure mitigation like distributed tracing and chaos engineering.",
+ "overview": "The Reversim community explored the fundamental complexities, operational costs, and architectural paradigms of distributed systems. Main lessons emphasized that while abstraction layers, message queues, and microservices provide organizational scaling and developer velocity, they introduce severe challenges such as network partitions, data skew, out-of-order events, and hidden cloud expenses. Engineers stressed the importance of respecting distributed systems physics, implementing proper backpressure, and handling timeouts, retries, and queues deliberately to prevent cascading failures.",
+ "evolution": "Discussions on distributed systems evolved from early 2013 introductions to single-threaded node architectures and basic stream processing frameworks like Storm toward complex, large-scale multi-service ecosystems. By 2014-2016, talks focused on breaking down monoliths using Apache Kafka, Clojure, and actor models. In 2017-2020, themes expanded into cross-region data replication, the CAP theorem, distributed tracing, and the hidden costs of microservices. By 2024-2025, talks shifted toward real-world performance engineering, rigorous disaster recovery planning, consensus protocols, and advanced queue and timeout management.",
  "themes": [
   {
-   "name": "Concurrency and Asynchronous Runtimes",
-   "description": "Explores non-blocking execution models, actor systems, and hardware-level multi-threading to handle high-performance workloads.",
-   "talks": [
-    "2013/19-hVyHwU1gfjg",
-    "2014/13-hi1pz0IPkr0",
-    "2014/20-9JNPixvF_T8",
-    "2014/46-haJp9GxLzOE",
-    "2015/40-uWg8Vuz_k94",
-    "2016/18-Tck4DQkL-Us",
-    "2016/44-gRUXJRTvjqM"
-   ]
-  },
-  {
    "name": "Microservices and Event-Driven Architecture",
-   "description": "Focuses on breaking down monolithic applications using message queues, event sourcing, and distributed event logs.",
+   "description": "Transitioning from monolithic applications to decoupled services communicating via messaging queues and event logs.",
    "talks": [
     "2014/12-VPaKFBQxIBI",
     "2015/16-fLLxGJNb8bY",
-    "2019/69-cZnlssdwG4Y",
     "2020/04-3DzAqfUcp-4",
-    "2020/16-xcI06LHG1k4",
     "2022/21-MqRL2vwRlJg"
    ]
   },
   {
-   "name": "Streaming and Large-Scale Data Processing",
-   "description": "Examines real-time big data pipelines, distributed stream processors, and streaming algorithms for memory-efficient analytics.",
+   "name": "Concurrency, Streaming, and High-Performance Processing",
+   "description": "Utilizing non-blocking I/O, actor models, and streaming algorithms to handle massive concurrency and real-time data.",
    "talks": [
+    "2013/19-hVyHwU1gfjg",
     "2013/25-vutizEzkGFY",
-    "2013/29-Yo5EKwpGLto",
-    "2014/08-vtNecC94nb8",
-    "2015/06-zcqcZ_0d5Lk",
-    "2018/03-iLZo2G_3C_Q",
+    "2014/13-hi1pz0IPkr0",
+    "2016/18-Tck4DQkL-Us",
     "2019/03-0HNr_cB8GEs"
    ]
   },
   {
-   "name": "Resilience, Queues, and Failure Management",
-   "description": "Addresses how to handle traffic spikes, manage backpressure, configure timeouts, and recover from disaster scenarios.",
+   "name": "Resilience, Chaos Engineering, and Disaster Recovery",
+   "description": "Designing systems to withstand outages, handle failure injection, and validate recovery objectives across regions.",
    "talks": [
-    "2015/20-IPPoyxSwgC4",
     "2017/28-Jecwwd_xoiI",
-    "2018/31-p0oe2BPl6zw",
-    "2024/36-MVkIplMDDSk",
-    "2024/54-wY3GHppd4l0",
-    "2025/44-wGf2Y6wkESw"
+    "2017/46-kELjS_che_M",
+    "2022/41-CKQ5hIUVano",
+    "2024/54-wY3GHppd4l0"
    ]
   },
   {
-   "name": "Consensus, Replication, and Storage",
-   "description": "Analyzes distributed database consistency models, CAP theorem, cross-region replication, and leader election protocols.",
+   "name": "Consensus, Replication, and Data Stores",
+   "description": "Managing data consistency, high availability, cross-region replication, and distributed consensus algorithms.",
    "talks": [
     "2014/10-78PApLdvOQo",
     "2017/12-6q2nZq8mEfE",
@@ -61,13 +43,30 @@
     "2019/53-_KQCLIwa5qM",
     "2025/02-DWC1tqvPNJQ"
    ]
+  },
+  {
+   "name": "Queues, Timeouts, and Real-World Performance",
+   "description": "Analyzing how system limits, exponential backoffs, and queuing behavior dictate real-world latency and throughput.",
+   "talks": [
+    "2019/04-aejjRzjGYOE",
+    "2024/36-MVkIplMDDSk",
+    "2025/44-wGf2Y6wkESw",
+    "2025/54-n53OrKRjHUI"
+   ]
   }
  ],
- "contrasts": [],
+ "contrasts": [
+  {
+   "description": "Some talks argue that adopting Kubernetes provides essential industry standards and minimizes long-term risks during multi-cloud migrations, while others caution that the complexity of running Istio and multi-cluster communication can lead teams to abandon Kubernetes entirely for simpler setups.",
+   "talks": [
+    "2021/35-0q74ehl0AXI"
+   ]
+  }
+ ],
  "start_here": [
   "2014/10-78PApLdvOQo",
   "2019/19-cR0d0hIpkxI",
-  "2024/36-MVkIplMDDSk"
+  "2025/44-wGf2Y6wkESw"
  ],
  "related": [
   "architecture",
@@ -75,5 +74,5 @@
   "scalability",
   "infrastructure"
  ],
- "n_talks": 68
+ "n_talks": 69
 }

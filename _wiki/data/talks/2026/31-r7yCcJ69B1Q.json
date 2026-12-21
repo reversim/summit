@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker explores the immense value of operating in the intersections between distinct fields, drawing on a unique background as both a classical/experimental musician and a neuroscientist. By making three bold bets across academia, industry, and technical product development, the speaker demonstrates how combining music and neuroscience creates novel brain-monitoring technology. Ultimately, the audience learns that while AI can automate technical execution, human intuition and the consistent collection of unique cross-disciplinary data remain irreplaceable.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "The most interesting problems and opportunities do not lie within a single domain, but rather in the unattended spaces between fields."
+  },
+  {
+   "sec": 246,
+   "point": "The first bet was academic, arguing that music and neuroscience form a single unified study despite facing institutional resistance."
+  },
+  {
+   "sec": 485,
+   "point": "The second bet was industrial, turning the academic concept into a viable commercial product by using music as a controlled stimulus to measure brain health."
+  },
+  {
+   "sec": 707,
+   "point": "The third bet was technical, proving that complex brain activity can be effectively analyzed using a single EEG sensor on the forehead paired with consistent data collection."
+  },
+  {
+   "sec": 817,
+   "point": "Consistent data collection methods over years create a massive competitive advantage that modern AI models heavily rely on."
+  },
+  {
+   "sec": 1153,
+   "point": "Neurofeedback creates a real-time control loop where the brain can immediately learn and adapt based on visual feedback of its own activity."
+  },
+  {
+   "sec": 1153,
+   "point": "The brain operates through three main neural networks: focus, default mode (drift), and alertness, each serving different cognitive functions."
+  }
+ ],
+ "takeaways": [
+  "Embrace interdisciplinary domains and remain in them long enough to develop true expertise.",
+  "Consistently collect and document your unique domain's data, as it will become an invaluable asset.",
+  "Understand the balance between focus and mental drift to optimize cognitive performance."
+ ],
+ "tags": [
+  "brain networks",
+  "career growth",
+  "data collection",
+  "interdisciplinary",
+  "machine learning",
+  "neuroscience"
+ ],
+ "technologies": [
+  "EEG",
+  "Python",
+  "Machine Learning"
+ ],
+ "questions": [
+  "How can developers extract meaningful insights from low-channel or noisy data sources?",
+  "Why is maintaining consistency in data collection protocols over years critical for building effective machine learning models?",
+  "How can software engineers leverage their unique cross-disciplinary hobbies to find novel technical problems to solve?"
+ ],
+ "id": "2026/31-r7yCcJ69B1Q",
+ "year": 2026,
+ "title": "A Cellist's Path: Three Bets on the Space Between Fields",
+ "speaker": "Neta Maimon",
+ "youtube": "https://www.youtube.com/watch?v=r7yCcJ69B1Q",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00416
+}

@@ -2,76 +2,84 @@
 
 Entrepreneurship, MVP creation, fundraising, and startup growth strategies.
 
-45 talks, 2013–2025.
+48 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community approaches startups and entrepreneurship with a blend of practical experimentation, lean methodologies, and candid reflections on failure. A recurring theme is the necessity of validating business assumptions and finding product-market fit early, whether through high-touch sales, no-touch self-service, or low-cost prototyping techniques like fake doors. Founders and engineers explore how to navigate fundraising, manage team culture, scale distribution channels, and transition products from side projects into sustainable businesses.
+The Reversim community treats startup entrepreneurship, MVP creation, fundraising, and growth through the lens of systematic experimentation, lean validation, and personal resilience. Across multiple talks, founders and developers share that building a successful company or side project requires treating distribution, marketing, and user acquisition as engineering problems rather than relying on random viral hits. A recurring lesson is that creators must avoid falling in love with their own products or blindly accepting unverified customer demands, remaining disciplined about validating real market needs and cutting failures early.
 
 ## Start here
 
 - [How To Fuckup](/wiki/talks/2013/03-5qiG6EgB4A4.md) — Yosi Taguri (2013)
 - [Lean Startup](/wiki/talks/2014/27-lELLLbXjJWM.md) — Panel (2014)
-- [Fund Raising 101 - Experiences Written in Blood...](/wiki/talks/2016/48-AehHGZKjvFM.md) — Yuval Kaminka (2016)
+- [Is it good enough? or - what is MVP?](/wiki/talks/2016/14-qq_vQgweVRU.md) — Moran Shimron (2016)
 
 ## How it changed over the years
 
-Discussions on startups have evolved from early 2013-2014 focuses on lean methodology basics, gender diversity in entrepreneurship, and open-source monetization, to later considerations of growth hacking, algorithmic user acquisition, and venture capital mechanics in 2016-2021. By 2025, the conversation shifts toward the impact of artificial intelligence and the changing landscape of software business models, specifically debating the end of traditional SaaS in favor of AI-native service companies.
+Discussions on startups have evolved from early 2013-2016 focuses on traditional lean methodology, B2B sales models, open-source monetization, and early-stage fundraising to modern 2021-2026 explorations of AI-driven tools, automated growth marketing, hyper-lean side projects, and the shifting landscape of SaaS toward AI-native service companies.
 
 ## Themes
 
 ### Lean Startup and MVP Validation
 
-Techniques for validating business ideas, executing minimum viable products, and using rapid experimentation to minimize risk.
+Techniques for building minimal viable products, running rapid experiments, using fake doors, and validating market assumptions without over-engineering.
 
 - [Doing Lean in B2B](/wiki/talks/2013/06-A9z0e_ppq-A.md) — Oren Raboy (2013)
 - [Lean Startup](/wiki/talks/2014/27-lELLLbXjJWM.md) — Panel (2014)
+- [Is it good enough? or - what is MVP?](/wiki/talks/2016/14-qq_vQgweVRU.md) — Moran Shimron (2016)
 - [Same same, but different: Lessons learned from building the same feature twice a 1Y/ Shachar Brenner](/wiki/talks/2018/06-WgbX7vWCOPA.md) (2018)
 - [Lean Startup in Action](/wiki/talks/2018/52-RNKzf2-GZb8.md) — Nissim Tapiro (2018)
 - [The art of fake doors](/wiki/talks/2024/14-QSZb576i5RI.md) — Shlomi Cohen (2024)
 
-### Fundraising and Investor Relations
+### Growth, Distribution, and Marketing
 
-Navigating the venture capital ecosystem, pitching investors, managing financial runway, and avoiding common fundraising pitfalls.
+Strategies for acquiring users with zero budgets, reverse-engineering ad algorithms, leveraging developer-focused organic growth, and defining creative metrics.
+
+- [Coding marketing- How I converted our dev team into marketers](/wiki/talks/2014/33-A8XBLLCA6MU.md) — Iris Shoor (2014)
+- [Creative Thinking in KPI Definitions](/wiki/talks/2014/45-WFl7hQjkHf4.md) — Danya Shwartz (2014)
+- [Ignites, Distribution First](/wiki/talks/2015/38-hPfxuRsp3HI.md) — Lital Hassine (2015)
+- [Growth Marketing - It’s all Reverse Engineering](/wiki/talks/2021/24-BC-fBhvExlM.md) — Nathaniel Yanky Yankelevich (2021)
+- [Getting to 60k Users with $0 marketing budget...](/wiki/talks/2021/48-ud4aKKRjoyw.md) — Oded Valin (2021)
+- [How to Personalize Free Benefits Without Spending Money?](/wiki/talks/2021/51-eq8TmKBLVAI.md) — Dima Goldenberg (2021)
+
+### Startup Failure, Resilience, and Side Projects
+
+Reflections on startup failures, managing layoffs, bootstrapping side projects, and embracing the emotional rollercoaster of entrepreneurship.
+
+- [How To Fuckup](/wiki/talks/2013/03-5qiG6EgB4A4.md) — Yosi Taguri (2013)
+- [Open Source / Re:dash - from a side project to business](/wiki/talks/2016/35-j5elkjovzj4.md) — Arik Fraimovich (2016)
+- [Don't be a freelancer](/wiki/talks/2018/49-Dqx2vlcJKK8.md) — David Weinberg (2018)
+- [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi (2026)
+- [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi (2026)
+
+### Fundraising and Investor Dynamics
+
+Practical insights into early-stage fundraising, venture capital incentives, managing investor relations, and avoiding common pitching pitfalls.
 
 - [Fund Raising 101 - Experiences Written in Blood...](/wiki/talks/2016/48-AehHGZKjvFM.md) — Yuval Kaminka (2016)
 - [Fundraising red flags: what (Israeli) startups keep failing at ...](/wiki/talks/2017/13-d5mbGt7hYBM.md) — Royi Benyossef (2017)
 - [Retro About What's Working and not in Startups/VCs // Eden Shochat](/wiki/talks/2021/20-YReY_xpdo78.md) (2021)
 
-### Growth, Distribution, and Marketing
+### Modern Shifts: AI and the Future of SaaS
 
-Acquiring users through creative coding, reverse engineering ad algorithms, and building sustainable distribution machines.
-
-- [Coding marketing- How I converted our dev team into marketers](/wiki/talks/2014/33-A8XBLLCA6MU.md) — Iris Shoor (2014)
-- [Ignites, Distribution First](/wiki/talks/2015/38-hPfxuRsp3HI.md) — Lital Hassine (2015)
-- [Growth Marketing - It’s all Reverse Engineering](/wiki/talks/2021/24-BC-fBhvExlM.md) — Nathaniel Yanky Yankelevich (2021)
-- [Getting to 60k Users with $0 marketing budget...](/wiki/talks/2021/48-ud4aKKRjoyw.md) — Oded Valin (2021)
-
-### Entrepreneurial Failures and Lessons
-
-Reflections on startup failures, team dynamics, resilience, and bootstrapping side projects into real businesses.
-
-- [How To Fuckup](/wiki/talks/2013/03-5qiG6EgB4A4.md) — Yosi Taguri (2013)
-- [Open Source / Re:dash - from a side project to business](/wiki/talks/2016/35-j5elkjovzj4.md) — Arik Fraimovich (2016)
-
-### Future of Software Businesses
-
-Examining shifting paradigms in software creation, including the decline of traditional SaaS and the rise of AI-native services.
+Explorations of how foundation models and AI tools are changing software development, leading to the rise of AI-native service companies and the potential end of traditional SaaS.
 
 - [The End of SaaS: The (Re)birth of Service Companies](/wiki/talks/2025/29-h-XVdJfXbhE.md) — Nir Hemed (2025)
-
-## Different views
-
-- Some speakers emphasize relying on data-driven methodologies and objective metrics during fundraising, while others highlight the prevalence and necessity of storytelling and personal charisma. [2016: You're great at writing code. You need to be greater at telling stories](/wiki/talks/2016/22-bFnrdPsmoGQ.md) [2017: Fundraising red flags: what (Israeli) startups keep failing at ...](/wiki/talks/2017/13-d5mbGt7hYBM.md)
-- Disagreements exist on whether customer feedback should dictate product features immediately, with counter-warnings against blindly adopting customer-suggested solutions that compromise core product value. [2014: Lean Startup](/wiki/talks/2014/27-lELLLbXjJWM.md) [2018: Same same, but different: Lessons learned from building the same feature twice a 1Y/ Shachar Brenner](/wiki/talks/2018/06-WgbX7vWCOPA.md)
+- [Some Assembly Required: The Skill of Not Falling for the AI Monster You Built](/wiki/talks/2026/15-WEGC04CbUTk.md) — Elena Levi (2026)
 
 ## Related topics
 
 [Product Management](/wiki/topics/product-management.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## All talks
+
+### 2026
+
+- [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi
+- [Some Assembly Required: The Skill of Not Falling for the AI Monster You Built](/wiki/talks/2026/15-WEGC04CbUTk.md) — Elena Levi
+- [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi
 
 ### 2025
 

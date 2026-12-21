@@ -2,13 +2,13 @@
 
 Web development, UI components, frontend frameworks, and browser performance.
 
-71 talks, 2013–2025.
+74 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community has extensively explored frontend development, evolving from building basic web applications and managing browser performance to architecting complex, data-rich user interfaces and scalable component systems. Key lessons emphasize that performance optimization, such as reducing bundle sizes and improving Core Web Vitals, must be planned from the outset rather than treated as an afterthought. Furthermore, community discussions highlight the importance of separation of concerns, component-driven development, and leveraging modern web standards over brittle global state or unnecessary abstractions.
+The Reversim community has extensively explored frontend development across the years, focusing on building high-performance, responsive, and resilient user interfaces. Key discussions center around balancing client-side framework capabilities with browser performance, optimizing web assets, and managing architectural scaling as applications grow from simple prototypes to massive portals.
 
 ## Start here
 
@@ -18,73 +18,79 @@ The Reversim community has extensively explored frontend development, evolving f
 
 ## How it changed over the years
 
-In the early years around 2013-2015, talks focused on foundational web standards, early single-page application frameworks like Ember.js, and basic performance optimizations such as handling latency and HTTP/1.1 limitations. By 2016-2019, the scope broadened to test automation, micro frontends, isomorphic JavaScript, and advanced performance tools. In the 2020-2025 period, discussions shifted toward design systems, serverless architectures, WebAssembly and shaders, component encapsulation, and cutting-edge paradigms like Generative UI and the fragmented web powered by AI protocols.
+Discussions on frontend development have shifted dramatically from early HTML5 APIs, basic single-page applications, and client-side MVC frameworks like Ember.js in 2013 and 2014, toward isomorphic JavaScript and component-driven development around 2015-2018. The later years, from 2019 to 2026, introduced advanced bundlers, micro frontends, design systems, Web Components, and eventually modern paradigms like Generative UI, on-device AI agents, and server-side alternatives to heavy client-side frameworks.
 
 ## Themes
 
 ### Frameworks and Architecture
 
-Explores how to structure large-scale web applications, manage state, and decouple monolithic frontends using modular patterns.
+Explores how to structure large-scale web applications, evaluate client-side frameworks, apply SOLID principles, and manage micro frontends.
 
 - [Ember.js for Large Scale Applications](/wiki/talks/2013/05-0R8omuCREMw.md) — Oren Rubin (2013)
-- [Open Source in Israel - MEAN](/wiki/talks/2014/16-BoTP_EruJHE.md) — Lior Kisos (2014)
+- [open source, Build a big data dashboard with Ember](/wiki/talks/2015/12-lNk-Kz_WqdY.md) — Shai (Tutango) (2015)
+- [Subdivision - a tiny library for building highly decoupled and modular web apps](/wiki/talks/2016/11-fZy1tO3SGW4.md) — Boris Kozorovitzky (2016)
 - [MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) — Yonatan Maman (2016)
 - [Do we need yet another web framework](/wiki/talks/2017/49-_Q3yUb3yADc.md) — Shimi Bar (2017)
+- [When S.O.L.I.D met front-end components](/wiki/talks/2018/11-OlYURxvOReI.md) — Shiri Haim (2018)
 - [“Micro Frontends”- You Keep Using That Word...](/wiki/talks/2019/06-Q5p2L-gVR04.md) — Shem Magnezi (2019)
-- [The Unique Challenges of Data-rich UI Applications](/wiki/talks/2022/06-r2Sdvo4E3Do.md) — Hava Babay-Adi (2022)
 
 ### Performance and Optimization
 
-Focuses on measuring and improving client-side performance, network latency, bundling strategies, and rendering speeds.
+Focuses on measuring and reducing page load latency, optimizing bundling and streaming chunks, and managing browser resource consumption.
 
 - [Android App to the challenge](/wiki/talks/2013/12-f-C9BJtkfbU.md) — Udi Cohen (2013)
 - [Latency & Client Side Performance](/wiki/talks/2014/55-pBRK578RVeM.md) — Gilly Barr (2014)
 - [ignites, HTTP2 in 5 Minutes](/wiki/talks/2015/09-fJ0C4zN5uOQ.md) — Ben Maraney (2015)
+- [How to Create a Native-Like experience in the Mobile Web](/wiki/talks/2015/33-aFL33q2U7eM.md) — Amit Zur (2015)
+- [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum (2016)
 - [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — Yonatan Mevorach (2016)
 - [My Website is Slow, Now What?](/wiki/talks/2019/30-PF2Hj2zPveM.md) — Dan Shappir (2019)
 - [Bundling at scale: How Javascript bundling works at Facebook](/wiki/talks/2019/44-OvHsP5bUmMY.md) — Noam Elboim (2019)
 - [Winning the Performance Race](/wiki/talks/2024/17-SKyHuxl92ZQ.md) — Gil Eckstein (2024)
 
-### Component Design and Modularity
+### State Management and Data Flow
 
-Discusses building reusable UI components, applying design principles, and developing design systems with tools like Storybook.
+Addresses how to handle UI state, component-local state versus global stores, and data-rich user interfaces.
 
-- [Subdivision - a tiny library for building highly decoupled and modular web apps](/wiki/talks/2016/11-fZy1tO3SGW4.md) — Boris Kozorovitzky (2016)
-- [When S.O.L.I.D met front-end components](/wiki/talks/2018/11-OlYURxvOReI.md) — Shiri Haim (2018)
-- [Bullet Proof Testing for your Design System](/wiki/talks/2020/08-5xfKDrmCL4k.md) — Chen Feldman (2020)
-- [GraphQL in HTML with Apollo Elements](/wiki/talks/2021/09-qNn01T1xV8o.md) — Benny Powers (2021)
-- [Losing your Components' Head](/wiki/talks/2024/19-V2W_D2s_0bw.md) — Gil Fink (2024)
-- [Figma for Engineers](/wiki/talks/2024/25-uHj5e7Hmfeo.md) — Omer Shlifka Gurvitz (2024)
+- [Deeper Than Abstractions (Let’s Dive into Source Code!!)](/wiki/talks/2018/14-UXhsOoma4ss.md) — Netta Bondy (2018)
+- [The Unique Challenges of Data-rich UI Applications](/wiki/talks/2022/06-r2Sdvo4E3Do.md) — Hava Babay-Adi (2022)
+- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin (2022)
 
-### Browser APIs and Advanced Graphics
+### Testing and Quality Assurance
 
-Covers leveraging native browser capabilities, Web Audio, Web Bluetooth, shaders, 3D graphics, and experimental styling features.
-
-- [HTML5 APIs For Modern Web Apps](/wiki/talks/2013/01-p12xEOD4d5w.md) — Ido Green (2013)
-- [Reactive Brain Waves](/wiki/talks/2017/52-rjvmdwOogqY.md) — Uri Shaked (2017)
-- [Unlocking JavaScript's Hidden Gems](/wiki/talks/2024/09-EIj8WwqHgFU.md) — Yanai Edri (2024)
-- [Bragging with math at parties: Visualizing your music with shaders and math/ Sagie Levy Genadi Iosad](/wiki/talks/2024/27-yxdIw6-PaK4.md) (2024)
-- [Building CSS Features your Browser Doesn’t Have Yet](/wiki/talks/2025/08-9uon3gU7JrE.md) — Shay Davidson (2025)
-
-### Testing and Monitoring
-
-Examines methodologies and tools for automated end-to-end testing, visual regression testing, and production monitoring.
+Discusses test automation strategies for frontends, visual regressions, design systems testing, and framework-agnostic testing patterns.
 
 - [Front End Test Automation: past, present and future](/wiki/talks/2016/08-JZ_KMkHOR7M.md) — Oren Rubin (2016)
-- [Measuring and monitoring client side performance](/wiki/talks/2016/38-EA-Cd0ZHt6M.md) — Nir Nahum (2016)
+- [Gain velocity by switching to Safe Mode](/wiki/talks/2018/07-p8j0_BYB4Ng.md) — Vlad Ioffe (2018)
 - [The wild side of visual tests](/wiki/talks/2019/36-zjmo3u7-Gig.md) — Eran Shapira (2019)
+- [Bullet Proof Testing for your Design System](/wiki/talks/2020/08-5xfKDrmCL4k.md) — Chen Feldman (2020)
 - [Three Flavors of Pokémon - Framework Agnostic UI Testing](/wiki/talks/2024/20-ZPDgqJKocvs.md) — Shelly Goldblit (2024)
-- [The Illusion of Success: Rethinking Frontend Monitoring](/wiki/talks/2025/24-bKfjnMmcQzU.md) — Boris Litvinsky (2025)
+
+### Advanced Browser Capabilities and AI Integration
+
+Examines native browser APIs, Web Audio, Web Bluetooth, on-device AI agents, and Generative UI patterns.
+
+- [Reactive Brain Waves](/wiki/talks/2017/52-rjvmdwOogqY.md) — Uri Shaked (2017)
+- [Unlocking JavaScript's Hidden Gems](/wiki/talks/2024/09-EIj8WwqHgFU.md) — Yanai Edri (2024)
+- [🔥 Generative UI: The Future of Frontend (And Why You Should Care)](/wiki/talks/2025/39-lfCWbBoN_W8.md) — Daniel Ostrovsky (2025)
+- [Building On-Device AI Agents for Web Apps](/wiki/talks/2026/02-OXkx8EAKSFc.md) — Gil Fink (2026)
 
 ## Different views
 
-- Disagreement on the necessity of global state management, where some talks advocate for centralized stores in data-rich applications while others argue that global state should be avoided in favor of local state and component encapsulation. [2022: The Unique Challenges of Data-rich UI Applications](/wiki/talks/2022/06-r2Sdvo4E3Do.md) [2022: You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md)
+- Some speakers argue for using robust global state management and modular frameworks for large apps, while others advise against global state libraries in favor of local state and component encapsulation. [2013: Ember.js for Large Scale Applications](/wiki/talks/2013/05-0R8omuCREMw.md) [2022: You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md)
+- While many talks emphasize building feature-rich client-side single-page applications, others advocate returning to server-side apps and minimal JavaScript using tools like HTMX to avoid bundle-size bloat. [2015: Isomorphic Javascript - The Next Big Thing in Web Development](/wiki/talks/2015/27-XGo-GjbaL9U.md) [2026: Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md)
 
 ## Related topics
 
-[JavaScript](/wiki/topics/javascript.md), [Architecture](/wiki/topics/architecture.md), [Performance](/wiki/topics/performance.md), [Developer Experience](/wiki/topics/developer-experience.md), [UX Design](/wiki/topics/ux-design.md)
+[JavaScript](/wiki/topics/javascript.md), [Architecture](/wiki/topics/architecture.md), [Performance](/wiki/topics/performance.md), [UX Design](/wiki/topics/ux-design.md)
 
 ## All talks
+
+### 2026
+
+- [Building On-Device AI Agents for Web Apps](/wiki/talks/2026/02-OXkx8EAKSFc.md) — Gil Fink
+- [Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md) — Gil Tayar
+- [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik
 
 ### 2025
 

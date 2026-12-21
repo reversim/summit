@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker explores the paradigm shift of moving artificial intelligence execution from remote cloud servers directly into the user's browser using on-device small language models like Gemini Nano. The talk highlights the benefits of local AI, such as reduced token costs, enhanced data privacy, and offline availability, while demonstrating web APIs like the prompt API and summarizer API. The speaker also introduces a custom open-source framework called Prompt Chain to handle complex workflows and reasoning loops for browser-based agents. Ultimately, the audience learns how to build hybrid web applications that leverage local AI first with cloud fallbacks.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "Cloud-based AI has become easy to integrate via APIs and scales well, but relies entirely on remote servers and network connectivity."
+  },
+  {
+   "sec": 77,
+   "point": "Using cloud AI in web applications introduces challenges regarding token costs, privacy concerns, and failures during offline scenarios."
+  },
+  {
+   "sec": 309,
+   "point": "The browser can become the AI engine by utilizing on-device small language models like Gemini Nano running on the user's hardware."
+  },
+  {
+   "sec": 374,
+   "point": "Built-in web APIs such as the summarizer, translator, and prompt API allow developers to perform AI tasks directly inside the browser."
+  },
+  {
+   "sec": 493,
+   "point": "The speaker demonstrates how to check model availability and execute live-streaming prompts using the browser's languageModel API."
+  },
+  {
+   "sec": 666,
+   "point": "On-device AI is already used in production by services like CKEditor, Yahoo, and Trip.com for tasks like moderation and generating summaries."
+  },
+  {
+   "sec": 954,
+   "point": "The speaker introduces Prompt Chain, an open-source library designed to add reasoning loops, tools, monitoring, and human approval to browser AI agents."
+  },
+  {
+   "sec": 1074,
+   "point": "Developers must consider browser support, polyfills, and hardware requirements like available VRAM when deploying on-device AI applications."
+  }
+ ],
+ "takeaways": [
+  "Use on-device AI models to build privacy-first and offline-capable web applications without incurring cloud token costs.",
+  "Leverage built-in browser web APIs like Gemini Nano for text summarization, translation, and general prompting.",
+  "Implement fallback mechanisms to cloud AI when the user's browser lacks the required model support or hardware resources."
+ ],
+ "tags": [
+  "agents",
+  "artificial intelligence",
+  "browser",
+  "edge computing",
+  "privacy",
+  "web development"
+ ],
+ "technologies": [
+  "JavaScript",
+  "Chrome",
+  "Gemini Nano",
+  "Ollama",
+  "LangChain",
+  "React",
+  "HTML"
+ ],
+ "questions": [
+  "How can I run AI models directly inside a web browser without relying on remote cloud servers?",
+  "What built-in JavaScript web APIs are available for interacting with on-device language models?",
+  "How do I handle hardware requirements, browser compatibility, and cloud fallbacks when building local-first AI applications?"
+ ],
+ "id": "2026/02-OXkx8EAKSFc",
+ "year": 2026,
+ "title": "Building On-Device AI Agents for Web Apps",
+ "speaker": "Gil Fink",
+ "youtube": "https://www.youtube.com/watch?v=OXkx8EAKSFc",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00374
+}

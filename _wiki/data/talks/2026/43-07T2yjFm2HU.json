@@ -1,0 +1,62 @@
+{
+ "summary": "This talk explores the concept of providing coding agents with awareness of the developer's mental state and energy levels to improve collaboration. The speakers describe an experiment where a mobile application integrated multimodal signals, such as sleep and calendar data, to build a mental profile and share it with an AI assistant. The experiment demonstrates how an AI agent adjusted its behavior to match the developer's low-energy day rather than overwhelming them with complex tasks. Ultimately, the audience learns about the importance of incorporating personal well-being and context into daily software development workflows.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "The speakers introduce their background and an experiment aimed at evaluating developer mental states in interactions with AI coding assistants."
+  },
+  {
+   "sec": 69,
+   "point": "A simulated interaction highlights how an AI agent overwhelms a tired developer with massive technical details and code changes."
+  },
+  {
+   "sec": 125,
+   "point": "The speakers describe a mobile app experiment that collects physiological and digital data to build a mental profile and recognize behavioral patterns."
+  },
+  {
+   "sec": 182,
+   "point": "The application analyzes multimodal signals against a personal baseline to derive insights like low energy or high context switching."
+  },
+  {
+   "sec": 239,
+   "point": "In a reimagined interaction using the mental state data, the AI agent adapts its communication style and workload to suit the developer's low-focus day."
+  },
+  {
+   "sec": 297,
+   "point": "The speakers conclude by discussing privacy concerns and the broader insight that software development workflows should account for developer well-being."
+  }
+ ],
+ "takeaways": [
+  "Acknowledge your own energy levels and mental state when planning daily development tasks.",
+  "Consider how sharing personal context with AI tools could improve collaboration and task management.",
+  "Pay attention to privacy implications when feeding personal and physiological data into AI systems."
+ ],
+ "tags": [
+  "ai agents",
+  "developer experience",
+  "developer productivity",
+  "mental health",
+  "multimodal ai"
+ ],
+ "technologies": [
+  "Claude",
+  "Telegram",
+  "ChatGPT",
+  "MCP"
+ ],
+ "questions": [
+  "How can AI coding agents adapt their output based on a developer's current energy level?",
+  "What kind of data can be collected to assess a developer's mental state and focus?",
+  "What are the privacy risks of sharing personal and physiological data with AI tools?"
+ ],
+ "id": "2026/43-07T2yjFm2HU",
+ "year": 2026,
+ "title": "Your Agent Doesn't Know You",
+ "speaker": "Limor Lahiani & Omri Mendels",
+ "youtube": "https://www.youtube.com/watch?v=07T2yjFm2HU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00225
+}

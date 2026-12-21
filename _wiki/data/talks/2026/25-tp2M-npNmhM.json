@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker demonstrates how easy it is to perform reverse engineering on mobile applications using basic tools and local file inspection. Through examples from popular apps, the speaker reveals hidden credentials, CI/CD configurations, and test accounts accidentally bundled into production releases. The audience learns common attack vectors on mobile platforms, such as insecure deep links and webview vulnerabilities. Finally, the speaker explains defensive engineering practices, including server-side authorization checks and cryptographic verification mechanisms, to secure mobile apps against tampering.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "Any mobile app downloaded to a phone is essentially a zip file that can be easily inspected using basic file explorers."
+  },
+  {
+   "sec": 74,
+   "point": "Production apps sometimes accidentally bundle sensitive data, such as QA test accounts and internal configuration files."
+  },
+  {
+   "sec": 244,
+   "point": "Reverse engineering decompiles application code, allowing attackers to discover hardcoded third-party API keys."
+  },
+  {
+   "sec": 593,
+   "point": "Embedded webviews inside mobile apps can be exploited via deep links to trick users into entering sensitive information."
+  },
+  {
+   "sec": 707,
+   "point": "Authentication flows using custom URL schemes are vulnerable to interception unless protected by mechanisms like PKCE and universal links."
+  },
+  {
+   "sec": 949,
+   "point": "Attackers can intercept network traffic using man-in-the-middle proxies if certificate validation is misconfigured or compromised."
+  },
+  {
+   "sec": 1410,
+   "point": "Runtime manipulation tools like Frida allow attackers to alter client-side UI logic, emphasizing the need for strict server-side validation."
+  },
+  {
+   "sec": 1586,
+   "point": "App attestation frameworks like App Attest and Play Integrity help servers verify that requests originate from legitimate, unmodified app installations."
+  }
+ ],
+ "takeaways": [
+  "Always perform a security review and clean up debug files, configuration scripts, and hardcoded secrets before shipping mobile app releases.",
+  "Never trust data or permissions validated solely on the client side; always enforce strict authorization checks on the server.",
+  "Protect authentication flows and deep links using modern mechanisms such as universal links, PKCE, and app attestation services."
+ ],
+ "tags": [
+  "api security",
+  "app vulnerabilities",
+  "client-side security",
+  "cryptography",
+  "mobile security",
+  "reverse engineering"
+ ],
+ "technologies": [
+  "AWS",
+  "OpenAI",
+  "Android",
+  "iOS",
+  "JavaScript",
+  "Kotlin",
+  "Swift"
+ ],
+ "questions": [
+  "How can I prevent hardcoded API keys and internal configuration files from leaking in production mobile builds?",
+  "What are the best practices for securing mobile deep links and OAuth authentication flows against interception?",
+  "How can my server verify that incoming API requests originate from a legitimate, untampered mobile application?"
+ ],
+ "id": "2026/25-tp2M-npNmhM",
+ "year": 2026,
+ "title": "Think Like a Hacker: Field Notes from Inside a Mobile App",
+ "speaker": "Yonatan Bergman",
+ "youtube": "https://www.youtube.com/watch?v=tp2M-npNmhM",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0048
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker shares how their company transitioned to an AI-first engineering culture by leveraging autonomous agents for tasks like debugging, development, and on-call management. They explain that early attempts at using large language models on complex systems failed due to insufficient context and implicit assumptions. To solve this, they built a reliable service graph with structured metadata, flows, and incident histories that agents can trust. Ultimately, this transformed how engineering and other departments operate, dramatically reducing night alerts and increasing development speed.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker introduces the common pain of midnight production alerts and pitches the idea of letting an AI agent handle on-call duties."
+  },
+  {
+   "sec": 75,
+   "point": "The speaker shares background on their weather insights company and traces the evolution of developer workflows from ChatGPT to Cursor and vibe coding."
+  },
+  {
+   "sec": 198,
+   "point": "The company decided to become AI-first, shifting primary code generation to LLMs and experiencing a massive surge in delivery speed."
+  },
+  {
+   "sec": 381,
+   "point": "While LLMs easily handle small projects, they struggle in large-scale legacy environments with hundreds of microservices because they lack sufficient system context."
+  },
+  {
+   "sec": 559,
+   "point": "To bridge the trust gap, the team built a structured service graph containing nodes, edges, business context, and historical incident post-mortems."
+  },
+  {
+   "sec": 790,
+   "point": "After iterative improvements, the debugging assistant evolved into a trusted operational agent nicknamed Sanjer that successfully manages production incidents."
+  },
+  {
+   "sec": 1030,
+   "point": "The agents were scaled across different R&D teams and integrated directly into Slack to facilitate collaboration while maintaining strict permission boundaries."
+  },
+  {
+   "sec": 1331,
+   "point": "The success of the engineering agents inspired other departments like product, design, and support to build their own specialized agents."
+  }
+ ],
+ "takeaways": [
+  "Build a structured service graph with explicit metadata and historical incident data to give AI agents the context they need to be trustworthy.",
+  "Do not expect out-of-the-box LLMs to understand complex enterprise systems without grounding them in internal architectural knowledge.",
+  "Integrate operational agents into collaboration platforms like Slack while implementing robust permission controls for safe execution."
+ ],
+ "tags": [
+  "ai agents",
+  "architecture graph",
+  "automation",
+  "developer productivity",
+  "microservices",
+  "observability",
+  "production debugging"
+ ],
+ "technologies": [
+  "ChatGPT",
+  "Cursor",
+  "Slack",
+  "gRPC"
+ ],
+ "questions": [
+  "How can we provide enough system context for an AI agent to safely debug large-scale microservice architectures?",
+  "What is the best way to integrate LLM-based agents into daily engineering workflows without compromising security?",
+  "How do you measure and build trust in autonomous agents for production on-call duties?"
+ ],
+ "id": "2026/05-Iil6igIJ6XE",
+ "year": 2026,
+ "title": "Stop Lying to Your Agent! Build a Service Graph It Can Trust",
+ "speaker": "Alon Nativ",
+ "youtube": "https://www.youtube.com/watch?v=Iil6igIJ6XE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00442
+}

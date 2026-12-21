@@ -1,0 +1,72 @@
+{
+ "summary": "The speaker explores how principles of cognitive psychology and human communication can be applied to improve interactions with artificial intelligence coding agents. Drawing parallels between traditional rubber duck debugging and modern large language models, the talk introduces the Cognitive Empathy Framework consisting of five core context engineering principles. The audience learns how to structure context, manage cognitive load, model the AI's mental state, and treat communication as an engineering skill rather than a soft skill.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "Rubber duck debugging works because it forces developers to break down implicit knowledge into explicit explanations for a passive entity with zero context."
+  },
+  {
+   "sec": 71,
+   "point": "Large language models act as advanced rubber ducks because they provide immediate feedback on the quality of human explanations and context."
+  },
+  {
+   "sec": 133,
+   "point": "Cognitive empathy is an analytical and mathematical concept measuring the overlap between the mental model of the speaker and the listener."
+  },
+  {
+   "sec": 357,
+   "point": "Human working memory limitations mirror the context window constraints and memory structures found in modern AI architectures."
+  },
+  {
+   "sec": 529,
+   "point": "The first principle of the cognitive empathy framework is to convert implicit knowledge into explicit information rather than relying on repository instruction files for things the agent can already read."
+  },
+  {
+   "sec": 848,
+   "point": "The second principle is chunking and context design, acting as a cognitive load balancer to prevent overwhelming the AI with too much unstructured data."
+  },
+  {
+   "sec": 961,
+   "point": "The third and fourth principles involve audience modeling and providing concrete few-shot examples or test-driven agentic development to clarify expectations."
+  },
+  {
+   "sec": 1262,
+   "point": "The final principle establishes that communication with AI is an iterative loop requiring continuous feedback and verification rather than a single prompt."
+  }
+ ],
+ "takeaways": [
+  "Write context files for AI coding agents focusing only on unwritten strategies and tribal knowledge rather than code structures the agent can read itself.",
+  "Organize prompts into structured chunks with clear hierarchical separation using Markdown or XML tags to reduce cognitive load on the model.",
+  "Use few-shot examples and test-driven agentic development to provide unambiguous expectations of the desired output.",
+  "Treat communication as a hard engineering skill by continuously interacting, requesting reflections of the AI's assumptions, and iterating based on immediate feedback."
+ ],
+ "tags": [
+  "ai engineering",
+  "cognitive psychology",
+  "debugging",
+  "developer productivity",
+  "llm",
+  "prompt engineering"
+ ],
+ "technologies": [
+  "Claude Code",
+  "Codex",
+  "Cursor",
+  "TypeScript"
+ ],
+ "questions": [
+  "How can I prevent large language models from hallucinating when given large context repositories?",
+  "What are the best practices for structuring context windows to avoid the lost-in-the-middle phenomenon?",
+  "How do cognitive psychology principles translate into more effective prompt engineering?"
+ ],
+ "id": "2026/11-Vj_AInrVjlQ",
+ "year": 2026,
+ "title": "Rubber Ducking for LLMs",
+ "speaker": "Moran Weber",
+ "youtube": "https://www.youtube.com/watch?v=Vj_AInrVjlQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00457
+}

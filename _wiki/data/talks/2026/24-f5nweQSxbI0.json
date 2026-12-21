@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker explores techniques for navigating massive codebases efficiently using AI coding agents, using the Chromium codebase and the Chrome dinosaur game as a case study. The main argument is that while AI agents are powerful at exploring unfamiliar code, they can quickly burn through tokens and fail without proper tooling and guidance. The audience learns how to integrate tools like ripgrep, code indexing systems, Language Server Protocols, and specialized multi-agent validation loops to optimize token consumption and task accuracy.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 182,
+   "point": "Developers frequently need to dive into unfamiliar codebases, whether working across company infrastructure, debugging third-party libraries, or revisiting legacy code."
+  },
+  {
+   "sec": 297,
+   "point": "Chromium serves as an extreme example of a massive codebase, containing 185 million lines of code and requiring substantial disk space and compilation time."
+  },
+  {
+   "sec": 411,
+   "point": "The speaker sets three challenges for the AI agent: adding a hat to the dinosaur game, embedding the game inside Chrome DevTools, and enabling the browser to play the game autonomously."
+  },
+  {
+   "sec": 528,
+   "point": "Using standard grep for code search in large projects is inefficient, but integrating specialized search tools like ripgrep and fuzzy search utilities significantly reduces token consumption."
+  },
+  {
+   "sec": 876,
+   "point": "As human review becomes a bottleneck for multiple AI agents, introducing automated validation steps and AI judges helps scale code evaluation effectively."
+  },
+  {
+   "sec": 994,
+   "point": "Pre-indexing a large project with semantic mapping tools gives the AI agent a holistic understanding of the codebase and further reduces token usage."
+  },
+  {
+   "sec": 1061,
+   "point": "Exposing a decision model as a JavaScript API through browser modules allows complex integrations like letting the browser play the dinosaur game in real time."
+  },
+  {
+   "sec": 1360,
+   "point": "Leveraging Language Server Protocol servers helps AI agents query code definitions and relationships across multiple programming languages efficiently."
+  }
+ ],
+ "takeaways": [
+  "Equip AI coding agents with optimized search utilities like ripgrep and fuzzy search to drastically cut down token consumption.",
+  "Pre-index large codebases using semantic mapping tools to give agents a better holistic understanding of the project structure.",
+  "Implement automated validation loops and AI-based judges to scale code reviews when working with multiple AI agents.",
+  "Utilize Language Server Protocol integration to help agents accurately query code definitions, references, and documentation."
+ ],
+ "tags": [
+  "ai coding assistants",
+  "chromium",
+  "codebase navigation",
+  "developer tools",
+  "refactoring",
+  "token optimization"
+ ],
+ "technologies": [
+  "TypeScript",
+  "React",
+  "Storybook",
+  "Rust",
+  "C++",
+  "JavaScript"
+ ],
+ "questions": [
+  "How can I prevent AI coding agents from exhausting my token limits when exploring large codebases?",
+  "What tools can I use to give an AI agent a semantic map of a massive project before it starts coding?",
+  "How do I set up automated validation and judging loops for AI-generated code tasks?"
+ ],
+ "id": "2026/24-f5nweQSxbI0",
+ "year": 2026,
+ "title": "How to Navigate T-Rex-Sized Codebases",
+ "speaker": "Omri Bar-Zik",
+ "youtube": "https://www.youtube.com/watch?v=f5nweQSxbI0",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00413
+}

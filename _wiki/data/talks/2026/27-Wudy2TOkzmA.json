@@ -1,0 +1,71 @@
+{
+ "summary": "This talk explores the challenges and best practices of building and managing LLM skills and agents at scale in production environments. The speaker discusses how skills differ from knowledge bases and code, shares insights from benchmark research on skill performance across various domains, and analyzes failure rates in real-world scenarios. Finally, the talk introduces a deterministic approach for gating skill selection based on user account states to prevent unnecessary errors and improve user experience.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "The speaker introduces a real-world example of an AI agent designed to help users manage their business, highlighting the shift from human-assisted customer service to fully automated execution."
+  },
+  {
+   "sec": 297,
+   "point": "A skill is defined as a component dedicated to solving complex procedures, distinguishing it from static knowledge bases, simple API tools, or hardcoded logic."
+  },
+  {
+   "sec": 473,
+   "point": "Benchmark data shows that while skills generally improve agent success rates, nearly half of the tasks still fail and performance varies greatly across different models and domains."
+  },
+  {
+   "sec": 815,
+   "point": "Analysis of production failures reveals that overly complex instructions, overly generic descriptions, and poorly handled tool errors are primary causes of skill failure."
+  },
+  {
+   "sec": 988,
+   "point": "The speaker provides three core production recommendations: set strict boundaries, define clear exit points for failure cases, and treat skills like code with a proper lifecycle."
+  },
+  {
+   "sec": 1276,
+   "point": "Scaling up to thousands of skills introduces significant overhead in semantic retrieval and often leads to agents attempting actions that are blocked by user account limitations."
+  },
+  {
+   "sec": 1615,
+   "point": "The speaker presents a solution called deterministic executability gating, which filters out unavailable skills using backend account data before the LLM evaluates them."
+  },
+  {
+   "sec": 1844,
+   "point": "Production metrics demonstrate that filtering skills based on account status drastically reduces failed executions and wasted token consumption."
+  }
+ ],
+ "takeaways": [
+  "Carefully choose whether to implement functionality as static knowledge, an API tool, custom code, or an LLM skill based on procedural complexity.",
+  "Always define clear exit conditions and fallbacks inside skill instructions to prevent the model from getting stuck in infinite loops when errors occur.",
+  "Implement early deterministic gating using account data to filter out irrelevant or impossible skills before invoking the LLM."
+ ],
+ "tags": [
+  "ai engineering",
+  "architecture",
+  "automation",
+  "llm agents",
+  "production",
+  "scaling"
+ ],
+ "technologies": [
+  "Python",
+  "Claude",
+  "GPT",
+  "Gemini"
+ ],
+ "questions": [
+  "When should a developer choose to build an LLM skill instead of writing traditional code or updating a knowledge base?",
+  "How can you mitigate high failure rates and unpredictable behavior when scaling an agent to use hundreds of different skills?",
+  "What is deterministic executability gating and how does it prevent agents from executing doomed workflows?"
+ ],
+ "id": "2026/27-Wudy2TOkzmA",
+ "year": 2026,
+ "title": "From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production",
+ "speaker": "Ortal Ashkenazi",
+ "youtube": "https://www.youtube.com/watch?v=Wudy2TOkzmA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00441
+}

@@ -4403,6 +4403,241 @@
   "hebrew language": [],
   "speech recognition": [
    "machine-learning"
+  ],
+  "reversim": [],
+  "agents": [
+   "generative-ai"
+  ],
+  "browser": [
+   "frontend"
+  ],
+  "agentic web": [
+   "generative-ai"
+  ],
+  "standards": [],
+  "architecture graph": [
+   "architecture"
+  ],
+  "server-side rendering": [
+   "frontend"
+  ],
+  "ai inference": [
+   "machine-learning"
+  ],
+  "diffusion models": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "code maintainability": [
+   "software-engineering",
+   "technical-debt"
+  ],
+  "behavioral psychology": [],
+  "conversion rate optimization": [
+   "product-management"
+  ],
+  "customer trust": [
+   "security"
+  ],
+  "map services": [],
+  "production monitoring": [
+   "debugging"
+  ],
+  "ai engineering": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "data cleaning": [
+   "data-science"
+  ],
+  "software factory": [
+   "software-engineering"
+  ],
+  "over-engineering": [
+   "technical-debt"
+  ],
+  "edge ai": [
+   "machine-learning",
+   "iot"
+  ],
+  "image segmentation": [
+   "machine-learning"
+  ],
+  "job search": [
+   "career-growth"
+  ],
+  "entropy": [],
+  "hallucinations": [
+   "generative-ai"
+  ],
+  "benchmarking": [
+   "performance"
+  ],
+  "reward hacking": [
+   "machine-learning"
+  ],
+  "security research": [
+   "security"
+  ],
+  "code maintenance": [
+   "technical-debt",
+   "software-engineering"
+  ],
+  "yak shaving": [
+   "productivity"
+  ],
+  "ai cost optimization": [
+   "cloud"
+  ],
+  "finops": [
+   "cloud"
+  ],
+  "llm in production": [
+   "mlops",
+   "generative-ai"
+  ],
+  "model distillation": [
+   "machine-learning"
+  ],
+  "failure analysis": [
+   "debugging"
+  ],
+  "ai coding assistants": [
+   "generative-ai",
+   "developer-experience"
+  ],
+  "chromium": [
+   "frontend"
+  ],
+  "codebase navigation": [
+   "software-engineering",
+   "developer-experience"
+  ],
+  "token optimization": [
+   "generative-ai"
+  ],
+  "app vulnerabilities": [
+   "security"
+  ],
+  "client-side security": [
+   "security"
+  ],
+  "context window": [
+   "generative-ai"
+  ],
+  "evaluation": [
+   "testing"
+  ],
+  "llm agents": [
+   "generative-ai"
+  ],
+  "ai-assisted development": [
+   "generative-ai",
+   "developer-experience"
+  ],
+  "cloud simulation": [
+   "cloud"
+  ],
+  "brain networks": [],
+  "data collection": [
+   "data-science",
+   "data-engineering"
+  ],
+  "neuroscience": [],
+  "mergers and acquisitions": [],
+  "on-premise": [
+   "infrastructure"
+  ],
+  "tco": [
+   "cloud"
+  ],
+  "ai architecture": [
+   "architecture",
+   "machine-learning"
+  ],
+  "lua": [],
+  "rust": [
+   "software-engineering"
+  ],
+  "sandboxing": [
+   "security"
+  ],
+  "ai productivity": [
+   "productivity",
+   "generative-ai"
+  ],
+  "context switching": [
+   "productivity"
+  ],
+  "autonomous agents": [
+   "generative-ai"
+  ],
+  "on-call": [
+   "debugging",
+   "devops"
+  ],
+  "high-tech industry": [],
+  "hacking": [
+   "security"
+  ],
+  "robotics security": [
+   "security",
+   "iot"
+  ],
+  "word embeddings": [
+   "machine-learning",
+   "generative-ai"
+  ],
+  "grovsers algorithm": [
+   "algorithms"
+  ],
+  "superposition": [],
+  "guardrails": [
+   "generative-ai",
+   "security"
+  ],
+  "jailbreak": [
+   "security",
+   "generative-ai"
+  ],
+  "coding": [
+   "software-engineering"
+  ],
+  "game theory": [],
+  "mechanism design": [],
+  "cloud databases": [
+   "databases",
+   "cloud"
+  ],
+  "autoscaling": [
+   "scalability",
+   "cloud"
+  ],
+  "control theory": [],
+  "load shedding": [
+   "scalability"
+  ],
+  "ai applications": [
+   "generative-ai",
+   "machine-learning"
+  ],
+  "archives": [],
+  "digital humanities": [],
+  "knowledge graphs": [
+   "databases",
+   "data-science"
+  ],
+  "semantic web": [],
+  "llm applications": [
+   "generative-ai"
+  ],
+  "whatsapp integration": [],
+  "conversational agents": [
+   "generative-ai"
+  ],
+  "llm analytics": [
+   "data-science",
+   "generative-ai"
   ]
  }
 }

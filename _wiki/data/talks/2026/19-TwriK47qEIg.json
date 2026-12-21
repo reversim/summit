@@ -1,0 +1,55 @@
+{
+ "summary": "The speaker shares a detective-like story about investigating a mysterious spike in cloud costs and outbound data traffic that occurred late at night. After analyzing access patterns, file types, and contents with the help of automated tools, the team discovered that pirates were using their file storage buckets to stream World Cup matches. The talk highlights how creative modern attackers can be and emphasizes the critical importance of robust monitoring and fast incident response.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "Late-night anomaly alerts revealed massive data egress originating from one of the cloud storage buckets."
+  },
+  {
+   "sec": 127,
+   "point": "Investigation into the traffic source showed that downloads were coming from the user-uploaded files bucket, which used unguessable public URLs."
+  },
+  {
+   "sec": 186,
+   "point": "Analysis of the downloaded files revealed binary data in a streaming format, which was successfully converted into playable video files using automated scripts."
+  },
+  {
+   "sec": 245,
+   "point": "The investigation uncovered that a pirate had abused the platform to illegally stream World Cup matches to viewers on Egyptian television."
+  },
+  {
+   "sec": 300,
+   "point": "The speaker concludes that preventing such sophisticated attacks is extremely difficult, making fast detection, heavy monitoring, and rapid response essential."
+  }
+ ],
+ "takeaways": [
+  "Implement strict cloud cost and network traffic monitoring to detect anomalies early.",
+  "Investigate recurring unusual traffic patterns instead of dismissing them as random glitches.",
+  "Be aware that attackers creatively abuse legitimate features like public file URLs for unintended purposes."
+ ],
+ "tags": [
+  "cloud costs",
+  "incident response",
+  "monitoring",
+  "security",
+  "storage"
+ ],
+ "technologies": [
+  "Amazon S3",
+  "MP4"
+ ],
+ "questions": [
+  "How can you detect unauthorized data egress from cloud storage buckets?",
+  "What steps should a development team take when investigating unusual spikes in cloud infrastructure costs?"
+ ],
+ "id": "2026/19-TwriK47qEIg",
+ "year": 2026,
+ "title": "Who's Running Something on Our Servers at 3 AM?",
+ "speaker": "Yoni Lindenfeld",
+ "youtube": "https://www.youtube.com/watch?v=TwriK47qEIg",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00193
+}

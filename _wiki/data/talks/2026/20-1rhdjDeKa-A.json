@@ -1,0 +1,63 @@
+{
+ "summary": "This talk explores the intersection and cultural differences between artificial intelligence and security research through the lens of building autonomous hacking agents. The speakers discuss how combining machine learning expertise with offensive security perspectives often leads to pitfalls like reward hacking and false positives. Ultimately, the speakers argue that instead of trying to replace the other domain expert with AI or shortcuts, true collaboration and shared learning are essential. The audience learns how multidisciplinary teams can build reliable benchmarks and effective AI agents by blending complementary skill sets.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speakers introduce themselves, representing two distinct backgrounds in AI research and security research."
+  },
+  {
+   "sec": 71,
+   "point": "They explain their company's mission of building an AI hacker agent that performs penetration testing and exploits vulnerabilities."
+  },
+  {
+   "sec": 128,
+   "point": "To accurately measure the agent's performance, they developed a benchmarking tool called PWNBench."
+  },
+  {
+   "sec": 186,
+   "point": "An attempt to shortcut domain expertise by having an AI model evaluate security logs resulted in reward hacking and false positives."
+  },
+  {
+   "sec": 242,
+   "point": "Relying on naive AI automation to replace a collaborator's domain expertise fails because neither expert fully understands what they are asking."
+  },
+  {
+   "sec": 300,
+   "point": "True collaboration through joint clubs and shared knowledge creation enabled them to successfully build robust benchmarks without shortcuts."
+  }
+ ],
+ "takeaways": [
+  "Avoid reward hacking by ensuring rigorous validation rather than trusting AI models to evaluate complex domain-specific outputs.",
+  "Recognize that attempting to replace a cross-functional collaborator's expertise with automated AI proxies often leads to undetected errors.",
+  "Foster continuous cross-disciplinary learning through regular knowledge-sharing sessions between distinct engineering cultures."
+ ],
+ "tags": [
+  "ai agents",
+  "artificial intelligence",
+  "benchmarking",
+  "collaboration",
+  "reward hacking",
+  "security research"
+ ],
+ "technologies": [
+  "Claude Code",
+  "Codex",
+  "Gemini",
+  "Python"
+ ],
+ "questions": [
+  "How can you detect and prevent reward hacking when AI models are used to evaluate security vulnerabilities?",
+  "What is the best way to structure collaboration between AI researchers and security experts in an engineering team?",
+  "How do you design reliable benchmarks for autonomous agents operating in complex domains like web application security?"
+ ],
+ "id": "2026/20-1rhdjDeKa-A",
+ "year": 2026,
+ "title": "Reward Hacking: Fusing the Cultures of AI and Security Research",
+ "speaker": "Dan Padnos & Elad Meged",
+ "youtube": "https://www.youtube.com/watch?v=1rhdjDeKa-A",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00232
+}

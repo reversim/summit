@@ -1,50 +1,51 @@
 {
- "overview": "The Reversim community treats Internet of Things (IoT), embedded systems, and hardware hacking as an exciting frontier where software engineers can bridge the digital and physical worlds. Through passionate personal projects—such as building smart home devices, retro arcade dashboards, custom keyboards, and robotic lunar missions—speakers emphasize that tinkering with hardware fosters deep technical learning. Main lessons include managing resource constraints, understanding physical limitations like power consumption and signal frequencies, and accepting that physical APIs require creative workarounds.",
- "evolution": "Talks on this topic have evolved from early 2014 hobbyist explorations of simple quadcopters and low-power Raspberry Pi daemons into more advanced, specialized domains by 2022 and 2025. While early years focused on basic Python scripts and simple maker kits, later years (2022-2025) expanded to complex topics like hardware-software co-design, FPGA implementations, custom printed circuit boards, and Zero Trust edge security in untrusted environments.",
+ "overview": "The Reversim community approaches Internet of Things (IoT), embedded systems, and hardware hacking through a blend of personal passion projects, deep technical exploration, and practical engineering challenges. Speakers frequently share stories of building physical computing systems from scratch—ranging from smart home automation and custom 3D printer firmware to retro arcade machines and automated chess boards—highlighting the unique satisfaction and friction of bridging the digital and physical worlds. The main lessons emphasize that software engineering skills translate remarkably well to hardware, but developers must navigate strict physical constraints, power limitations, manufacturing timelines, and severe security vulnerabilities.",
+ "evolution": "Over the years, talks on this topic have evolved from hobbyist tinkering and lightweight automation to more complex considerations involving edge security, hardware-software co-design, and wearable AI integration. Early talks in 2014 and 2015 focused on basic drone programming and open-source daemons for low-power devices. By 2017 to 2019, topics expanded toward advanced reverse engineering, physical security vulnerabilities, and resource-constrained aerospace engineering. In the 2021 to 2026 period, presentations tackled sophisticated edge security, AR development with LiDAR, hardware-software co-design, and computer vision pipelines running on smart glasses.",
  "themes": [
   {
-   "name": "DIY Home Automation and Gadgets",
-   "description": "Speakers share personal journeys of building overly complex or humorous home automation and monitoring systems using microcontrollers, sensors, and custom software scripts.",
+   "name": "Home Automation and Smart Devices",
+   "description": "Speakers share personal journeys of building and managing complex home automation and smart device systems, highlighting both the practical benefits and the pitfalls of over-engineering. These talks explore everything from odor-detecting restroom monitors and custom smart home daemons to automated chess boards.",
    "talks": [
     "2014/19-02c0z_ErW1E",
     "2022/29-LhenT8G5hVc",
     "2022/54-ib6Tz7JbRDs",
-    "2025/07-6olanhgSjAk"
-   ]
-  },
-  {
-   "name": "Hardware Hacking and Reverse Engineering",
-   "description": "Explorations into breaking down, decrypting, or modifying the physical and firmware layers of consumer electronics, printers, and locks.",
-   "talks": [
-    "2017/24-VNvv825eaAM",
-    "2018/33-ai-q50AB-9M",
-    "2022/32-OHtIJ8rliZs",
-    "2024/44-b2w26PUy3HA"
-   ]
-  },
-  {
-   "name": "Physical Computing and Custom Devices",
-   "description": "Building custom hardware solutions from scratch, ranging from mechanical keyboards and digital chess boards to retro arcade cabinets and drones.",
-   "talks": [
-    "2014/03-dzN88byWM-0",
-    "2022/53-x8Fd5qpIogM",
     "2024/29-5o7UNB4eptk"
    ]
   },
   {
-   "name": "Advanced Silicon and Aerospace Engineering",
-   "description": "Deep dives into hardware-software co-design, chip verification, FPGA implementations, and resource-constrained aerospace missions.",
+   "name": "Hardware Hackery and Reverse Engineering",
+   "description": "These talks dive into the mechanics of breaking into proprietary hardware, bypassing physical security controls, and reverse-engineering encrypted firmware or legacy input devices. Presenters demonstrate how unconventional tools, data science techniques, and physical hacking can solve intractable hardware challenges.",
+   "talks": [
+    "2017/24-VNvv825eaAM",
+    "2018/33-ai-q50AB-9M",
+    "2022/32-OHtIJ8rliZs",
+    "2022/53-x8Fd5qpIogM"
+   ]
+  },
+  {
+   "name": "Embedded Systems and Custom Hardware Design",
+   "description": "Focusing on the creation of physical computing systems from the ground up, these presentations cover microcontrollers, FPGAs, hardware-software co-design, and resource-constrained aerospace engineering. Speakers explain how early simulations and rigorous testing help bridge the gap between software logic and physical manufacturing.",
    "talks": [
     "2019/07-mNz0IL2g7eo",
     "2022/24-gPBwtckdHL4",
     "2022/55-_ajfVpwXdTA",
     "2024/41-Vwu3Nu2SdFA"
    ]
+  },
+  {
+   "name": "Edge Computing, IoT Security, and Sensors",
+   "description": "This theme explores the security risks of deploying IoT devices in untrusted environments and the integration of advanced sensors like LiDAR and cameras. Talks highlight Zero Trust architectures, network reconnaissance, and computer vision pipelines running on edge devices.",
+   "talks": [
+    "2021/08-If_544UO3fw",
+    "2021/28-ItmGvSG3juc",
+    "2024/44-b2w26PUy3HA",
+    "2026/16-iitLKy_-RHk"
+   ]
   }
  ],
  "contrasts": [],
  "start_here": [
-  "2014/03-dzN88byWM-0",
+  "2014/19-02c0z_ErW1E",
   "2022/54-ib6Tz7JbRDs",
   "2024/29-5o7UNB4eptk"
  ],
@@ -52,8 +53,8 @@
   "security",
   "infrastructure",
   "networking",
-  "open-source",
-  "performance"
+  "debugging",
+  "software-engineering"
  ],
- "n_talks": 23
+ "n_talks": 24
 }

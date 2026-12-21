@@ -2,89 +2,110 @@
 
 System design, software architecture patterns, and scalable infrastructure.
 
-120 talks, 2013–2025.
+135 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community views software architecture as a dynamic, context-driven discipline rooted in real-world constraints such as runtime, data flows, build processes, and organizational structures rather than static diagrams. A central theme across talks is that architectural choices involve heavy trade-offs between speed, cost, scalability, and complexity. Whether scaling a web platform from a monolith to modular services, evaluating NoSQL versus relational databases, or adopting microservices and serverless architectures, engineers emphasize that no single pattern or silver bullet fits all use cases. True architectural success requires balancing system resilience against operational overhead, respecting distributed systems physics, and aligning technical design with business goals.
+The Reversim community approaches architecture through a lens of pragmatic engineering, recognizing that software design is driven by real-world constraints, organizational structures, and business context rather than theoretical ideals. A central lesson across many talks is that no single technology, database, or architectural pattern is a silver bullet; systems must be designed to balance trade-offs such as latency, consistency, complexity, and cost. Whether transitioning from monoliths to microservices, scaling data pipelines, or designing resilient caching and queuing layers, engineers emphasize the importance of deep problem definition, simplicity, and respecting the physics of distributed systems.
 
 ## Start here
 
 - [Software Architecture](/wiki/talks/2014/09-HoiLV_6b_qg.md) — Yoav Abrahami (2014)
-- [Microservices: A retrospective](/wiki/talks/2019/19-cR0d0hIpkxI.md) — Tomer Gabel (2019)
 - [Architecture - I don’t think it means what you think it means](/wiki/talks/2022/49-7Yi9uBe-LMg.md) — Omri Fima & Yossi Shmueli (2022)
 
 ## How it changed over the years
 
-Discussions on architecture evolved significantly from 2013 to 2025. In 2013 and 2014, talks focused on scaling early web applications, breaking down monolithic Java architectures, transitioning to service-oriented systems, and exploring early NoSQL solutions or native JSON support in relational databases. By 2016 through 2018, the conversation shifted toward microservices patterns, container orchestration, event-driven architectures, messaging systems like Kafka and NATS, and managing distributed complexity. From 2019 onward, talks matured into critical retrospectives on distributed systems, addressing the hidden financial costs of microservices, managing cloud infrastructure failures, refactoring legacy systems, and integrating generative AI and data mesh paradigms.
+Over the years, architectural concerns at Reversim evolved from scaling early web monoliths and relational databases in the mid-2010s to adopting microservices, event-driven architectures, and distributed NoSQL databases around 2016-2021. In recent years (2024-2026), talks shifted toward building AI-first infrastructure, managing autonomous AI agents in production, and revisiting traditional architectural assumptions—such as questioning whether microservices or autoscaling are always necessary compared to server-side simplicity and static capacities.
 
 ## Themes
 
-### Monolith to Distributed Systems
+### Monoliths to Distributed Systems & Microservices
 
-Strategies and retrospective lessons on breaking down large monolithic applications into microservices, service-oriented systems, or modular architectures while managing distributed complexity.
+Exploring the journey of breaking down monolithic applications into modular microservices, handling service boundaries, messaging queues, and the organizational impact of Conway's Law.
 
 - [Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) — Yoav Abrahami (2013)
 - [Scaling Extending and Expanding your application through messaging](/wiki/talks/2014/12-VPaKFBQxIBI.md) — Avi Tzurel (2014)
-- [Scaling with microservices architecture and multi-cloud platforms](/wiki/talks/2015/23-AKuCYI7pKt0.md) — Aviran Mordo (2015)
+- [Dealing with "Conway law"](/wiki/talks/2016/16-3tqCXNJg1Nk.md) — Guy Doulberg (2016)
+- [Simple, Battle Proven, Microservices Strategy](/wiki/talks/2016/21-Rc1K1CXjb7s.md) — Erez Lotan (2016)
 - [MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) — Yonatan Maman (2016)
+- [Moving Fast At Scale](/wiki/talks/2017/03-Qa25xSpYGb4.md) — Randy Shoup (2017)
 - [Slaying the dragon - How to re-write a monolith into micro services and stay alive](/wiki/talks/2017/10-k16gXpiQNjc.md) — Dalia Simons (2017)
+- [Going Full Rewrite - The Incremental Way](/wiki/talks/2018/36-TK_u496ZE4Q.md) — Alex Badyan (2018)
+- [Microservices: A retrospective](/wiki/talks/2019/19-cR0d0hIpkxI.md) — Tomer Gabel (2019)
 - [Scaling Production data across Microservices @ Fiverr](/wiki/talks/2019/69-cZnlssdwG4Y.md) — Erik Ashepa (2019)
 - [Panel: Successfully Working with Microservices Architectures](/wiki/talks/2020/04-3DzAqfUcp-4.md) (2020)
-- [Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md) — Devora Roth Goldshmidt (2025)
 
-### Data Architecture and Storage
+### Data Architecture, Storage, and Caching
 
-Evaluating database selection, NoSQL versus relational models, caching layers, streaming data pipelines, and data access patterns under high-scale constraints.
+Designing high-performance data access layers, handling complex analytical queries, choosing between SQL and NoSQL, and implementing robust caching strategies to prevent system crashes.
 
 - [Streaming BI](/wiki/talks/2013/29-Yo5EKwpGLto.md) — Haggai Sachar (2013)
 - [PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) — Hadar Davidovich (2014)
-- [Interactive Deep Analytics Dashboard](/wiki/talks/2015/26-klVngDBpceU.md) — Yaniv Shalev (2015)
-- [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg (2016)
+- [Redis Modules and The Joy of specificity](/wiki/talks/2017/06-_EUMawqEfyc.md) — Adam Lev Libfeld (2017)
+- [An Abridged Guide to Event Sourcing](/wiki/talks/2017/57-AvRnY9pDmSw.md) — Tomer Gabel (2017)
 - [To DB or not to DB, or, Why Databases are like Religions](/wiki/talks/2018/37-iL8GUwvUqqw.md) — Amit Lichtenberg (2018)
+- [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
 - [After analyzing 30,000 SQL queries, these are the top mistakes developers make](/wiki/talks/2018/46-65yjjYfUPVE.md) — Tomer Shay Shimshi (2018)
 - [A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) — Tamar Rucham (2019)
 - [Everything You Always Wanted to Know About Data Mesh* (*But Were Afraid to Ask)](/wiki/talks/2021/13-VIJmFlkUVMU.md) — Erez Lotan (2021)
 - [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
-- [Dali's DAL - Designing a Data Access Layer Like an Artist](/wiki/talks/2025/55-_yV5t-lLlmU.md) — Inbal Levi (2025)
+- [It’s time for relational databases to focus on developers](/wiki/talks/2022/31-4alePSc9DVg.md) — Shlomi Noach (2022)
 
-### Resilience and Production Stability
+### Resilience, Performance, and Queues
 
-Designing robust production systems using stability patterns, graceful degradation, chaos engineering, disaster recovery plans, and proper management of queues, timeouts, and retries.
+Managing concurrency, real-time performance bottlenecks, queue dynamics, timeouts, retries, and disaster recovery plans to build robust production systems.
 
+- [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid (2014)
 - [Storm in under a second](/wiki/talks/2015/06-zcqcZ_0d5Lk.md) — Reem Bensimhon (2015)
 - [Saving up for technical debt - how to prepare so you don't go bankrupt](/wiki/talks/2017/41-oYZu2u76otk.md) — Elad Amit (2017)
-- [Ensuring 100% uptime in the cloud of failing GPUs](/wiki/talks/2019/50-ap5QD9yeqss.md) — Jonatan Bien (2019)
-- [The Reboot, Reloaded](/wiki/talks/2021/02-dEjeS2avtis.md) — Avishai Ish Shalom (2021)
+- [Cheat, Scale, Win](/wiki/talks/2017/59-NSNmwETCCh0.md) — Adam Lev Libfeld (2017)
+- [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
 - [Designing for production: Stability patterns and antipatterns](/wiki/talks/2022/23-zX8kXNW0Vn0.md) — Amir Belgi (2022)
-- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
 - [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
 - [Building Resilience: A Journey of Crafting and Validating Our DR Plan](/wiki/talks/2024/54-wY3GHppd4l0.md) — Yedidya Schwartz (2024)
 - [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
 
-### Organizational Alignment and Conway's Law
+### AI Architecture & Agentic Infrastructure
 
-Examining how organizational structures, communication patterns, and team dynamics directly influence software architecture and system design.
+Designing robust infrastructure, service graphs, validation layers, and safety guardrails to support generative AI and autonomous agents in production.
 
-- [Software Architecture](/wiki/talks/2014/09-HoiLV_6b_qg.md) — Yoav Abrahami (2014)
-- [Dealing with "Conway law"](/wiki/talks/2016/16-3tqCXNJg1Nk.md) — Guy Doulberg (2016)
-- [Moving Fast At Scale](/wiki/talks/2017/03-Qa25xSpYGb4.md) — Randy Shoup (2017)
-- [Quotes and Adages every developer must know](/wiki/talks/2018/55-lsJUQuGngVw.md) — Erez Lotan (2018)
-- [Microservices: A retrospective](/wiki/talks/2019/19-cR0d0hIpkxI.md) — Tomer Gabel (2019)
-- [Architecture - I don’t think it means what you think it means](/wiki/talks/2022/49-7Yi9uBe-LMg.md) — Omri Fima & Yossi Shmueli (2022)
+- [AI, SQL, and GraphQL Walk into a Fertility Clinic… LLM-based development](/wiki/talks/2024/12-LU4nMmgBoCc.md) — Shirli Di Castro Shashua (2024)
+- [From Chat to Everything: Building Reusable AI Infrastructure Across All Platforms](/wiki/talks/2025/19-Lwu_KVuOktU.md) — Jenia Barabanov (2025)
+- [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ (2026)
+- [From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production](/wiki/talks/2026/27-Wudy2TOkzmA.md) — Ortal Ashkenazi (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
 
 ## Different views
 
-- Some talks advocate for early adoption of specialized distributed databases and cloud-native managed services to achieve rapid scalability, while others warn that these tools introduce extreme operational overhead, complex debugging, and hidden financial costs. [2019: A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) [2025: Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md)
-- While several talks recommend breaking down systems into microservices to maximize team autonomy and scalability, others emphasize that modular monoliths or simplified service architectures can achieve similar agility with significantly lower operational complexity. [2020: Panel: Successfully Working with Microservices Architectures](/wiki/talks/2020/04-3DzAqfUcp-4.md) [2021: How to REVERSE a Giant Arch Decision](/wiki/talks/2021/35-0q74ehl0AXI.md)
+- While some speakers recommend adopting microservices and distributed databases to achieve organizational scale and high availability, others warn against the hidden networking, infrastructure, and operational costs, suggesting that a well-structured monolith or server-side architecture is often simpler and cheaper. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2016: MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) [2019: Microservices: A retrospective](/wiki/talks/2019/19-cR0d0hIpkxI.md) [2026: Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md)
+- Some talks advocate for aggressive application-level caching and distributed data stores to optimize read performance, while others caution that naive caching introduces complex invalidation bugs, thread starvation, and database bottlenecks. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2017: It ain't necessarily so!](/wiki/talks/2017/44-TW3X7i4-QYM.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md)
 
 ## Related topics
 
-[Microservices](/wiki/topics/microservices.md), [Scalability](/wiki/topics/scalability.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Cloud Computing](/wiki/topics/cloud.md)
+[Microservices](/wiki/topics/microservices.md), [Scalability](/wiki/topics/scalability.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Infrastructure](/wiki/topics/infrastructure.md)
 
 ## All talks
+
+### 2026
+
+- [Paranoia Driven Development: Learning from Production Incidents](/wiki/talks/2026/03-ahYEwdChTIw.md) — Karina Nosenko
+- [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ
+- [Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md) — Gil Tayar
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz
+- [Rebuilding the Software Factory: The Blueprint for Agentic Builders](/wiki/talks/2026/14-FzvKzVNmFkY.md) — Tal Salmona
+- [From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production](/wiki/talks/2026/27-Wudy2TOkzmA.md) — Ortal Ashkenazi
+- [Minicloud: a High-Fidelity Multi-Cloud Simulator](/wiki/talks/2026/30-uF4O5KnaLUQ.md) — Avi Kivity
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
+- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) — Dvir Arad
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev
 
 ### 2025
 

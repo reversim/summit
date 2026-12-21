@@ -1,0 +1,56 @@
+{
+ "summary": "The speaker discusses the limitations of using a large language model as a judge to evaluate hallucinations in responses, pointing out issues with latency, cost, and the judge model's own fallibility. To solve this, the speaker introduces a math-based approach using semantic entropy and probing the hidden states of open-weight models to predict uncertainty before generation occurs. By capturing the model's 'poker face' at a specific point during inference, developers can train a lightweight classifier with near-zero latency. The audience learns how to implement this efficient evaluation method to detect unreliable outputs without relying on expensive external judges.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "Using a large language model as a judge for hallucination detection creates high latency, excessive costs, and risks its own hallucinations."
+  },
+  {
+   "sec": 72,
+   "point": "Entropy serves as a mathematical measure of uncertainty determined by the number of possibilities and the distribution of probabilities."
+  },
+  {
+   "sec": 129,
+   "point": "Semantic entropy measures uncertainty by sampling multiple responses and evaluating semantic equivalence between them rather than relying on self-reported confidence."
+  },
+  {
+   "sec": 185,
+   "point": "Instead of asking a large judge model, a small trained model from Hugging Face can determine semantic similarity and consistency."
+  },
+  {
+   "sec": 243,
+   "point": "By extracting hidden states from open-weight models during inference, developers can train a classifier to predict semantic entropy with zero additional generation latency."
+  }
+ ],
+ "takeaways": [
+  "Avoid using large language models as judges for every response due to performance and financial costs.",
+  "Use semantic entropy and response consistency across multiple samples to reliably detect model uncertainty.",
+  "Leverage internal hidden states from open-weight models to predict hallucinations before generating full text."
+ ],
+ "tags": [
+  "entropy",
+  "hallucinations",
+  "llm",
+  "machine learning",
+  "nlp",
+  "open source"
+ ],
+ "technologies": [
+  "Hugging Face"
+ ],
+ "questions": [
+  "How can I detect LLM hallucinations without doubling my inference costs using another model?",
+  "What is semantic entropy and how does it correlate with model accuracy?",
+  "How do I use hidden states from open-weight models to predict response uncertainty?"
+ ],
+ "id": "2026/18-hDRLj5Zg8Jk",
+ "year": 2026,
+ "title": "Beyond LLM-as-a-Judge: Math-Based Response Evaluation",
+ "speaker": "Elad Laor",
+ "youtube": "https://www.youtube.com/watch?v=hDRLj5Zg8Jk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00218
+}

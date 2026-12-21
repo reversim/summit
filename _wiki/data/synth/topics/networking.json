@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community views networking and web protocols as foundational layers that directly impact application scale, security, and user experience. Across multiple talks, engineers emphasize that understanding network primitives—ranging from browser caching and HTTP/2 multiplexing to low-level packet tracing and zero-trust architectures—is vital for building reliable, responsive distributed systems.",
- "evolution": "In 2013 and 2015, talks focused on foundational web optimization and scaling challenges, such as mobile radio battery efficiency, HTTP/2 adoption, and server-side caching vs. browser caching. By 2016 to 2021, the focus shifted toward advanced kernel-level observability via eBPF, zero-trust security for untrusted and IoT edge environments, and WebRTC streaming. In 2024 and 2025, discussions evolved to handle extreme traffic surges via automated load shedding and explored the emerging fragmented web driven by AI agents and protocols like MCP.",
+ "overview": "The Reversim community explored networking and web protocols from multiple perspectives, focusing heavily on performance, browser caching, and efficiency. Key lessons highlighted the importance of leveraging browser caching and content delivery networks correctly, transitioning away from architectural workarounds like server-side caching layers, and adopting modern standards such as HTTP/2 and eBPF for advanced tracing and packet filtering.",
+ "evolution": "In 2013, discussions centered around browser caching, mobile network radio efficiency, and early Node.js networking. By 2015, the focus shifted toward HTTP/2, custom proxy development, and load testing tools. Between 2016 and 2021, topics expanded into Linux tracing with eBPF, web chunk streaming optimization, privacy tracking mechanisms, and Zero Trust security models for edge devices. By 2024 and 2025, talks addressed handling extreme traffic spikes via latency-based throttling and advancing kernel programming with eBPF.",
  "themes": [
   {
-   "name": "Web Performance and Caching",
-   "description": "Techniques for accelerating web applications through efficient browser caching, content delivery networks, HTTP/2, and progressive HTML chunk streaming.",
+   "name": "Caching and Performance Optimization",
+   "description": "Explores best practices for maximizing web performance through effective browser caching, CDNs, and progressive HTML chunk streaming.",
    "talks": [
     "2013/02-b-Lt5SI72cM",
     "2015/09-fJ0C4zN5uOQ",
@@ -12,61 +12,48 @@
    ]
   },
   {
-   "name": "Network Proxies and Testing Tools",
-   "description": "Building and using lightweight proxies, load-testing tools, and performance monitors to simulate network latency, inspect traffic, and diagnose application issues.",
+   "name": "Network Protocols and Infrastructure",
+   "description": "Focuses on building custom HTTP proxies, managing high-concurrency tools, and utilizing modern standards and kernel technologies.",
    "talks": [
     "2014/18-UEcs_Ih3qlI",
     "2015/15-QJ7NBPU-RuA",
-    "2021/54-abyNOiFsKro"
-   ]
-  },
-  {
-   "name": "Security and Zero Trust at the Edge",
-   "description": "Securing resource-constrained IoT and edge environments using Zero Trust principles, dynamic short-lived certificates, and robust network segmentation.",
-   "talks": [
-    "2021/28-ItmGvSG3juc",
-    "2022/33-YSC6mVUx25w",
-    "2024/44-b2w26PUy3HA"
-   ]
-  },
-  {
-   "name": "Kernel Tracing and Infrastructure Observability",
-   "description": "Leveraging advanced Linux technologies like eBPF for high-performance event tracing, packet filtering, and deep server insights without recompiling code.",
-   "talks": [
     "2016/06-2_ueSCacllY",
     "2025/06-3szsVuuMrFw"
    ]
   },
   {
-   "name": "Resilience and Real-Time Communication",
-   "description": "Architecting systems to handle high concurrency, WebRTC streaming, and extreme traffic spikes through automated throttling and graceful degradation.",
+   "name": "Security and Privacy",
+   "description": "Examines internet censorship, tracking bypass techniques, mobile app traffic inspection, and Zero Trust architectures for edge devices.",
    "talks": [
-    "2013/19-hVyHwU1gfjg",
-    "2021/03-ym_U2Nm6qXM",
+    "2019/08-DQw64BdyOAQ",
+    "2021/28-ItmGvSG3juc",
+    "2021/29-98u9t2CC-UQ",
+    "2021/54-abyNOiFsKro",
+    "2022/33-YSC6mVUx25w"
+   ]
+  },
+  {
+   "name": "Resilience and Traffic Management",
+   "description": "Covers strategies for handling extreme traffic loads, managing mobile battery efficiency during radio communication, and implementing automated throttling.",
+   "talks": [
+    "2013/16-EHgtBq2zz4Q",
+    "2015/20-IPPoyxSwgC4",
     "2024/24-teloyUxPAyc"
    ]
   }
  ],
- "contrasts": [
-  {
-   "description": "Some talks advocate for client-side caching and browser controls as primary optimization layers, while others emphasize managing server-side proxies and batching pipelines to protect downstream databases.",
-   "talks": [
-    "2013/02-b-Lt5SI72cM",
-    "2015/20-IPPoyxSwgC4"
-   ]
-  }
- ],
+ "contrasts": [],
  "start_here": [
   "2013/02-b-Lt5SI72cM",
   "2015/09-fJ0C4zN5uOQ",
-  "2025/06-3szsVuuMrFw"
+  "2021/28-ItmGvSG3juc"
  ],
  "related": [
   "infrastructure",
-  "cloud",
   "performance",
-  "security",
-  "distributed-systems"
+  "devops",
+  "cloud",
+  "security"
  ],
- "n_talks": 30
+ "n_talks": 32
 }

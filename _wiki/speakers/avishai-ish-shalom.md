@@ -1,11 +1,12 @@
 # Avishai Ish-Shalom
 
-5 talks at Reversim Summit.
+6 talks at Reversim Summit.
 
-Topics: [Scalability](/wiki/topics/scalability.md), [Architecture](/wiki/topics/architecture.md), [DevOps](/wiki/topics/devops.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Debugging](/wiki/topics/debugging.md), [Performance](/wiki/topics/performance.md)
+Topics: [Scalability](/wiki/topics/scalability.md), [Architecture](/wiki/topics/architecture.md), [DevOps](/wiki/topics/devops.md), [Cloud Computing](/wiki/topics/cloud.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Debugging](/wiki/topics/debugging.md)
 
 ## Talks
 
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) (2026)
 - [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) (2024)
 - [The Reboot, Reloaded](/wiki/talks/2021/02-dEjeS2avtis.md) (2021)
 - [You don’t have a production environment](/wiki/talks/2019/67-FEMf2prhZ-4.md) (2019)

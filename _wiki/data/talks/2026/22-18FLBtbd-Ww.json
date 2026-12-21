@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker shares a cautionary tale about releasing a first LLM-based product to production, resulting in an unexpected and massive monthly bill. By implementing a series of strategic fixes, including caching, prompt optimization, distilling a smaller model, and filtering unnecessary data, the team managed to slash costs by a factor of 400. To prevent future financial surprises, the speaker outlines a new development playbook that incorporates cost monitoring directly tied to product margins and multipliers. Ultimately, developers are encouraged to treat AI cost awareness as a core dimension of system design alongside latency and accuracy.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker introduces a medical data processing pipeline that uses LLMs to extract findings from patient documents and assign medical codes."
+  },
+  {
+   "sec": 72,
+   "point": "The initial production release resulted in a shocking 40,000 dollar monthly bill driven by a seemingly cheap LLM running in high multipliers."
+  },
+  {
+   "sec": 128,
+   "point": "Through caching repetitive findings, eliminating wasted tokens like null fields, training a smaller custom model, and filtering documents, costs dropped by a factor of 400."
+  },
+  {
+   "sec": 188,
+   "point": "Standard performance metrics like accuracy and latency are no longer sufficient, requiring teams to treat LLM cost as a brand new optimization dimension."
+  },
+  {
+   "sec": 245,
+   "point": "Cost metrics must be tied to the specific product pricing model and business profit margins rather than just looking at raw per-document prices."
+  },
+  {
+   "sec": 300,
+   "point": "The speaker concludes with a new playbook for cost-aware AI development, advising teams to monitor expenses from day one and anticipate volume multipliers."
+  }
+ ],
+ "takeaways": [
+  "Implement caching mechanisms early to handle repetitive LLM queries and significantly lower operational costs.",
+  "Carefully inspect LLM outputs for wasted tokens, such as redundant null statements, and prompt the model to omit them.",
+  "Tie AI cost metrics directly to product profit margins and business pricing models to evaluate true economic feasibility.",
+  "Anticipate volume multipliers by forecasting how peak usage days will impact total absolute cloud expenses."
+ ],
+ "tags": [
+  "ai cost optimization",
+  "caching",
+  "finops",
+  "llm in production",
+  "model distillation",
+  "prompt engineering"
+ ],
+ "technologies": [
+  "LLM",
+  "JSON"
+ ],
+ "questions": [
+  "How can we effectively control and reduce unexpected LLM token generation costs in production?",
+  "What is the best way to tie AI inference expenses to product business margins and pricing models?",
+  "When should a team consider training a smaller custom language model instead of relying on expensive third-party LLMs?"
+ ],
+ "id": "2026/22-18FLBtbd-Ww",
+ "year": 2026,
+ "title": "Optimization in 3D: Cost Aware AI Development",
+ "speaker": "Mica Rubinson",
+ "youtube": "https://www.youtube.com/watch?v=18FLBtbd-Ww",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00236
+}

@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker shares insights from building multiple side projects while maintaining a full-time engineering job. The main argument is that while side projects rarely make millions, they provide immense value through skill acquisition, problem-solving, and practical AI delegation. The audience learns how to scope projects effectively, ship rapidly, handle user acquisition realistically, and automate maintenance.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 189,
+   "point": "The talk focuses on small side projects done in spare time rather than full-blown startups."
+  },
+  {
+   "sec": 425,
+   "point": "Developers should use a separate personal computer and scalable cloud services to avoid risks."
+  },
+  {
+   "sec": 540,
+   "point": "AI tools need strict constraints and real context from the creator to build useful solutions."
+  },
+  {
+   "sec": 940,
+   "point": "Projects should be built and shipped rapidly under the assumption they might fail."
+  },
+  {
+   "sec": 1175,
+   "point": "User acquisition is extremely difficult and requires targeting specific niches rather than generic marketing."
+  },
+  {
+   "sec": 1422,
+   "point": "Maintenance must be minimized through internal tools and automation to fit a busy schedule."
+  },
+  {
+   "sec": 1642,
+   "point": "The true ROI of side projects is not instant wealth, but the skills and practical knowledge gained."
+  }
+ ],
+ "takeaways": [
+  "Solve your own personal pain points with your side projects instead of chasing generic ideas.",
+  "Ship MVPs as fast as possible because most projects will not gain traction.",
+  "Act as a manager delegating tasks to AI rather than trying to do everything manually.",
+  "Leverage existing communities or unique data advantages for organic user acquisition."
+ ],
+ "tags": [
+  "ai coding",
+  "career growth",
+  "mvp",
+  "productivity",
+  "side projects",
+  "software engineering",
+  "startup"
+ ],
+ "technologies": [
+  "Claude",
+  "ChatGPT",
+  "Stripe",
+  "Cloudflare",
+  "WhatsApp",
+  "Python"
+ ],
+ "questions": [
+  "How can I effectively build side projects while working a full-time job and raising a family?",
+  "What is the best way to utilize AI coding assistants without losing architectural control?",
+  "How can a solo developer successfully acquire users for a niche micro-SaaS?"
+ ],
+ "id": "2026/12-6aRyox_kObE",
+ "year": 2026,
+ "title": "I Have a Full-Time Job. My Side Projects Don’t",
+ "speaker": "Shem Magnezi",
+ "youtube": "https://www.youtube.com/watch?v=6aRyox_kObE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00435
+}

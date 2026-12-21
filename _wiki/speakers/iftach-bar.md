@@ -1,11 +1,12 @@
 # Iftach Bar
 
-10 talks at Reversim Summit.
+11 talks at Reversim Summit.
 
-Topics: [Soft Skills](/wiki/topics/soft-skills.md), [Software Engineering](/wiki/topics/software-engineering.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Management](/wiki/topics/engineering-management.md), [AI and LLMs](/wiki/topics/generative-ai.md)
+Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Soft Skills](/wiki/topics/soft-skills.md), [Career Growth](/wiki/topics/career-growth.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Engineering Management](/wiki/topics/engineering-management.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## Talks
 
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) (2026)
 - [קידוד לפי תחושה](/wiki/talks/2025/18-RoRjItepmSo.md) (2025)
 - [LLMs - how do they really work? / אני רק מודל שפה](/wiki/talks/2024/56-km3lh7VCpAA.md) (2024)
 - [Lets Talk About Multipliers](/wiki/talks/2021/17-81UAsPwhdO4.md) (2021)

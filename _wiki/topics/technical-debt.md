@@ -2,29 +2,29 @@
 
 Refactoring, legacy code migration, system modernization, and code quality maintenance.
 
-41 talks, 2013–2024.
+44 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community frequently addresses the tension between rapid feature delivery and the accumulation of technical debt, emphasizing that messy code and architectural decay often stem from time pressure, fear, and lack of code familiarity. Speakers highlight that avoiding premature over-engineering, embracing continuous refactoring, and maintaining rigorous testing are essential for keeping systems sustainable.
+The Reversim community approaches technical debt as a constant companion to software development, driven by factors ranging from psychological fear and time pressure to rapid product scaling and changing business requirements. Across multiple talks, engineers emphasize that accumulating technical debt is often tied to defensive programming anti-patterns, over-engineered abstractions, and mechanical testing practices. The main lessons highlight the importance of continuous refactoring, systematic code reviews, empathetic legacy code management, and the courage to remove dead code, deprecate unneeded features, or execute incremental rewrites rather than falling into the trap of full system overhauls.
 
 ## Start here
 
-- [Refactoring of Legacy Code](/wiki/talks/2015/48-pN40_0waGVw.md) — Avi Etzioni (2015)
+- [Defensive Programming](/wiki/talks/2013/08-NcXEBc3dX5A.md) — Lior Sion (2013)
 - [Going Full Rewrite - The Incremental Way](/wiki/talks/2018/36-TK_u496ZE4Q.md) — Alex Badyan (2018)
 - [This Place is a Mess, Rewrite Everything!](/wiki/talks/2022/38-X3dGfpK8Ey4.md) — Josef Goldstein (2022)
 
 ## How it changed over the years
 
-Over the years, talks on technical debt have shifted from low-level code mechanics and testing practices in earlier years (2013-2016) toward broader architectural strategies, refactoring patterns, and organizational debt management in later years (2017-2024).
+Over the years, the discussions on technical debt shifted from tactical, low-level refactoring and testing techniques to broader architectural and cultural considerations. Early talks in 2013 and 2014 focused heavily on defensive programming, unit testing, and integrating code reviews. By 2016 through 2018, the conversation expanded into architectural debt, dealing with legacy monoliths, migrating to microservices, and rewriting systems incrementally. In later years, particularly by 2026, the focus evolved to address modern engineering challenges such as AI-generated code, comprehension debt, and evaluating whether long-standing engineering best practices and maxims still apply.
 
 ## Themes
 
-### Legacy Code Refactoring
+### Legacy Code & System Rewrites
 
-Strategies and step-by-step methodologies for safely untangling, refactoring, and modernizing legacy codebases.
+Strategies for approaching messy legacy codebases, avoiding the knee-jerk reaction of total rewrites, and executing safe incremental migrations.
 
 - [Defensive Programming](/wiki/talks/2013/08-NcXEBc3dX5A.md) — Lior Sion (2013)
 - [Refactoring of Legacy Code](/wiki/talks/2015/48-pN40_0waGVw.md) — Avi Etzioni (2015)
@@ -32,31 +32,50 @@ Strategies and step-by-step methodologies for safely untangling, refactoring, an
 - [Going Full Rewrite - The Incremental Way](/wiki/talks/2018/36-TK_u496ZE4Q.md) — Alex Badyan (2018)
 - [This Place is a Mess, Rewrite Everything!](/wiki/talks/2022/38-X3dGfpK8Ey4.md) — Josef Goldstein (2022)
 
-### Code Quality and Design Principles
+### Code Quality & Refactoring Practices
 
-Applying design principles, component architecture, and refactoring tools to prevent technical debt and maintain clean code.
+Techniques for maintaining clean code, eliminating bloat, managing abstractions, and avoiding over-engineering or clever code.
 
 - [Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md) — Lior Bar-On (2016)
-- [When S.O.L.I.D met front-end components](/wiki/talks/2018/11-OlYURxvOReI.md) — Shiri Haim (2018)
-- [Master the Art of the AST (and Take Control of Your JS!)](/wiki/talks/2018/18-4TeRRxxAhUI.md) — Yonatan Mevorach (2018)
-- [Refactoring React code with Glean](/wiki/talks/2019/31-4hhRDiWVOg0.md) — Boris Litvinsky (2019)
-- [You (probably) Don't Need Global State Management](/wiki/talks/2022/07-48nIJc1ek8o.md) — Shai Yalin (2022)
-- [Losing your Components' Head](/wiki/talks/2024/19-V2W_D2s_0bw.md) — Gil Fink (2024)
+- [Less is more: how we cut off 30% of our code that did nothing without trying to](/wiki/talks/2018/59-Tolv2Za-MyY.md) — Gilad Ben Yossef (2018)
+- [From Clever code to Better code](/wiki/talks/2019/22-IHmgcO4Gaw0.md) — Dror Helper (2019)
+- [יוני ויפתח - ככה לא כותבים קוד](/wiki/talks/2022/46-OjA5sxDzz0Y.md) (2022)
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz (2026)
 
-### Testing and Static Analysis
+### Testing & Code Review Safeguards
 
-Utilizing unit tests, static code analysis, and model-based testing to catch defects and enable confident refactoring.
+Using code reviews, unit testing, and static analysis as automated and human feedback loops to prevent technical debt accumulation.
 
+- [Code Review - Just Do It!](/wiki/talks/2014/47-z8dYrdD2uB0.md) — Avi Etzioni (2014)
 - [Proper Unit Tests](/wiki/talks/2014/54-kl0BOJ8xu3U.md) — Omer Lachish-Rauchwerger (2014)
 - [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman (2016)
-- [Three Flavors of Pokémon - Framework Agnostic UI Testing](/wiki/talks/2024/20-ZPDgqJKocvs.md) — Shelly Goldblit (2024)
+- [The Code Review of Many Faces\ Arya Stark Method for Reviewing a Code](/wiki/talks/2021/18-jS6FxOteQdI.md) — Danielle Shaul (2021)
 - [Model-Based Testing Considered Useful](/wiki/talks/2024/42-WWbdSvEr-Tg.md) — Michael Bar Sinai (2024)
+
+### Product Complexity & Feature Deprecation
+
+Managing debt not just in code, but through removing unneeded features, reducing product complexity, and aligning with business goals.
+
+- [Feature, we need to talk](/wiki/talks/2018/53-BYLI4nYvWWY.md) — Gil Vind (2018)
+- [Scale Up the Architecture - Divergence vs. Convergence](/wiki/talks/2021/16-OdcOH78KLaM.md) — Roni Cohen (2021)
+- [Losing your Components' Head](/wiki/talks/2024/19-V2W_D2s_0bw.md) — Gil Fink (2024)
+- [It’s time to pay off your management debt](/wiki/talks/2024/22-f2amtjZYDaQ.md) — Daniel Korn (2024)
+
+## Different views
+
+- While some talks advocate for breaking down systems into microservices or separate stacks to manage scaling and technical debt, others warn that microservices are often an organizational solution and suggest that starting with a monolith or converging stacks is frequently a better approach. [2016: MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) [2017: Slaying the dragon - How to re-write a monolith into micro services and stay alive](/wiki/talks/2017/10-k16gXpiQNjc.md) [2021: Scale Up the Architecture - Divergence vs. Convergence](/wiki/talks/2021/16-OdcOH78KLaM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md)
 
 ## Related topics
 
-[Software Engineering](/wiki/topics/software-engineering.md), [Architecture](/wiki/topics/architecture.md), [Agile](/wiki/topics/agile.md), [Testing](/wiki/topics/testing.md), [Developer Experience](/wiki/topics/developer-experience.md)
+[Architecture](/wiki/topics/architecture.md), [Microservices](/wiki/topics/microservices.md), [Software Engineering](/wiki/topics/software-engineering.md), [Agile](/wiki/topics/agile.md), [Testing](/wiki/topics/testing.md)
 
 ## All talks
+
+### 2026
+
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz
+- [A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) — Amit Zur
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
 
 ### 2024
 

@@ -15,8 +15,10 @@ This archive serves as a gateway to past summits, featuring video playlists, pho
 
 # [Reversim Summit 2026](http://summit2026.reversim.com/)
 * [Website](http://summit2026.reversim.com/)
+* [Photos](https://photos.google.com/share/AF1QipPSHiVNBnZeTQ2aAIjyMfsegh0UEpDPFBDhORgz_GiSJ9pZjjrrJFrtil8CAHIcNw?key=aXVVa2h1Zk91Sm45RzFnN2ZNRkVjY0JWQVpLVmNn)
+* [More »](/2026)
 
-Reversim Summit 2026 took place on Nov 30 and Dec 1, 2026.
+<iframe width="300" height="200" src="https://www.youtube.com/embed/videoseries?list=PLVngI9hMjyTM" title="Reversim Summit 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 # [Reversim Summit 2025](http://summit2025.reversim.com/)

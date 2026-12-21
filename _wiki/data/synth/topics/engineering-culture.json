@@ -1,10 +1,20 @@
 {
- "overview": "The Reversim community has extensively explored engineering culture, emphasizing that collaboration, transparency, and psychological safety are just as critical to software success as writing code. A recurring lesson is that traditional hierarchical silos between developers, QA, product managers, and operations create friction and slow down delivery, making shared ownership, flat structures, and continuous deployment vital. Across various organizational scales, speakers stress that building strong teams requires treating colleagues as autonomous adults, fostering mutual trust, and nurturing communities rather than relying solely on top-down mandates.",
- "evolution": "Discussions on engineering culture have evolved from early 2013 and 2014 talks focusing on radical organizational models—such as fully distributed companies, eliminating dedicated QA, and adopting agile squad structures—to more refined considerations in the 2020s around personal well-being, burnout, cognitive biases during crises, and remote site integration. While early years concentrated on scaling R&D departments and adopting DevOps practices, later talks in 2021 through 2025 increasingly examined the psychological dimensions of leadership, habits, and the human side of team collaboration.",
+ "overview": "The Reversim community has extensively explored engineering culture as a foundational pillar for organizational success, software quality, and developer happiness. Across the years, discussions have emphasized that strong engineering culture relies on mutual trust, psychological safety, transparent communication, and shared ownership rather than rigid hierarchies and bureaucratic processes. A recurring lesson is that technical excellence and operational resilience cannot be sustained without a healthy team environment that balances autonomy with accountability.",
+ "evolution": "Discussions on engineering culture have evolved from early foundational themes in 2013 regarding distributed teams and developer-driven quality toward advanced organizational structures like Spotify-inspired squad-and-guild models and microservice ownership. In recent years, talks have increasingly incorporated human-centric concerns such as burnout, mental mindfulness, diversity, imposter syndrome, and coping with the psychological impacts of remote work and rapid scaling, extending all the way to how teams collaborate with AI agents in 2026.",
  "themes": [
   {
-   "name": "Distributed Work and Remote Dynamics",
-   "description": "Explores how companies operate without physical offices or manage remote engineering sites using asynchronous communication, extreme transparency, and strong internal culture.",
+   "name": "Team Culture & Psychological Safety",
+   "description": "Focuses on building trust, preventing burnout, encouraging mindfulness, and maintaining psychological safety during high-stress production incidents.",
+   "talks": [
+    "2016/36-bjDprrTnnLg",
+    "2021/31-WIOZDQY71AY",
+    "2022/18-jKJeA7eqavM",
+    "2022/41-CKQ5hIUVano"
+   ]
+  },
+  {
+   "name": "Distributed Teams & Remote Dynamics",
+   "description": "Explores how fully distributed organizations and remote engineering sites maintain collaboration, asynchronous communication, and social culture without physical offices.",
    "talks": [
     "2013/07-rH7foZ2WiwY",
     "2014/37-thdowZQuwV8",
@@ -12,8 +22,16 @@
    ]
   },
   {
-   "name": "Team Structure, Ownership, and Scaling",
-   "description": "Examines organizational design models like Spotify's squad-and-guild framework, developer-centric operations, and breaking down traditional silos between departments.",
+   "name": "Cross-Functional Collaboration",
+   "description": "Examines the friction and collaboration dynamics between developers, product managers, frontend teams, HR professionals, and infrastructure groups.",
+   "talks": [
+    "2014/38-UtQS2vsFClM",
+    "2017/07-AgExa5dpjLg"
+   ]
+  },
+  {
+   "name": "Scaling R&D & Organizational Structure",
+   "description": "Investigates how growing startups and enterprises structure their R&D departments using squad-and-guild models, autonomous pods, and impact velocity.",
    "talks": [
     "2014/11-XCI_-PRJIM4",
     "2015/22-sHOPesMeAiU",
@@ -21,40 +39,19 @@
    ]
   },
   {
-   "name": "Psychological Safety and Incident Response",
-   "description": "Focuses on how teams handle stress, production outages, cognitive biases, and blameless post-mortems to turn failures into learning opportunities.",
+   "name": "Hiring & Interview Dynamics",
+   "description": "Critiques traditional technical interviews and outlines creative, culture-focused hiring processes that evaluate teamwork and alignment.",
    "talks": [
-    "2021/26-mrYfZVsjXFs",
-    "2021/31-WIOZDQY71AY",
-    "2022/40-pb-8jChZAsE",
-    "2022/41-CKQ5hIUVano"
-   ]
-  },
-  {
-   "name": "Leadership, Management, and Culture",
-   "description": "Addresses the transition into management, leading without authority, preventing burnout, and fostering engagement through small habits and human empathy.",
-   "talks": [
-    "2016/31-35NTHa8ocCE",
-    "2017/53-ddN-t4j0LNU",
-    "2022/16-FVnYCE_uGmM",
-    "2025/32-sBc13ajeW-A"
-   ]
-  },
-  {
-   "name": "Cross-Functional Collaboration",
-   "description": "Analyzes the friction and communication gaps between developers, product managers, frontend teams, and HR professionals, advocating for empathy and early alignment.",
-   "talks": [
-    "2014/38-UtQS2vsFClM",
-    "2017/07-AgExa5dpjLg",
-    "2022/47-dOr4LxmWAtI",
-    "2024/28-1p8K3aqZJhA",
-    "2025/05-5_bzC_WwEV8"
+    "2017/14-lUubm2B4VIU",
+    "2018/47-SXe4Ryf3SFo",
+    "2019/40-xMk4V2pvWVQ",
+    "2019/42-aydH3Rr4GSs"
    ]
   }
  ],
  "contrasts": [
   {
-   "description": "Some speakers argue for eliminating dedicated QA organizations and placing full responsibility for quality entirely on developers, while other talks explore the evolving specialized service role of QA domain owners in continuous deployment environments.",
+   "description": "Some speakers argue for eliminating dedicated QA organizations and placing full quality ownership directly on developers, while others emphasize evolving QA roles into internal service providers offering risk analysis and domain expertise.",
    "talks": [
     "2013/14-1l4bKhoPnjs",
     "2014/53-lcyCX2Hzdnk"
@@ -63,8 +60,8 @@
  ],
  "start_here": [
   "2014/43-pfru6Oflx5I",
-  "2019/29-T-rhGKhiDb4",
-  "2022/16-FVnYCE_uGmM"
+  "2016/45-KnNA66H8Rnc",
+  "2021/31-WIOZDQY71AY"
  ],
  "related": [
   "engineering-management",
@@ -72,5 +69,5 @@
   "agile",
   "developer-experience"
  ],
- "n_talks": 99
+ "n_talks": 104
 }

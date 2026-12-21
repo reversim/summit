@@ -1,69 +1,79 @@
 {
- "overview": "The Reversim community approaches microservices and distributed systems as powerful tools for organizational scaling, developer autonomy, and continuous deployment, but warns that they are not a silver bullet. While breaking down bloated monolithic applications into independent services improves deployment velocity and minimizes inter-team synchronization costs, distributed systems introduce severe complexities such as network latency, data consistency challenges, and unexpected infrastructure costs. Success with microservices relies heavily on strong domain boundaries, robust automated testing, asynchronous event-driven communication, and a culture of trust and developer ownership.",
- "evolution": "Talks on microservices evolved from early 2014 and 2015 discussions on breaking down monoliths using messaging queues and adopting cloud-native databases and Kafka, to 2016-2019 reflections on service boundaries, frontend micro-apps, and distributed systems physics. By 2020-2025, the community expanded its focus toward advanced patterns like distributed tracing and event sourcing, while increasingly critiquing the hidden infrastructure and financial costs associated with extreme service distribution.",
+ "overview": "The Reversim community explored the promises and pitfalls of microservices, distributed systems, and decoupled architectures across multiple years. While microservices and event-driven patterns help scale organizations by reducing scope, isolating domain boundaries, and minimizing inter-team dependencies, they are not a silver bullet. Speakers frequently emphasized that distributed systems introduce hidden operational, infrastructure, and financial costs—such as cross-AZ network traffic, distributed tracing complexity, message ordering issues, and eventual consistency challenges. Successfully building and maintaining these architectures relies on strong automation, test pyramids, clear business motivations rather than mere hype, and treating internal infrastructure as a product with a focus on developer experience.",
+ "evolution": "Talks on microservices and distributed systems evolved from early 2013-2015 discussions on breaking down monoliths using basic messaging queues, custom RPCs, and event-driven backbones (like Kafka and Clojure) toward mature organizational patterns by 2018-2022, which addressed multi-tenant testing environments, distributed tracing, event-driven scaling across thousands of services, and platform engineering. By 2024-2025, the conversation expanded into cost-aware architecture, evaluating hidden cloud infrastructure expenses, and leveraging generative UI and AI agents to orchestrate micro-frontend widgets.",
  "themes": [
   {
-   "name": "Breaking Down Monoliths",
-   "description": "Strategies and architectural patterns for migrating legacy monolithic applications into decoupled microservices or modular architectures without disrupting business operations.",
+   "name": "Decomposing Monoliths and Microservices Architecture",
+   "description": "Strategies and case studies on breaking down bloated legacy monoliths into manageable microservices or event-driven components.",
    "talks": [
     "2014/12-VPaKFBQxIBI",
-    "2015/23-AKuCYI7pKt0",
-    "2017/10-k16gXpiQNjc",
-    "2018/36-TK_u496ZE4Q"
-   ]
-  },
-  {
-   "name": "Event-Driven Architecture and Messaging",
-   "description": "Using asynchronous communication, message queues, and streaming platforms like Kafka to decouple services and handle high-scale data flows.",
-   "talks": [
     "2015/16-fLLxGJNb8bY",
-    "2020/16-xcI06LHG1k4",
-    "2021/11-VLojgjqSNnE",
-    "2022/21-MqRL2vwRlJg"
-   ]
-  },
-  {
-   "name": "API Design and Integration",
-   "description": "Designing robust, developer-friendly APIs and integration layers while managing cross-cutting concerns, versioning, and alternative protocols.",
-   "talks": [
-    "2015/42-LBL1Zlnovk8",
-    "2018/17-4a8CM1vzjIs",
-    "2019/23-vnwovI3C3V8",
-    "2021/55-p9QDGERkyyo"
-   ]
-  },
-  {
-   "name": "Operational Complexities and Observability",
-   "description": "Addressing the challenges of distributed systems, such as debugging, telemetry, testing environments, and hidden infrastructure costs.",
-   "talks": [
-    "2016/19-R9CfZlbkd2g",
-    "2019/45-GXx2Fl2AtzA",
-    "2021/25-tLc0OGrNRbI",
+    "2015/23-AKuCYI7pKt0",
+    "2016/21-Rc1K1CXjb7s",
+    "2017/10-k16gXpiQNjc",
+    "2018/36-TK_u496ZE4Q",
+    "2020/04-3DzAqfUcp-4",
     "2025/54-n53OrKRjHUI"
    ]
-  }
- ],
- "contrasts": [
+  },
   {
-   "description": "Some speakers emphasize building custom internal RPC frameworks and tooling for microservice communication, while others advocate for standardizing on event-driven streaming platforms or REST alternatives.",
+   "name": "Event-Driven Systems and Data Consistency",
+   "description": "Utilizing event streaming platforms, event sourcing, and CQRS patterns to manage data flow and consistency across distributed boundaries.",
    "talks": [
     "2015/16-fLLxGJNb8bY",
+    "2017/57-AvRnY9pDmSw",
+    "2020/16-xcI06LHG1k4",
+    "2022/21-MqRL2vwRlJg",
+    "2024/04-2SLUiD4Xc1E"
+   ]
+  },
+  {
+   "name": "API Design and Developer Experience",
+   "description": "Designing robust, versioned, and developer-friendly public or internal APIs, RPC frameworks, and platforms that minimize friction.",
+   "talks": [
+    "2015/42-LBL1Zlnovk8",
+    "2017/07-AgExa5dpjLg",
+    "2018/17-4a8CM1vzjIs",
     "2019/23-vnwovI3C3V8",
-    "2022/21-MqRL2vwRlJg"
+    "2021/53-NyKBy1suyWo",
+    "2022/10-QTg8ZBXNri8"
+   ]
+  },
+  {
+   "name": "Frontend Decoupling and Micro Frontends",
+   "description": "Applying microservices principles to client-side architectures, managing shared states, and separating frontend concerns.",
+   "talks": [
+    "2016/30-XtHCs2odiec",
+    "2018/13-wRiIXm-Z2ck",
+    "2019/06-Q5p2L-gVR04",
+    "2025/39-lfCWbBoN_W8"
+   ]
+  },
+  {
+   "name": "Operational Scaling, Testing, and Tracing",
+   "description": "Addressing the operational realities of distributed systems through automated testing, dynamic environments, and distributed tracing.",
+   "talks": [
+    "2015/45-S6QomjOdAC0",
+    "2016/19-R9CfZlbkd2g",
+    "2017/46-kELjS_che_M",
+    "2019/45-GXx2Fl2AtzA",
+    "2019/67-FEMf2prhZ-4",
+    "2021/25-tLc0OGrNRbI"
    ]
   }
  ],
+ "contrasts": [],
  "start_here": [
   "2014/12-VPaKFBQxIBI",
-  "2019/19-cR0d0hIpkxI",
+  "2016/21-Rc1K1CXjb7s",
   "2020/04-3DzAqfUcp-4"
  ],
  "related": [
   "architecture",
   "distributed-systems",
   "scalability",
-  "devops",
-  "infrastructure"
+  "cloud",
+  "devops"
  ],
- "n_talks": 49
+ "n_talks": 50
 }

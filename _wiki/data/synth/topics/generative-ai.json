@@ -1,79 +1,87 @@
 {
- "overview": "The Reversim community has extensively explored the rise of generative AI, large language models, prompt engineering, and autonomous agents across multiple years. Speakers highlight that while modern AI tools drastically accelerate development, build speed, and text processing, getting projects to complete production readiness remains difficult. A recurring lesson is that engineering teams must look beyond the hype, adopting human-centric approaches, strict guardrails, and rigorous evaluation methodologies to make AI systems reliable and cost-effective.",
- "evolution": "Discussions on generative AI evolved from early natural language processing challenges and basic chatbots in 2015 and 2016 toward massive language models, diffusion models, and code generation assistants by 2024 and 2025. While early years focused on natural language understanding and search integration, recent years emphasize prompt engineering, agentic workflows, multimodal security, and architectural patterns like the Model Context Protocol.",
+ "overview": "The Reversim community's exploration of AI and LLMs spans a decade of dramatic transformation, shifting from early theoretical discussions about artificial intelligence limitations to hands-on engineering with large language models, agents, and multimodal systems. Early talks focused on probabilistic models, pattern matching, and the lack of common sense in machine learning. As technology advanced toward generative AI and transformer architectures, discussions evolved into practical strategies for prompt engineering, model compression, fine-tuning open-source models, and building production-grade agentic architectures.",
+ "evolution": "Between 2015 and 2017, talks centered on foundational machine learning, basic natural language processing for chatbots, and swarm intelligence. By 2019 and 2020, discussions progressed to entity embeddings, model interpretability, and auxiliary tuning to reduce training costs. From 2022 to 2024, the focus shifted heavily toward generative AI, Stable Diffusion, LLM-based development, and code classification. By 2025 and 2026, the community concentrated on advanced topics including autonomous AI agents, on-device small language models, multi-step evaluation pipelines, cost optimization, prompt security, and the profound impact of AI on software engineering roles and workflows.",
  "themes": [
   {
-   "name": "LLMs and Code Generation",
-   "description": "Explores the use of large language models for source code classification, coding assistants, and the challenges of deploying AI in software engineering.",
+   "name": "LLM Applications and Architecture",
+   "description": "Designing production-ready architectures, tool integrations, and workflows leveraging large language models for tasks like code classification, database querying, and automated assistance.",
    "talks": [
     "2024/05-2duNtWZogRg",
+    "2024/12-LU4nMmgBoCc",
+    "2024/47-kpqYcjoVmoI",
+    "2026/27-Wudy2TOkzmA",
+    "2026/54-C5mHT025Qe0"
+   ]
+  },
+  {
+   "name": "Autonomous Agents and Multi-Step Systems",
+   "description": "Building autonomous AI agents capable of long-running tasks, tool orchestration, on-call management, and conversational participation.",
+   "talks": [
+    "2025/17-Ltf7OH-01kA",
+    "2025/49-JBXFg0QAQuc",
+    "2026/04-A8fnZhykOBg",
+    "2026/36-BXPnRPw_VGs",
+    "2026/51-a9pnOlI9wTI",
+    "2026/53-295ekDqnbmY"
+   ]
+  },
+  {
+   "name": "Evaluation, Testing, and Safety",
+   "description": "Ensuring reliability, security, and accuracy in AI systems through rigorous testing, mathematical evaluation, guardrails, and defense against adversarial attacks.",
+   "talks": [
+    "2025/11-Uf3d6oA2zOk",
+    "2026/10-3QaUe-DHi1M",
+    "2026/18-hDRLj5Zg8Jk",
+    "2026/44-HCpVF6w9BzI"
+   ]
+  },
+  {
+   "name": "Optimization, Cost, and Performance",
+   "description": "Techniques for compressing models, optimizing token consumption, implementing caching, and scaling AI workloads efficiently.",
+   "talks": [
+    "2021/32-SdSqQMwgw_4",
+    "2025/09-BgJsdS9bLTg",
+    "2026/07-ClYXL_LYAGg",
+    "2026/22-18FLBtbd-Ww",
+    "2026/26-bRCVyTvp-Sw",
+    "2026/55-Tgy_gIi0oRA"
+   ]
+  },
+  {
+   "name": "The Future of Software Engineering and Developer Experience",
+   "description": "Examining how generative AI tools, coding assistants, and agentic workflows change developer productivity, organizational culture, and the profession itself.",
+   "talks": [
     "2024/46-gIUM9tIPArQ",
-    "2025/18-RoRjItepmSo",
     "2025/20-N2kqMbAB0io",
     "2025/30-ZyFmScTLLM0",
-    "2025/36-sjEkLY2djKA",
-    "2025/38-kusesp7q1KY",
-    "2025/40-tS7oXioM1CM",
-    "2025/53-l9Tez1wEkow"
-   ]
-  },
-  {
-   "name": "Chatbots and Conversational Interfaces",
-   "description": "Examines the design, engineering challenges, and user experience of conversational bots replacing traditional applications.",
-   "talks": [
-    "2016/27-gB_1mJ58aDk",
-    "2016/41-hqfJ48KVi-0",
-    "2017/36-whbgMCqrJZ0",
-    "2025/04-B7t_yKNXBNs",
-    "2025/49-JBXFg0QAQuc"
-   ]
-  },
-  {
-   "name": "Optimization, Cost, and Architecture",
-   "description": "Discusses techniques for compressing models, reducing infrastructure and API costs, and designing secure architectures for generative AI applications.",
-   "talks": [
-    "2020/09-1GxdGHinpwk",
-    "2021/32-SdSqQMwgw_4",
-    "2024/12-LU4nMmgBoCc",
-    "2024/38-OB6cih-UDI8",
-    "2025/09-BgJsdS9bLTg",
-    "2025/14-DyS09rcCGls"
-   ]
-  },
-  {
-   "name": "Agents, Retrieval, and Advanced Workflows",
-   "description": "Covers building autonomous agents, upgrading vector search with reranking and query rewriting, and orchestrating multimodal workflows.",
-   "talks": [
-    "2025/16-OhxRa3MI6WY",
-    "2025/17-Ltf7OH-01kA",
-    "2025/26-eKydsQc6UbM",
-    "2025/27-YIHAw85KVTA",
-    "2025/52-hkd0NBNJsDY"
-   ]
-  },
-  {
-   "name": "Security, Trust, and Evaluation",
-   "description": "Focuses on prompt injection, multimodal guardrails, evaluating agent performance, and uncovering model vulnerabilities.",
-   "talks": [
-    "2019/68-TVmfVE3Xc_U",
-    "2025/11-Uf3d6oA2zOk",
-    "2025/27-YIHAw85KVTA",
-    "2025/41-yr1iVeDyEBw",
-    "2025/51-Bk4Z_bthGV0"
+    "2026/08-hx2pk8Ge1hA",
+    "2026/14-FzvKzVNmFkY",
+    "2026/21-Ax3NycVVAQQ",
+    "2026/40-AeKRSmumxD0"
    ]
   }
  ],
- "contrasts": [],
+ "contrasts": [
+  {
+   "description": "Some speakers rely on large external foundation models and cloud APIs for maximum capability, while others advocate for distilling and fine-tuning compact, open-source models to run locally or in resource-constrained environments.",
+   "talks": [
+    "2024/05-2duNtWZogRg",
+    "2025/14-DyS09rcCGls",
+    "2026/02-OXkx8EAKSFc",
+    "2026/29-7YVJ931BAvI"
+   ]
+  }
+ ],
  "start_here": [
   "2024/46-gIUM9tIPArQ",
-  "2025/09-BgJsdS9bLTg",
-  "2025/30-ZyFmScTLLM0"
+  "2025/30-ZyFmScTLLM0",
+  "2026/08-hx2pk8Ge1hA"
  ],
  "related": [
   "machine-learning",
-  "developer-experience",
+  "mlops",
   "software-engineering",
-  "architecture"
+  "developer-experience"
  ],
- "n_talks": 52
+ "n_talks": 89
 }

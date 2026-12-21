@@ -1,0 +1,68 @@
+{
+ "summary": "The talk describes the creation and technical implementation of a massive digital archive preserving survivor testimonies from the October 7 events. The speakers discuss how they built a semantic knowledge graph and digital humanities stack to manage thousands of video interviews in real-time under crisis conditions. They also explain how they integrated a RAG-based AI system to allow users to query the archive while always grounding answers back in the original testimonies. Ultimately, the talk demonstrates how thoughtful data modeling serves not just as a technical foundation, but as an ethical commitment to the witnesses.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "Volunteers started documenting survivor testimonies in hotels in the south just days after October 7, growing into the largest digital archive for these events."
+  },
+  {
+   "sec": 186,
+   "point": "The archive's backbone relies on digital humanities concepts and rigorous metadata collection from the initial interview to public release."
+  },
+  {
+   "sec": 249,
+   "point": "Building an archive while history is actively unfolding creates unique challenges regarding incomplete context, changing locations, and decentralized volunteer work."
+  },
+  {
+   "sec": 473,
+   "point": "The knowledge model places the testimony event at the center, linking people, places, and organizations into a semantic graph rather than just storing flat files."
+  },
+  {
+   "sec": 706,
+   "point": "Distant listening techniques allow researchers to analyze large-scale linguistic patterns across thousands of transcripts, such as the recurring use of the word 'door'."
+  },
+  {
+   "sec": 897,
+   "point": "A RAG-based smart archiving system was launched to let users converse with the testimonies using LLMs while strictly citing timestamped video sources."
+  },
+  {
+   "sec": 1193,
+   "point": "Future technical challenges include improving automated transcription correction, enhancing named entity recognition, and eventually analyzing raw audio and video."
+  }
+ ],
+ "takeaways": [
+  "Treating data modeling as an ethical framework helps maintain data integrity and honor the subjects in sensitive, human-centric projects.",
+  "Combining semantic knowledge graphs with modern RAG architectures enables users to explore large unstructured video archives while preserving context.",
+  "Applying distant listening techniques to text corpora helps uncover hidden thematic patterns across thousands of individual testimonies."
+ ],
+ "tags": [
+  "ai applications",
+  "archives",
+  "data modeling",
+  "digital humanities",
+  "knowledge graphs",
+  "rag",
+  "semantic web"
+ ],
+ "technologies": [
+  "Omeka S",
+  "OHMS",
+  "Python",
+  "LLM"
+ ],
+ "questions": [
+  "How do you design a data model for an archive when historical context is still actively evolving?",
+  "How can you implement a RAG system over video transcripts while ensuring every generated answer directly links back to the original source?",
+  "What is the architectural stack required to scale a volunteer-driven digital humanities project from dozens to thousands of rich media records?"
+ ],
+ "id": "2026/50-hQkOMU49C84",
+ "year": 2026,
+ "title": "Edut 710's Living Archive of the Present",
+ "speaker": "Renana Keydar & Yael Netzer",
+ "youtube": "https://www.youtube.com/watch?v=hQkOMU49C84",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00407
+}

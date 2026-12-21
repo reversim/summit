@@ -2,75 +2,92 @@
 
 AWS, multi-cloud strategies, serverless computing, and cloud cost optimization.
 
-36 talks, 2013–2025.
+42 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-Cloud computing discussions in the Reversim community center around balancing scalability, architecture, and total cost of ownership. Speakers emphasize that while cloud adoption offers elastic resources and managed services, it also introduces hidden expenses like cross-availability-zone data transfers, expensive GPU hardware, and complex multi-region disaster recovery. To manage these systems effectively, teams rely on automation, open object storage, and specialized infrastructure patterns.
+The Reversim community views cloud computing, serverless architectures, and multi-cloud strategies through the lens of balancing velocity, scalability, and financial sustainability. Talks emphasize that while the cloud offers elastic scaling and eliminates physical data center management, it introduces complex hidden costs, security vulnerabilities, and operational overhead. Engineers share lessons on migrating from monoliths to distributed microservices, highlighting the necessity of careful cost management, robust automation, and disaster recovery planning.
 
 ## Start here
 
-- [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
+- [Big data in the cloud](/wiki/talks/2013/10-JyyBuDN6Qn0.md) — Nati Shalom (2013)
 - [Future of Serverless](/wiki/talks/2017/09-GWQbnpFpSJc.md) — Yoav Abrahami (2017)
-- [Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md) — Devora Roth Goldshmidt (2025)
+- [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
 
 ## How it changed over the years
 
-Discussions on cloud computing have matured significantly from early adoption concerns to advanced operational optimization. In 2013 and 2014, talks focused on foundational cloud shifts, containerization, and the economics of big data in the cloud. By 2017 to 2019, the focus expanded to serverless architectures, multi-cloud platforms, and managing data lakes and GPU workloads at scale. Between 2021 and 2025, talks increasingly addressed cloud security, multi-architecture container optimization, infrastructure resilience, and the severe hidden financial costs of microservices.
+Discussions on cloud computing and infrastructure evolved significantly from 2013 to 2026. In 2013 and 2014, talks focused on early cloud adoption, foundational platform-as-a-service scalability, open-source hypervisors, and containerization. By 2017 and 2019, the focus shifted toward serverless architectures, managed data pipelines, and multi-cloud deployments. In the 2024 to 2026 timeframe, the community placed heavy emphasis on multi-architecture container builds, disaster recovery validation, cloud cost optimization, and the financial and operational trade-offs of large-scale microservices and AI agent workloads.
 
 ## Themes
 
-### Cloud Storage and Data Lakes
+### Cloud Architecture & Multi-Cloud
 
-Architectural patterns for storing, versioning, and processing massive datasets efficiently using cloud object storage and open table formats.
+Strategies for structuring distributed systems, migrating between private data centers and public clouds, and utilizing object storage and microservices.
 
+- [Big data in the cloud](/wiki/talks/2013/10-JyyBuDN6Qn0.md) — Nati Shalom (2013)
+- [Scaling with microservices architecture and multi-cloud platforms](/wiki/talks/2015/23-AKuCYI7pKt0.md) — Aviran Mordo (2015)
+- [Cloud Patterns](/wiki/talks/2016/29-fQjshljdEdA.md) — Tamir Dresher (2016)
 - [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
-- [Immutable Rules: Git-like Commits for Data at S3 Scale](/wiki/talks/2021/15-ZeE-JxMZDLk.md) — Ariel Shaqed Scolnicov (2021)
-- [Iceberg Lakehouses: Scaling Data & AI Without Breaking the Bank](/wiki/talks/2025/34-psiqrVjyurM.md) — Guy Gadon (2025)
+- [Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) — Benny Schnaider (2019)
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak (2026)
 
-### Serverless and Data Orchestration
+### Serverless & Managed Data Orchestration
 
-Leveraging fully managed serverless infrastructure and event-driven patterns to run workflows without provisioning virtual machines.
+Building stateless, event-driven backends and automated data workflows that eliminate infrastructure management while addressing execution trade-offs.
 
 - [Future of Serverless](/wiki/talks/2017/09-GWQbnpFpSJc.md) — Yoav Abrahami (2017)
 - [From zero to hero in 30 minutes: Serverless GraphQL/React...](/wiki/talks/2017/50-aBnIeAk5Ua8.md) — Dafna Rosenblum (2017)
 - [Orchestrating Data Workflows Using a Fully Serverless Architecture](/wiki/talks/2019/02-T7x4fC-9H9c.md) — Tomer Levi (2019)
 
-### Cost Optimization and Architectural Economics
+### Cloud Cost Optimization & Economics
 
-Evaluating the hidden financial price tags of distributed microservices, data transfer fees, and infrastructure scaling strategies.
+Managing unexpected financial spikes, evaluating total cost of ownership, and implementing cost-aware development for cloud and AI workloads.
 
-- [Journey to the Realtime Analytics in Extreme Growth](/wiki/talks/2016/26-kuJ--_yWKYM.md) — Yulia Trakhtenberg (2016)
 - [Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) — Michael Feinstein (2018)
 - [Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md) — Devora Roth Goldshmidt (2025)
+- [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld (2026)
+- [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson (2026)
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom (2026)
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen (2026)
 
-### Cloud Resilience and Disaster Recovery
+### Containers, Kubernetes & Infrastructure Automation
 
-Designing high-availability systems, handling hardware unreliability, and building validated disaster recovery plans across regions.
+Unifying deployment pipelines, leveraging Kubernetes operators, and building multi-architecture containers for performance and savings.
+
+- [Open Source in Israel - Celestial](/wiki/talks/2014/17-h02GppHlZQg.md) — Ronen Narkis (2014)
+- [A Hypervisor, a container and a zeroVm were sitting in a restaurant](/wiki/talks/2014/51-DtspTq7yFPk.md) — Dor Laor (2014)
+- [The way to unified CI/CD using Ansible](/wiki/talks/2016/20-AT1M_MDDJKo.md) — Hadar Davidovich (2016)
+- [Tips for Building Multi-Architecture Containers](/wiki/talks/2024/15-QjYo8eJj0tg.md) — Nati Cohen (2024)
+- [Turbocharge your kubernetes cluster with Operators](/wiki/talks/2024/48-kwACp1K_yrQ.md) — Gil Bahat (2024)
+
+### Resilience & Disaster Recovery
+
+Designing production stability patterns, implementing disaster recovery plans, and handling hardware unreliability in cloud environments.
 
 - [Ensuring 100% uptime in the cloud of failing GPUs](/wiki/talks/2019/50-ap5QD9yeqss.md) — Jonatan Bien (2019)
 - [Designing for production: Stability patterns and antipatterns](/wiki/talks/2022/23-zX8kXNW0Vn0.md) — Amir Belgi (2022)
 - [Building Resilience: A Journey of Crafting and Validating Our DR Plan](/wiki/talks/2024/54-wY3GHppd4l0.md) — Yedidya Schwartz (2024)
 
-### Containerization and Multi-Architecture Builds
-
-Optimizing containers, hypervisors, and multi-architecture builds to leverage cost-effective ARM instances and cloud platforms.
-
-- [A Hypervisor, a container and a zeroVm were sitting in a restaurant](/wiki/talks/2014/51-DtspTq7yFPk.md) — Dor Laor (2014)
-- [Tips for Building Multi-Architecture Containers](/wiki/talks/2024/15-QjYo8eJj0tg.md) — Nati Cohen (2024)
-- [Turbocharge your kubernetes cluster with Operators](/wiki/talks/2024/48-kwACp1K_yrQ.md) — Gil Bahat (2024)
-
 ## Different views
 
-- While some talks advocate for breaking applications into distributed microservices across multiple clouds or availability zones for flexibility, others warn that this approach introduces severe hidden costs such as cross-AZ network traffic and complex infrastructure management. [2013: Big data in the cloud](/wiki/talks/2013/10-JyyBuDN6Qn0.md) [2013: HTML5 APIs For Modern Web Apps](/wiki/talks/2013/01-p12xEOD4d5w.md) [2025: Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md)
+- Some speakers argue that public cloud deployments offer superior agility and scalability compared to private setups, while others demonstrate that private data centers can achieve significantly higher hardware utilization efficiency and lower direct compute costs. [2019: Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) [2026: How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md)
 
 ## Related topics
 
-[Architecture](/wiki/topics/architecture.md), [DevOps](/wiki/topics/devops.md), [Scalability](/wiki/topics/scalability.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Infrastructure](/wiki/topics/infrastructure.md)
+[DevOps](/wiki/topics/devops.md), [Infrastructure](/wiki/topics/infrastructure.md), [Scalability](/wiki/topics/scalability.md), [Distributed Systems](/wiki/topics/distributed-systems.md)
 
 ## All talks
+
+### 2026
+
+- [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
+- [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson
+- [The Curious Case of Training a Small but Mighty Agent](/wiki/talks/2026/29-7YVJ931BAvI.md) — Moran Mizrahi & Avinoam Bitton
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen
 
 ### 2025
 

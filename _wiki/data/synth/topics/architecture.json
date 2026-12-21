@@ -1,91 +1,97 @@
 {
- "overview": "The Reversim community views software architecture as a dynamic, context-driven discipline rooted in real-world constraints such as runtime, data flows, build processes, and organizational structures rather than static diagrams. A central theme across talks is that architectural choices involve heavy trade-offs between speed, cost, scalability, and complexity. Whether scaling a web platform from a monolith to modular services, evaluating NoSQL versus relational databases, or adopting microservices and serverless architectures, engineers emphasize that no single pattern or silver bullet fits all use cases. True architectural success requires balancing system resilience against operational overhead, respecting distributed systems physics, and aligning technical design with business goals.",
- "evolution": "Discussions on architecture evolved significantly from 2013 to 2025. In 2013 and 2014, talks focused on scaling early web applications, breaking down monolithic Java architectures, transitioning to service-oriented systems, and exploring early NoSQL solutions or native JSON support in relational databases. By 2016 through 2018, the conversation shifted toward microservices patterns, container orchestration, event-driven architectures, messaging systems like Kafka and NATS, and managing distributed complexity. From 2019 onward, talks matured into critical retrospectives on distributed systems, addressing the hidden financial costs of microservices, managing cloud infrastructure failures, refactoring legacy systems, and integrating generative AI and data mesh paradigms.",
+ "overview": "The Reversim community approaches architecture through a lens of pragmatic engineering, recognizing that software design is driven by real-world constraints, organizational structures, and business context rather than theoretical ideals. A central lesson across many talks is that no single technology, database, or architectural pattern is a silver bullet; systems must be designed to balance trade-offs such as latency, consistency, complexity, and cost. Whether transitioning from monoliths to microservices, scaling data pipelines, or designing resilient caching and queuing layers, engineers emphasize the importance of deep problem definition, simplicity, and respecting the physics of distributed systems.",
+ "evolution": "Over the years, architectural concerns at Reversim evolved from scaling early web monoliths and relational databases in the mid-2010s to adopting microservices, event-driven architectures, and distributed NoSQL databases around 2016-2021. In recent years (2024-2026), talks shifted toward building AI-first infrastructure, managing autonomous AI agents in production, and revisiting traditional architectural assumptions—such as questioning whether microservices or autoscaling are always necessary compared to server-side simplicity and static capacities.",
  "themes": [
   {
-   "name": "Monolith to Distributed Systems",
-   "description": "Strategies and retrospective lessons on breaking down large monolithic applications into microservices, service-oriented systems, or modular architectures while managing distributed complexity.",
+   "name": "Monoliths to Distributed Systems & Microservices",
+   "description": "Exploring the journey of breaking down monolithic applications into modular microservices, handling service boundaries, messaging queues, and the organizational impact of Conway's Law.",
    "talks": [
     "2013/18-C5XRptocF90",
     "2014/12-VPaKFBQxIBI",
-    "2015/23-AKuCYI7pKt0",
+    "2016/16-3tqCXNJg1Nk",
+    "2016/21-Rc1K1CXjb7s",
     "2016/30-XtHCs2odiec",
+    "2017/03-Qa25xSpYGb4",
     "2017/10-k16gXpiQNjc",
+    "2018/36-TK_u496ZE4Q",
+    "2019/19-cR0d0hIpkxI",
     "2019/69-cZnlssdwG4Y",
-    "2020/04-3DzAqfUcp-4",
-    "2025/54-n53OrKRjHUI"
+    "2020/04-3DzAqfUcp-4"
    ]
   },
   {
-   "name": "Data Architecture and Storage",
-   "description": "Evaluating database selection, NoSQL versus relational models, caching layers, streaming data pipelines, and data access patterns under high-scale constraints.",
+   "name": "Data Architecture, Storage, and Caching",
+   "description": "Designing high-performance data access layers, handling complex analytical queries, choosing between SQL and NoSQL, and implementing robust caching strategies to prevent system crashes.",
    "talks": [
     "2013/29-Yo5EKwpGLto",
     "2014/14-WUhM13j2aCk",
-    "2015/26-klVngDBpceU",
-    "2016/26-kuJ--_yWKYM",
+    "2017/06-_EUMawqEfyc",
+    "2017/57-AvRnY9pDmSw",
     "2018/37-iL8GUwvUqqw",
+    "2018/39-Lf4WULRsUQI",
     "2018/46-65yjjYfUPVE",
     "2019/53-_KQCLIwa5qM",
     "2021/13-VIJmFlkUVMU",
     "2022/12-MKnc31NWIOs",
-    "2025/55-_yV5t-lLlmU"
+    "2022/31-4alePSc9DVg"
    ]
   },
   {
-   "name": "Resilience and Production Stability",
-   "description": "Designing robust production systems using stability patterns, graceful degradation, chaos engineering, disaster recovery plans, and proper management of queues, timeouts, and retries.",
+   "name": "Resilience, Performance, and Queues",
+   "description": "Managing concurrency, real-time performance bottlenecks, queue dynamics, timeouts, retries, and disaster recovery plans to build robust production systems.",
    "talks": [
+    "2014/46-haJp9GxLzOE",
     "2015/06-zcqcZ_0d5Lk",
     "2017/41-oYZu2u76otk",
-    "2019/50-ap5QD9yeqss",
-    "2021/02-dEjeS2avtis",
+    "2017/59-NSNmwETCCh0",
+    "2019/04-aejjRzjGYOE",
     "2022/23-zX8kXNW0Vn0",
-    "2022/41-CKQ5hIUVano",
     "2024/36-MVkIplMDDSk",
     "2024/54-wY3GHppd4l0",
     "2025/44-wGf2Y6wkESw"
    ]
   },
   {
-   "name": "Organizational Alignment and Conway's Law",
-   "description": "Examining how organizational structures, communication patterns, and team dynamics directly influence software architecture and system design.",
+   "name": "AI Architecture & Agentic Infrastructure",
+   "description": "Designing robust infrastructure, service graphs, validation layers, and safety guardrails to support generative AI and autonomous agents in production.",
    "talks": [
-    "2014/09-HoiLV_6b_qg",
-    "2016/16-3tqCXNJg1Nk",
-    "2017/03-Qa25xSpYGb4",
-    "2018/55-lsJUQuGngVw",
-    "2019/19-cR0d0hIpkxI",
-    "2022/49-7Yi9uBe-LMg"
+    "2024/12-LU4nMmgBoCc",
+    "2025/19-Lwu_KVuOktU",
+    "2026/05-Iil6igIJ6XE",
+    "2026/27-Wudy2TOkzmA",
+    "2026/34-YH8R9cs1aI0",
+    "2026/51-a9pnOlI9wTI"
    ]
   }
  ],
  "contrasts": [
   {
-   "description": "Some talks advocate for early adoption of specialized distributed databases and cloud-native managed services to achieve rapid scalability, while others warn that these tools introduce extreme operational overhead, complex debugging, and hidden financial costs.",
+   "description": "While some speakers recommend adopting microservices and distributed databases to achieve organizational scale and high availability, others warn against the hidden networking, infrastructure, and operational costs, suggesting that a well-structured monolith or server-side architecture is often simpler and cheaper.",
    "talks": [
-    "2019/53-_KQCLIwa5qM",
-    "2025/54-n53OrKRjHUI"
+    "2013/18-C5XRptocF90",
+    "2016/30-XtHCs2odiec",
+    "2019/19-cR0d0hIpkxI",
+    "2026/06-Nf4cE_Zns3o"
    ]
   },
   {
-   "description": "While several talks recommend breaking down systems into microservices to maximize team autonomy and scalability, others emphasize that modular monoliths or simplified service architectures can achieve similar agility with significantly lower operational complexity.",
+   "description": "Some talks advocate for aggressive application-level caching and distributed data stores to optimize read performance, while others caution that naive caching introduces complex invalidation bugs, thread starvation, and database bottlenecks.",
    "talks": [
-    "2020/04-3DzAqfUcp-4",
-    "2021/35-0q74ehl0AXI"
+    "2013/18-C5XRptocF90",
+    "2017/44-TW3X7i4-QYM",
+    "2022/12-MKnc31NWIOs"
    ]
   }
  ],
  "start_here": [
   "2014/09-HoiLV_6b_qg",
-  "2019/19-cR0d0hIpkxI",
   "2022/49-7Yi9uBe-LMg"
  ],
  "related": [
   "microservices",
   "scalability",
   "distributed-systems",
-  "cloud"
+  "infrastructure"
  ],
- "n_talks": 120
+ "n_talks": 135
 }

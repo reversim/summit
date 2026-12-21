@@ -1,6 +1,6 @@
 # Reversim Summit talk wiki
 
-A wiki of the 629 talks of Reversim Summit 2013–2025, an Israeli software engineering conference.
+A wiki of the 685 talks of Reversim Summit 2013–2026, an Israeli software engineering conference.
 An LLM wrote it from the machine transcripts of the talk videos, in the "LLM wiki" pattern:
 the transcripts are the raw sources, and these pages summarize and connect them.
 
@@ -14,49 +14,50 @@ Also: [Speakers](/wiki/speakers/index.md) · [Technologies](/wiki/technologies.m
 
 ## Topics
 
-- [Software Engineering](/wiki/topics/software-engineering.md): General programming principles, clean code, design patterns, and software craftsmanship. (152 talks)
-- [Architecture](/wiki/topics/architecture.md): System design, software architecture patterns, and scalable infrastructure. (120 talks)
-- [DevOps](/wiki/topics/devops.md): CI/CD, infrastructure automation, containerization, deployment, and cloud operations. (107 talks)
-- [Engineering Culture](/wiki/topics/engineering-culture.md): Company culture, collaboration, psychological safety, teamwork, and remote work dynamics. (99 talks)
-- [Machine Learning](/wiki/topics/machine-learning.md): Artificial intelligence, deep learning, NLP, computer vision, and modern data science. (95 talks)
-- [Performance](/wiki/topics/performance.md): Low-level optimization, memory management, latency reduction, and profiling. (93 talks)
-- [Career Growth](/wiki/topics/career-growth.md): Professional development, mentorship, hiring, interviews, and navigating the tech industry. (86 talks)
-- [Data Science](/wiki/topics/data-science.md): Data analysis, data engineering, big data pipelines, and analytics infrastructure. (86 talks)
-- [Product Management](/wiki/topics/product-management.md): Product strategy, user experience, feature prioritization, and business value delivery. (85 talks)
-- [Productivity](/wiki/topics/productivity.md): Developer workflow, time management, personal efficiency, and developer tools. (77 talks)
-- [Developer Experience](/wiki/topics/developer-experience.md): Developer tooling, documentation, internal platforms, and improving daily developer workflows. (77 talks)
-- [Frontend](/wiki/topics/frontend.md): Web development, UI components, frontend frameworks, and browser performance. (71 talks)
-- [Open Source](/wiki/topics/open-source.md): Contributing to open source, community building, licensing, and maintainer workflows. (71 talks)
-- [Engineering Management](/wiki/topics/engineering-management.md): Leadership, team building, organizational culture, communication, and management strategies. (70 talks)
-- [Debugging](/wiki/topics/debugging.md): Troubleshooting, monitoring, observability, logging, and production incident response. (69 talks)
-- [Distributed Systems](/wiki/topics/distributed-systems.md): Concurrency, networking, consensus protocols, and resilient multi-node architectures. (68 talks)
-- [Scalability](/wiki/topics/scalability.md): High availability, performance optimization, caching, and handling massive traffic growth. (66 talks)
-- [Soft Skills](/wiki/topics/soft-skills.md): Public speaking, storytelling, mental health, emotional intelligence, and interpersonal communication. (66 talks)
-- [Databases](/wiki/topics/databases.md): SQL, NoSQL, database design, data persistence, and query optimization. (53 talks)
-- [Infrastructure](/wiki/topics/infrastructure.md): Kubernetes, containers, hardware management, and bare-metal servers. (53 talks)
-- [AI and LLMs](/wiki/topics/generative-ai.md): Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents. (52 talks)
-- [Microservices](/wiki/topics/microservices.md): Distributed systems, service mesh, API design, and decoupled system architectures. (49 talks)
-- [Startups](/wiki/topics/startups.md): Entrepreneurship, MVP creation, fundraising, and startup growth strategies. (45 talks)
-- [Security](/wiki/topics/security.md): Cybersecurity, cryptography, vulnerability management, authentication, and web safety. (43 talks)
-- [Agile](/wiki/topics/agile.md): Scrum, Kanban, iterative development, and adaptive project management methodologies. (41 talks)
-- [Technical Debt](/wiki/topics/technical-debt.md): Refactoring, legacy code migration, system modernization, and code quality maintenance. (41 talks)
-- [Cloud Computing](/wiki/topics/cloud.md): AWS, multi-cloud strategies, serverless computing, and cloud cost optimization. (36 talks)
-- [JavaScript](/wiki/topics/javascript.md): Modern JavaScript ecosystem, TypeScript, Node.js, and related web technologies. (35 talks)
-- [Testing](/wiki/topics/testing.md): Test-driven development, automated testing, QA strategies, and code coverage. (33 talks)
-- [UX Design](/wiki/topics/ux-design.md): User experience, user research, design systems, and product accessibility. (32 talks)
-- [Data Engineering](/wiki/topics/data-engineering.md): ETL pipelines, data lakes, data warehousing, and stream processing. (31 talks)
-- [Networking](/wiki/topics/networking.md): TCP/IP, DNS, web protocols, CDNs, and edge computing infrastructure. (30 talks)
-- [Algorithms](/wiki/topics/algorithms.md): Data structures, computational complexity, and fundamental computer science mathematics. (30 talks)
-- [Mobile Development](/wiki/topics/mobile-development.md): iOS, Android, cross-platform mobile apps, and mobile performance optimization. (27 talks)
-- [IoT](/wiki/topics/iot.md): Internet of things, embedded systems, hardware hacking, and edge devices. (23 talks)
+- [Software Engineering](/wiki/topics/software-engineering.md): General programming principles, clean code, design patterns, and software craftsmanship. (163 talks)
+- [Architecture](/wiki/topics/architecture.md): System design, software architecture patterns, and scalable infrastructure. (135 talks)
+- [Machine Learning](/wiki/topics/machine-learning.md): Artificial intelligence, deep learning, NLP, computer vision, and modern data science. (120 talks)
+- [DevOps](/wiki/topics/devops.md): CI/CD, infrastructure automation, containerization, deployment, and cloud operations. (115 talks)
+- [Engineering Culture](/wiki/topics/engineering-culture.md): Company culture, collaboration, psychological safety, teamwork, and remote work dynamics. (104 talks)
+- [Performance](/wiki/topics/performance.md): Low-level optimization, memory management, latency reduction, and profiling. (98 talks)
+- [Career Growth](/wiki/topics/career-growth.md): Professional development, mentorship, hiring, interviews, and navigating the tech industry. (94 talks)
+- [Data Science](/wiki/topics/data-science.md): Data analysis, data engineering, big data pipelines, and analytics infrastructure. (92 talks)
+- [Product Management](/wiki/topics/product-management.md): Product strategy, user experience, feature prioritization, and business value delivery. (90 talks)
+- [AI and LLMs](/wiki/topics/generative-ai.md): Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents. (89 talks)
+- [Productivity](/wiki/topics/productivity.md): Developer workflow, time management, personal efficiency, and developer tools. (85 talks)
+- [Developer Experience](/wiki/topics/developer-experience.md): Developer tooling, documentation, internal platforms, and improving daily developer workflows. (85 talks)
+- [Debugging](/wiki/topics/debugging.md): Troubleshooting, monitoring, observability, logging, and production incident response. (77 talks)
+- [Frontend](/wiki/topics/frontend.md): Web development, UI components, frontend frameworks, and browser performance. (74 talks)
+- [Open Source](/wiki/topics/open-source.md): Contributing to open source, community building, licensing, and maintainer workflows. (74 talks)
+- [Engineering Management](/wiki/topics/engineering-management.md): Leadership, team building, organizational culture, communication, and management strategies. (72 talks)
+- [Scalability](/wiki/topics/scalability.md): High availability, performance optimization, caching, and handling massive traffic growth. (71 talks)
+- [Distributed Systems](/wiki/topics/distributed-systems.md): Concurrency, networking, consensus protocols, and resilient multi-node architectures. (69 talks)
+- [Soft Skills](/wiki/topics/soft-skills.md): Public speaking, storytelling, mental health, emotional intelligence, and interpersonal communication. (69 talks)
+- [Databases](/wiki/topics/databases.md): SQL, NoSQL, database design, data persistence, and query optimization. (56 talks)
+- [Infrastructure](/wiki/topics/infrastructure.md): Kubernetes, containers, hardware management, and bare-metal servers. (55 talks)
+- [Security](/wiki/topics/security.md): Cybersecurity, cryptography, vulnerability management, authentication, and web safety. (51 talks)
+- [Microservices](/wiki/topics/microservices.md): Distributed systems, service mesh, API design, and decoupled system architectures. (50 talks)
+- [Startups](/wiki/topics/startups.md): Entrepreneurship, MVP creation, fundraising, and startup growth strategies. (48 talks)
+- [Technical Debt](/wiki/topics/technical-debt.md): Refactoring, legacy code migration, system modernization, and code quality maintenance. (44 talks)
+- [Agile](/wiki/topics/agile.md): Scrum, Kanban, iterative development, and adaptive project management methodologies. (42 talks)
+- [Cloud Computing](/wiki/topics/cloud.md): AWS, multi-cloud strategies, serverless computing, and cloud cost optimization. (42 talks)
+- [JavaScript](/wiki/topics/javascript.md): Modern JavaScript ecosystem, TypeScript, Node.js, and related web technologies. (36 talks)
+- [Testing](/wiki/topics/testing.md): Test-driven development, automated testing, QA strategies, and code coverage. (35 talks)
+- [UX Design](/wiki/topics/ux-design.md): User experience, user research, design systems, and product accessibility. (33 talks)
+- [Data Engineering](/wiki/topics/data-engineering.md): ETL pipelines, data lakes, data warehousing, and stream processing. (33 talks)
+- [Networking](/wiki/topics/networking.md): TCP/IP, DNS, web protocols, CDNs, and edge computing infrastructure. (32 talks)
+- [Algorithms](/wiki/topics/algorithms.md): Data structures, computational complexity, and fundamental computer science mathematics. (32 talks)
+- [Mobile Development](/wiki/topics/mobile-development.md): iOS, Android, cross-platform mobile apps, and mobile performance optimization. (30 talks)
+- [IoT](/wiki/topics/iot.md): Internet of things, embedded systems, hardware hacking, and edge devices. (24 talks)
 - [Java](/wiki/topics/java.md): Java ecosystem, JVM internals, garbage collection, and enterprise applications. (14 talks)
 - [Functional Programming](/wiki/topics/functional-programming.md): Immutability, pure functions, reactive programming, and functional languages like Scala or Clojure. (14 talks)
-- [Game Development](/wiki/topics/game-development.md): Game engines, graphics programming, physics simulations, and game AI. (13 talks)
+- [Game Development](/wiki/topics/game-development.md): Game engines, graphics programming, physics simulations, and game AI. (14 talks)
 - [Python](/wiki/topics/python.md): Python programming language, ecosystem libraries, and backend development. (11 talks)
 - [MLOps](/wiki/topics/mlops.md): Production machine learning pipelines, model monitoring, deployment, and data governance. (10 talks)
 
 ## Years
 
+- [2026](/wiki/years/2026.md): 56 talks. AI Agents and Autonomous Systems, Evaluation, Testing, and Quality Assurance for AI, Cost Optimization and Performance at Scale, Human-AI Collaboration and Developer Workflow
 - [2025](/wiki/years/2025.md): 56 talks. Artificial Intelligence and Agentic Workflows, Software Engineering, Architecture, and Scale, Developer Productivity, Tools, and AI Adoption, Frontend Engineering and User Experience
 - [2024](/wiki/years/2024.md): 57 talks. Artificial Intelligence and Machine Learning, Architecture, Scalability, and Performance, Frontend Development and Modern Web Standards, Security and Infrastructure Reliability
 - [2022](/wiki/years/2022.md): 56 talks. Machine Learning and Artificial Intelligence, Frontend and Web Engineering, Architecture, Scaling, and Reliability, Developer Experience and Tooling

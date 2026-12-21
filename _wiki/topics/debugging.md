@@ -2,13 +2,13 @@
 
 Troubleshooting, monitoring, observability, logging, and production incident response.
 
-69 talks, 2014–2025.
+77 talks, 2014–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community views debugging, monitoring, and incident response not merely as technical chores, but as vital pillars of resilient software engineering and developer culture. Across numerous talks, engineers share hard-earned lessons about the limits of traditional debugging tools and the dangers of relying on superficial green dashboards or raw averages that mask underlying system degradation. The overarching theme is that complex distributed systems and human factors are deeply intertwined; true observability requires tracking behavioral signals, statistical percentiles, and request trajectories rather than just isolated technical logs.
+The Reversim community views debugging, troubleshooting, and incident response not merely as technical chores, but as cognitive and cultural challenges that demand structured methodologies and psychological safety. Across numerous talks, engineers emphasize that system failures are inevitable in complex distributed architectures, shifting the primary goal from impossible perfection to rapid detection, graceful degradation, and robust observability. Key lessons include abandoning unverified assumptions, prioritizing percentiles and behavioral signals over misleading averages, and building blame-free cultures that treat production crises as vital learning opportunities.
 
 ## Start here
 
@@ -18,13 +18,13 @@ The Reversim community views debugging, monitoring, and incident response not me
 
 ## How it changed over the years
 
-Discussions on debugging and monitoring have evolved significantly from early operational challenges to modern observability and resilience engineering. In 2014 and 2015, talks focused on early open-source monitoring daemons, basic JVM garbage collection logs, and humorous retellings of production disasters. By 2016 and 2017, the scope expanded to advanced Linux kernel tracing with eBPF, client-side performance monitoring, and the shift toward proactive anomaly detection. Into the 2020s, talks heavily emphasized standardized distributed tracing via Open Telemetry, the psychological biases of incident response, chaos engineering, and addressing the limitations of traditional frontend monitoring in favor of user-centric business metrics.
+Discussions on debugging and observability evolved from manual log inspection and primitive print statements in 2014 toward sophisticated distributed tracing, eBPF kernel tracing, and automated anomaly detection by the mid-2010s and 2020s. Recent talks from 2025 and 2026 reflect a paradigm shift toward AI-driven autonomous operations, LLM-based on-call agents, and semantic code analysis using Abstract Syntax Trees.
 
 ## Themes
 
 ### Production Failures and Post-Mortems
 
-Engineers share humbling stories of catastrophic production bugs, accidental database deletions, and system outages, extracting valuable lessons on human error, safety practices, and resilience.
+Engineers share humorous and humbling disaster stories from production, analyzing the root causes of catastrophic outages and the importance of blameless post-mortems.
 
 - [The Hall of Shame](/wiki/talks/2014/52-JgEXPmkL5pg.md) (2014)
 - [The Hall of Shame](/wiki/talks/2015/07-Cu6YrySKX9U.md) — Multiple speakers (2015)
@@ -32,60 +32,73 @@ Engineers share humbling stories of catastrophic production bugs, accidental dat
 - [The Hall of shame](/wiki/talks/2018/40-UfvrBBLLmUQ.md) — Sohar Sacks & Ido Viron (2018)
 - [Nothing Good Ever Happens After 2am](/wiki/talks/2019/33-vueK_1Gm93c.md) — Daniel Korn (2019)
 - [Getting to Love Incidents](/wiki/talks/2022/40-pb-8jChZAsE.md) — Oleg Chernoguz (2022)
+- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
 
-### Observability, Metrics, and Tracing
+### Observability and Monitoring
 
-Explorations of how to gain deep visibility into complex systems by moving beyond basic logs and green dashboards to adopt distributed tracing, telemetry standards, and performance profiling.
+Explores the transition from basic logs to comprehensive metrics, distributed tracing, eBPF profiling, and advanced frontend and backend monitoring tools.
 
+- [Open Source in Israel - Ground Control](/wiki/talks/2014/19-02c0z_ErW1E.md) — Dotan Nahum (2014)
+- [Power Trip with a Power Drill - Monitoring distributed systems with Riemann](/wiki/talks/2015/17-3yVEeIyTHHE.md) — Itai Frenkel (2015)
 - [Ignites, JVM Garbage Collection logs, you do not want to ignore them](/wiki/talks/2015/39-ATj3lCpjrU8.md) — Haim Yadid (2015)
+- [The Next Linux Superpower: eBPF Primer](/wiki/talks/2016/06-2_ueSCacllY.md) — Sasha Goldshtein (2016)
 - [Monitoria - A Monitoring Democracy](/wiki/talks/2018/32-R03hGovUvpw.md) — Yaron Idan (2018)
-- [Clarizen adventures with the wild GC in the holiday season](/wiki/talks/2019/34-bOs9jr2dlrY.md) — Tamir Dresher (2019)
 - [Goodbye Logs, Hello Distributed Tracing!](/wiki/talks/2021/25-tLc0OGrNRbI.md) — Ilai Fallach (2021)
 - [A Brief History of Observability](/wiki/talks/2022/15-uzy3exRq-v4.md) — Assaf Dayan (2022)
 - [Not Broken Yet: Observability Beyond the Obvious](/wiki/talks/2025/15-PpF3gOQoRiQ.md) — Oren Efraim (2025)
 - [The Illusion of Success: Rethinking Frontend Monitoring](/wiki/talks/2025/24-bKfjnMmcQzU.md) — Boris Litvinsky (2025)
+- [Standard Score for Trend Analysis](/wiki/talks/2025/37-rOiINwgpdYs.md) — Guy Louzon (2025)
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh (2026)
 
-### Kernel Tracing and Low-Level Debugging
+### Cognitive Biases and Mental Models
 
-Advanced techniques for investigating software performance, system internals, and network behavior using kernel technologies like eBPF and low-level instrumentation.
-
-- [The Next Linux Superpower: eBPF Primer](/wiki/talks/2016/06-2_ueSCacllY.md) — Sasha Goldshtein (2016)
-- [Understanding Java’s Debugging Internals](/wiki/talks/2021/14-0EgZrL7hxSM.md) — Liran Haimovitch (2021)
-- [How Kernel Programming Escaped the Kernel](/wiki/talks/2025/06-3szsVuuMrFw.md) — Ori Shussman (2025)
-
-### Incident Response and Human Factors
-
-Examining how psychological biases, cognitive traps, and team culture influence high-pressure troubleshooting and outage management.
+Examines how human psychology, cognitive biases, and mental models influence troubleshooting speed, incident response, and debugging efficiency.
 
 - [To err is human: Introduction to modern safety thinking](/wiki/talks/2017/42-vhYiL9xxwuE.md) — Avishai Ish Shalom (2017)
 - [Debugging (with) your mind](/wiki/talks/2019/75-JG37q97YDWM.md) — Gilad Ben Yossef (2019)
 - [The (ir)rational Incident Response: How Psychological Biases Affects Incident...](/wiki/talks/2021/26-mrYfZVsjXFs.md) — Boris Cherkasky (2021)
-- [When the Firefighters Come Knocking](/wiki/talks/2021/31-WIOZDQY71AY.md) — Barak Luzon & Ariel Pisetzky (2021)
-- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji (2026)
 
-### Anomaly Detection and Stream Processing
+### Resilience, Throttling, and Chaos Engineering
 
-Applying statistical models, machine learning, and stream processing frameworks to detect unexpected anomalies and performance deviations in large datasets.
-
-- [Anomaly detection in big data sets](/wiki/talks/2016/57-dedGFA5WGNE.md) — David Gruzman (2016)
-- [Massive Scale Anomaly Detection Framework](/wiki/talks/2019/43-YxRNT_8yeFc.md) — Uri Silberstein & Guy Gerson (2019)
-- [Anomaly Detection: The Bad Boy of Data Science](/wiki/talks/2019/73-FOoLZwN-wMQ.md) — Bar Vinograd (2019)
-- [Standard Score for Trend Analysis](/wiki/talks/2025/37-rOiINwgpdYs.md) — Guy Louzon (2025)
-
-### Chaos Engineering and Resilience
-
-Proactively testing system reliability by intentionally injecting failures, managing traffic queues, and implementing automated throttling to prevent catastrophic crashes.
+Focuses on proactive methods like chaos engineering, failure injection drills, proper timeout and retry management, and automated traffic throttling to prevent cascading failures.
 
 - [Chaos Drills FTW - Introducing GomJabbar](/wiki/talks/2017/28-Jecwwd_xoiI.md) — Eran Harel (2017)
 - [Chaos Engineering and How to Manage Data Stages in Large-Scale Complex Data Flow](/wiki/talks/2024/18-TMoIEX_0DiI.md) — Einat Orr (2024)
 - [Throttling your service: the good, the bad and the ugly](/wiki/talks/2024/24-teloyUxPAyc.md) — Yonatan Zusman (2024)
 - [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
+- [Paranoia Driven Development: Learning from Production Incidents](/wiki/talks/2026/03-ahYEwdChTIw.md) — Karina Nosenko (2026)
+
+### AI and Autonomous Operations
+
+Investigates how large language models, autonomous agents, and structured service graphs are transforming incident response, debugging, and system evaluation.
+
+- [Evaluating Your AI Agent: How Do You Properly Measure Performance?](/wiki/talks/2025/27-YIHAw85KVTA.md) — Linoy Cohen (2025)
+- [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ (2026)
+- [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber (2026)
+- [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover (2026)
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot (2026)
+
+## Different views
+
+- Some talks argue that logs and traditional debugging tools are sufficient for diagnosing issues, whereas others contend that modern distributed systems require moving entirely to distributed tracing and metric-driven observability. [2021: Goodbye Logs, Hello Distributed Tracing!](/wiki/talks/2021/25-tLc0OGrNRbI.md) [2022: A Brief History of Observability](/wiki/talks/2022/15-uzy3exRq-v4.md)
 
 ## Related topics
 
-[DevOps](/wiki/topics/devops.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Scalability](/wiki/topics/scalability.md), [Infrastructure](/wiki/topics/infrastructure.md), [Performance](/wiki/topics/performance.md)
+[DevOps](/wiki/topics/devops.md), [Distributed Systems](/wiki/topics/distributed-systems.md), [Scalability](/wiki/topics/scalability.md), [Cloud Computing](/wiki/topics/cloud.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## All talks
+
+### 2026
+
+- [Paranoia Driven Development: Learning from Production Incidents](/wiki/talks/2026/03-ahYEwdChTIw.md) — Karina Nosenko
+- [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ
+- [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber
+- [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
+- [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh
 
 ### 2025
 

@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community views security not as an afterthought or a late-stage patch, but as a core architectural concern spanning physical infrastructure, web applications, supply chains, and emerging technologies. Across multiple talks, speakers emphasize that developers must treat all external inputs—whether from users, clients, third-party libraries, or multimodal AI prompts—with deep skepticism. A recurring lesson is that simple configuration oversights, hardcoded credentials, and missing validation checks can instantly compromise complex systems. Ultimately, resilient software requires shifting security to the left, adopting zero-trust models, and maintaining constant vigilance against both digital and physical attack vectors.",
- "evolution": "Security discussions at Reversim evolved significantly between 2015 and 2025. Early talks in 2015-2018 focused primarily on foundational web vulnerabilities, basic password security, physical lock picking, social engineering, and supply chain oversights like copy-pasting code or exposed credentials. By 2019-2021, the focus expanded to modern runtime ecosystems like Node.js and Deno, automated cloud infrastructure, CI/CD pipeline breaches, and IoT edge device security. From 2022 to 2025, the conversation shifted heavily toward modern artificial intelligence and machine learning security, addressing prompt injections, adversarial image inputs, multimodal model guardrails, and using small language models for threat intelligence.",
+ "overview": "The Reversim community views security as a fundamental engineering challenge that spans application code, infrastructure, physical hardware, and human behavior. A recurring lesson across the talks is that developers can never blindly trust client-side inputs, third-party libraries, or default configurations. Attackers routinely exploit overlooked threat surfaces, ranging from exposed cloud storage buckets and insecure open-source dependencies to social engineering and unvalidated archive extractions. Securing modern systems requires moving beyond perimeter defenses toward zero-trust models, continuous validation, automated sandboxing, and shifting security practices to the earliest stages of development.",
+ "evolution": "Between 2015 and 2026, security talks at Reversim evolved from traditional infrastructure hacking, reverse engineering, and web vulnerabilities toward modern supply chain risks, cloud resource abuse, and the security of artificial intelligence and machine learning models. While early editions focused heavily on physical locks, mobile app APIs, and basic web injections, later years increasingly addressed CI/CD pipeline compromises, AI guardrail bypasses, prompt injection, and autonomous agent safety.",
  "themes": [
   {
-   "name": "Application & Web Security Fundamentals",
-   "description": "Explores common web vulnerabilities such as code injection, cross-site scripting, and insecure configuration practices.",
+   "name": "Application & Web Security",
+   "description": "Explores fundamental web and software vulnerabilities such as code injection, cross-site scripting, path traversal in archives, and insecure default configurations.",
    "talks": [
     "2018/34-kCoaNTayKEE",
     "2018/38-rx_zK-MIkvA",
@@ -13,44 +13,55 @@
    ]
   },
   {
-   "name": "Supply Chain & Pipeline Security",
-   "description": "Examines risks hidden within third-party packages, open-source dependencies, and continuous integration environments.",
+   "name": "Software Supply Chain & Secrets Management",
+   "description": "Examines risks hiding in open-source dependencies, package managers, continuous integration pipelines, and credentials management.",
    "talks": [
     "2018/20-ZvP0uLjy8dQ",
+    "2018/26-AUqQdzWc2Yc",
     "2019/35-PH5C-oDvZyw",
     "2021/27-Y-LCKNytF1k",
     "2024/06-8XysLIq-e3s"
    ]
   },
   {
-   "name": "Authentication, Zero Trust & Access Control",
-   "description": "Focuses on identity management, secrets rotation, and implementing zero trust architectures across cloud and edge infrastructure.",
-   "talks": [
-    "2017/17-zxJ7j-Xwc_4",
-    "2018/26-AUqQdzWc2Yc",
-    "2021/28-ItmGvSG3juc",
-    "2022/33-YSC6mVUx25w"
-   ]
-  },
-  {
-   "name": "Reverse Engineering & Protocol Analysis",
-   "description": "Details techniques for inspecting closed binaries, mobile app traffic, hardware firmware, and bypassing anti-cheat mechanisms.",
+   "name": "Reverse Engineering & Hardware Hacking",
+   "description": "Details the methods used by researchers and hackers to bypass firmware encryption, inspect mobile app traffic, pick physical locks, and jam wireless signals.",
    "talks": [
     "2017/24-VNvv825eaAM",
     "2018/33-ai-q50AB-9M",
     "2021/41-nf63PkCeUjA",
-    "2021/54-abyNOiFsKro",
-    "2025/35-njlcLQIm8t8"
+    "2022/32-OHtIJ8rliZs",
+    "2025/35-njlcLQIm8t8",
+    "2026/25-tp2M-npNmhM"
    ]
   },
   {
-   "name": "AI & Machine Learning Security",
-   "description": "Investigates vulnerabilities in machine learning models, adversarial inputs, multimodal prompt injections, and AI-driven defense.",
+   "name": "AI & Multimodal Security",
+   "description": "Investigates how attackers manipulate machine learning models, bypass text and audio guardrails, poison training data, and exploit autonomous agent loops.",
    "talks": [
+    "2024/05-2duNtWZogRg",
     "2025/11-Uf3d6oA2zOk",
     "2025/41-yr1iVeDyEBw",
     "2025/47-vzzb1GpAWrI",
-    "2025/51-Bk4Z_bthGV0"
+    "2025/51-Bk4Z_bthGV0",
+    "2026/34-YH8R9cs1aI0",
+    "2026/44-HCpVF6w9BzI",
+    "2026/51-a9pnOlI9wTI",
+    "2026/53-295ekDqnbmY"
+   ]
+  },
+  {
+   "name": "Network, Infrastructure & Cloud Security",
+   "description": "Covers perimeter bypasses, DNS traffic anomalies, IoT vulnerabilities, cloud storage exploitation, and zero-trust architectures.",
+   "talks": [
+    "2017/17-zxJ7j-Xwc_4",
+    "2017/37-Ni0o7uhpTfQ",
+    "2021/28-ItmGvSG3juc",
+    "2021/29-98u9t2CC-UQ",
+    "2022/33-YSC6mVUx25w",
+    "2024/44-b2w26PUy3HA",
+    "2025/06-3szsVuuMrFw",
+    "2026/19-TwriK47qEIg"
    ]
   }
  ],
@@ -58,14 +69,13 @@
  "start_here": [
   "2017/17-zxJ7j-Xwc_4",
   "2018/34-kCoaNTayKEE",
-  "2021/30-Qa-UfhkflIM"
+  "2022/33-YSC6mVUx25w"
  ],
  "related": [
   "cloud",
-  "infrastructure",
-  "open-source",
-  "software-engineering",
+  "networking",
+  "machine-learning",
   "generative-ai"
  ],
- "n_talks": 43
+ "n_talks": 51
 }

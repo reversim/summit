@@ -2,74 +2,57 @@
 
 Concurrency, networking, consensus protocols, and resilient multi-node architectures.
 
-68 talks, 2013–2025.
+69 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-Talks on distributed systems at Reversim Summit explore the realities of multi-node architectures, concurrency, and network communication. The community emphasizes that while abstractions make it easy to start building scalable systems, they eventually leak and fail when distributed physics—such as CAP theorem, network latency, and clock drift—are ignored. A major recurring lesson is the need for mechanical sympathy: understanding low-level hardware, memory limits, and queuing theory rather than blindly trusting frameworks. Speakers highlight that resilience must be designed intentionally through patterns like backpressure, circuit breakers, proper timeouts, and event-driven architectures.
+The Reversim community explored the fundamental complexities, operational costs, and architectural paradigms of distributed systems. Main lessons emphasized that while abstraction layers, message queues, and microservices provide organizational scaling and developer velocity, they introduce severe challenges such as network partitions, data skew, out-of-order events, and hidden cloud expenses. Engineers stressed the importance of respecting distributed systems physics, implementing proper backpressure, and handling timeouts, retries, and queues deliberately to prevent cascading failures.
 
 ## Start here
 
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami (2014)
 - [Microservices: A retrospective](/wiki/talks/2019/19-cR0d0hIpkxI.md) — Tomer Gabel (2019)
-- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
+- [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
 
 ## How it changed over the years
 
-Between 2013 and 2025, talks on distributed systems evolved from foundational introductions on single-node concurrency (like Node.js and Storm) and early big data streaming tools toward complex architectures involving thousands of microservices, global data replication, consensus algorithms, and cost-aware cloud design. While early sessions in 2013-2016 focused on getting asynchronous and event-driven systems running, later talks from 2017 to 2025 grappled with production failures, cloud expenses, disaster recovery, consensus optimizations, and advanced failure mitigation like distributed tracing and chaos engineering.
+Discussions on distributed systems evolved from early 2013 introductions to single-threaded node architectures and basic stream processing frameworks like Storm toward complex, large-scale multi-service ecosystems. By 2014-2016, talks focused on breaking down monoliths using Apache Kafka, Clojure, and actor models. In 2017-2020, themes expanded into cross-region data replication, the CAP theorem, distributed tracing, and the hidden costs of microservices. By 2024-2025, talks shifted toward real-world performance engineering, rigorous disaster recovery planning, consensus protocols, and advanced queue and timeout management.
 
 ## Themes
 
-### Concurrency and Asynchronous Runtimes
-
-Explores non-blocking execution models, actor systems, and hardware-level multi-threading to handle high-performance workloads.
-
-- [Introduction to node.js](/wiki/talks/2013/19-hVyHwU1gfjg.md) — Ran Mizrahi (2013)
-- [Scale up your thinking- Reactive programming with Scala and Akka](/wiki/talks/2014/13-hi1pz0IPkr0.md) — Yardena Meiman and Lior Shapsa (2014)
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum (2014)
-- [Concurrency and Multi-Threading Demystified](/wiki/talks/2014/46-haJp9GxLzOE.md) — Haim Yadid (2014)
-- [Ignites, Loop into the Javascript Event Loop](/wiki/talks/2015/40-uWg8Vuz_k94.md) — Yonatan Mevorach (2015)
-- [Handling millions of connections in Cowboy using Elixir](/wiki/talks/2016/18-Tck4DQkL-Us.md) — Joey Feldberg (2016)
-- [Hardware Transactional Memory - Why You Should Care](/wiki/talks/2016/44-gRUXJRTvjqM.md) — Uri Shamay (2016)
-
 ### Microservices and Event-Driven Architecture
 
-Focuses on breaking down monolithic applications using message queues, event sourcing, and distributed event logs.
+Transitioning from monolithic applications to decoupled services communicating via messaging queues and event logs.
 
 - [Scaling Extending and Expanding your application through messaging](/wiki/talks/2014/12-VPaKFBQxIBI.md) — Avi Tzurel (2014)
 - [Microservices and Event-Driven-Architecture with Clojure and Kafka](/wiki/talks/2015/16-fLLxGJNb8bY.md) — Nir Rubinstein (2015)
-- [Scaling Production data across Microservices @ Fiverr](/wiki/talks/2019/69-cZnlssdwG4Y.md) — Erik Ashepa (2019)
 - [Panel: Successfully Working with Microservices Architectures](/wiki/talks/2020/04-3DzAqfUcp-4.md) (2020)
-- [QnA: Successfully Working with Microservices Architectures](/wiki/talks/2020/16-xcI06LHG1k4.md) (2020)
 - [Lessons learned from working with 2000 event-driven microservices](/wiki/talks/2022/21-MqRL2vwRlJg.md) — Natan Silnitsky (2022)
 
-### Streaming and Large-Scale Data Processing
+### Concurrency, Streaming, and High-Performance Processing
 
-Examines real-time big data pipelines, distributed stream processors, and streaming algorithms for memory-efficient analytics.
+Utilizing non-blocking I/O, actor models, and streaming algorithms to handle massive concurrency and real-time data.
 
+- [Introduction to node.js](/wiki/talks/2013/19-hVyHwU1gfjg.md) — Ran Mizrahi (2013)
 - [Introduction to Storm](/wiki/talks/2013/25-vutizEzkGFY.md) — Shay Elkin (2013)
-- [Streaming BI](/wiki/talks/2013/29-Yo5EKwpGLto.md) — Haggai Sachar (2013)
-- [Taboola's experience with Apache Spark](/wiki/talks/2014/08-vtNecC94nb8.md) — Tal Sliwowicz (2014)
-- [Storm in under a second](/wiki/talks/2015/06-zcqcZ_0d5Lk.md) — Reem Bensimhon (2015)
-- [The magic of distributed systems: when it all breaks and why](/wiki/talks/2018/03-iLZo2G_3C_Q.md) — Holden Karau (2018)
+- [Scale up your thinking- Reactive programming with Scala and Akka](/wiki/talks/2014/13-hi1pz0IPkr0.md) — Yardena Meiman and Lior Shapsa (2014)
+- [Handling millions of connections in Cowboy using Elixir](/wiki/talks/2016/18-Tck4DQkL-Us.md) — Joey Feldberg (2016)
 - [Strike gold (and avoid drowning) with streaming algorithms](/wiki/talks/2019/03-0HNr_cB8GEs.md) — Guy Smoilovsky (2019)
 
-### Resilience, Queues, and Failure Management
+### Resilience, Chaos Engineering, and Disaster Recovery
 
-Addresses how to handle traffic spikes, manage backpressure, configure timeouts, and recover from disaster scenarios.
+Designing systems to withstand outages, handle failure injection, and validate recovery objectives across regions.
 
-- [Reactive by Example](/wiki/talks/2015/20-IPPoyxSwgC4.md) — Eran Harel (2015)
 - [Chaos Drills FTW - Introducing GomJabbar](/wiki/talks/2017/28-Jecwwd_xoiI.md) — Eran Harel (2017)
-- [Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) — Michael Feinstein (2018)
-- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
+- [Baptism By Fire - why production issues make you a better developer](/wiki/talks/2017/46-kELjS_che_M.md) — Adi Belan (2017)
+- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
 - [Building Resilience: A Journey of Crafting and Validating Our DR Plan](/wiki/talks/2024/54-wY3GHppd4l0.md) — Yedidya Schwartz (2024)
-- [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
 
-### Consensus, Replication, and Storage
+### Consensus, Replication, and Data Stores
 
-Analyzes distributed database consistency models, CAP theorem, cross-region replication, and leader election protocols.
+Managing data consistency, high availability, cross-region replication, and distributed consensus algorithms.
 
 - [Scaling-out datastores and the CAP theorem](/wiki/talks/2014/10-78PApLdvOQo.md) — Yoav Abrahami (2014)
 - [Cross Region Data Replication - Design Considerations](/wiki/talks/2017/12-6q2nZq8mEfE.md) — Itai Friendinger (2017)
@@ -77,11 +60,28 @@ Analyzes distributed database consistency models, CAP theorem, cross-region repl
 - [A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) — Tamar Rucham (2019)
 - [Consensus: Quorum, Minority Quorum, Administered Quorum, and Beyond](/wiki/talks/2025/02-DWC1tqvPNJQ.md) — Shlomi Noach (2025)
 
+### Queues, Timeouts, and Real-World Performance
+
+Analyzing how system limits, exponential backoffs, and queuing behavior dictate real-world latency and throughput.
+
+- [Googlies! Grubbers! Lollies! How cricket helped us improve our throughput by 200%](/wiki/talks/2019/04-aejjRzjGYOE.md) — Ethan Pransky (2019)
+- [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) — Avishai Ish Shalom (2024)
+- [Timeouts, Retries and the Devil](/wiki/talks/2025/44-wGf2Y6wkESw.md) — Alon Nativ (2025)
+- [Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md) — Devora Roth Goldshmidt (2025)
+
+## Different views
+
+- Some talks argue that adopting Kubernetes provides essential industry standards and minimizes long-term risks during multi-cloud migrations, while others caution that the complexity of running Istio and multi-cluster communication can lead teams to abandon Kubernetes entirely for simpler setups. [2021: How to REVERSE a Giant Arch Decision](/wiki/talks/2021/35-0q74ehl0AXI.md)
+
 ## Related topics
 
 [Architecture](/wiki/topics/architecture.md), [Microservices](/wiki/topics/microservices.md), [Scalability](/wiki/topics/scalability.md), [Infrastructure](/wiki/topics/infrastructure.md)
 
 ## All talks
+
+### 2026
+
+- [Paranoia Driven Development: Learning from Production Incidents](/wiki/talks/2026/03-ahYEwdChTIw.md) — Karina Nosenko
 
 ### 2025
 

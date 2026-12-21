@@ -2,75 +2,75 @@
 
 Contributing to open source, community building, licensing, and maintainer workflows.
 
-71 talks, 2013–2025.
+74 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community approaches open source not only as a technical vehicle for sharing code and building tools—ranging from proxy libraries and background processors to workflow engines and operating systems—but as a vital cultural foundation for the local software ecosystem. Discussions highlight that while open source accelerates time-to-market and fosters global reach, transitioning from a closed-source mindset to active contribution involves overcoming strict gatekeeping, understanding complex licensing, and managing significant psychological and maintenance burdens. Furthermore, community-driven open source and civic technology initiatives demonstrate how volunteers can successfully tackle public challenges, build transparency tools, and drive social impact without expensive commercial budgets.
+The Reversim community views open source not merely as a mechanism for publishing code, but as a cultural foundation essential for technological sustainability, knowledge sharing, and societal impact. Talks emphasize that while open-source projects often emerge from personal pain points or hackathons, transforming them into successful initiatives requires deliberate community building, thoughtful licensing, proper documentation, and structured workflows. Maintainers face significant hidden burdens, including handling user expectations, technical debt, and burnout, which highlights the need for robust corporate backing and sustainable funding models.
 
 ## Start here
 
 - [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik (2014)
 - [open source, How to build a succesful opensource community](/wiki/talks/2015/13-T1ocj2NL_m8.md) — Ohad Levy (2015)
-- [Open-source: A Love/Hate Relationship](/wiki/talks/2018/20-ZvP0uLjy8dQ.md) — Uri Shamay (2018)
+- [Maintaining an Open Source - The Good, Bad & Ugly](/wiki/talks/2021/10-q_tBjaKlDPI.md) — Ohad Shai (2021)
 
 ## How it changed over the years
 
-Open source talks evolved from early grassroots advocacy and local community building in 2013 and 2014—focusing on whether an Israeli tech ecosystem could sustain open-source practices and civic tech projects—to deeper operational and legal considerations in later years, such as maintaining open-source libraries, securing the software supply chain against malware and vulnerabilities, and open-sourcing large internal enterprise codebases by 2024 and 2025.
+Early talks in 2013 and 2014 focused on breaking local cultural barriers to establish initial open-source projects, civic tech tools, and internal company libraries, contrasting Israel with global hubs. By 2015 through 2017, the focus matured toward commercializing open-source tools, maintaining packages, and dealing with legal licensing and open data. In later years up to 2026, discussions expanded into broader software supply chain security, AI model vulnerabilities, and large-scale community-driven projects like Hebrew speech-to-text models.
 
 ## Themes
 
 ### Community and Civic Tech
 
-Projects and initiatives where developers use open source, open data, and grassroots collaboration to drive social impact, transparency, and public welfare.
+Projects and initiatives leveraging open source and open data to drive social transparency, civic engagement, and humanitarian efforts.
 
 - [Open Source in Israel - Open Knesset](/wiki/talks/2014/02-PN1QACoC1Ng.md) — Ofri Raviv (2014)
 - [Open Source in Israel - Tipa.li](/wiki/talks/2014/22-hiKA9ZnH62w.md) — Nir Yariv (2014)
+- [Ignites - Random Hacks of kindness](/wiki/talks/2014/40-39TwZhR0V_A.md) — Lital Hassine (2014)
 - [Farmers application (מהחקלאי)](/wiki/talks/2016/09-2LdUi6RlJvU.md) — Shlomi Zadok (2016)
 - [Node Save The Trees](/wiki/talks/2022/28-7L_xe5Ze5EI.md) — Galia Ruppin (2022)
 - [It Takes a Village to Build a Good Hebrew Speech-to-Text Model](/wiki/talks/2025/56-YJRn2jr2hiY.md) — Yanir Marmor (2025)
 
 ### Maintainership and Sustainability
 
-The emotional, practical, and organizational realities of managing open-source projects, handling user requests, and scaling communities.
+The emotional, practical, and economic realities of maintaining open-source software, handling users, and avoiding burnout.
 
 - [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik (2014)
 - [open source, How to build a succesful opensource community](/wiki/talks/2015/13-T1ocj2NL_m8.md) — Ohad Levy (2015)
+- [No forks, One star. Now what?! — How I published my Kotlin Open-Source lib](/wiki/talks/2017/05-Xy1X1CqrnDQ.md) — Ohad Shai (2017)
 - [Open Source Maintainership: musing and ranting](/wiki/talks/2017/11-bwP1_lIlHPg.md) — Shlomi Noach (2017)
-- [Open-source: A Love/Hate Relationship](/wiki/talks/2018/20-ZvP0uLjy8dQ.md) — Uri Shamay (2018)
+- [The Open Source Development Surprise](/wiki/talks/2018/02-Lckris5U5iw.md) — Benjamin Gruenbaum (2018)
 - [Maintaining an Open Source - The Good, Bad & Ugly](/wiki/talks/2021/10-q_tBjaKlDPI.md) — Ohad Shai (2021)
 
-### Tooling and Infrastructure
+### Security and Supply Chain
 
-Building and open-sourcing technical libraries, workflow engines, deployment tools, and developer utilities.
-
-- [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch (2014)
-- [Open Source in Israel - Sneakers](/wiki/talks/2014/20-9JNPixvF_T8.md) — Dotan Nahum (2014)
-- [Open Source in Israel - Codein](/wiki/talks/2014/21-4I4O4n0jOg8.md) — Ohad Shai (2014)
-- [open source, CloudSlang – open source workflow engine to automate your docker process](/wiki/talks/2015/05-KT1blvwXzL8.md) — Meir Wahnon (2015)
-- [Searching Billions of Documents with Redis](/wiki/talks/2017/29-tgDpQUiykjg.md) — Dvir Volk (2017)
-- [Building Bit: Lessons Learned In The Trenches](/wiki/talks/2018/27-ZhDUEHww3t4.md) — Gilad Shoham (2018)
-- [PySnooper: Never use print for debugging again](/wiki/talks/2022/26-oqAEPbi_bCc.md) — Ram Rachum (2022)
-
-### Supply Chain Security
-
-Risks associated with open-source dependencies, malicious package injection, vulnerabilities, and securing development environments.
+The security risks associated with open-source dependencies, malicious packages, vulnerable code patterns, and supply chain attacks.
 
 - [Stackoverflow, the vulnerability marketplace](/wiki/talks/2018/38-rx_zK-MIkvA.md) — Danny Grander (2018)
 - [Developers as a Malware Distribution Vehicle](/wiki/talks/2019/35-PH5C-oDvZyw.md) — Danny Grander (2019)
 - [The Dark Side of AI: The Hidden Risks in Open-Source AI Models](/wiki/talks/2024/06-8XysLIq-e3s.md) — Jossef Harush Kadouri (2024)
 
-## Different views
+### From Side Project to Business
 
-- Some speakers emphasize open source as a natural, liberating medium for developer empowerment and global collaboration, while others highlight the strict gatekeeping, bureaucracy, and heavy psychological burnout associated with maintaining popular projects. [2014: Open Source in Israel - The making of a new open OS](/wiki/talks/2014/23-oOQ0XQZK0WY.md) [2014: Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) [2017: Open Source Maintainership: musing and ranting](/wiki/talks/2017/11-bwP1_lIlHPg.md)
+Strategies and business models for transitioning open-source software and internal tools into sustainable commercial enterprises.
+
+- [Open Source in Israel - The making of a new open OS](/wiki/talks/2014/23-oOQ0XQZK0WY.md) — Dor Laor (2014)
+- [Open Source / Re:dash - from a side project to business](/wiki/talks/2016/35-j5elkjovzj4.md) — Arik Fraimovich (2016)
+- [Building Bit: Lessons Learned In The Trenches](/wiki/talks/2018/27-ZhDUEHww3t4.md) — Gilad Shoham (2018)
 
 ## Related topics
 
-[Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Software Engineering](/wiki/topics/software-engineering.md), [Security](/wiki/topics/security.md)
+[Software Engineering](/wiki/topics/software-engineering.md), [Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Security](/wiki/topics/security.md)
 
 ## All talks
+
+### 2026
+
+- [Reversim 2026 Clip](/wiki/talks/2026/01-BsA5yFQrbtQ.md)
+- [Beyond LLM-as-a-Judge: Math-Based Response Evaluation](/wiki/talks/2026/18-hDRLj5Zg8Jk.md) — Elad Laor
+- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
 
 ### 2025
 

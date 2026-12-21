@@ -2,128 +2,120 @@
 
 General programming principles, clean code, design patterns, and software craftsmanship.
 
-152 talks, 2013–2025.
+163 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community views software engineering as a continuous craft balancing technical execution, human psychology, and architectural discipline. Across the years, talks on this topic emphasize that writing maintainable code requires deep understanding of fundamentals, thoughtful refactoring, and treating systems as evolving living entities rather than static artifacts. Key lessons center on avoiding over-engineering, minimizing cognitive load, and prioritizing readability and simplicity over clever tricks.
+The Reversim community views software engineering as a continuous craft balancing rigorous technical principles with human-centric collaboration, empathy, and adaptability. Throughout the years, engineers have discussed fundamental programming paradigms, clean code, code review processes, testing strategies, and the constant friction between over-engineering and pragmatic simplicity. A central recurring lesson is that software is ultimately built by humans and for humans, meaning that code readability, team communication, cognitive load, and psychological safety matter just as much as raw performance and algorithmic correctness.
 
 ## Start here
 
-- [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
+- [Defensive Programming](/wiki/talks/2013/08-NcXEBc3dX5A.md) — Lior Sion (2013)
 - [Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md) — Lior Bar-On (2016)
-- [Abstractions All the Way Down](/wiki/talks/2019/66-AB6cMvCt_0Q.md) — Hila Noga (2019)
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz (2026)
 
 ## How it changed over the years
 
-In the early years (2013-2016), talks focused heavily on foundational principles, language-specific mechanics, open source projects, and early architectural paradigms like reactive programming and node.js. By 2017-2022, the focus expanded toward system design patterns, microservices complexity, developer experience, and automated workflows. In recent years (2024-2025), the community's concerns shifted significantly toward generative AI integration, autonomous coding agents, prompt-based development, and rethinking senior roles in an AI-driven era.
+In the early years (2013-2016), talks focused heavily on mastering new programming languages, client-side frameworks, open-source development, and foundational practices like unit testing and code reviews. Between 2017 and 2021, the community shifted toward architectural concerns, developer experience, microservices, event sourcing, and career growth. From 2022 to 2026, the focus expanded rapidly toward generative AI, AI coding agents, autonomous pipelines, prompt-driven workflows, and rethinking engineering taste and seniority in the age of automated code generation.
 
 ## Themes
 
-### Design Principles and Code Quality
+### Clean Code and Architecture
 
-Focuses on writing clean code, applying solid architectural principles, avoiding over-engineering, and managing technical debt.
+Explores fundamental programming principles, design patterns, refactoring techniques, and architectural trade-offs to keep codebases maintainable.
 
 - [Ember.js for Large Scale Applications](/wiki/talks/2013/05-0R8omuCREMw.md) — Oren Rubin (2013)
 - [Defensive Programming](/wiki/talks/2013/08-NcXEBc3dX5A.md) — Lior Sion (2013)
 - [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
+- [Proper Unit Tests](/wiki/talks/2014/54-kl0BOJ8xu3U.md) — Omer Lachish-Rauchwerger (2014)
 - [Putting the 'D' in TDD](/wiki/talks/2015/19-kN7PglOtSC0.md) — Shai Yalin (2015)
+- [Refactoring of Legacy Code](/wiki/talks/2015/48-pN40_0waGVw.md) — Avi Etzioni (2015)
 - [Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md) — Lior Bar-On (2016)
-- [Ja-WAT?](/wiki/talks/2016/46-R_M7IgtwRO4.md) — Allon Mureinik (2016)
-- [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman (2016)
 - [It ain't necessarily so!](/wiki/talks/2017/44-TW3X7i4-QYM.md) — Victor Bronstein (2017)
 - [Effective Software Design (ESD)](/wiki/talks/2017/45-7s_zfHHUnqI.md) — Lior Bar On (2017)
 - [When S.O.L.I.D met front-end components](/wiki/talks/2018/11-OlYURxvOReI.md) — Shiri Haim (2018)
 - [Quotes and Adages every developer must know](/wiki/talks/2018/55-lsJUQuGngVw.md) — Erez Lotan (2018)
-- [7±2 Reasons Psychology Will Help You Write Better Code](/wiki/talks/2018/58-_JYKovIAnGs.md) — Moran Weber & Jonathan Avinor (2018)
-- [Less is more: how we cut off 30% of our code that did nothing without trying to](/wiki/talks/2018/59-Tolv2Za-MyY.md) — Gilad Ben Yossef (2018)
 - [From Clever code to Better code](/wiki/talks/2019/22-IHmgcO4Gaw0.md) — Dror Helper (2019)
-- [Abstractions All the Way Down](/wiki/talks/2019/66-AB6cMvCt_0Q.md) — Hila Noga (2019)
+- [Architecting for a Reasonable Future](/wiki/talks/2021/22-1_MDwZVh99o.md) — Tomer Gabel (2021)
 - [This Place is a Mess, Rewrite Everything!](/wiki/talks/2022/38-X3dGfpK8Ey4.md) — Josef Goldstein (2022)
-- [יוני ויפתח - ככה לא כותבים קוד](/wiki/talks/2022/46-OjA5sxDzz0Y.md) (2022)
-- [Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md) — Rotem Tamir (2024)
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz (2026)
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker (2026)
 
-### Testing and Code Review
+### Testing and Quality Assurance
 
-Explores methodologies for unit testing, property-based testing, static analysis, and fostering collaborative and empathetic code reviews.
+Covers unit testing methodologies, property-based testing, code reviews, static analysis, and practices to eliminate fear and prevent regressions.
 
 - [Code Review - Just Do It!](/wiki/talks/2014/47-z8dYrdD2uB0.md) — Avi Etzioni (2014)
-- [Proper Unit Tests](/wiki/talks/2014/54-kl0BOJ8xu3U.md) — Omer Lachish-Rauchwerger (2014)
 - [Ignites, Developers like winning: use gamification to promote code reviews](/wiki/talks/2015/37-_V1T8-AS0EA.md) — Tzach Zohar (2015)
-- [Coderetreat - What, Why and How](/wiki/talks/2016/51-4GIkPRsSzhQ.md) — Erez Lotan (2016)
+- [From 400 bugs to 0 in 2 weeks - What we found below the "Static Analysis hood" ...](/wiki/talks/2016/55-lsM346P9-K8.md) — Yonatan Maman (2016)
 - [Automate Your Review Process](/wiki/talks/2017/51-Nh8BOemNs8s.md) — Eliran Bivas (2017)
+- [Rethinking JS form validations. Say hi to Passable](/wiki/talks/2019/32-_R5WfSXBruk.md) — Evyatar Alush (2019)
 - [Egoprogramophobia, or fear of one's own code: how testing can change your life](/wiki/talks/2019/63-UpY3P1MmwMg.md) — Gil Tayar (2019)
 - [The Code Review of Many Faces\ Arya Stark Method for Reviewing a Code](/wiki/talks/2021/18-jS6FxOteQdI.md) — Danielle Shaul (2021)
 - [Reviewing the Code Reviewee](/wiki/talks/2021/39-FlCP2zWThpI.md) — Ofir Elias (2021)
 - [Write Thousands of Tests and Catch Bugs Earlier with Property-Based Testing](/wiki/talks/2021/52-ahGLUdW3cqk.md) — Shai Geva (2021)
 - [Three Flavors of Pokémon - Framework Agnostic UI Testing](/wiki/talks/2024/20-ZPDgqJKocvs.md) — Shelly Goldblit (2024)
 
-### Software Architecture and Integration
+### AI, Agents, and Future of Engineering
 
-Covers designing scalable systems, event-driven architectures, microservices challenges, APIs, and data access layers.
+Examines the impact of generative AI, coding assistants, autonomous agents, and large language models on software development workflows and engineering roles.
 
-- [River - A data flow management infrastructure](/wiki/talks/2013/28-EzsckTggDiM.md) — Harel Ben Attia (2013)
-- [Developing a public API](/wiki/talks/2015/42-LBL1Zlnovk8.md) — Yonatan Maman (2015)
-- [Do we need yet another web framework](/wiki/talks/2017/49-_Q3yUb3yADc.md) — Shimi Bar (2017)
-- [An Abridged Guide to Event Sourcing](/wiki/talks/2017/57-AvRnY9pDmSw.md) — Tomer Gabel (2017)
-- [REST in peace? - cause APIs are much more than REST](/wiki/talks/2018/17-4a8CM1vzjIs.md) — Yonatan Maman (2018)
-- [Conjure: simple, polyglot RPC](/wiki/talks/2019/23-vnwovI3C3V8.md) — Robert Fink (2019)
-- [Scaling Production data across Microservices @ Fiverr](/wiki/talks/2019/69-cZnlssdwG4Y.md) — Erik Ashepa (2019)
-- [Panel: Successfully Working with Microservices Architectures](/wiki/talks/2020/04-3DzAqfUcp-4.md) (2020)
-- [QnA: Successfully Working with Microservices Architectures](/wiki/talks/2020/16-xcI06LHG1k4.md) (2020)
-- [Architecting for a Reasonable Future](/wiki/talks/2021/22-1_MDwZVh99o.md) — Tomer Gabel (2021)
-- [Lessons learned from working with 2000 event-driven microservices](/wiki/talks/2022/21-MqRL2vwRlJg.md) — Natan Silnitsky (2022)
-- [Designing for production: Stability patterns and antipatterns](/wiki/talks/2022/23-zX8kXNW0Vn0.md) — Amir Belgi (2022)
-- [From Spacecraft Docking to API Hacking: Integration Lessons Across 50 Years](/wiki/talks/2025/46-xLBB0utzYs0.md) — Robert Barron (2025)
-
-### AI and Modern Engineering Practices
-
-Investigates the impact of generative AI, coding assistants, autonomous developer agents, and code analysis tools on software engineering.
-
-- [Programming with Millions of Examples](/wiki/talks/2015/18-hujAPFtrZ2o.md) — Eran Yahav (2015)
-- [Software engineers - let's crash the Deep Learning party!](/wiki/talks/2018/45-958313v1CfY.md) — Jenny Abramov (2018)
-- [SourceCodeAI - NOT yet another NLP](/wiki/talks/2022/03-XXmTXMPD7j4.md) — Ori Abramovsky (2022)
 - [AI, SQL, and GraphQL Walk into a Fertility Clinic… LLM-based development](/wiki/talks/2024/12-LU4nMmgBoCc.md) — Shirli Di Castro Shashua (2024)
 - [From Cobol to Copilot](/wiki/talks/2024/46-gIUM9tIPArQ.md) — Guy Wiener (2024)
 - [LLMs - how do they really work? / אני רק מודל שפה](/wiki/talks/2024/56-km3lh7VCpAA.md) — Iftach Bar and Yoni Tsafir (2024)
 - [קידוד לפי תחושה](/wiki/talks/2025/18-RoRjItepmSo.md) — Iftach Bar & Yoni Tsafir (2025)
+- [How Internal Platforms Drive Business Outcomes in the AI Era](/wiki/talks/2025/23-bnlavNPLz5A.md) — Yifat Yaacov Matatof (2025)
 - [You Are No Longer a Senior Engineer](/wiki/talks/2025/30-ZyFmScTLLM0.md) — Tal Salmona (2025)
 - [Riding the AI Crisis](/wiki/talks/2025/36-sjEkLY2djKA.md) — Hila Kraisler (2025)
 - [Successful AI adoption in complex environments](/wiki/talks/2025/38-kusesp7q1KY.md) — May Walter (2025)
 - [The Dev Team Has New Teammates (and They’re Autonomous)](/wiki/talks/2025/53-l9Tez1wEkow.md) — Michael Arenzon (2025)
+- [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover (2026)
+- [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar (2026)
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky (2026)
 
-### Developer Mindset and Productivity
+### Developer Experience and Craftsmanship
 
-Examines developer habits, learning techniques, cognitive psychology, deep work, career growth, and the human side of programming.
+Focuses on developer tooling, cognitive load, deep work, productivity habits, open-source maintenance, and career growth.
 
-- [Introduction to node.js](/wiki/talks/2013/19-hVyHwU1gfjg.md) — Ran Mizrahi (2013)
 - [Ignites - How to Increase Your Brain's Cache Hits?](/wiki/talks/2014/04-vAltVK7aMEw.md) — Yaron Wittenstein (2014)
+- [Open Source in Israel - A closed source developer's journy into open source](/wiki/talks/2014/25-QwSdMw8HTD8.md) — Allon Mureinik (2014)
 - [Deep Work for programmers](/wiki/talks/2017/08-7YD2cK1SJ1o.md) — Pavel Brodsky (2017)
+- [The Secret Life of Side Projects](/wiki/talks/2017/23-nIjwwRko6Ls.md) — Ofir Dagan (2017)
 - [From 1x to 10x - A personal growth program...](/wiki/talks/2017/34-A0OBs3kl9Rs.md) — Avi Etzioni & Sivan Franko (2017)
-- [A ballad to a programmer (בלדה למתכנת)](/wiki/talks/2018/44-1NUZGrzYBM8.md) — Yoni Tsafir & Iftach Bar (2018)
-- [I want to grab the next 23 minutes and 11 seconds to discuss time estimations](/wiki/talks/2019/17-UMZnZBJ28ew.md) — Itay Maman (2019)
-- [We talked about your salary, now let's talk about your career](/wiki/talks/2019/55-TspN1NLcabM.md) — Iftach Bar (2019)
-- [Your career choices as an optimization problem](/wiki/talks/2019/59-dTBV3kCxklA.md) — Gil Hoffer (2019)
-- [Debugging (with) your mind](/wiki/talks/2019/75-JG37q97YDWM.md) — Gilad Ben Yossef (2019)
+- [7±2 Reasons Psychology Will Help You Write Better Code](/wiki/talks/2018/58-_JYKovIAnGs.md) — Moran Weber & Jonathan Avinor (2018)
 - [The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md) — Shem Magnezi (2021)
-- [How to keep solid engineering skills as an Engineering Manager?](/wiki/talks/2022/34-3Kz5YgXmRjQ.md) — Oren Ellenbogen (2022)
+- [A Gentle Introduction To Developer Experience](/wiki/talks/2022/10-QTg8ZBXNri8.md) — Michael Arenzon (2022)
 - [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
-- [Predictably Non-Binary](/wiki/talks/2022/52-zwgvOa8HWlw.md) — Yossi Sassi (2022)
-- [From Sprints to Cycles: Revolutionizing Agile with Empathy](/wiki/talks/2024/08-AupRgDNGavw.md) — Yonatan Bergman (2024)
-- [Feedback is a Gift](/wiki/talks/2024/30-9t8UOiKb3fk.md) — Leah Vogel (2024)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
 
 ## Different views
 
-- Some speakers advocate for strict upfront design and systematic planning to prevent defects, while others argue that software design should emerge organically through incremental development and test-driven refactoring. [2015: Putting the 'D' in TDD](/wiki/talks/2015/19-kN7PglOtSC0.md) [2019: Computerstones - lessons from 40 years of programming](/wiki/talks/2019/16-ZkapfiszoVE.md)
-- Certain talks recommend leveraging Object-Relational Mappers and domain objects to structure applications, while contrasting talks warn that domain objects bloat into monolithic entities and ORMs should not be used for managing database schemas. [2017: It ain't necessarily so!](/wiki/talks/2017/44-TW3X7i4-QYM.md) [2024: Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md)
+- Some talks advocate for extreme code reuse, DRY principles, and comprehensive upfront abstractions, while others warn against over-engineering and recommend controlled code duplication and simpler structures. [2013: Defensive Programming](/wiki/talks/2013/08-NcXEBc3dX5A.md) [2016: Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md)
+- Certain talks emphasize strict reliance on comprehensive unit testing and TDD, whereas others argue that isolated unit testing struggles with integration code and advocate for testing in production or focusing on system-level behavior. [2014: Proper Unit Tests](/wiki/talks/2014/54-kl0BOJ8xu3U.md) [2016: Software Punk: examining controversial ideas in Software Development](/wiki/talks/2016/12-D9vFLE3lR-0.md)
 
 ## Related topics
 
-[Technical Debt](/wiki/topics/technical-debt.md), [Architecture](/wiki/topics/architecture.md), [Agile](/wiki/topics/agile.md), [Testing](/wiki/topics/testing.md)
+[Developer Experience](/wiki/topics/developer-experience.md), [Agile](/wiki/topics/agile.md), [Testing](/wiki/topics/testing.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## All talks
+
+### 2026
+
+- [Paranoia Driven Development: Learning from Production Incidents](/wiki/talks/2026/03-ahYEwdChTIw.md) — Karina Nosenko
+- [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz
+- [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover
+- [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
+- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky
 
 ### 2025
 

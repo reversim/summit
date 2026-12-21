@@ -1,0 +1,77 @@
+{
+ "summary": "The speaker challenges the industry-wide consensus that modern web applications must be built as client-side applications using frameworks like React. Drawing on personal experience with massive frontend codebases and bundle-size issues, the speaker argues that server-side applications paired with modern HTML and tools like HTMX offer a superior alternative. The audience learns how server-side rendering, browser-native features, and minimal JavaScript can dramatically simplify builds, eliminate complex state management, and improve performance.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "The speaker shares a decade-long background of promoting React and client-side testing before experiencing the maintenance challenges of massive client-side applications firsthand."
+  },
+  {
+   "sec": 129,
+   "point": "Large client-side applications suffer from monstrous bundle sizes and slow testing times, requiring constant optimization like lazy loading and code chunking."
+  },
+  {
+   "sec": 300,
+   "point": "Server-side applications run almost all logic on the server, generating HTML directly and responding to user actions by returning updated HTML snippets instead of JSON."
+  },
+  {
+   "sec": 467,
+   "point": "A classic ToDo application can be built entirely on the server using Node.js without downloading megabytes of JavaScript to the browser."
+  },
+  {
+   "sec": 594,
+   "point": "URL query parameters and standard links handle UI filtering naturally on the server, eliminating the need for client-side routing libraries."
+  },
+  {
+   "sec": 827,
+   "point": "Libraries like HTMX enable partial updates and high interactivity similar to React without requiring complex client-side state management."
+  },
+  {
+   "sec": 1412,
+   "point": "Server-side apps scale better with AI-generated feature explosion because new features do not increase the client bundle size or degrade Lighthouse performance scores."
+  },
+  {
+   "sec": 1523,
+   "point": "Developing server-side apps removes complex build configurations and transpilation steps while allowing developers to choose backend languages beyond JavaScript."
+  }
+ ],
+ "takeaways": [
+  "Consider server-side applications as a viable, simpler alternative to heavy client-side frameworks for most standard web applications.",
+  "Leverage powerful modern browser features like native dialog tags and view transitions instead of relying on JavaScript libraries.",
+  "Use tools like HTMX to achieve smooth, partial-page updates without maintaining a complex client-side state."
+ ],
+ "tags": [
+  "architecture",
+  "frontend",
+  "javascript",
+  "performance",
+  "server-side rendering",
+  "web development"
+ ],
+ "technologies": [
+  "React",
+  "Vue",
+  "Angular",
+  "Qwik",
+  "Svelte",
+  "Node.js",
+  "HTMX",
+  "TypeScript",
+  "Rust",
+  "Bootstrap"
+ ],
+ "questions": [
+  "How can I build highly interactive web applications without managing a complex client-side state?",
+  "What are the performance and maintenance benefits of shifting UI rendering logic from the browser to the server?",
+  "How do tools like HTMX enable partial page updates using standard HTML attributes?"
+ ],
+ "id": "2026/06-Nf4cE_Zns3o",
+ "year": 2026,
+ "title": "Server-Side Apps: The Real Alternative to React",
+ "speaker": "Gil Tayar",
+ "youtube": "https://www.youtube.com/watch?v=Nf4cE_Zns3o",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00446
+}

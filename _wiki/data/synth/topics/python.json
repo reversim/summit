@@ -1,43 +1,54 @@
 {
- "overview": "Talks related to Python cover a diverse range of software engineering applications, extending far beyond traditional web development into hardware control, data science, security, and playful scripting. The community emphasizes pragmatic approaches, utilizing Python's rich ecosystem of libraries, APIs, and tools to solve complex or unconventional problems quickly.",
- "evolution": "Over the years, talks involving Python shifted from early hobbyist hardware tinkering and basic scripting in the mid-2010s toward advanced data science workflows, security applications, and integration with modern artificial intelligence models by 2024 and 2025.",
+ "overview": "The talks on Python reflect its versatility across diverse domains, ranging from backend utilities and creative scripting to data science, machine learning pipelines, and security applications. Developers use Python for everything from quick terminal scripts and hobbyist drone control to complex text classification and reverse engineering. A recurring lesson is that leveraging Python's rich ecosystem and open-source libraries enables developers to rapidly prototype solutions, automate workflows, and solve intricate technical challenges with minimal boilerplate.",
+ "evolution": "In the early years (2013-2017), talks focused on foundational workflows, hobbyist applications, and building custom data processing frameworks. By 2021, the focus shifted toward data science productivity tools like Jupyter Notebooks and specialized computer vision tasks. In 2024 and 2025, talks increasingly intersected with modern challenges involving large language models, source code classification, and the security implications of Python's ecosystem, such as vulnerabilities in serialization formats.",
  "themes": [
   {
-   "name": "Data Science and Notebooks",
-   "description": "Explores techniques and frameworks to streamline data processing pipelines and improve efficiency in data science environments.",
+   "name": "Data Science and Notebook Productivity",
+   "description": "Explores techniques and shortcuts to make data analysis, execution tracking, and workflow management more efficient in interactive environments.",
    "talks": [
     "2017/39-ariZeH1QUZA",
     "2021/37-eOxBcxiwAEE"
    ]
   },
   {
-   "name": "Security and AI Supply Chain",
-   "description": "Examines risks in open-source components, insecure serialization formats, and utilizing models for source code classification.",
+   "name": "Security and AI",
+   "description": "Examines how Python is used in security contexts, including LLM-based source code classification, supply chain risks, and model serialization vulnerabilities.",
    "talks": [
     "2024/05-2duNtWZogRg",
-    "2024/06-8XysLIq-e3s"
+    "2024/06-8XysLIq-e3s",
+    "2025/47-vzzb1GpAWrI"
    ]
   },
   {
-   "name": "Hardware and Automation",
-   "description": "Demonstrates the use of Python for controlling physical devices, parsing files, and automating tasks.",
+   "name": "Hardware, Reverse Engineering, and Scripting",
+   "description": "Covers unconventional and playful uses of Python for hardware control, reverse-engineering encrypted firmware, and office automation.",
    "talks": [
+    "2013/23-Y-IfitsRbqc",
     "2014/03-dzN88byWM-0",
     "2018/33-ai-q50AB-9M",
     "2024/40-Rsbqb_zvZw8"
+   ]
+  },
+  {
+   "name": "Machine Learning and Text Processing",
+   "description": "Focuses on applying natural language processing and computer vision models to solve biomedical and accessibility challenges.",
+   "talks": [
+    "2016/13-H0hiqWJYw8c",
+    "2021/49-uKJ1O5iRyRc"
    ]
   }
  ],
  "contrasts": [],
  "start_here": [
-  "2014/03-dzN88byWM-0",
+  "2013/23-Y-IfitsRbqc",
   "2021/37-eOxBcxiwAEE",
   "2024/40-Rsbqb_zvZw8"
  ],
  "related": [
-  "data-science",
-  "security",
   "machine-learning",
+  "generative-ai",
+  "security",
+  "data-science",
   "software-engineering"
  ],
  "n_talks": 11

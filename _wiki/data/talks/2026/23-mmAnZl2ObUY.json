@@ -1,0 +1,63 @@
+{
+ "summary": "The speaker hosts an interactive gameshow about real-world artificial intelligence product failures and successes, contrasting rapid prototyping with production-grade reliability. Through multiple case studies, the speaker explores common pitfalls such as missing server-side validation, lacking guardrails, and improper testing in the wild. The audience learns to critically evaluate AI implementations and appreciate that failures are a natural, educational part of the current technology revolution.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker introduces an interactive gameshow format to evaluate whether real-world AI projects are successful deployments or massive failures."
+  },
+  {
+   "sec": 70,
+   "point": "The first case study reveals that building a payment flow on the client side using AI tools left security vulnerabilities exploited by attackers."
+  },
+  {
+   "sec": 126,
+   "point": "The second case study highlights a municipal AI chatbot that hallucinated incorrect advice because it lacked proper guardrails."
+  },
+  {
+   "sec": 182,
+   "point": "The third case study shows how an automated voice agent in fast-food drive-thrus failed in the real world by accepting absurd orders."
+  },
+  {
+   "sec": 237,
+   "point": "The fourth case study demonstrates a successful code migration project using AI backed by a massive, robust test suite."
+  },
+  {
+   "sec": 293,
+   "point": "The speaker concludes that despite the unpredictability of the AI revolution, making mistakes and facing product failures is an essential part of learning and growth."
+  }
+ ],
+ "takeaways": [
+  "Always handle payment processing and sensitive business logic on the server side rather than relying solely on AI-generated client-side code.",
+  "Implement strict guardrails when deploying chatbots to prevent them from generating illegal or misleading advice.",
+  "Rely on comprehensive automated test suites before deploying AI code generation or large codebase migrations to production.",
+  "Treat AI product failures as valuable learning experiences in a fast-evolving technological landscape."
+ ],
+ "tags": [
+  "artificial intelligence",
+  "best practices",
+  "code generation",
+  "failure analysis",
+  "production",
+  "software engineering"
+ ],
+ "technologies": [
+  "Claude",
+  "Node.js",
+  "Go"
+ ],
+ "questions": [
+  "How can developers safely use AI code assistants without introducing critical security vulnerabilities?",
+  "What kind of guardrails and testing frameworks are needed before deploying autonomous AI agents to production?",
+  "Why do seemingly promising AI proof-of-concepts fail when exposed to real-world environments?"
+ ],
+ "id": "2026/23-mmAnZl2ObUY",
+ "year": 2026,
+ "title": "Who Wants to Be an AI Practitioner? The Million-Token Gameshow",
+ "speaker": "Rotem Pinchover",
+ "youtube": "https://www.youtube.com/watch?v=mmAnZl2ObUY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00225
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "The speaker shares the multi-year journey of developing an AI-powered hotel review summarization feature. They discuss the challenges of dealing with massive amounts of conflicting user reviews across many languages and formats. Through a series of A/B tests and experiments, the speaker outlines a five-step framework for content summarization involving user needs, content selection, representation, evidence, and impact measurement. Ultimately, the talk emphasizes that AI acts as a force multiplier but cannot replace critical and creative human thinking.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 81,
+   "point": "The speaker introduces the project of summarizing hotel reviews using AI and the unexpected difficulties encountered over two years."
+  },
+  {
+   "sec": 257,
+   "point": "A five-step framework is presented for solving content summarization problems across various domains."
+  },
+  {
+   "sec": 314,
+   "point": "The first step focuses on defining the user need, identifying the target audience, and aligning with business metrics through experimentation."
+  },
+  {
+   "sec": 431,
+   "point": "The second step involves content selection, using models for topic extraction and sentiment analysis to filter the most important data."
+  },
+  {
+   "sec": 712,
+   "point": "The third step addresses representation, recognizing that summaries must accurately reflect user data rather than feeling like corporate generated content."
+  },
+  {
+   "sec": 1016,
+   "point": "The fourth and fifth steps focus on providing evidence linking back to sources and continuously measuring real impact against initial goals."
+  },
+  {
+   "sec": 1312,
+   "point": "The speaker concludes that content summarization is never truly neutral and AI requires rigorous human oversight and critical thinking."
+  }
+ ],
+ "takeaways": [
+  "Define clear user needs and core business metrics before building AI features.",
+  "Implement content selection strategies like topic and sentiment extraction to manage overwhelming data.",
+  "Ensure AI summaries build trust by accurately representing raw user data rather than sounding overly commercial.",
+  "Treat AI as a force multiplier that requires human critical thinking and iterative experimentation."
+ ],
+ "tags": [
+  "a/b testing",
+  "artificial intelligence",
+  "data analysis",
+  "llm",
+  "product management",
+  "user experience"
+ ],
+ "technologies": [
+  "ChatGPT",
+  "LLM"
+ ],
+ "questions": [
+  "How can you effectively summarize conflicting user reviews using a Large Language Model?",
+  "What is a practical framework for integrating AI summaries into an existing production application?",
+  "How do you measure the business impact of generated content features using A/B testing?"
+ ],
+ "id": "2026/28-57BIz7ivOPE",
+ "year": 2026,
+ "title": "In AI We Trust? Summarizing Hotel Reviews at Booking.com",
+ "speaker": "Manor Malchi Betzer",
+ "youtube": "https://www.youtube.com/watch?v=57BIz7ivOPE",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0037
+}

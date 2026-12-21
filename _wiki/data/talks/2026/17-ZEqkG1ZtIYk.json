@@ -1,0 +1,57 @@
+{
+ "summary": "The speaker shares a personal and honest account of experiencing a layoff in the tech industry and navigating the emotional fallout. The talk explores the importance of acknowledging all feelings rather than forcing toxic positivity, while also managing cognitive biases like the frequency illusion regarding job market news. Ultimately, the speaker encourages separating professional identity from self-worth and focusing on what remains within one's control during career transitions. The audience learns practical coping mechanisms and psychological perspectives for surviving unemployment.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker opens by humorously addressing the uncomfortable reality of being laid off and searching for a job."
+  },
+  {
+   "sec": 72,
+   "point": "People often react to layoffs with awkwardness, unsolicited career advice, or forced toxic positivity."
+  },
+  {
+   "sec": 128,
+   "point": "Suppressing negative emotions like sadness, fear, and anger only causes them to intensify rather than disappear."
+  },
+  {
+   "sec": 187,
+   "point": "Constantly consuming layoff news on social media creates a skewed perception that everyone is unemployed, known as the frequency illusion."
+  },
+  {
+   "sec": 243,
+   "point": "While external circumstances and the job market are outside our control, focusing on actionable personal steps makes a difference."
+  },
+  {
+   "sec": 300,
+   "point": "A job title does not define one's skills, intelligence, or overall identity."
+  }
+ ],
+ "takeaways": [
+  "Allow yourself to feel and process negative emotions instead of forcing artificial positivity after a layoff.",
+  "Limit your exposure to doom-scrolling on professional social networks to protect your mental health.",
+  "Identify and focus on actions within your control, such as networking and personal projects."
+ ],
+ "tags": [
+  "career growth",
+  "job search",
+  "layoffs",
+  "mental health",
+  "resilience"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software engineers cope with the psychological impact of being laid off?",
+  "What strategies help manage anxiety caused by doom-scrolling through tech layoff news?",
+  "How do you separate your professional identity and self-worth from your current job title?"
+ ],
+ "id": "2026/17-ZEqkG1ZtIYk",
+ "year": 2026,
+ "title": "The Layoff Playbook Nobody Gives You",
+ "speaker": "Yuval Simhi",
+ "youtube": "https://www.youtube.com/watch?v=ZEqkG1ZtIYk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00206
+}

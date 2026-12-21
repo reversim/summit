@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community explores career growth through the lens of continuous learning, proactive problem-solving, and personal alignment. Across numerous talks, engineers and leaders emphasize that career progression extends far beyond writing code or chasing titles, requiring developers to embrace autonomy, build supportive communities, and develop essential human-centric skills like mentorship and communication. Discussions highlight that navigating the tech industry involves balancing technical passion with business impact, managing stress, and overcoming psychological barriers such as imposter syndrome.",
- "evolution": "Over the years, talks on career growth evolved from addressing foundational industry practices and traditional hiring concerns in 2013 and 2014 toward more holistic perspectives on work-life balance, developer mental health, and the changing nature of seniority with the rise of modern automation and generative AI by 2025.",
+ "overview": "The Reversim community views career growth in the tech industry not as a rigid corporate ladder, but as a continuous journey requiring proactive problem-solving, lifelong curiosity, mentorship, and alignment with personal happiness. Across numerous talks, speakers emphasize that professional development involves moving beyond passive task execution to find organizational challenges, take ownership, build personal brands, and cultivate deep technical and human skills. Whether through side projects, open-source contributions, or mastering new domains, developers are encouraged to treat their careers methodically while maintaining perspective against industry hype and burnout.",
+ "evolution": "Discussions on professional development have evolved significantly from early 2013-2015 talks focusing on basic industry entry, foundational open-source contributions, local tech community building, and fundamental productivity habits like flashcards and personal logs. By the late 2010s, talks expanded toward structured mentorship programs, hiring innovations, the transition from individual contributor to leadership tracks, and managing career choices as optimization problems. In the 2020s, the conversation shifted dramatically to address complex workplace dynamics, burnout prevention, expectation management, the rise of remote and hybrid work models, and ultimately navigating the existential and productivity shifts brought by generative AI and coding agents.",
  "themes": [
   {
-   "name": "Mentorship and Junior Integration",
-   "description": "Strategies for supporting newcomers, scaling mentorship, and bridging the gap between education and productive software engineering.",
+   "name": "Mentorship and Onboarding",
+   "description": "Strategies and community-driven initiatives for integrating junior developers, scaling mentorship, and designing effective onboarding experiences.",
    "talks": [
     "2014/34-bBZz-a_wwoI",
     "2019/11-XBobcMjH6t0",
@@ -13,71 +13,72 @@
    ]
   },
   {
-   "name": "Interviews and Hiring",
-   "description": "Critiques of traditional technical testing and practical frameworks for assessing culture fit, evaluating talent, and negotiating compensation.",
+   "name": "Hiring and Interview Processes",
+   "description": "Critiques of traditional technical interviews and proposals for more humane, practical, and effective ways to evaluate candidates.",
    "talks": [
     "2015/47-UdBwK1iRpa4",
-    "2017/54-pzq37L4UBUU",
-    "2018/04-z7O1DMzncLE",
     "2018/47-SXe4Ryf3SFo",
     "2019/40-xMk4V2pvWVQ",
-    "2019/42-aydH3Rr4GSs"
+    "2019/42-aydH3Rr4GSs",
+    "2026/40-AeKRSmumxD0"
    ]
   },
   {
-   "name": "Personal Growth and Productivity",
-   "description": "Methods for accelerating professional development, managing time, retaining technical knowledge, and maintaining motivation.",
+   "name": "Personal Growth and Initiative",
+   "description": "Frameworks for accelerating career progression by taking initiative, tackling unglamorous problems, collecting pocket stories, and building personal brands.",
    "talks": [
-    "2014/04-vAltVK7aMEw",
-    "2015/36-Qekpo0GJh-Y",
-    "2017/08-7YD2cK1SJ1o",
-    "2017/23-nIjwwRko6Ls",
-    "2017/34-A0OBs3kl9Rs",
-    "2018/28-Pr9ZHZvcAFY",
+    "2018/29-SklIgwU-umI",
     "2018/41-PuA-1DvQ6qU",
+    "2021/19-s2g9Kz6-Vq4",
     "2024/10-ImZ0dJVusms",
     "2024/57-gkih0021ZN0"
    ]
   },
   {
-   "name": "Management and Leadership",
-   "description": "Insights on transitioning into management, leading without authority, and empowering smart engineering teams.",
+   "name": "Management and Leadership Dynamics",
+   "description": "Navigating the transition from individual contributor to management or advanced IC roles, leading without authority, and managing smart people.",
    "talks": [
-    "2015/25-tZ3A81f89GI",
     "2016/31-35NTHa8ocCE",
-    "2017/53-ddN-t4j0LNU",
+    "2016/45-KnNA66H8Rnc",
     "2019/10-h884h8JzV0A",
-    "2019/57-aVDSBQSUIDM",
     "2021/38-4cCluLk4Ni4",
-    "2022/34-3Kz5YgXmRjQ",
     "2024/16-RKbEZHAt33U"
    ]
   },
   {
-   "name": "Well-being and Mindset",
-   "description": "Approaches for dealing with stress, avoiding burnout, combating imposter syndrome, and finding personal happiness in tech.",
+   "name": "Well-being, Burnout, and Balance",
+   "description": "Coping with workplace stress, avoiding burnout, redefining work-life balance, and navigating layoffs or industry hype cycles.",
    "talks": [
-    "2018/02-Lckris5U5iw",
-    "2019/55-TspN1NLcabM",
-    "2019/58-kttJ7js7uC8",
+    "2016/15-eQkH684Y994",
+    "2016/36-bjDprrTnnLg",
     "2022/18-jKJeA7eqavM",
-    "2025/21-gBSwzsZuCFU"
+    "2024/23-gJW9HRe2Ayc",
+    "2026/17-ZEqkG1ZtIYk"
    ]
   }
  ],
  "contrasts": [
   {
-   "description": "Talks differ on whether developers should pursue specialized independent contributor tracks or move into management, with some advising to optimize for personal happiness and avoid management status traps, while others outline structured paths into senior staff engineering roles.",
+   "description": "Some speakers argue that moving into management is a natural career progression for experienced professionals, whereas others explicitly warn against rushing into management roles for status without evaluating personal happiness or recommending a focus on advanced individual contributor tracks.",
    "talks": [
+    "2016/31-35NTHa8ocCE",
     "2019/55-TspN1NLcabM",
-    "2024/16-RKbEZHAt33U"
+    "2021/19-s2g9Kz6-Vq4"
+   ]
+  },
+  {
+   "description": "While several talks emphasize relying heavily on side projects and open-source contributions to build skills and personal brands, other speakers argue that side projects and open source are not strictly necessary to become a great programmer.",
+   "talks": [
+    "2017/23-nIjwwRko6Ls",
+    "2018/02-Lckris5U5iw",
+    "2026/12-6aRyox_kObE"
    ]
   }
  ],
  "start_here": [
   "2018/41-PuA-1DvQ6qU",
-  "2019/58-kttJ7js7uC8",
-  "2025/21-gBSwzsZuCFU"
+  "2021/19-s2g9Kz6-Vq4",
+  "2024/10-ImZ0dJVusms"
  ],
  "related": [
   "engineering-management",
@@ -85,5 +86,5 @@
   "soft-skills",
   "productivity"
  ],
- "n_talks": 86
+ "n_talks": 94
 }

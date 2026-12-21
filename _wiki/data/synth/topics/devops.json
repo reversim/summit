@@ -1,89 +1,107 @@
 {
- "overview": "The Reversim community views DevOps not as a standalone job title or a separate operational silo, but as an organizational perspective and engineering culture deeply intertwined with software development. Over the years, discussions have emphasized developer-centric operations, shared responsibility, and the elimination of manual roadblocks to achieve rapid release velocity without sacrificing stability. Key lessons highlight that successful deployment pipelines require robust automation, rigorous testing, and treating internal infrastructure and platforms as products built for developer experience.",
- "evolution": "DevOps talks at Reversim have evolved significantly from early concerns about basic configuration management, custom scripts, and manual server provisioning to modern containerization, Kubernetes, infrastructure-as-code, and serverless architectures. In the 2013-2014 period, speakers tackled the basics of source control, continuous deployment at scale, and early container tools like Docker and Vagrant. By 2015-2019, focus shifted toward microservices orchestration, advanced monitoring, and dynamic testing environments. In the 2020-2025 era, talks increasingly concentrated on platform engineering, supply chain security, and integrating generative AI and autonomous agents directly into CI/CD pipelines.",
+ "overview": "The Reversim community has explored DevOps and operational infrastructure as core pillars of modern engineering, shifting away from manual tasks and traditional IT silos toward automated, developer-centric models. Over the years, discussions have emphasized that deployment, configuration, and monitoring must be treated with the same rigorous software engineering principles as application code. Key lessons highlight the importance of short release cycles, immutable infrastructure, and robust feedback loops, while warning against the dangers of over-engineering, alert fatigue, and premature optimization. Furthermore, recent conversations underscore how internal developer platforms and autonomous AI agents are transforming operational workflows by reducing cognitive load and scaling reliability.",
+ "evolution": "DevOps discussions have evolved significantly between 2013 and 2026. Early talks in 2013 and 2014 focused on foundational configuration management, branching models like git-flow, basic continuous deployment, and early containerization tools like Docker. By 2015 and 2016, the focus expanded toward microservices orchestration, container scheduling with Mesos and Marathon, automated testing pipelines, and service discovery tools like Consul. Between 2017 and 2021, talks centered on advanced operational practices, including chaos engineering, infrastructure-as-code, secrets management, serverless architectures, and supply chain security. From 2022 to 2026, the discourse shifted heavily toward internal developer platforms, multi-architecture container builds, declarative database schema deployments, and the integration of large language models and autonomous AI agents into CI/CD and on-call operations.",
  "themes": [
   {
    "name": "CI/CD and Deployment Pipelines",
-   "description": "Automating the path from code commit to production through continuous integration, deployment pipelines, and efficient release strategies.",
+   "description": "Strategies and tooling for achieving continuous integration, fast deployments, and reliable release pipelines without breaking production.",
    "talks": [
+    "2013/11-qKLz4CNRBb0",
     "2013/15-phFcnLfB2fY",
+    "2014/21-4I4O4n0jOg8",
     "2014/49-ABxbam-C99c",
     "2016/20-AT1M_MDDJKo",
     "2016/24-H5Yo5a8SG6g",
+    "2017/51-Nh8BOemNs8s",
+    "2019/62-H-WKM0Qtqf4",
+    "2021/27-Y-LCKNytF1k",
     "2024/51-tanetBVMefc"
    ]
   },
   {
-   "name": "Containerization and Infrastructure Automation",
-   "description": "Leveraging containers, multi-architecture builds, serverless platforms, and configuration tools to manage infrastructure reliably.",
+   "name": "Infrastructure Automation and Containerization",
+   "description": "Building, provisioning, and scaling environments using containers, serverless platforms, and automated infrastructure tools.",
    "talks": [
     "2013/32-R8CD97SE6Eg",
+    "2014/17-h02GppHlZQg",
     "2014/39-iLrw_c4tXx0",
+    "2014/51-DtspTq7yFPk",
     "2015/02-9z8safOdyFE",
+    "2015/05-KT1blvwXzL8",
+    "2016/49-RjNV6Iw6uME",
+    "2018/57-DpSUGhPPswA",
+    "2020/03-n3z7u79VSkM",
     "2024/15-QjYo8eJj0tg",
-    "2024/48-kwACp1K_yrQ"
+    "2024/48-kwACp1K_yrQ",
+    "2026/30-uF4O5KnaLUQ"
    ]
   },
   {
-   "name": "Internal Developer Platforms and Developer Experience",
-   "description": "Building centralized internal tools, self-service provisioning systems, and platforms to reduce cognitive load and scale engineering velocity.",
+   "name": "Monitoring, Reliability, and Incident Response",
+   "description": "Approaches for gaining system observability, managing alerts, running chaos drills, and handling production outages effectively.",
+   "talks": [
+    "2015/17-3yVEeIyTHHE",
+    "2016/19-R9CfZlbkd2g",
+    "2017/20-NgSxx-JO5Xo",
+    "2017/28-Jecwwd_xoiI",
+    "2017/42-vhYiL9xxwuE",
+    "2018/32-R03hGovUvpw",
+    "2019/33-vueK_1Gm93c",
+    "2021/02-dEjeS2avtis",
+    "2021/26-mrYfZVsjXFs",
+    "2021/31-WIOZDQY71AY",
+    "2024/31-CJNATrVcuws",
+    "2024/54-wY3GHppd4l0",
+    "2026/36-BXPnRPw_VGs"
+   ]
+  },
+  {
+   "name": "Internal Developer Platforms",
+   "description": "Creating centralized internal platforms and self-service tools that empower developers to manage infrastructure, environments, and workflows independently.",
    "talks": [
     "2017/61-hsNxTW8v_bc",
     "2019/45-GXx2Fl2AtzA",
-    "2024/45-cAvBDGMDsoY",
-    "2025/23-bnlavNPLz5A",
-    "2025/42-ud4TBzbMY6c"
+    "2025/23-bnlavNPLz5A"
    ]
   },
   {
-   "name": "Security and Supply Chain Protection",
-   "description": "Shifting security to the left, managing secrets securely, hardening CI/CD pipelines against attacks, and securing dependencies.",
+   "name": "AI and Agentic Operations",
+   "description": "Integrating artificial intelligence, LLMs, and autonomous agents into CI/CD pipelines, troubleshooting, and on-call management.",
    "talks": [
-    "2018/26-AUqQdzWc2Yc",
-    "2021/27-Y-LCKNytF1k",
-    "2021/30-Qa-UfhkflIM",
-    "2024/03-6hdvLeHzL88",
-    "2025/51-Bk4Z_bthGV0"
-   ]
-  },
-  {
-   "name": "Incident Response and System Resilience",
-   "description": "Developing robust disaster recovery plans, embracing blameless incident cultures, injecting chaos drills, and managing operational stress.",
-   "talks": [
-    "2017/28-Jecwwd_xoiI",
-    "2019/33-vueK_1Gm93c",
-    "2021/31-WIOZDQY71AY",
-    "2024/31-CJNATrVcuws",
-    "2024/54-wY3GHppd4l0"
+    "2025/40-tS7oXioM1CM",
+    "2025/53-l9Tez1wEkow",
+    "2026/05-Iil6igIJ6XE",
+    "2026/14-FzvKzVNmFkY",
+    "2026/51-a9pnOlI9wTI"
    ]
   }
  ],
  "contrasts": [
   {
-   "description": "Some speakers argue for self-hosted physical hosting or managed servers to maintain absolute predictability and control, while others advocate for fully serverless and cloud-native managed architectures to avoid infrastructure management overhead.",
+   "description": "Some talks argue for removing application caching layers entirely to avoid architectural complexity and invalidation issues, while other discussions focus on optimizing caching modules and browser directives.",
+   "talks": [
+    "2013/02-b-Lt5SI72cM",
+    "2013/18-C5XRptocF90"
+   ]
+  },
+  {
+   "description": "Some speakers advocate for centralized managed hosting and physical data centers for predictability and control, whereas others emphasize dynamic cloud-native scalability and serverless execution.",
    "talks": [
     "2013/18-C5XRptocF90",
     "2019/02-T7x4fC-9H9c"
    ]
-  },
-  {
-   "description": "Regarding database schema management, some perspectives treat schema changes as localized ORM or application code tasks, whereas others strongly recommend adopting a declarative infrastructure approach separate from application code.",
-   "talks": [
-    "2022/31-4alePSc9DVg",
-    "2024/13-PezOrCKBYEM"
-   ]
   }
  ],
  "start_here": [
+  "2013/15-phFcnLfB2fY",
   "2016/20-AT1M_MDDJKo",
   "2025/23-bnlavNPLz5A"
  ],
  "related": [
   "architecture",
+  "distributed-systems",
   "cloud",
-  "infrastructure",
-  "security",
-  "developer-experience"
+  "infrastructure"
  ],
- "n_talks": 107
+ "n_talks": 115
 }

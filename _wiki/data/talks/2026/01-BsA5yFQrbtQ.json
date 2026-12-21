@@ -1,0 +1,37 @@
+{
+ "summary": "This short video clip serves as the opening introduction for the Reversim Summit 2026 conference. The speaker welcomes the attendees and proudly announces that the event is celebrating its bar mitzvah, marking 13 years of the conference. The audience is greeted with congratulatory remarks to kick off the gathering. No technical arguments or deep subject matter are presented.",
+ "language": "he",
+ "talk_type": "other",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 19,
+   "point": "The speaker opens the conference by welcoming the attendees to Reversim Summit 2026."
+  },
+  {
+   "sec": 19,
+   "point": "The speaker celebrates the conference's bar mitzvah, marking its 13th anniversary."
+  }
+ ],
+ "takeaways": [
+  "Attend community-driven software engineering conferences like Reversim.",
+  "Celebrate milestones in long-running tech communities."
+ ],
+ "tags": [
+  "community",
+  "conference",
+  "reversim"
+ ],
+ "technologies": [],
+ "questions": [
+  "What event is being celebrated at the beginning of the conference?",
+  "How many years has the Reversim conference been running?"
+ ],
+ "id": "2026/01-BsA5yFQrbtQ",
+ "year": 2026,
+ "title": "Reversim 2026 Clip",
+ "speaker": "",
+ "youtube": "https://www.youtube.com/watch?v=BsA5yFQrbtQ",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00095
+}

@@ -8,45 +8,54 @@ Python programming language, ecosystem libraries, and backend development.
 
 ## Overview
 
-Talks related to Python cover a diverse range of software engineering applications, extending far beyond traditional web development into hardware control, data science, security, and playful scripting. The community emphasizes pragmatic approaches, utilizing Python's rich ecosystem of libraries, APIs, and tools to solve complex or unconventional problems quickly.
+The talks on Python reflect its versatility across diverse domains, ranging from backend utilities and creative scripting to data science, machine learning pipelines, and security applications. Developers use Python for everything from quick terminal scripts and hobbyist drone control to complex text classification and reverse engineering. A recurring lesson is that leveraging Python's rich ecosystem and open-source libraries enables developers to rapidly prototype solutions, automate workflows, and solve intricate technical challenges with minimal boilerplate.
 
 ## Start here
 
-- [Ignites - Making Drones Dance](/wiki/talks/2014/03-dzN88byWM-0.md) — Aviv Cnaan (2014)
+- [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
 - [Abra Kadabra - Find Your Inner Jupyter Notebook Magician](/wiki/talks/2021/37-eOxBcxiwAEE.md) — Malvina Matlis (2021)
 - [Playful Programming: Trolling Friends with Hilarious Code](/wiki/talks/2024/40-Rsbqb_zvZw8.md) — Eyal Trabelsi (2024)
 
 ## How it changed over the years
 
-Over the years, talks involving Python shifted from early hobbyist hardware tinkering and basic scripting in the mid-2010s toward advanced data science workflows, security applications, and integration with modern artificial intelligence models by 2024 and 2025.
+In the early years (2013-2017), talks focused on foundational workflows, hobbyist applications, and building custom data processing frameworks. By 2021, the focus shifted toward data science productivity tools like Jupyter Notebooks and specialized computer vision tasks. In 2024 and 2025, talks increasingly intersected with modern challenges involving large language models, source code classification, and the security implications of Python's ecosystem, such as vulnerabilities in serialization formats.
 
 ## Themes
 
-### Data Science and Notebooks
+### Data Science and Notebook Productivity
 
-Explores techniques and frameworks to streamline data processing pipelines and improve efficiency in data science environments.
+Explores techniques and shortcuts to make data analysis, execution tracking, and workflow management more efficient in interactive environments.
 
 - [Graph computation framework for SPARK](/wiki/talks/2017/39-ariZeH1QUZA.md) — Elior Malul (2017)
 - [Abra Kadabra - Find Your Inner Jupyter Notebook Magician](/wiki/talks/2021/37-eOxBcxiwAEE.md) — Malvina Matlis (2021)
 
-### Security and AI Supply Chain
+### Security and AI
 
-Examines risks in open-source components, insecure serialization formats, and utilizing models for source code classification.
+Examines how Python is used in security contexts, including LLM-based source code classification, supply chain risks, and model serialization vulnerabilities.
 
 - [Mastering LLMs for Source Code Classification: From Hype to Hands-On Success](/wiki/talks/2024/05-2duNtWZogRg.md) — Ori Abramovsky (2024)
 - [The Dark Side of AI: The Hidden Risks in Open-Source AI Models](/wiki/talks/2024/06-8XysLIq-e3s.md) — Jossef Harush Kadouri (2024)
+- [Protecting your LLM Based Service from Fraud & Abuse - the Base44 Story](/wiki/talks/2025/47-vzzb1GpAWrI.md) — Oren Karmi (2025)
 
-### Hardware and Automation
+### Hardware, Reverse Engineering, and Scripting
 
-Demonstrates the use of Python for controlling physical devices, parsing files, and automating tasks.
+Covers unconventional and playful uses of Python for hardware control, reverse-engineering encrypted firmware, and office automation.
 
+- [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
 - [Ignites - Making Drones Dance](/wiki/talks/2014/03-dzN88byWM-0.md) — Aviv Cnaan (2014)
 - [Breaking into my 3D Printer's Firmware](/wiki/talks/2018/33-ai-q50AB-9M.md) — Uri Shaked (2018)
 - [Playful Programming: Trolling Friends with Hilarious Code](/wiki/talks/2024/40-Rsbqb_zvZw8.md) — Eyal Trabelsi (2024)
 
+### Machine Learning and Text Processing
+
+Focuses on applying natural language processing and computer vision models to solve biomedical and accessibility challenges.
+
+- [Early Detection of Cancer: Using NLP Classifiers to Analyze Medical Research Papers](/wiki/talks/2016/13-H0hiqWJYw8c.md) — Limor Lahiani (2016)
+- [Can you Read This? (Or: how I Improved Text Readability on the Web...)](/wiki/talks/2021/49-uKJ1O5iRyRc.md) — Asya Frumkin (2021)
+
 ## Related topics
 
-[Data Science](/wiki/topics/data-science.md), [Security](/wiki/topics/security.md), [Machine Learning](/wiki/topics/machine-learning.md), [Software Engineering](/wiki/topics/software-engineering.md)
+[Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Security](/wiki/topics/security.md), [Data Science](/wiki/topics/data-science.md), [Software Engineering](/wiki/topics/software-engineering.md)
 
 ## All talks
 

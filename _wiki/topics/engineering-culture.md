@@ -2,79 +2,84 @@
 
 Company culture, collaboration, psychological safety, teamwork, and remote work dynamics.
 
-99 talks, 2013–2025.
+104 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community has extensively explored engineering culture, emphasizing that collaboration, transparency, and psychological safety are just as critical to software success as writing code. A recurring lesson is that traditional hierarchical silos between developers, QA, product managers, and operations create friction and slow down delivery, making shared ownership, flat structures, and continuous deployment vital. Across various organizational scales, speakers stress that building strong teams requires treating colleagues as autonomous adults, fostering mutual trust, and nurturing communities rather than relying solely on top-down mandates.
+The Reversim community has extensively explored engineering culture as a foundational pillar for organizational success, software quality, and developer happiness. Across the years, discussions have emphasized that strong engineering culture relies on mutual trust, psychological safety, transparent communication, and shared ownership rather than rigid hierarchies and bureaucratic processes. A recurring lesson is that technical excellence and operational resilience cannot be sustained without a healthy team environment that balances autonomy with accountability.
 
 ## Start here
 
 - [Engineering your culture- how to keep your engineers happy](/wiki/talks/2014/43-pfru6Oflx5I.md) — Oren Ellenbogen (2014)
-- [Level Up - Building High performing team culture](/wiki/talks/2019/29-T-rhGKhiDb4.md) — Yonatan Bergman (2019)
-- [Human Management or: Managing Humanly](/wiki/talks/2022/16-FVnYCE_uGmM.md) — Lea Cohen Tannoudji (2022)
+- [The Subtle Dynamics Of Leading Without Authority As A Technical Lead](/wiki/talks/2016/45-KnNA66H8Rnc.md) — Oren Ellenbogen (2016)
+- [When the Firefighters Come Knocking](/wiki/talks/2021/31-WIOZDQY71AY.md) — Barak Luzon & Ariel Pisetzky (2021)
 
 ## How it changed over the years
 
-Discussions on engineering culture have evolved from early 2013 and 2014 talks focusing on radical organizational models—such as fully distributed companies, eliminating dedicated QA, and adopting agile squad structures—to more refined considerations in the 2020s around personal well-being, burnout, cognitive biases during crises, and remote site integration. While early years concentrated on scaling R&D departments and adopting DevOps practices, later talks in 2021 through 2025 increasingly examined the psychological dimensions of leadership, habits, and the human side of team collaboration.
+Discussions on engineering culture have evolved from early foundational themes in 2013 regarding distributed teams and developer-driven quality toward advanced organizational structures like Spotify-inspired squad-and-guild models and microservice ownership. In recent years, talks have increasingly incorporated human-centric concerns such as burnout, mental mindfulness, diversity, imposter syndrome, and coping with the psychological impacts of remote work and rapid scaling, extending all the way to how teams collaborate with AI agents in 2026.
 
 ## Themes
 
-### Distributed Work and Remote Dynamics
+### Team Culture & Psychological Safety
 
-Explores how companies operate without physical offices or manage remote engineering sites using asynchronous communication, extreme transparency, and strong internal culture.
+Focuses on building trust, preventing burnout, encouraging mindfulness, and maintaining psychological safety during high-stress production incidents.
+
+- [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum (2016)
+- [When the Firefighters Come Knocking](/wiki/talks/2021/31-WIOZDQY71AY.md) — Barak Luzon & Ariel Pisetzky (2021)
+- [How to keep the fire going when you start to feel Burnout](/wiki/talks/2022/18-jKJeA7eqavM.md) — Revital Sirotkin (2022)
+- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
+
+### Distributed Teams & Remote Dynamics
+
+Explores how fully distributed organizations and remote engineering sites maintain collaboration, asynchronous communication, and social culture without physical offices.
 
 - [Distirbuted - reinventing the workplace](/wiki/talks/2013/07-rH7foZ2WiwY.md) — Yoav Farhi (2013)
 - [Ignites - Tools and Tricks for building a remote friendly team](/wiki/talks/2014/37-thdowZQuwV8.md) — Joey Simhon (2014)
 - [Being a remote site doesn’t have to suck / Hagai Levin & Noy Gabay](/wiki/talks/2017/35-tTmvz_EusjY.md) — חגי לוין ונוי גבאי (2017)
 
-### Team Structure, Ownership, and Scaling
+### Cross-Functional Collaboration
 
-Examines organizational design models like Spotify's squad-and-guild framework, developer-centric operations, and breaking down traditional silos between departments.
+Examines the friction and collaboration dynamics between developers, product managers, frontend teams, HR professionals, and infrastructure groups.
+
+- [Ignites - Drop your weapons](/wiki/talks/2014/38-UtQS2vsFClM.md) — Moran Shimron (2014)
+- [10 Things I hate about you BE developers (with love, FE)](/wiki/talks/2017/07-AgExa5dpjLg.md) — Noam Antebi (2017)
+
+### Scaling R&D & Organizational Structure
+
+Investigates how growing startups and enterprises structure their R&D departments using squad-and-guild models, autonomous pods, and impact velocity.
 
 - [Scaling the R&D While Maintaining Quality](/wiki/talks/2014/11-XCI_-PRJIM4.md) — Aviran Mordo (2014)
 - [Scaling up your R&D group](/wiki/talks/2015/22-sHOPesMeAiU.md) — Avi Wortzel (2015)
 - [Pushing impact velocity through the roof with an extreme squad-like structure](/wiki/talks/2019/41-AmZT-zr_gMM.md) — Yuval Kaminka (2019)
 
-### Psychological Safety and Incident Response
+### Hiring & Interview Dynamics
 
-Focuses on how teams handle stress, production outages, cognitive biases, and blameless post-mortems to turn failures into learning opportunities.
+Critiques traditional technical interviews and outlines creative, culture-focused hiring processes that evaluate teamwork and alignment.
 
-- [The (ir)rational Incident Response: How Psychological Biases Affects Incident...](/wiki/talks/2021/26-mrYfZVsjXFs.md) — Boris Cherkasky (2021)
-- [When the Firefighters Come Knocking](/wiki/talks/2021/31-WIOZDQY71AY.md) — Barak Luzon & Ariel Pisetzky (2021)
-- [Getting to Love Incidents](/wiki/talks/2022/40-pb-8jChZAsE.md) — Oleg Chernoguz (2022)
-- [Antifragile Teams - how to build teams that gain from disorder and randomness](/wiki/talks/2022/41-CKQ5hIUVano.md) — Guy Grinapell (2022)
-
-### Leadership, Management, and Culture
-
-Addresses the transition into management, leading without authority, preventing burnout, and fostering engagement through small habits and human empathy.
-
-- [THIS _IS_ YOUR JOB](/wiki/talks/2016/31-35NTHa8ocCE.md) — Shai Kfir (2016)
-- [Managing people? Lead them to engagement. One manager’s journey...](/wiki/talks/2017/53-ddN-t4j0LNU.md) — Lior Lavi (2017)
-- [Human Management or: Managing Humanly](/wiki/talks/2022/16-FVnYCE_uGmM.md) — Lea Cohen Tannoudji (2022)
-- [Small Habits, Big Impact: Rethinking How We Lead](/wiki/talks/2025/32-sBc13ajeW-A.md) — Yael Oshri Balla (2025)
-
-### Cross-Functional Collaboration
-
-Analyzes the friction and communication gaps between developers, product managers, frontend teams, and HR professionals, advocating for empathy and early alignment.
-
-- [Ignites - Drop your weapons](/wiki/talks/2014/38-UtQS2vsFClM.md) — Moran Shimron (2014)
-- [10 Things I hate about you BE developers (with love, FE)](/wiki/talks/2017/07-AgExa5dpjLg.md) — Noam Antebi (2017)
-- [Here's my API! What's yours?](/wiki/talks/2022/47-dOr4LxmWAtI.md) — Gal Bar (2022)
-- [Programming is The Easy Part - Fix Your Meetings First!](/wiki/talks/2024/28-1p8K3aqZJhA.md) — Boris Kushnir (2024)
-- [I swear, PMs and Developers CAN Actually Like Each Other](/wiki/talks/2025/05-5_bzC_WwEV8.md) — Neta Dror (2025)
+- [The Interview Song](/wiki/talks/2017/14-lUubm2B4VIU.md) — Iftach Bar & Yoni Tsafir (2017)
+- [Keep interviewing and nobody explodes: How WeWork uses games as part of our hiring](/wiki/talks/2018/47-SXe4Ryf3SFo.md) — Yonatan Bergman (2018)
+- [C̶r̶a̶c̶k̶i̶n̶g̶ Fixing the coding interview](/wiki/talks/2019/40-xMk4V2pvWVQ.md) — Omri Fima & Yossi Shmueli (2019)
+- [Lessons from hiring engineers and how to screen for culture](/wiki/talks/2019/42-aydH3Rr4GSs.md) — Kfir Amitai (2019)
 
 ## Different views
 
-- Some speakers argue for eliminating dedicated QA organizations and placing full responsibility for quality entirely on developers, while other talks explore the evolving specialized service role of QA domain owners in continuous deployment environments. [2013: QA without QA](/wiki/talks/2013/14-1l4bKhoPnjs.md) [2014: Alive and kicking - evolving QA to meet future challenges](/wiki/talks/2014/53-lcyCX2Hzdnk.md)
+- Some speakers argue for eliminating dedicated QA organizations and placing full quality ownership directly on developers, while others emphasize evolving QA roles into internal service providers offering risk analysis and domain expertise. [2013: QA without QA](/wiki/talks/2013/14-1l4bKhoPnjs.md) [2014: Alive and kicking - evolving QA to meet future challenges](/wiki/talks/2014/53-lcyCX2Hzdnk.md)
 
 ## Related topics
 
 [Engineering Management](/wiki/topics/engineering-management.md), [Product Management](/wiki/topics/product-management.md), [Agile](/wiki/topics/agile.md), [Developer Experience](/wiki/topics/developer-experience.md)
 
 ## All talks
+
+### 2026
+
+- [Reward Hacking: Fusing the Cultures of AI and Security Research](/wiki/talks/2026/20-1rhdjDeKa-A.md) — Dan Padnos & Elad Meged
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
+- [What Game Are You Playing?](/wiki/talks/2026/46-Gbf9D1BR6dU.md) — Ifat Koller
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
 
 ### 2025
 

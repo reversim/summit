@@ -1,0 +1,85 @@
+{
+ "overview": "The 2026 Reversim Summit program focused heavily on the intersection of artificial intelligence, software architecture, agentic systems, and production reliability. Compared to a typical software conference of that era, which would conventionally center on traditional web frameworks and standard engineering management, this year's conference stands out due to its relentless preoccupation with autonomous AI agents, prompt engineering, context management, cost and token optimization, and the profound shift in human-AI collaboration.",
+ "themes": [
+  {
+   "name": "AI Agents and Autonomous Systems",
+   "description": "Explores the transition toward agentic web architectures, autonomous on-call operators, service graphs, and production multi-agent workflows.",
+   "talks": [
+    "2026/02-OXkx8EAKSFc",
+    "2026/04-A8fnZhykOBg",
+    "2026/05-Iil6igIJ6XE",
+    "2026/14-FzvKzVNmFkY",
+    "2026/36-BXPnRPw_VGs",
+    "2026/51-a9pnOlI9wTI",
+    "2026/54-C5mHT025Qe0"
+   ]
+  },
+  {
+   "name": "Evaluation, Testing, and Quality Assurance for AI",
+   "description": "Focuses on rigorous evaluation frameworks, math-based response validation, hallucination detection, and safety guardrails.",
+   "talks": [
+    "2026/10-3QaUe-DHi1M",
+    "2026/18-hDRLj5Zg8Jk",
+    "2026/20-1rhdjDeKa-A",
+    "2026/26-bRCVyTvp-Sw",
+    "2026/44-HCpVF6w9BzI",
+    "2026/55-Tgy_gIi0oRA",
+    "2026/56-760tS4kBUhU"
+   ]
+  },
+  {
+   "name": "Cost Optimization and Performance at Scale",
+   "description": "Addresses how to handle massive cloud bills, speed up heavy video and model generation workloads, and implement advanced caching strategies.",
+   "talks": [
+    "2026/07-ClYXL_LYAGg",
+    "2026/19-TwriK47qEIg",
+    "2026/22-18FLBtbd-Ww",
+    "2026/32-tsE_-_MNmiQ",
+    "2026/49-cFqSZ1vr5gM",
+    "2026/52-M_26pMqU7vY"
+   ]
+  },
+  {
+   "name": "Human-AI Collaboration and Developer Workflow",
+   "description": "Examines how developers interact with AI through cognitive empathy, prompt context engineering, side projects, and changing engineering roles.",
+   "talks": [
+    "2026/11-Vj_AInrVjlQ",
+    "2026/12-6aRyox_kObE",
+    "2026/13-vMvUGXs-0u8",
+    "2026/15-WEGC04CbUTk",
+    "2026/35-eEQ2Pc0fnxc",
+    "2026/43-07T2yjFm2HU",
+    "2026/45-f4dXyY_DWAc",
+    "2026/53-295ekDqnbmY"
+   ]
+  },
+  {
+   "name": "Security, Hacking, and Codebase Navigation",
+   "description": "Covers mobile app reverse engineering, threat mitigation, navigating ultra-large codebases, and parsing traffic or safety events.",
+   "talks": [
+    "2026/24-f5nweQSxbI0",
+    "2026/25-tp2M-npNmhM",
+    "2026/34-YH8R9cs1aI0",
+    "2026/38-5E1_JWDmBD4",
+    "2026/40-AeKRSmumxD0",
+    "2026/47-PZm6fHuELLM"
+   ]
+  },
+  {
+   "name": "Software Engineering Craft, Mindset, and Career",
+   "description": "Discusses engineering taste, overcoming debugging blocks, career growth, navigating layoffs, and questioning outdated best practices.",
+   "talks": [
+    "2026/03-ahYEwdChTIw",
+    "2026/06-Nf4cE_Zns3o",
+    "2026/08-hx2pk8Ge1hA",
+    "2026/09-OwY797ccYCY",
+    "2026/17-ZEqkG1ZtIYk",
+    "2026/21-Ax3NycVVAQQ",
+    "2026/33-vVeNL73ecCY",
+    "2026/37-jWubP0bffHQ",
+    "2026/39-1FQfxnMO5ZU"
+   ]
+  }
+ ],
+ "start_here": []
+}

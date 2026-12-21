@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community frequently addresses the tension between rapid feature delivery and the accumulation of technical debt, emphasizing that messy code and architectural decay often stem from time pressure, fear, and lack of code familiarity. Speakers highlight that avoiding premature over-engineering, embracing continuous refactoring, and maintaining rigorous testing are essential for keeping systems sustainable.",
- "evolution": "Over the years, talks on technical debt have shifted from low-level code mechanics and testing practices in earlier years (2013-2016) toward broader architectural strategies, refactoring patterns, and organizational debt management in later years (2017-2024).",
+ "overview": "The Reversim community approaches technical debt as a constant companion to software development, driven by factors ranging from psychological fear and time pressure to rapid product scaling and changing business requirements. Across multiple talks, engineers emphasize that accumulating technical debt is often tied to defensive programming anti-patterns, over-engineered abstractions, and mechanical testing practices. The main lessons highlight the importance of continuous refactoring, systematic code reviews, empathetic legacy code management, and the courage to remove dead code, deprecate unneeded features, or execute incremental rewrites rather than falling into the trap of full system overhauls.",
+ "evolution": "Over the years, the discussions on technical debt shifted from tactical, low-level refactoring and testing techniques to broader architectural and cultural considerations. Early talks in 2013 and 2014 focused heavily on defensive programming, unit testing, and integrating code reviews. By 2016 through 2018, the conversation expanded into architectural debt, dealing with legacy monoliths, migrating to microservices, and rewriting systems incrementally. In later years, particularly by 2026, the focus evolved to address modern engineering challenges such as AI-generated code, comprehension debt, and evaluating whether long-standing engineering best practices and maxims still apply.",
  "themes": [
   {
-   "name": "Legacy Code Refactoring",
-   "description": "Strategies and step-by-step methodologies for safely untangling, refactoring, and modernizing legacy codebases.",
+   "name": "Legacy Code & System Rewrites",
+   "description": "Strategies for approaching messy legacy codebases, avoiding the knee-jerk reaction of total rewrites, and executing safe incremental migrations.",
    "talks": [
     "2013/08-NcXEBc3dX5A",
     "2015/48-pN40_0waGVw",
@@ -14,40 +14,60 @@
    ]
   },
   {
-   "name": "Code Quality and Design Principles",
-   "description": "Applying design principles, component architecture, and refactoring tools to prevent technical debt and maintain clean code.",
+   "name": "Code Quality & Refactoring Practices",
+   "description": "Techniques for maintaining clean code, eliminating bloat, managing abstractions, and avoiding over-engineering or clever code.",
    "talks": [
     "2016/12-D9vFLE3lR-0",
-    "2018/11-OlYURxvOReI",
-    "2018/18-4TeRRxxAhUI",
-    "2019/31-4hhRDiWVOg0",
-    "2022/07-48nIJc1ek8o",
-    "2024/19-V2W_D2s_0bw"
+    "2018/59-Tolv2Za-MyY",
+    "2019/22-IHmgcO4Gaw0",
+    "2022/46-OjA5sxDzz0Y",
+    "2026/08-hx2pk8Ge1hA"
    ]
   },
   {
-   "name": "Testing and Static Analysis",
-   "description": "Utilizing unit tests, static code analysis, and model-based testing to catch defects and enable confident refactoring.",
+   "name": "Testing & Code Review Safeguards",
+   "description": "Using code reviews, unit testing, and static analysis as automated and human feedback loops to prevent technical debt accumulation.",
    "talks": [
+    "2014/47-z8dYrdD2uB0",
     "2014/54-kl0BOJ8xu3U",
     "2016/55-lsM346P9-K8",
-    "2024/20-ZPDgqJKocvs",
+    "2021/18-jS6FxOteQdI",
     "2024/42-WWbdSvEr-Tg"
+   ]
+  },
+  {
+   "name": "Product Complexity & Feature Deprecation",
+   "description": "Managing debt not just in code, but through removing unneeded features, reducing product complexity, and aligning with business goals.",
+   "talks": [
+    "2018/53-BYLI4nYvWWY",
+    "2021/16-OdcOH78KLaM",
+    "2024/19-V2W_D2s_0bw",
+    "2024/22-f2amtjZYDaQ"
    ]
   }
  ],
- "contrasts": [],
+ "contrasts": [
+  {
+   "description": "While some talks advocate for breaking down systems into microservices or separate stacks to manage scaling and technical debt, others warn that microservices are often an organizational solution and suggest that starting with a monolith or converging stacks is frequently a better approach.",
+   "talks": [
+    "2016/30-XtHCs2odiec",
+    "2017/10-k16gXpiQNjc",
+    "2021/16-OdcOH78KLaM",
+    "2026/33-vVeNL73ecCY"
+   ]
+  }
+ ],
  "start_here": [
-  "2015/48-pN40_0waGVw",
+  "2013/08-NcXEBc3dX5A",
   "2018/36-TK_u496ZE4Q",
   "2022/38-X3dGfpK8Ey4"
  ],
  "related": [
-  "software-engineering",
   "architecture",
+  "microservices",
+  "software-engineering",
   "agile",
-  "testing",
-  "developer-experience"
+  "testing"
  ],
- "n_talks": 41
+ "n_talks": 44
 }

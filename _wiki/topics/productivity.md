@@ -2,97 +2,86 @@
 
 Developer workflow, time management, personal efficiency, and developer tools.
 
-77 talks, 2013–2025.
+85 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community has explored productivity not merely as writing code faster, but as managing cognitive load, streamlining developer workflows, and optimizing personal time and energy. Across the years, talks emphasized that true efficiency comes from reducing friction in development environments, automating repetitive tasks, designing better feedback loops, and protecting deep focus time. Speakers frequently argued that developers often struggle with mental fatigue and information overload due to the complex nature of their domain, making personal habits, tools, and mental frameworks essential for sustainable success.
+The Reversim community views productivity not merely as a matter of speed and feature delivery, but as a holistic challenge involving time management, cognitive load, personal well-being, and developer experience. Across the years, speakers have emphasized that developer efficiency stems from eliminating friction in daily workflows, maintaining clear mental boundaries, and automating repetitive tasks. Key lessons highlight the importance of deep work, structuring personal habits, and designing tools that reduce cognitive fatigue.
 
 ## Start here
 
 - [Deep Work for programmers](/wiki/talks/2017/08-7YD2cK1SJ1o.md) — Pavel Brodsky (2017)
 - [Building A Programmer's Second Brain](/wiki/talks/2022/35-bTMVk22FCkA.md) — Guy Wiener (2022)
-- [It's Time to Become a Time Wizard](/wiki/talks/2024/33-JMspmzFoXjw.md) — Guy Erez (2024)
+- [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
 
 ## How it changed over the years
 
-In the early years (2013-2016), talks on productivity focused heavily on framework adoption, local development tooling, and basic time-tracking or task logging. By 2017-2019, the conversation shifted toward deep work, personal side projects, and the psychological roots of procrastination and stress. In the 2020-2022 era, remote work and the explosion of complex toolchains brought developer experience (DX) and cognitive load to the forefront. Most recently (2024-2025), the community's focus has evolved toward leveraging AI coding agents, model-based automation, and advanced systems like Git and syntax tree integrations.
+In the early years (2013-2017), productivity talks focused on fundamental development practices, custom tooling, overcoming personal distractions, and adopting agile or minimalist workflows. By 2018-2022, the discussion shifted toward managing cognitive load, improving developer experience, and combating burnout. From 2024 to 2026, the focus evolved heavily toward integrating generative AI and agentic workflows, navigating AI-driven distractions, and adapting engineering roles to manage multiple AI agents.
 
 ## Themes
 
-### Personal Efficiency and Time Management
+### Focus and Deep Work
 
-Strategies for mastering personal energy cycles, avoiding burnout, and using tools like spaced repetition to accelerate learning and focus.
+Strategies for eliminating distractions, scheduling time blocks, and protecting mental energy to achieve deep concentration.
 
-- [Ignites - How to Increase Your Brain's Cache Hits?](/wiki/talks/2014/04-vAltVK7aMEw.md) — Yaron Wittenstein (2014)
-- [Ignites, Technical leadership - more impact in less time](/wiki/talks/2015/25-tZ3A81f89GI.md) — Gili Nachum (2015)
-- [Ignites, Captains Log - Applying Kaizen & Scrum to become a ninja developer](/wiki/talks/2015/36-Qekpo0GJh-Y.md) — Asaf Mesika (2015)
-- [Get a life - Rethinking work life balance](/wiki/talks/2016/15-eQkH684Y994.md) — Michal Brosh (2016)
 - [Deep Work for programmers](/wiki/talks/2017/08-7YD2cK1SJ1o.md) — Pavel Brodsky (2017)
-- [אני אכתוב את זה מחר: לחיות עם דחיינות (חלקי)](/wiki/talks/2019/20-ABElGkXWrGk.md) — דורון פישלר (2019)
-- [How to keep the fire going when you start to feel Burnout](/wiki/talks/2022/18-jKJeA7eqavM.md) — Revital Sirotkin (2022)
-- [Building A Programmer's Second Brain](/wiki/talks/2022/35-bTMVk22FCkA.md) — Guy Wiener (2022)
 - [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
-- [It's Time to Become a Time Wizard](/wiki/talks/2024/33-JMspmzFoXjw.md) — Guy Erez (2024)
-- [From Outside In to Inside Out: Owning Your Success](/wiki/talks/2025/21-gBSwzsZuCFU.md) — Hila Elkayam (2025)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
 
-### Developer Tools and Environment Hacking
+### Developer Experience and Tooling
 
-Building custom plugins, extensions, and automated workflows to eliminate daily annoyances and accelerate local development cycles.
+Building custom plugins, automation tools, and environments that lower friction and improve daily coding efficiency.
 
-- [HTML5 APIs For Modern Web Apps](/wiki/talks/2013/01-p12xEOD4d5w.md) — Ido Green (2013)
-- [Lazy Developer Zen](/wiki/talks/2013/23-Y-IfitsRbqc.md) — Eran Sandler (2013)
-- [Ignites, Superpowers of software development](/wiki/talks/2015/41-h7tLy_7FZFs.md) — Yoav Rubin (2015)
-- [Master the Art of the AST (and Take Control of Your JS!)](/wiki/talks/2018/18-4TeRRxxAhUI.md) — Yonatan Mevorach (2018)
-- [Refactoring React code with Glean](/wiki/talks/2019/31-4hhRDiWVOg0.md) — Boris Litvinsky (2019)
-- [Demystifying git: from SHA to interactive rebase](/wiki/talks/2019/64-FlpXes7QVk4.md) — Adam Matan (2019)
-- [Web is a Great IDEa! - Salto's Story of Developing a Web Based IDE](/wiki/talks/2021/04-zcKnUhlyC2s.md) — Noam Hammer (2021)
-- [PySnooper: Never use print for debugging again](/wiki/talks/2022/26-oqAEPbi_bCc.md) — Ram Rachum (2022)
-- [Deprecating The Greatest Legacy System In The Industry, or: your keyboard sucks](/wiki/talks/2022/53-x8Fd5qpIogM.md) — Lior Haim (2022)
-- [Harmony Unleashed: Combining Git Trees and Syntax Trees for Fun and Profit](/wiki/talks/2024/07-Aq0GgPUUH90.md) — May Walter (2024)
-- [The Second-Fastest Kind of Code](/wiki/talks/2024/39-PmyBgLckW8A.md) — Tal Tiano Einat (2024)
-- [Embrace the power of a Sourcerer: Writing plugins and extensions for your favorite tools/ Liri Sokol](/wiki/talks/2024/50-ruAbh31MePo.md) (2024)
-- [DRYing up your CI/CD with Git Rebase](/wiki/talks/2024/51-tanetBVMefc.md) — Erik Zaadi (2024)
-
-### Developer Experience and Process Optimization
-
-Improving organizational velocity, refactoring internal workflows, and designing smooth developer experiences and testing frameworks.
-
-- [QA without QA](/wiki/talks/2013/14-1l4bKhoPnjs.md) — Uri Nativ (2013)
-- [Lets Talk About Multipliers](/wiki/talks/2021/17-81UAsPwhdO4.md) — Iftach Bar (2021)
 - [A Gentle Introduction To Developer Experience](/wiki/talks/2022/10-QTg8ZBXNri8.md) — Michael Arenzon (2022)
-- [The DX anthology: Volume 3, Chapter 8](/wiki/talks/2022/27-mlybXXeWZpw.md) — Itay Maman (2022)
-- [Breaking the Limits of Content Scale](/wiki/talks/2024/26-wVe19dQGbms.md) — Shir Magen (2024)
-- [Model-Based Testing Considered Useful](/wiki/talks/2024/42-WWbdSvEr-Tg.md) — Michael Bar Sinai (2024)
-- [Seven Process Optimization Techniques That Just Work](/wiki/talks/2025/22-_Qgn3qRX6Hw.md) — Uri Lifshitz (2025)
+- [Embrace the power of a Sourcerer: Writing plugins and extensions for your favorite tools/ Liri Sokol](/wiki/talks/2024/50-ruAbh31MePo.md) (2024)
+- [The Second-Fastest Kind of Code](/wiki/talks/2024/39-PmyBgLckW8A.md) — Tal Tiano Einat (2024)
 
-### Career Growth and Professional Impact
+### Well-being and Burnout
 
-Approaching career choices systematically, building personal repositories of achievements, and shifting from passive tasks to active leadership.
+Recognizing and addressing stress, maintaining work-life balance, and adopting mindfulness to prevent professional exhaustion.
 
-- [Panel Final Class, moderated](/wiki/talks/2013/21-ObVGae8w3Xc.md) — Gili Nachum (2013)
-- [How to Find Growth Material & Learn x2 Faster](/wiki/talks/2018/28-Pr9ZHZvcAFY.md) — Oren Ellenbogen (2018)
-- [Career growth hack: See what other don't, Fix what other fear!](/wiki/talks/2018/41-PuA-1DvQ6qU.md) — Itiel Shwartz (2018)
-- [Your career choices as an optimization problem](/wiki/talks/2019/59-dTBV3kCxklA.md) — Gil Hoffer (2019)
-- [The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md) — Shem Magnezi (2021)
-- [My awesome collection of pocket stories](/wiki/talks/2024/10-ImZ0dJVusms.md) — Boris Cherkasky (2024)
-- [Beyond Hard Work: Building Your Path to Seniority Through Independence](/wiki/talks/2024/57-gkih0021ZN0.md) — Guy Gadon (2024)
+- [Programing, stress and mindfulness](/wiki/talks/2016/36-bjDprrTnnLg.md) — Noam Elfanbaum (2016)
+- [Get a life - Rethinking work life balance](/wiki/talks/2016/15-eQkH684Y994.md) — Michal Brosh (2016)
+- [How to keep the fire going when you start to feel Burnout](/wiki/talks/2022/18-jKJeA7eqavM.md) — Revital Sirotkin (2022)
 
-### AI Integration and Modern Adoption
+### AI-Assisted Workflows
 
-Navigating the practical challenges of rolling out AI coding assistants and agentic workflows in complex enterprise environments.
+Integrating artificial intelligence and coding agents into R&D environments while managing context and comprehension debt.
 
 - [Bringing AI into R&D, Taking a Human-Centric Approach](/wiki/talks/2025/20-N2kqMbAB0io.md) — Haim Yadid (2025)
-- [Successful AI adoption in complex environments](/wiki/talks/2025/38-kusesp7q1KY.md) — May Walter (2025)
-- [Agentic AI in DevOps](/wiki/talks/2025/40-tS7oXioM1CM.md) — Bella Markovich & Haggai Philip Zagury (2025)
+- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum (2026)
+- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels (2026)
+
+### Personal Systems and Habits
+
+Applying small routines, second brain concepts, and spaced repetition to enhance learning and personal organization.
+
+- [Ignites - How to Increase Your Brain's Cache Hits?](/wiki/talks/2014/04-vAltVK7aMEw.md) — Yaron Wittenstein (2014)
+- [Building A Programmer's Second Brain](/wiki/talks/2022/35-bTMVk22FCkA.md) — Guy Wiener (2022)
+- [Small Habits, Big Impact: Rethinking How We Lead](/wiki/talks/2025/32-sBc13ajeW-A.md) — Yael Oshri Balla (2025)
+
+## Different views
+
+- Some talks recommend aggressive multi-tasking and fast iteration with AI tools, while others warn that AI introduces excessive output and comprehension debt requiring strict focus boundaries. [2026: A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) [2026: Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md)
 
 ## Related topics
 
-[Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [Career Growth](/wiki/topics/career-growth.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Technical Debt](/wiki/topics/technical-debt.md)
+[Developer Experience](/wiki/topics/developer-experience.md), [Engineering Culture](/wiki/topics/engineering-culture.md), [AI and LLMs](/wiki/topics/generative-ai.md), [Technical Debt](/wiki/topics/technical-debt.md), [Career Growth](/wiki/topics/career-growth.md)
 
 ## All talks
+
+### 2026
+
+- [Agentic Web - Building the Future](/wiki/talks/2026/04-A8fnZhykOBg.md) — Liad Yosef
+- [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi
+- [A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) — Amit Zur
+- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum
+- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
 
 ### 2025
 

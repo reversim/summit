@@ -1,66 +1,68 @@
 {
- "overview": "The Reversim community views data engineering as a critical discipline that evolves alongside enterprise scaling, transforming simple scripts into complex, reliable data platforms. Main ideas center on managing massive data volumes economically, moving beyond batch processing to low-latency streaming architectures, and treating data as a first-class product with robust governance. Key lessons emphasize that distributed systems introduce leaky abstractions and failure modes like data skew, making architectural choices crucial for long-term scalability.",
- "evolution": "In 2013, talks focused on early cloud migrations, massively parallel processing (MPP) columnar databases, and introducing real-time streaming frameworks like Storm and Hadoop. By 2014 through 2019, discussions shifted toward Apache Spark pipelines, data flow orchestration, serverless architecture, and probabilistic streaming algorithms like HyperLogLog to handle big data constraints. In 2021 and beyond, the focus matured into organizational and architectural paradigms such as data mesh, Git-like version control for data lakes, and modern open table formats for cost-effective data and AI scaling.",
+ "overview": "The Reversim community views data engineering as a critical foundation for modern analytics, machine learning, and business intelligence, evolving from basic batch scripts into complex distributed architectures. Across the years, engineers have grappled with the massive scale of data, high storage and computational costs, and the operational friction of managing data workflows. The main lessons emphasize that no single database or tool fits every use case, that data quality and smart sampling outweigh sheer data volume, and that robust automation, monitoring, and version control are essential to prevent catastrophic production failures.",
+ "evolution": "In 2013, talks focused on early cloud big data adoption, massive parallel processing, and real-time streaming frameworks like Storm. By 2014 and 2015, the focus shifted to Apache Spark, in-memory data processing, and monitoring distributed event streams. The years 2017 to 2019 saw a rise in custom graph frameworks, streaming algorithms, probabilistic data structures like HyperLogLog, and simplified ETL libraries. In 2021 and 2022, discussions matured into architectural shifts like data mesh, data lakes with Git-like version control, and self-supervised learning to reduce labeling costs. By 2024 to 2026, concerns shifted toward lakehouse optimizations, ice-cold storage, chaos engineering, and rigorous Generative AI evaluation frameworks.",
  "themes": [
   {
-   "name": "Stream Processing and Real-Time Analytics",
-   "description": "Building low-latency processing pipelines using distributed frameworks, message brokers, and streaming architectures.",
+   "name": "Distributed Stream Processing and Real-Time Analytics",
+   "description": "Techniques and frameworks for processing massive data streams with low latency using tools like Storm, Kafka, and streaming algorithms.",
    "talks": [
     "2013/25-vutizEzkGFY",
     "2013/29-Yo5EKwpGLto",
+    "2015/17-3yVEeIyTHHE",
     "2019/03-0HNr_cB8GEs",
+    "2019/05-uokr9WbYm10",
     "2019/43-YxRNT_8yeFc"
    ]
   },
   {
-   "name": "Data Architecture and Storage Scaling",
-   "description": "Managing massive datasets, selecting appropriate databases or data warehouses, and evolving data lakes with version control.",
+   "name": "Data Architecture, Warehousing, and Scale",
+   "description": "Architectural strategies including cloud adoption, massively parallel processing databases, data lakes, and modern open table formats.",
    "talks": [
     "2013/10-JyyBuDN6Qn0",
     "2013/24-hGF-Y1uFZyE",
     "2018/37-iL8GUwvUqqw",
     "2021/15-ZeE-JxMZDLk",
+    "2021/46-Tz9pbW8E4PE",
     "2025/34-psiqrVjyurM"
    ]
   },
   {
-   "name": "Pipelines, Orchestration, and ETL",
-   "description": "Automating, orchestrating, and simplifying data workflows and Spark-based ETL jobs across distributed environments.",
+   "name": "Data Pipelines, Orchestration, and Governance",
+   "description": "Building, automating, and version-controlling data workflows, custom graph frameworks, and decentralizing data via data mesh.",
    "talks": [
     "2013/28-EzsckTggDiM",
+    "2014/08-vtNecC94nb8",
     "2017/39-ariZeH1QUZA",
     "2019/02-T7x4fC-9H9c",
-    "2019/46-GicM1h9KVl4"
+    "2019/46-GicM1h9KVl4",
+    "2021/13-VIJmFlkUVMU",
+    "2024/18-TMoIEX_0DiI"
    ]
   },
   {
-   "name": "Organizational Paradigms and Governance",
-   "description": "Transitioning from centralized monolithic data architectures to decentralized domain-driven data mesh models.",
+   "name": "Data Quality and Smart Learning Strategies",
+   "description": "Approaches to handle missing annotations, active learning, and probabilistic data selection to optimize training and reduce labeling costs.",
    "talks": [
-    "2021/13-VIJmFlkUVMU",
-    "2021/46-Tz9pbW8E4PE"
+    "2014/56-nySEJG0ojYE",
+    "2016/57-dedGFA5WGNE",
+    "2021/33-wlRLI1J-nFs",
+    "2022/43-TQ5UuIphdSg",
+    "2025/25-eQRWhX4ou2U"
    ]
   }
  ],
- "contrasts": [
-  {
-   "description": "Disagreement on framework selection for massive parallel processing, with one team choosing a commercial MPP columnar database over Hadoop for operational simplicity and standard SQL, while others lean toward distributed open-source frameworks like Hadoop or Spark.",
-   "talks": [
-    "2013/24-hGF-Y1uFZyE",
-    "2013/25-vutizEzkGFY"
-   ]
-  }
- ],
+ "contrasts": [],
  "start_here": [
-  "2013/24-hGF-Y1uFZyE",
-  "2019/02-T7x4fC-9H9c",
-  "2021/46-Tz9pbW8E4PE"
+  "2013/29-Yo5EKwpGLto",
+  "2021/46-Tz9pbW8E4PE",
+  "2024/18-TMoIEX_0DiI"
  ],
  "related": [
+  "architecture",
   "distributed-systems",
-  "cloud",
   "databases",
+  "machine-learning",
   "infrastructure"
  ],
- "n_talks": 31
+ "n_talks": 33
 }

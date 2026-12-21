@@ -1,0 +1,68 @@
+{
+ "summary": "This talk explores the challenges and solutions of using Generative AI to automatically extract road closure and traffic event data from partner feeds at Waze. Because map inaccuracies directly damage user trust, the speaker emphasizes the critical importance of rigorous evaluation when the cost of model failure is extremely high. The presentation details a three-layered evaluation architecture comprising a static golden set, production monitoring with LLM-as-a-judge metrics, and meta-evaluation to ensure system reliability. Ultimately, this robust infrastructure reduced onboarding time for new traffic data formats from days to minutes while preventing prompt overfitting.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "The speaker introduces Waze's challenge of keeping maps updated in real time and the initiative to process external partner event data using Generative AI."
+  },
+  {
+   "sec": 192,
+   "point": "The project targets the DATEX European standard format, which is flexible and contains critical traffic details in free-text fields that traditional coding cannot easily handle."
+  },
+  {
+   "sec": 315,
+   "point": "Due to the high cost of errors, such as mistakenly closing a major highway, the primary focus is placed on building a comprehensive evaluation architecture."
+  },
+  {
+   "sec": 370,
+   "point": "The evaluation suite utilizes a carefully curated static golden set of domain expert examples as a continuous integration check before any model changes."
+  },
+  {
+   "sec": 544,
+   "point": "Production evaluation samples live traffic data daily, applying deterministic code-based checks alongside non-deterministic LLM-as-a-judge metrics."
+  },
+  {
+   "sec": 956,
+   "point": "Meta-evaluation and human reviews are introduced to validate the judges themselves, preventing them from becoming rubber stamps and avoiding evaluation blind spots."
+  },
+  {
+   "sec": 1129,
+   "point": "When underlying foundation models are deprecated, prompts and models experience coupling issues, proving that a prompt optimized for one model will not necessarily perform well on another."
+  },
+  {
+   "sec": 1364,
+   "point": "A hybrid model optimization approach combining static development data with dynamic production data helps iterate quickly while avoiding overfitting."
+  }
+ ],
+ "takeaways": [
+  "Do not fall in love with your prompt because models and business rules will inevitably change over time.",
+  "Invest in a robust evaluation infrastructure as your true stable asset rather than treating the prompt as static code.",
+  "Combine deterministic code checks with LLM-as-a-judge metrics and periodic human reviews to safely scale AI applications."
+ ],
+ "tags": [
+  "data extraction",
+  "generative ai",
+  "llm evaluation",
+  "map services",
+  "production monitoring",
+  "prompt engineering"
+ ],
+ "technologies": [
+  "LLM"
+ ],
+ "questions": [
+  "How can you reliably evaluate LLM outputs when the cost of a hallucination or extraction error is exceptionally high?",
+  "What is the best way to monitor model performance and detect data drift in production without relying solely on manual labeling?",
+  "How do you prevent overfitting when iteratively optimizing prompts for generative AI data pipelines?"
+ ],
+ "id": "2026/10-3QaUe-DHi1M",
+ "year": 2026,
+ "title": "Would You Let an LLM Close a Highway? Evaluating GenAI Road Closures at Waze",
+ "speaker": "Lital Goldhaber Hana",
+ "youtube": "https://www.youtube.com/watch?v=3QaUe-DHi1M",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00471
+}

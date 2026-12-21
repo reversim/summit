@@ -1,10 +1,10 @@
 {
- "overview": "The Reversim community frequently explores product management through the lens of bridging the gap between technical execution and business value. Talks emphasize that building successful software requires a deep understanding of customer behavior, careful metric selection, and continuous validation rather than endless feature creation. A recurring theme is the cultural and communication friction between software developers and product managers, highlighting the need for mutual trust, shared goals, and collaborative planning.",
- "evolution": "Discussions on product management have matured over the years, moving from early foundational lean startup principles and basic minimum viable products in 2013-2014 to sophisticated experimentation platforms, advanced data-driven growth strategies, and the integration of AI-driven tools and agentic persona simulations by 2025. While early years focused heavily on basic customer discovery and distribution, later sessions addressed complex backend experimentation, alternative agile cycles like Shape Up, and the changing landscape of software-as-a-service.",
+ "overview": "Product management and strategy within the Reversim community encompass a diverse set of practices, from lean startup methodologies and user research to iterative experimentation and cross-functional alignment. Speakers emphasize that successful products are driven by a deep understanding of user needs, deliberate metric tracking, and building emotional connections rather than merely accumulating features. A recurring lesson is that technology and code are only means to an end; the core challenges lie in discovering genuine user pain points, establishing controllable distribution channels, and aligning technical execution with clear business value.",
+ "evolution": "Discussions on product management have evolved significantly from early 2013-2014 talks focusing on basic lean validation, minimum viable products, and intuitive user experience design toward advanced, data-driven experimentation platforms and complex AI-powered product automation by 2025-2026. While early years centered on basic hurdles like finding product-market fit and managing developer-product friction, later years introduced sophisticated machine learning models for user personalization, causal uplift modeling, automated LLM agent workflows, and managing the risks of over-engineering in an era of abundant cloud and AI tools.",
  "themes": [
   {
-   "name": "Lean Startups and Product Validation",
-   "description": "Strategies for early-stage startups and product teams to validate assumptions, test market demand, and achieve product-market fit with minimal resources.",
+   "name": "Lean Startup and Validation",
+   "description": "Strategies for early-stage validation, hypothesis testing, and building lightweight products without wasting resources on bloated feature sets.",
    "talks": [
     "2013/06-A9z0e_ppq-A",
     "2013/17-5XfjKHrPxkE",
@@ -15,25 +15,35 @@
    ]
   },
   {
-   "name": "Metrics, Analytics, and A/B Testing",
-   "description": "Techniques for measuring user behavior, designing custom key performance indicators, and running reliable production experiments.",
+   "name": "User Research and Experience",
+   "description": "Techniques for observing real user behavior, gathering qualitative feedback from churned users, and designing emotional connections.",
    "talks": [
+    "2013/27-EBCDGVzg2H4",
     "2013/30-QvMjIi3N1XA",
-    "2014/45-WFl7hQjkHf4",
-    "2015/32-fe8rN_er3kU",
-    "2018/35-DtsaKDSbVoc",
-    "2022/22-Lh4c2Pp5wW8",
-    "2024/37-O4GuA7KQhKM",
-    "2025/28-fv7WNb1MzSs",
-    "2025/37-rOiINwgpdYs"
+    "2014/07-QCVkA3BI_UI",
+    "2015/08-rRLkEfPsJYQ",
+    "2016/39-11LH06WpqwA",
+    "2018/10--dJRcPtgNbs",
+    "2026/09-OwY797ccYCY"
    ]
   },
   {
-   "name": "Developer-Product Collaboration",
-   "description": "Addressing the tension and communication gaps between developers and product managers, fostering trust, and aligning technical and business goals.",
+   "name": "Metrics and Experimentation",
+   "description": "Designing meaningful KPIs, executing advanced A/B testing platforms, and avoiding vanity metrics or accidental conversions.",
+   "talks": [
+    "2014/45-WFl7hQjkHf4",
+    "2015/32-fe8rN_er3kU",
+    "2018/35-DtsaKDSbVoc",
+    "2019/37-lq6lvIkA5VM",
+    "2022/22-Lh4c2Pp5wW8",
+    "2024/37-O4GuA7KQhKM"
+   ]
+  },
+  {
+   "name": "Product and Engineering Collaboration",
+   "description": "Bridging the communication gap between software developers and product managers to improve trust, scoping, and shared vision.",
    "talks": [
     "2014/38-UtQS2vsFClM",
-    "2014/29-C8iS7X1rilk",
     "2016/04-Kh5WMFue5do",
     "2018/05-St3PbiTc5fM",
     "2019/28-hYDCgDJEX8o",
@@ -42,45 +52,45 @@
    ]
   },
   {
-   "name": "User Experience and Emotional Design",
-   "description": "Designing products that resonate emotionally with users, solve real problems, and prioritize user simplicity over bloated feature sets.",
+   "name": "AI and Modern Product Paradigms",
+   "description": "Leveraging artificial intelligence, conversational agents, and automated workflows to simulate user personas and build modern service-based products.",
    "talks": [
-    "2013/27-EBCDGVzg2H4",
-    "2014/07-QCVkA3BI_UI",
-    "2016/39-11LH06WpqwA",
-    "2017/22-r3uC-af4RV0",
-    "2018/10--dJRcPtgNbs",
-    "2018/50-UedXU0RA_k8"
+    "2016/41-hqfJ48KVi-0",
+    "2025/16-OhxRa3MI6WY",
+    "2025/29-h-XVdJfXbhE",
+    "2026/28-57BIz7ivOPE",
+    "2026/54-C5mHT025Qe0"
    ]
   }
  ],
  "contrasts": [
   {
-   "description": "Some talks advocate for relying strictly on direct customer feedback to guide development, while others argue that customer-suggested solutions can be flawed and require deeper vision or internal redesign.",
+   "description": "While some speakers advocate for relying heavily on data-driven metrics and automated A/B testing to optimize product decisions, others warn that chasing conversion metrics can lead to accidental conversions or blind spots regarding true user intent.",
+   "talks": [
+    "2015/32-fe8rN_er3kU",
+    "2019/49-icM133fkYZ4",
+    "2025/28-fv7WNb1MzSs",
+    "2026/09-OwY797ccYCY"
+   ]
+  },
+  {
+   "description": "Some talks emphasize strict adherence to customer feedback and feature requests to drive product value, whereas others argue against blindly accepting customer-suggested solutions or copying features without deeply validating core business strategy.",
    "talks": [
     "2014/27-lELLLbXjJWM",
     "2018/06-WgbX7vWCOPA"
    ]
-  },
-  {
-   "description": "Certain sessions emphasize quantitative data-driven decision making and A/B testing as the core foundation for product success, whereas others warn about the limitations of metrics and advocate for qualitative observation and human intuition.",
-   "talks": [
-    "2015/32-fe8rN_er3kU",
-    "2019/37-lq6lvIkA5VM",
-    "2025/28-fv7WNb1MzSs"
-   ]
   }
  ],
  "start_here": [
-  "2016/04-Kh5WMFue5do",
-  "2018/50-UedXU0RA_k8",
-  "2019/09-MUSTIr2Slg0"
+  "2013/17-5XfjKHrPxkE",
+  "2014/38-UtQS2vsFClM",
+  "2016/04-Kh5WMFue5do"
  ],
  "related": [
-  "career-growth",
-  "engineering-management",
+  "engineering-culture",
   "agile",
-  "engineering-culture"
+  "career-growth",
+  "generative-ai"
  ],
- "n_talks": 85
+ "n_talks": 90
 }

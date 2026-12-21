@@ -1,0 +1,71 @@
+{
+ "summary": "The speaker describes how the engineering team solved a complex computer vision problem to create a drawing timelapse using AI-powered smart glasses. The project involved tracking a drawing process from first pencil stroke to final result under challenging conditions like low frame rates, camera movement, and visual clutter. By adopting an iterative approach and simplifying the problem geometrically rather than relying on complex pixel-level tracking, the team successfully built an on-device pipeline. The audience learns practical machine learning engineering strategies for tackling edge-device challenges and exotic domain problems.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "The speaker introduces the challenge of building a computer vision solution to capture drawing timelapses using wearable AI glasses."
+  },
+  {
+   "sec": 186,
+   "point": "Integration with Meta Ray-Ban AI glasses introduced constraints such as a vertical perspective, low resolution, and a 1 frame-per-second limit."
+  },
+  {
+   "sec": 416,
+   "point": "The technical challenge involved tracking a moving, dynamically created target that is frequently occluded by the user's hand while background noise like reference drawings is present."
+  },
+  {
+   "sec": 649,
+   "point": "The team initially used semantic segmentation models like Unet++ starting with specialists per drawing type, moving from narrow to general."
+  },
+  {
+   "sec": 709,
+   "point": "An initial attempt at image registration failed because users move and rotate the paper while drawing."
+  },
+  {
+   "sec": 876,
+   "point": "Training models on a massive dataset of children's drawings provided a strong baseline, which was then improved using negative examples from actual smart glasses sessions."
+  },
+  {
+   "sec": 1220,
+   "point": "For stabilization, the team bypassed pixel-level vector flows and instead decomposed the problem into orientation, center position, and scale using Kalman filters."
+  },
+  {
+   "sec": 1402,
+   "point": "The entire pipeline runs in real-time and entirely on-device, ensuring user privacy and bypassing backend complexity."
+  }
+ ],
+ "takeaways": [
+  "Start with narrow models and iterate toward general solutions as you gather domain-specific data.",
+  "Utilize negative examples to train models to ignore background noise and irrelevant objects.",
+  "Simplify complex multidimensional problems by breaking them down into separate geometric properties handled by classic filters like Kalman filters."
+ ],
+ "tags": [
+  "augmented reality",
+  "computer vision",
+  "edge ai",
+  "image segmentation",
+  "machine learning",
+  "mobile development"
+ ],
+ "technologies": [
+  "Meta Ray-Ban AI Glasses",
+  "Apple Vision Pro",
+  "Galaxy XR",
+  "Unet++"
+ ],
+ "questions": [
+  "How do you track a dynamically changing target in computer vision when it is actively being created?",
+  "What strategies can be used to handle camera jitter and low frame rates on edge wearable devices?",
+  "How can you effectively filter out background noise and unwanted visual elements in real-time video streams?"
+ ],
+ "id": "2026/16-iitLKy_-RHk",
+ "year": 2026,
+ "title": "Through the AI Glasses: Creating a Drawing Timelapse",
+ "speaker": "Gil Peled",
+ "youtube": "https://www.youtube.com/watch?v=iitLKy_-RHk",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00468
+}

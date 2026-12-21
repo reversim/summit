@@ -1,0 +1,75 @@
+{
+ "summary": "This talk explores the concept of \"taste\" in software engineering and how it matters in an era where AI can effortlessly generate working code. The speaker argues that while writing code has become cheap and accessible, navigating between countless possible solutions and making qualitative architectural decisions remains uniquely human. Through historical examples ranging from Unix pipes and SQLite to Git and C, the talk demonstrates how engineering taste involves simplification, knowing what to say no to, and designing for maintainability. Ultimately, developers must cultivate their own architectural vision rather than surrendering cognitive agency to AI-generated defaults.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "AI makes writing code cheap and abundant, raising a new problem of how to choose between countless valid implementations."
+  },
+  {
+   "sec": 186,
+   "point": "Computer science has always balanced between rigorous engineering and creative craftsmanship, famously described by pioneers as an art."
+  },
+  {
+   "sec": 300,
+   "point": "Taste is defined as the ability to repeatedly make high-quality decisions in areas where no objective metric exists."
+  },
+  {
+   "sec": 417,
+   "point": "Linus Torvalds' linked-list example illustrates that great engineering taste often involves reframing problems to eliminate edge-case branching."
+  },
+  {
+   "sec": 592,
+   "point": "Abstraction is like art, requiring deep knowledge to know what details to strip away and what to keep."
+  },
+  {
+   "sec": 822,
+   "point": "The Unix philosophy of small, modular tools connected via pipes demonstrates how simplicity and composability outlast complex monolithic designs."
+  },
+  {
+   "sec": 1388,
+   "point": "The rise of AI introduces a stark division between disposable software that is never read and durable software that humans must maintain."
+  },
+  {
+   "sec": 1674,
+   "point": "Developers must avoid cognitive surrender to AI agents and continue asking critical questions about long-term system maintainability."
+  }
+ ],
+ "takeaways": [
+  "Cultivate engineering taste by making deliberate architectural choices where objective benchmarks do not exist.",
+  "Embrace simplicity and learn what to say \"no\" to when designing systems.",
+  "Retain cognitive ownership over your codebase instead of blindly accepting AI-generated defaults.",
+  "Focus on system design and data structures rather than getting bogged down in syntax."
+ ],
+ "tags": [
+  "ai coding",
+  "architecture",
+  "code maintainability",
+  "developer productivity",
+  "software design"
+ ],
+ "technologies": [
+  "Python",
+  "C",
+  "Git",
+  "Unix",
+  "SQLite",
+  "Erlang",
+  "PHP",
+  "Claude Code"
+ ],
+ "questions": [
+  "How does having unlimited AI-generated code change the role of a software engineer?",
+  "What defines \"taste\" in software architecture when multiple valid solutions exist?",
+  "How can engineering teams prevent codebases from degrading when working heavily with AI code generation tools?"
+ ],
+ "id": "2026/08-hx2pk8Ge1hA",
+ "year": 2026,
+ "title": "Taste: The Engineering Skill Nobody Taught Us",
+ "speaker": "Alon Wolenitz",
+ "youtube": "https://www.youtube.com/watch?v=hx2pk8Ge1hA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00476
+}

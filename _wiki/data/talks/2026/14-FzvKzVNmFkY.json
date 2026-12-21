@@ -1,0 +1,72 @@
+{
+ "summary": "This talk explores how software development is shifting from manual coding to managing autonomous coding agents within a modern software factory. The speaker argues that while execution speed has increased exponentially, the new bottlenecks are idea generation and parallelism. To address this, organizations must build robust systems that support agent autonomy through deterministic tests, up-to-date wikis, reliable environments, and clear definitions of done. Ultimately, the role of human engineers is evolving from implementers into efficient decision-makers and context providers.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 266,
+   "point": "The traditional backlog is dead and the pace of software delivery is increasing exponentially, causing strain on systems built for human speeds."
+  },
+  {
+   "sec": 322,
+   "point": "As implementation bottlenecks disappear, the primary constraints in the software factory become idea generation and parallelism."
+  },
+  {
+   "sec": 380,
+   "point": "Any task that can be defined as an optimization problem with a clear success metric is better suited for an autonomous agent than a human."
+  },
+  {
+   "sec": 494,
+   "point": "Markdown prompts are insufficient for guiding agents, so they must be paired with deterministic tests and automated checks to create a true optimization loop."
+  },
+  {
+   "sec": 679,
+   "point": "Maintaining an up-to-date wiki is critical for giving agents the organizational context they need during planning, coding, and review."
+  },
+  {
+   "sec": 802,
+   "point": "Stable agent environments and dedicated command-line tools are essential for preventing agents from getting stuck or wasting time."
+  },
+  {
+   "sec": 1114,
+   "point": "Human developers transition from writing code to managing context switches and making rapid, informed decisions based on agent-provided evidence."
+  },
+  {
+   "sec": 1425,
+   "point": "New metrics like autonomous pull request generation and developer frustration levels help teams measure and improve the health of their agentic software factory."
+  }
+ ],
+ "takeaways": [
+  "Pair agent instructions with deterministic tests to create automated optimization loops.",
+  "Invest in automated documentation and wikis so coding agents have accurate architectural context.",
+  "Provide agents with robust environments, custom CLI tools, and clear definitions of done to minimize human intervention.",
+  "Design developer interfaces that surface key decisions and visual evidence quickly to reduce context switching."
+ ],
+ "tags": [
+  "agile",
+  "ai agents",
+  "architecture",
+  "automation",
+  "developer experience",
+  "software factory"
+ ],
+ "technologies": [
+  "AWS",
+  "Claude",
+  "Git",
+  "GitHub"
+ ],
+ "questions": [
+  "How can we ensure coding agents follow architectural guidelines instead of ignoring markdown instructions?",
+  "What infrastructure and tooling do autonomous agents need to operate effectively without human intervention?",
+  "How should engineering metrics adapt when the majority of pull requests are generated and merged by AI agents?"
+ ],
+ "id": "2026/14-FzvKzVNmFkY",
+ "year": 2026,
+ "title": "Rebuilding the Software Factory: The Blueprint for Agentic Builders",
+ "speaker": "Tal Salmona",
+ "youtube": "https://www.youtube.com/watch?v=FzvKzVNmFkY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00414
+}

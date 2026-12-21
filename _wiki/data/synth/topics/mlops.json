@@ -1,10 +1,17 @@
 {
- "overview": "The Reversim community explores MLOps and production machine learning through the lens of applying rigorous software engineering principles to data-heavy systems. Key lessons emphasize that machine learning models in production act as unpredictable black boxes that degrade over time, requiring active monitoring, data validation, and robust pipeline testing rather than relying solely on delayed feedback. Furthermore, managing the high costs of data labeling and infrastructure scaling is critical for achieving a positive return on investment in AI projects.",
- "evolution": "Over the years, talks on this topic shifted from early foundational explorations of applying software design patterns to deep learning and managing data labeling in 2018 and 2019, toward advanced organizational MLOps practices, data testing pipelines, and cost-efficient deployment strategies for large language models by 2024 and 2025.",
+ "overview": "The Reversim community treats machine learning and AI as complex production systems that require rigorous software engineering principles rather than just exploratory research. Talks on this topic highlight that machine learning models act as opaque black boxes that naturally degrade over time, suffer from data drift, and accumulate severe technical debt. To ensure reliability and scalability, teams must adopt modular architectures, proactive monitoring, automated data validation, and efficient workflows that bridge research and production.",
+ "evolution": "Over the years, talks on MLOps have evolved alongside the broader shifts in machine learning technology. Early talks in 2018 and 2019 focused on applying basic software modularity, deep learning architectures for recommendation systems, production health KPIs, and handling scarce data labels. By 2021 and 2022, the focus shifted toward data efficiency through active and self-supervised learning, as well as broader organizational practices like data mesh and cross-functional domain teams. The most recent talks in 2024 and 2025 address modern engineering challenges such as automated data testing with expectation frameworks, rigorous pipeline validation, and cost-efficient deployment of large language models and generative AI agents.",
  "themes": [
   {
-   "name": "Data Quality and Efficient Labeling",
-   "description": "Strategies for reducing labeling costs and overcoming data scarcity using active learning, self-supervision, and weak supervision.",
+   "name": "Model Monitoring and Production Health",
+   "description": "Addressing how models behave in production, detecting data and concept drift, and tracking performance indicators.",
+   "talks": [
+    "2019/61-kMI5TXJ-AwQ"
+   ]
+  },
+  {
+   "name": "Data Efficiency and Labeling",
+   "description": "Techniques for overcoming label scarcity and reducing data annotation costs using active learning and self-supervised methods.",
    "talks": [
     "2019/72-lSrFh4vOno4",
     "2021/33-wlRLI1J-nFs",
@@ -12,22 +19,21 @@
    ]
   },
   {
-   "name": "Production Monitoring and Testing",
-   "description": "Ensuring model and data reliability in production through proactive health KPIs, data drift detection, and expectation testing frameworks.",
-   "talks": [
-    "2019/61-kMI5TXJ-AwQ",
-    "2024/55-wlP-e-GMCCw"
-   ]
-  },
-  {
-   "name": "Infrastructure and Deployment Architecture",
-   "description": "Designing modular architectures, scalable AI infrastructure, and cost-optimization techniques for machine learning and generative AI systems.",
+   "name": "Architecture and Software Engineering for AI",
+   "description": "Applying standard software design principles, modularity, and cross-functional structures to make machine learning systems scalable and maintainable.",
    "talks": [
     "2018/45-958313v1CfY",
     "2019/26-VC0aBzpTsgo",
     "2022/04-h7x2nyOuAkk",
-    "2025/09-BgJsdS9bLTg",
     "2025/19-Lwu_KVuOktU"
+   ]
+  },
+  {
+   "name": "Testing and Optimization",
+   "description": "Implementing data expectation testing, validation frameworks, and cost-efficiency optimization for generative AI and LLM deployments.",
+   "talks": [
+    "2024/55-wlP-e-GMCCw",
+    "2025/09-BgJsdS9bLTg"
    ]
   }
  ],
@@ -35,7 +41,7 @@
  "start_here": [
   "2018/45-958313v1CfY",
   "2019/61-kMI5TXJ-AwQ",
-  "2024/55-wlP-e-GMCCw"
+  "2022/04-h7x2nyOuAkk"
  ],
  "related": [
   "machine-learning",

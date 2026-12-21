@@ -2,74 +2,71 @@
 
 TCP/IP, DNS, web protocols, CDNs, and edge computing infrastructure.
 
-30 talks, 2013–2025.
+32 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community views networking and web protocols as foundational layers that directly impact application scale, security, and user experience. Across multiple talks, engineers emphasize that understanding network primitives—ranging from browser caching and HTTP/2 multiplexing to low-level packet tracing and zero-trust architectures—is vital for building reliable, responsive distributed systems.
+The Reversim community explored networking and web protocols from multiple perspectives, focusing heavily on performance, browser caching, and efficiency. Key lessons highlighted the importance of leveraging browser caching and content delivery networks correctly, transitioning away from architectural workarounds like server-side caching layers, and adopting modern standards such as HTTP/2 and eBPF for advanced tracing and packet filtering.
 
 ## Start here
 
 - [I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) — Dimitri Krassovski & Eugene Olshenbaum (2013)
 - [ignites, HTTP2 in 5 Minutes](/wiki/talks/2015/09-fJ0C4zN5uOQ.md) — Ben Maraney (2015)
-- [How Kernel Programming Escaped the Kernel](/wiki/talks/2025/06-3szsVuuMrFw.md) — Ori Shussman (2025)
+- [Edge Security in Untrusted Environments](/wiki/talks/2021/28-ItmGvSG3juc.md) — Issac Goldstand (2021)
 
 ## How it changed over the years
 
-In 2013 and 2015, talks focused on foundational web optimization and scaling challenges, such as mobile radio battery efficiency, HTTP/2 adoption, and server-side caching vs. browser caching. By 2016 to 2021, the focus shifted toward advanced kernel-level observability via eBPF, zero-trust security for untrusted and IoT edge environments, and WebRTC streaming. In 2024 and 2025, discussions evolved to handle extreme traffic surges via automated load shedding and explored the emerging fragmented web driven by AI agents and protocols like MCP.
+In 2013, discussions centered around browser caching, mobile network radio efficiency, and early Node.js networking. By 2015, the focus shifted toward HTTP/2, custom proxy development, and load testing tools. Between 2016 and 2021, topics expanded into Linux tracing with eBPF, web chunk streaming optimization, privacy tracking mechanisms, and Zero Trust security models for edge devices. By 2024 and 2025, talks addressed handling extreme traffic spikes via latency-based throttling and advancing kernel programming with eBPF.
 
 ## Themes
 
-### Web Performance and Caching
+### Caching and Performance Optimization
 
-Techniques for accelerating web applications through efficient browser caching, content delivery networks, HTTP/2, and progressive HTML chunk streaming.
+Explores best practices for maximizing web performance through effective browser caching, CDNs, and progressive HTML chunk streaming.
 
 - [I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) — Dimitri Krassovski & Eugene Olshenbaum (2013)
 - [ignites, HTTP2 in 5 Minutes](/wiki/talks/2015/09-fJ0C4zN5uOQ.md) — Ben Maraney (2015)
 - [Flush your head! - an HTTP performance optimization tool](/wiki/talks/2016/50-f2u0w0n64Z8.md) — Yonatan Mevorach (2016)
 
-### Network Proxies and Testing Tools
+### Network Protocols and Infrastructure
 
-Building and using lightweight proxies, load-testing tools, and performance monitors to simulate network latency, inspect traffic, and diagnose application issues.
+Focuses on building custom HTTP proxies, managing high-concurrency tools, and utilizing modern standards and kernel technologies.
 
 - [Open Source in Israel - Go Proxy](/wiki/talks/2014/18-UEcs_Ih3qlI.md) — Elazar Leibovitch (2014)
 - [open source, gobench :: ApacheBench (ab) on steroids](/wiki/talks/2015/15-QJ7NBPU-RuA.md) — Uri Shamay (2015)
-- [How I Used "Cyber" to Beat my Little Brother](/wiki/talks/2021/54-abyNOiFsKro.md) — Akiva Schiff Blass (2021)
-
-### Security and Zero Trust at the Edge
-
-Securing resource-constrained IoT and edge environments using Zero Trust principles, dynamic short-lived certificates, and robust network segmentation.
-
-- [Edge Security in Untrusted Environments](/wiki/talks/2021/28-ItmGvSG3juc.md) — Issac Goldstand (2021)
-- [What the Premier League can teach us about Zero Trust Security](/wiki/talks/2022/33-YSC6mVUx25w.md) — Michal Davidson (2022)
-- [How to Spy on Your Neighbors: Discover What You Can't See](/wiki/talks/2024/44-b2w26PUy3HA.md) — Noa Bratman Tomer Lev (2024)
-
-### Kernel Tracing and Infrastructure Observability
-
-Leveraging advanced Linux technologies like eBPF for high-performance event tracing, packet filtering, and deep server insights without recompiling code.
-
 - [The Next Linux Superpower: eBPF Primer](/wiki/talks/2016/06-2_ueSCacllY.md) — Sasha Goldshtein (2016)
 - [How Kernel Programming Escaped the Kernel](/wiki/talks/2025/06-3szsVuuMrFw.md) — Ori Shussman (2025)
 
-### Resilience and Real-Time Communication
+### Security and Privacy
 
-Architecting systems to handle high concurrency, WebRTC streaming, and extreme traffic spikes through automated throttling and graceful degradation.
+Examines internet censorship, tracking bypass techniques, mobile app traffic inspection, and Zero Trust architectures for edge devices.
 
-- [Introduction to node.js](/wiki/talks/2013/19-hVyHwU1gfjg.md) — Ran Mizrahi (2013)
-- [WebRTC for Live Video Streaming](/wiki/talks/2021/03-ym_U2Nm6qXM.md) — Evyatar Rosner (2021)
+- [Track all users! How to locate & track users and bypass all those nagging privacy...](/wiki/talks/2019/08-DQw64BdyOAQ.md) — Ran Bar Zik (2019)
+- [Edge Security in Untrusted Environments](/wiki/talks/2021/28-ItmGvSG3juc.md) — Issac Goldstand (2021)
+- [Censor Everything! Save the Children!](/wiki/talks/2021/29-98u9t2CC-UQ.md) — Ran Bar Zik (2021)
+- [How I Used "Cyber" to Beat my Little Brother](/wiki/talks/2021/54-abyNOiFsKro.md) — Akiva Schiff Blass (2021)
+- [What the Premier League can teach us about Zero Trust Security](/wiki/talks/2022/33-YSC6mVUx25w.md) — Michal Davidson (2022)
+
+### Resilience and Traffic Management
+
+Covers strategies for handling extreme traffic loads, managing mobile battery efficiency during radio communication, and implementing automated throttling.
+
+- [Building Network and Battery Efficient Apps](/wiki/talks/2013/16-EHgtBq2zz4Q.md) — Ran Nachmani (2013)
+- [Reactive by Example](/wiki/talks/2015/20-IPPoyxSwgC4.md) — Eran Harel (2015)
 - [Throttling your service: the good, the bad and the ugly](/wiki/talks/2024/24-teloyUxPAyc.md) — Yonatan Zusman (2024)
-
-## Different views
-
-- Some talks advocate for client-side caching and browser controls as primary optimization layers, while others emphasize managing server-side proxies and batching pipelines to protect downstream databases. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2015: Reactive by Example](/wiki/talks/2015/20-IPPoyxSwgC4.md)
 
 ## Related topics
 
-[Infrastructure](/wiki/topics/infrastructure.md), [Cloud Computing](/wiki/topics/cloud.md), [Performance](/wiki/topics/performance.md), [Security](/wiki/topics/security.md), [Distributed Systems](/wiki/topics/distributed-systems.md)
+[Infrastructure](/wiki/topics/infrastructure.md), [Performance](/wiki/topics/performance.md), [DevOps](/wiki/topics/devops.md), [Cloud Computing](/wiki/topics/cloud.md), [Security](/wiki/topics/security.md)
 
 ## All talks
+
+### 2026
+
+- [Building On-Device AI Agents for Web Apps](/wiki/talks/2026/02-OXkx8EAKSFc.md) — Gil Fink
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
 
 ### 2025
 

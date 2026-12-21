@@ -1,0 +1,63 @@
+{
+ "summary": "The talk explores the journey of training a small, specialized AI agent instead of relying on expensive frontier models. The speakers detail the distillation process using a larger teacher model to generate trajectories for a smaller student model. They discuss training methodologies like SFT, STaR, DPO, and reinforcement learning, alongside evaluating common pitfalls in small agents. Finally, they demonstrate how optimizing the agent's harness with context management, error recovery, and domain knowledge injection bridges the performance gap.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "advanced",
+ "key_points": [
+  {
+   "sec": 126,
+   "point": "An AI agent combines a model acting as the brain with a harness framework that manages the execution loop and tools."
+  },
+  {
+   "sec": 300,
+   "point": "Using frontier models for IT log investigations leads to high costs, latency issues, and privacy concerns regarding sensitive data."
+  },
+  {
+   "sec": 418,
+   "point": "Agent distillation involves recording trajectories from a powerful teacher model to train a smaller student model to mimic its execution steps."
+  },
+  {
+   "sec": 762,
+   "point": "Training approaches range from Supervised Fine-Tuning on successful paths to STaR, DPO, and Reinforcement Learning."
+  },
+  {
+   "sec": 1167,
+   "point": "Evaluating small agents reveals failure modes like context flooding, hallucinations, goal forgetting, and a lack of domain knowledge."
+  },
+  {
+   "sec": 1397,
+   "point": "Modifying the harness framework with smart context pruning, error recovery, and domain dictionaries drastically improves small agent performance."
+  }
+ ],
+ "takeaways": [
+  "Distill expensive frontier models into smaller open-source models using collected teacher trajectories to reduce cost and latency.",
+  "Address small model limitations by offloading complexity into the harness framework rather than expecting the model to handle everything.",
+  "Implement context management and automatic error recovery in the harness to prevent cascading failures during agent execution."
+ ],
+ "tags": [
+  "ai agents",
+  "cost optimization",
+  "llm fine-tuning",
+  "model distillation",
+  "prompt engineering",
+  "reinforcement learning"
+ ],
+ "technologies": [
+  "Python",
+  "Pandas",
+  "Qwen",
+  "Llama"
+ ],
+ "questions": [
+  "How can I distill a large frontier model into a smaller, cost-effective agent?",
+  "What are the best training methods for agentic workflows beyond standard SFT?",
+  "How can harness engineering compensate for the limitations of small language models?"
+ ],
+ "id": "2026/29-7YVJ931BAvI",
+ "year": 2026,
+ "title": "The Curious Case of Training a Small but Mighty Agent",
+ "speaker": "Moran Mizrahi & Avinoam Bitton",
+ "youtube": "https://www.youtube.com/watch?v=7YVJ931BAvI",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00487
+}
