@@ -6,4 +6,4 @@ Topics: [Security](/wiki/topics/security.md), [Career Growth](/wiki/topics/caree
 
 ## Talks
 
-- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) (2026)
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) (2026)

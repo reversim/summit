@@ -70,7 +70,7 @@ Strategies and business models for transitioning open-source software and intern
 
 - [Reversim 2026 Clip](/wiki/talks/2026/01-BsA5yFQrbtQ.md)
 - [Beyond LLM-as-a-Judge: Math-Based Response Evaluation](/wiki/talks/2026/18-hDRLj5Zg8Jk.md) — Elad Laor
-- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) — Elia Yehuda
 
 ### 2025
 

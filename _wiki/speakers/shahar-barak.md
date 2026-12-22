@@ -6,4 +6,4 @@ Topics: [Cloud Computing](/wiki/topics/cloud.md), [Infrastructure](/wiki/topics/
 
 ## Talks
 
-- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) (2026)
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md) (2026)

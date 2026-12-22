@@ -31,6 +31,7 @@
 - [Barak Yoresh](/wiki/speakers/barak-yoresh.md): 3 talks, 2021–2026
 - [Benjamin Gruenbaum](/wiki/speakers/benjamin-gruenbaum.md): 3 talks, 2018–2020
 - [Chen Feldman](/wiki/speakers/chen-feldman.md): 3 talks, 2019–2021
+- [Daniel Korn](/wiki/speakers/daniel-korn.md): 3 talks, 2019–2026
 - [Eyal Gruss](/wiki/speakers/eyal-gruss.md): 3 talks, 2016–2022
 - [Gal Bar](/wiki/speakers/gal-bar.md): 3 talks, 2019–2024
 - [Gil Fink](/wiki/speakers/gil-fink.md): 3 talks, 2021–2026
@@ -59,7 +60,6 @@
 - [Dalia Simons](/wiki/speakers/dalia-simons.md): 2 talks, 2017–2019
 - [Dalya Gartzman](/wiki/speakers/dalya-gartzman.md): 2 talks, 2018–2020
 - [Dan Shappir](/wiki/speakers/dan-shappir.md): 2 talks, 2019–2021
-- [Daniel Korn](/wiki/speakers/daniel-korn.md): 2 talks, 2019–2024
 - [Daniel Ostrovsky](/wiki/speakers/daniel-ostrovsky.md): 2 talks, 2025–2026
 - [Danny Grander](/wiki/speakers/danny-grander.md): 2 talks, 2018–2019
 - [Dean Langsam](/wiki/speakers/dean-langsam.md): 2 talks, 2025–2026

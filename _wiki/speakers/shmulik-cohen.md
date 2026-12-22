@@ -6,4 +6,4 @@ Topics: [Machine Learning](/wiki/topics/machine-learning.md), [Algorithms](/wiki
 
 ## Talks
 
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) (2026)
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) (2026)

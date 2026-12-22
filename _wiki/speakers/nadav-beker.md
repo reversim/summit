@@ -6,4 +6,4 @@ Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Architect
 
 ## Talks
 
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) (2026)
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) (2026)

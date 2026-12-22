@@ -66,7 +66,7 @@ Covers strategies for handling extreme traffic loads, managing mobile battery ef
 ### 2026
 
 - [Building On-Device AI Agents for Web Apps](/wiki/talks/2026/02-OXkx8EAKSFc.md) — Gil Fink
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) — Tsaela Pinto-Harel
 
 ### 2025
 

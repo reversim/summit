@@ -6,6 +6,6 @@ Topics: [Soft Skills](/wiki/topics/soft-skills.md), [Engineering Culture](/wiki/
 
 ## Talks
 
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) (2026)
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) (2026)
 - [That tough conversation you're not having](/wiki/talks/2024/43-XbmAXxTRTTY.md) (2024)
 - [Human Management or: Managing Humanly](/wiki/talks/2022/16-FVnYCE_uGmM.md) (2022)

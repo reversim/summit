@@ -70,7 +70,7 @@ Approaches for gaining system observability, managing alerts, running chaos dril
 - [When the Firefighters Come Knocking](/wiki/talks/2021/31-WIOZDQY71AY.md) — Barak Luzon & Ariel Pisetzky (2021)
 - [Troubleshooting: from Art, to Science to Automation](/wiki/talks/2024/31-CJNATrVcuws.md) — Aviva Peisach (2024)
 - [Building Resilience: A Journey of Crafting and Validating Our DR Plan](/wiki/talks/2024/54-wY3GHppd4l0.md) — Yedidya Schwartz (2024)
-- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot (2026)
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot (2026)
 
 ### Internal Developer Platforms
 
@@ -88,7 +88,7 @@ Integrating artificial intelligence, LLMs, and autonomous agents into CI/CD pipe
 - [The Dev Team Has New Teammates (and They’re Autonomous)](/wiki/talks/2025/53-l9Tez1wEkow.md) — Michael Arenzon (2025)
 - [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ (2026)
 - [Rebuilding the Software Factory: The Blueprint for Agentic Builders](/wiki/talks/2026/14-FzvKzVNmFkY.md) — Tal Salmona (2026)
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/52-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
 
 ## Different views
 
@@ -108,9 +108,9 @@ Integrating artificial intelligence, LLMs, and autonomous agents into CI/CD pipe
 - [Rebuilding the Software Factory: The Blueprint for Agentic Builders](/wiki/talks/2026/14-FzvKzVNmFkY.md) — Tal Salmona
 - [From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production](/wiki/talks/2026/27-Wudy2TOkzmA.md) — Ortal Ashkenazi
 - [Minicloud: a High-Fidelity Multi-Cloud Simulator](/wiki/talks/2026/30-uF4O5KnaLUQ.md) — Avi Kivity
-- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov
-- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) — Dvir Arad
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/52-a9pnOlI9wTI.md) — Jenia Barabanov
+- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/54-295ekDqnbmY.md) — Dvir Arad
 
 ### 2025
 

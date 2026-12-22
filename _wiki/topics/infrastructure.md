@@ -41,7 +41,7 @@ Examines the economic and architectural trade-offs between public clouds and pri
 - [Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) — Benny Schnaider (2019)
 - [Ensuring 100% uptime in the cloud of failing GPUs](/wiki/talks/2019/50-ap5QD9yeqss.md) — Jonatan Bien (2019)
 - [The Architectural Transformations of Building Corvid](/wiki/talks/2020/03-n3z7u79VSkM.md) — Yoav Abrahami (2020)
-- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak (2026)
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md) — Shahar Barak (2026)
 
 ### Hardware and IoT Tinkering
 
@@ -89,7 +89,7 @@ Covers low-level performance analysis, time zone database management, supply cha
 ### 2026
 
 - [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
-- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md) — Shahar Barak
 
 ### 2025
 

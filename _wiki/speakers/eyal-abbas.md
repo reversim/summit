@@ -6,4 +6,4 @@ Topics: [Productivity](/wiki/topics/productivity.md), [AI and LLMs](/wiki/topics
 
 ## Talks
 
-- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) (2026)
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/49--BRkUKJAd6w.md) (2026)

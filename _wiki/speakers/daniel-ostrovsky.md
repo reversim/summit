@@ -6,5 +6,5 @@ Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Architecture](/wiki/topic
 
 ## Talks
 
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) (2026)
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/55-C5mHT025Qe0.md) (2026)
 - [🔥 Generative UI: The Future of Frontend (And Why You Should Care)](/wiki/talks/2025/39-lfCWbBoN_W8.md) (2025)

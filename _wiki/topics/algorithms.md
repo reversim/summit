@@ -47,7 +47,7 @@ Examining the realities, software engineering workflows, error correction, and p
 
 - [How I became the world's first Quantum DevOps engineer](/wiki/talks/2022/25-D15eKbqqmDc.md) — Shahak Lahav (2022)
 - [The conspiracy of Quantum Computing](/wiki/talks/2024/35-KDs9ykZ2IMs.md) — Yotam Vaknin (2024)
-- [Do quantum computers try everything at once?](/wiki/talks/2026/42-oCs3ardG2-A.md) — Iftach Yakar (2026)
+- [Do quantum computers try everything at once?](/wiki/talks/2026/43-oCs3ardG2-A.md) — Iftach Yakar (2026)
 
 ### Procedural Generation and Search Algorithms
 
@@ -55,7 +55,7 @@ Using mathematics, trigonometry, sequence alignment, and word embeddings to gene
 
 - [Sequence Alignment for Ride Sharing](/wiki/talks/2018/24-rZSdHKyp55M.md) — Dalya Gartzman (2018)
 - [In a galaxy far, far away - A procedural generation tale](/wiki/talks/2019/54-yuKDBN490oQ.md) — Shay Davidson (2019)
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
 
 ## Related topics
 
@@ -65,8 +65,8 @@ Using mathematics, trigonometry, sequence alignment, and word embeddings to gene
 
 ### 2026
 
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen
-- [Do quantum computers try everything at once?](/wiki/talks/2026/42-oCs3ardG2-A.md) — Iftach Yakar
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen
+- [Do quantum computers try everything at once?](/wiki/talks/2026/43-oCs3ardG2-A.md) — Iftach Yakar
 
 ### 2025
 

@@ -32,7 +32,7 @@ Strategies for reducing latency and database load through browser caching, immut
 - [Cheat, Scale, Win](/wiki/talks/2017/59-NSNmwETCCh0.md) — Adam Lev Libfeld (2017)
 - [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
 - [The Second-Fastest Kind of Code](/wiki/talks/2024/39-PmyBgLckW8A.md) — Tal Tiano Einat (2024)
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman (2026)
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman (2026)
 
 ### Distributed Systems, Consensus, and CAP Theorem
 
@@ -70,12 +70,12 @@ Overcoming computational bottlenecks in video generation, large language models,
 
 - [Automating Machine Learning from Lab to Production](/wiki/talks/2014/56-nySEJG0ojYE.md) — Ofer Ron (2014)
 - [From a Minute to a Second: Hardcore Engineering Behind Making Video Generation Fast](/wiki/talks/2026/07-ClYXL_LYAGg.md) — Barak Yoresh (2026)
-- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev (2026)
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/57-760tS4kBUhU.md) — Dina Matveev (2026)
 
 ## Different views
 
-- Speakers present contrasting views on the efficacy and risks of autoscaling, where some view it as a necessary cloud elasticity mechanism while others argue it acts as a cost optimization trap that introduces harmful feedback loops during outages. [2018: Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) [2026: Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md)
-- Some talks emphasize removing server-side caches entirely to avoid invalidation complexity and direct database bottlenecks, while others advocate for advanced multi-layered caching, eager loading, and in-memory stores to handle extreme traffic. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) [2026: 4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md)
+- Speakers present contrasting views on the efficacy and risks of autoscaling, where some view it as a necessary cloud elasticity mechanism while others argue it acts as a cost optimization trap that introduces harmful feedback loops during outages. [2018: Event Sourcing Scaling - Pay Less, Do More](/wiki/talks/2018/31-p0oe2BPl6zw.md) [2026: Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md)
+- Some talks emphasize removing server-side caches entirely to avoid invalidation complexity and direct database bottlenecks, while others advocate for advanced multi-layered caching, eager loading, and in-memory stores to handle extreme traffic. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) [2026: 4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md)
 
 ## Related topics
 
@@ -87,9 +87,9 @@ Overcoming computational bottlenecks in video generation, large language models,
 
 - [From a Minute to a Second: Hardcore Engineering Behind Making Video Generation Fast](/wiki/talks/2026/07-ClYXL_LYAGg.md) — Barak Yoresh
 - [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson
-- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
-- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/57-760tS4kBUhU.md) — Dina Matveev
 
 ### 2025
 

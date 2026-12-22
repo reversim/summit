@@ -2,86 +2,84 @@
 
 Cybersecurity, cryptography, vulnerability management, authentication, and web safety.
 
-51 talks, 2015–2026.
+52 talks, 2015–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-The Reversim community views security as a fundamental engineering challenge that spans application code, infrastructure, physical hardware, and human behavior. A recurring lesson across the talks is that developers can never blindly trust client-side inputs, third-party libraries, or default configurations. Attackers routinely exploit overlooked threat surfaces, ranging from exposed cloud storage buckets and insecure open-source dependencies to social engineering and unvalidated archive extractions. Securing modern systems requires moving beyond perimeter defenses toward zero-trust models, continuous validation, automated sandboxing, and shifting security practices to the earliest stages of development.
+The Reversim community views security as a continuous, adversarial cat-and-mouse game that spans physical locks, software supply chains, mobile applications, cloud storage, and artificial intelligence. A central lesson is that developers must never trust client-side data, unverified third-party dependencies, or default configurations, as perimeter defenses are frequently bypassed by social engineering, supply chain poisoning, or misconfigurations.
 
 ## Start here
 
 - [How hackers destroyed Mat Honan's life](/wiki/talks/2017/17-zxJ7j-Xwc_4.md) — Moria Ahi Mordehai (2017)
 - [Web security](/wiki/talks/2018/34-kCoaNTayKEE.md) — Ran Bar Zik (2018)
-- [What the Premier League can teach us about Zero Trust Security](/wiki/talks/2022/33-YSC6mVUx25w.md) — Michal Davidson (2022)
+- [Don't get hacked!](/wiki/talks/2024/03-6hdvLeHzL88.md) — Ran Bar Zik (2024)
 
 ## How it changed over the years
 
-Between 2015 and 2026, security talks at Reversim evolved from traditional infrastructure hacking, reverse engineering, and web vulnerabilities toward modern supply chain risks, cloud resource abuse, and the security of artificial intelligence and machine learning models. While early editions focused heavily on physical locks, mobile app APIs, and basic web injections, later years increasingly addressed CI/CD pipeline compromises, AI guardrail bypasses, prompt injection, and autonomous agent safety.
+Between 2015 and 2026, talks on security evolved from physical infrastructure, basic web vulnerabilities, and social engineering attacks to complex supply chain risks, container security, and the emerging security challenges of generative AI, large language models, and autonomous agents.
 
 ## Themes
 
-### Application & Web Security
+### Application and Supply Chain Security
 
-Explores fundamental web and software vulnerabilities such as code injection, cross-site scripting, path traversal in archives, and insecure default configurations.
-
-- [Web security](/wiki/talks/2018/34-kCoaNTayKEE.md) — Ran Bar Zik (2018)
-- [Stackoverflow, the vulnerability marketplace](/wiki/talks/2018/38-rx_zK-MIkvA.md) — Danny Grander (2018)
-- [Stranger Danger: Your Node.js Attack Surface Just Got Bigger](/wiki/talks/2021/30-Qa-UfhkflIM.md) — Liran Tal (2021)
-- [Don't get hacked!](/wiki/talks/2024/03-6hdvLeHzL88.md) — Ran Bar Zik (2024)
-
-### Software Supply Chain & Secrets Management
-
-Examines risks hiding in open-source dependencies, package managers, continuous integration pipelines, and credentials management.
+Explores how vulnerabilities propagate through dependencies, open-source packages, CI/CD pipelines, and insecure code reuse.
 
 - [Open-source: A Love/Hate Relationship](/wiki/talks/2018/20-ZvP0uLjy8dQ.md) — Uri Shamay (2018)
-- [Shifting Sec to the Left with Conjur Open Source](/wiki/talks/2018/26-AUqQdzWc2Yc.md) — Inbal Zilberman Kubovsky (2018)
+- [Web security](/wiki/talks/2018/34-kCoaNTayKEE.md) — Ran Bar Zik (2018)
+- [Stackoverflow, the vulnerability marketplace](/wiki/talks/2018/38-rx_zK-MIkvA.md) — Danny Grander (2018)
 - [Developers as a Malware Distribution Vehicle](/wiki/talks/2019/35-PH5C-oDvZyw.md) — Danny Grander (2019)
 - [Breaking Out of CI Environments](/wiki/talks/2021/27-Y-LCKNytF1k.md) — Rotem Bar & Omer Gil (2021)
+- [Stranger Danger: Your Node.js Attack Surface Just Got Bigger](/wiki/talks/2021/30-Qa-UfhkflIM.md) — Liran Tal (2021)
+- [Mastering LLMs for Source Code Classification: From Hype to Hands-On Success](/wiki/talks/2024/05-2duNtWZogRg.md) — Ori Abramovsky (2024)
 - [The Dark Side of AI: The Hidden Risks in Open-Source AI Models](/wiki/talks/2024/06-8XysLIq-e3s.md) — Jossef Harush Kadouri (2024)
-
-### Reverse Engineering & Hardware Hacking
-
-Details the methods used by researchers and hackers to bypass firmware encryption, inspect mobile app traffic, pick physical locks, and jam wireless signals.
-
-- [Lock Picking for Hackers](/wiki/talks/2017/24-VNvv825eaAM.md) — Michael Sverdlin (2017)
-- [Breaking into my 3D Printer's Firmware](/wiki/talks/2018/33-ai-q50AB-9M.md) — Uri Shaked (2018)
-- [Reverse Engineering: an Insider Story](/wiki/talks/2021/41-nf63PkCeUjA.md) — Dotan Nahum (2021)
-- [Jam session: Jamming the world for fun and profit (or just for fun)](/wiki/talks/2022/32-OHtIJ8rliZs.md) — Ran Bar-Zik (2022)
-- [Breakin ‘Em All – Overcoming Pokemon’s Go Anti-Cheat Mechanism](/wiki/talks/2025/35-njlcLQIm8t8.md) — Tal Skverer (2025)
 - [Think Like a Hacker: Field Notes from Inside a Mobile App](/wiki/talks/2026/25-tp2M-npNmhM.md) — Yonatan Bergman (2026)
 
-### AI & Multimodal Security
+### AI and LLM Security
 
-Investigates how attackers manipulate machine learning models, bypass text and audio guardrails, poison training data, and exploit autonomous agent loops.
+Examines prompt injection, multimodal and audio attacks on generative AI, and securing AI agents against fraud and abuse.
 
+- [Edge Security in Untrusted Environments](/wiki/talks/2021/28-ItmGvSG3juc.md) — Issac Goldstand (2021)
 - [Mastering LLMs for Source Code Classification: From Hype to Hands-On Success](/wiki/talks/2024/05-2duNtWZogRg.md) — Ori Abramovsky (2024)
 - [A Picture is Worth a Thousand Words: Optimizing Attack Placement](/wiki/talks/2025/11-Uf3d6oA2zOk.md) — Tsofit Zazon & Margarita Vald (2025)
 - [Attacks on Machine Learning Models](/wiki/talks/2025/41-yr1iVeDyEBw.md) — Ran Bar-Zik (2025)
 - [Protecting your LLM Based Service from Fraud & Abuse - the Base44 Story](/wiki/talks/2025/47-vzzb1GpAWrI.md) — Oren Karmi (2025)
 - [LLMs Suck at Cyber Intel—Unless You Hack Them Right](/wiki/talks/2025/51-Bk4Z_bthGV0.md) — Inga Cherny (2025)
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
-- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/44-HCpVF6w9BzI.md) — Tsofit Zazon (2026)
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
-- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) — Dvir Arad (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) — Tsofit Zazon (2026)
 
-### Network, Infrastructure & Cloud Security
+### Reverse Engineering and Hacking
 
-Covers perimeter bypasses, DNS traffic anomalies, IoT vulnerabilities, cloud storage exploitation, and zero-trust architectures.
+Details practical techniques for reverse-engineering firmware, mobile apps, games, and encrypted binaries.
 
-- [How hackers destroyed Mat Honan's life](/wiki/talks/2017/17-zxJ7j-Xwc_4.md) — Moria Ahi Mordehai (2017)
-- [Detection of malicious footprints in large scale DNS traffic](/wiki/talks/2017/37-Ni0o7uhpTfQ.md) — Ada Sharoni (2017)
+- [Lock Picking for Hackers](/wiki/talks/2017/24-VNvv825eaAM.md) — Michael Sverdlin (2017)
+- [Reverse Engineering: an Insider Story](/wiki/talks/2021/41-nf63PkCeUjA.md) — Dotan Nahum (2021)
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) — Elia Yehuda (2026)
+
+### Infrastructure, Cloud, and Secrets Management
+
+Focuses on securing cloud resources, secrets management, zero trust architectures, and mitigating unauthorized data egress.
+
+- [Shifting Sec to the Left with Conjur Open Source](/wiki/talks/2018/26-AUqQdzWc2Yc.md) — Inbal Zilberman Kubovsky (2018)
+- [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
 - [Edge Security in Untrusted Environments](/wiki/talks/2021/28-ItmGvSG3juc.md) — Issac Goldstand (2021)
-- [Censor Everything! Save the Children!](/wiki/talks/2021/29-98u9t2CC-UQ.md) — Ran Bar Zik (2021)
 - [What the Premier League can teach us about Zero Trust Security](/wiki/talks/2022/33-YSC6mVUx25w.md) — Michal Davidson (2022)
+- [Don't get hacked!](/wiki/talks/2024/03-6hdvLeHzL88.md) — Ran Bar Zik (2024)
 - [How to Spy on Your Neighbors: Discover What You Can't See](/wiki/talks/2024/44-b2w26PUy3HA.md) — Noa Bratman Tomer Lev (2024)
-- [How Kernel Programming Escaped the Kernel](/wiki/talks/2025/06-3szsVuuMrFw.md) — Ori Shussman (2025)
-- [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld (2026)
+
+### Social Engineering and Privacy
+
+Explores how human vulnerabilities, tracking mechanisms, and social engineering are leveraged to compromise digital identities.
+
+- [Reverse Engineering the "Human API" for Automation and Profit](/wiki/talks/2016/47-gzLFDc65VEY.md) — Nati Cohen (2016)
+- [How hackers destroyed Mat Honan's life](/wiki/talks/2017/17-zxJ7j-Xwc_4.md) — Moria Ahi Mordehai (2017)
+- [Track all users! How to locate & track users and bypass all those nagging privacy...](/wiki/talks/2019/08-DQw64BdyOAQ.md) — Ran Bar Zik (2019)
+- [TrialFinder: From Personal Loss to a Search Engine for Hope](/wiki/talks/2026/32-VSs2o6zAGYs.md) — Daniel Korn (2026)
 
 ## Related topics
 
-[Cloud Computing](/wiki/topics/cloud.md), [Networking](/wiki/topics/networking.md), [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wiki/topics/generative-ai.md)
+[Cloud Computing](/wiki/topics/cloud.md), [DevOps](/wiki/topics/devops.md), [Infrastructure](/wiki/topics/infrastructure.md), [AI and LLMs](/wiki/topics/generative-ai.md)
 
 ## All talks
 
@@ -90,11 +88,12 @@ Covers perimeter bypasses, DNS traffic anomalies, IoT vulnerabilities, cloud sto
 - [Accidental Conversion: When better optimization leads to worse outcomes](/wiki/talks/2026/09-OwY797ccYCY.md) — Noa Sabar Dvoskin
 - [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
 - [Think Like a Hacker: Field Notes from Inside a Mobile App](/wiki/talks/2026/25-tp2M-npNmhM.md) — Yonatan Bergman
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
-- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
-- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/44-HCpVF6w9BzI.md) — Tsofit Zazon
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov
-- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) — Dvir Arad
+- [TrialFinder: From Personal Loss to a Search Engine for Hope](/wiki/talks/2026/32-VSs2o6zAGYs.md) — Daniel Korn
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) — Elia Yehuda
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) — Tsofit Zazon
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/52-a9pnOlI9wTI.md) — Jenia Barabanov
+- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/54-295ekDqnbmY.md) — Dvir Arad
 
 ### 2025
 

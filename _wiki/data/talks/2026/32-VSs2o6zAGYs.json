@@ -1,0 +1,69 @@
+{
+ "summary": "The speaker shares how personal loss led to the creation of a free search engine designed to help patients find clinical trials easily. Facing a complex medical landscape and lack of awareness, the speaker built a tool that leverages modern technology to parse medical summaries and match patients with relevant trials. The talk highlights the power of modern developers acting as product builders to solve real-world problems and bring hope to patients. The audience learns how to design privacy-first applications utilizing AI and simple search interfaces for high-impact social causes.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "The speaker shares a personal story about their father's lung cancer diagnosis, which introduced them to the world of clinical trials."
+  },
+  {
+   "sec": 349,
+   "point": "Faced with multiple requests for help from friends and acquaintances, the speaker decided to build a tool called TrialFinder during late-night coding sessions."
+  },
+  {
+   "sec": 570,
+   "point": "The core principles of TrialFinder were established: it must be self-serve, permanently free for patients, and adhere strictly to privacy-by-design principles."
+  },
+  {
+   "sec": 690,
+   "point": "The architecture relies primarily on official medical databases like clinicaltrials.gov, combined with a simple free-text search and smart filtering."
+  },
+  {
+   "sec": 804,
+   "point": "To bypass complex medical jargon, users can upload medical documents, which are scrubbed locally in the browser for personally identifiable information before being sent to an AI model."
+  },
+  {
+   "sec": 1091,
+   "point": "The platform generates tailored summaries and actionable checklists that help patients prepare for conversations with their doctors or contact research teams directly."
+  },
+  {
+   "sec": 1204,
+   "point": "After launching an early, imperfect version of the site, traffic surged rapidly, resulting in thousands of searches and direct inquiries to clinical research teams."
+  },
+  {
+   "sec": 1507,
+   "point": "Future goals include shifting from a reactive search model to a proactive system integrated with hospitals and health organizations to bring trials directly to patients."
+  }
+ ],
+ "takeaways": [
+  "Build and release products early even if they are not fully polished, as perfectionism can delay valuable impact.",
+  "Prioritize strict data privacy and local preprocessing when handling sensitive user data like medical records.",
+  "Leverage modern AI language models to translate complex technical or medical jargon into simple, actionable language for non-experts."
+ ],
+ "tags": [
+  "ai applications",
+  "healthtech",
+  "privacy by design",
+  "product management",
+  "social impact",
+  "software engineering"
+ ],
+ "technologies": [
+  "Claude",
+  "Gemini"
+ ],
+ "questions": [
+  "How can you build an application that processes sensitive medical data while maintaining strict user privacy?",
+  "How do you design a simple search and matching system over unstructured external databases?",
+  "What is the best way to leverage AI models like large language models to simplify complex domain-specific jargon for end users?"
+ ],
+ "id": "2026/32-VSs2o6zAGYs",
+ "year": 2026,
+ "title": "TrialFinder: From Personal Loss to a Search Engine for Hope",
+ "speaker": "Daniel Korn",
+ "youtube": "https://www.youtube.com/watch?v=VSs2o6zAGYs",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00485
+}

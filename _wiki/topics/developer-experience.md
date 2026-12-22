@@ -55,8 +55,8 @@ Managing mental fatigue, building personal knowledge management systems, and str
 - [How to Find Growth Material & Learn x2 Faster](/wiki/talks/2018/28-Pr9ZHZvcAFY.md) — Oren Ellenbogen (2018)
 - [Building A Programmer's Second Brain](/wiki/talks/2022/35-bTMVk22FCkA.md) — Guy Wiener (2022)
 - [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji (2026)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji (2026)
 
 ### AI-Assisted Development and Agentic Workflows
 
@@ -67,8 +67,8 @@ Integrating AI coding tools, managing context, addressing human-centric rollouts
 - [Successful AI adoption in complex environments](/wiki/talks/2025/38-kusesp7q1KY.md) — May Walter (2025)
 - [Agentic Web - Building the Future](/wiki/talks/2026/04-A8fnZhykOBg.md) — Liad Yosef (2026)
 - [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber (2026)
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum (2026)
-- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels (2026)
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum (2026)
+- [Your Agent Doesn't Know You](/wiki/talks/2026/44-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels (2026)
 
 ### Open Source and Community Building
 
@@ -94,10 +94,10 @@ Lessons learned from publishing open-source libraries, growing contributor commu
 - [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber
 - [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik
 - [Minicloud: a High-Fidelity Multi-Cloud Simulator](/wiki/talks/2026/30-uF4O5KnaLUQ.md) — Avi Kivity
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum
-- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum
+- [Your Agent Doesn't Know You](/wiki/talks/2026/44-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
 
 ### 2025
 

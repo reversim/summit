@@ -1,0 +1,68 @@
+{
+ "summary": "The speaker shares a personal journey of evolving from a curious hacker into a cybersecurity entrepreneur and founder. Through colorful anecdotes ranging from early telephone phreaking and software reverse engineering to founding security companies, the speaker illustrates the lifelong value of maintaining childlike curiosity. The audience learns how an obsessive drive to understand how systems work can lead to a fulfilling career in technology and defense. Ultimately, the talk emphasizes that while breaking systems is thrilling, using those insights to protect emerging technologies like mobile devices and robotics is the true evolution of a hacker.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "general",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "The speaker introduces the concept that everyone is born with a natural hacker's curiosity, referencing famous historical hackers like Kevin Mitnick, Sammy Kamkar, and George Hotz."
+  },
+  {
+   "sec": 309,
+   "point": "Reflecting on personal beginnings, the speaker shares early experiences with phone phreaking, dismantling telephones, and discovering the Hacker's Manifesto."
+  },
+  {
+   "sec": 533,
+   "point": "The speaker describes discovering assembly language and online research groups that completely changed their perspective on software and systems."
+  },
+  {
+   "sec": 710,
+   "point": "Recounting a job in Amsterdam, the speaker describes unauthorized penetration testing of a bank's systems, leading to an unexpected career pivot."
+  },
+  {
+   "sec": 1062,
+   "point": "The speaker touches upon the loneliness of operating as a paranoid lone-wolf hacker and an encounter with law enforcement regarding cable modem cracking."
+  },
+  {
+   "sec": 1300,
+   "point": "Inspired by students asking questions about mobile security, the speaker co-founded a company focused on protecting mobile devices."
+  },
+  {
+   "sec": 1587,
+   "point": "Transitioning to modern challenges, the speaker discusses hacking consumer robotics and founding a new venture to secure robotic systems."
+  }
+ ],
+ "takeaways": [
+  "Maintain relentless curiosity and continually ask whether things can be broken or modified to understand how they work.",
+  "Transitioning from breaking systems to securing them provides a sustainable and impactful career path.",
+  "Open-source collaboration and teaching others are powerful ways to give back to the technical community."
+ ],
+ "tags": [
+  "career growth",
+  "hacking",
+  "mobile security",
+  "open source",
+  "reverse engineering",
+  "robotics security",
+  "security"
+ ],
+ "technologies": [
+  "Android",
+  "Linux",
+  "PlayStation",
+  "RFID"
+ ],
+ "questions": [
+  "How can developers transition effectively from offensive security research to defensive engineering?",
+  "What are the primary security challenges when moving from software and mobile protection to securing physical robotics?",
+  "How does maintaining a hacker mindset benefit software engineers in their day-to-day development work?"
+ ],
+ "id": "2026/39-5E1_JWDmBD4",
+ "year": 2026,
+ "title": "From Black To White",
+ "speaker": "Elia Yehuda",
+ "youtube": "https://www.youtube.com/watch?v=5E1_JWDmBD4",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00451
+}

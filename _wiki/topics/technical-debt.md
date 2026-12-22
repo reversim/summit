@@ -63,7 +63,7 @@ Managing debt not just in code, but through removing unneeded features, reducing
 
 ## Different views
 
-- While some talks advocate for breaking down systems into microservices or separate stacks to manage scaling and technical debt, others warn that microservices are often an organizational solution and suggest that starting with a monolith or converging stacks is frequently a better approach. [2016: MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) [2017: Slaying the dragon - How to re-write a monolith into micro services and stay alive](/wiki/talks/2017/10-k16gXpiQNjc.md) [2021: Scale Up the Architecture - Divergence vs. Convergence](/wiki/talks/2021/16-OdcOH78KLaM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md)
+- While some talks advocate for breaking down systems into microservices or separate stacks to manage scaling and technical debt, others warn that microservices are often an organizational solution and suggest that starting with a monolith or converging stacks is frequently a better approach. [2016: MicroApps Architecture -- The way to do microservices for web apps](/wiki/talks/2016/30-XtHCs2odiec.md) [2017: Slaying the dragon - How to re-write a monolith into micro services and stay alive](/wiki/talks/2017/10-k16gXpiQNjc.md) [2021: Scale Up the Architecture - Divergence vs. Convergence](/wiki/talks/2021/16-OdcOH78KLaM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md)
 
 ## Related topics
 
@@ -75,7 +75,7 @@ Managing debt not just in code, but through removing unneeded features, reducing
 
 - [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz
 - [A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) — Amit Zur
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker
 
 ### 2024
 

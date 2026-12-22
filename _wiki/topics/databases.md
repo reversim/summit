@@ -33,7 +33,7 @@ Explores how to scale, query, and manage relational databases like MySQL and Pos
 - [After analyzing 30,000 SQL queries, these are the top mistakes developers make](/wiki/talks/2018/46-65yjjYfUPVE.md) — Tomer Shay Shimshi (2018)
 - [It’s time for relational databases to focus on developers](/wiki/talks/2022/31-4alePSc9DVg.md) — Shlomi Noach (2022)
 - [Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md) — Rotem Tamir (2024)
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker (2026)
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker (2026)
 
 ### Distributed Databases and Scalable Storage
 
@@ -81,7 +81,7 @@ Addresses organizational data scaling, data mesh, data version control, and desi
 
 ## Different views
 
-- Some talks argue that relational databases can scale effectively and handle massive throughput when paired with proper indexing or append-only usage, while others claim that relational systems and traditional SQL tables hit severe bottlenecks requiring migration to distributed stores like Cassandra or columnar appliances. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2013: Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) [2019: A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md)
+- Some talks argue that relational databases can scale effectively and handle massive throughput when paired with proper indexing or append-only usage, while others claim that relational systems and traditional SQL tables hit severe bottlenecks requiring migration to distributed stores like Cassandra or columnar appliances. [2013: Building a web infrastructure for 10M user](/wiki/talks/2013/18-C5XRptocF90.md) [2013: Kenshoo and the GreenPlum](/wiki/talks/2013/24-hGF-Y1uFZyE.md) [2019: A scalable, available, searchable and near realtime system. but at what cost?](/wiki/talks/2019/53-_KQCLIwa5qM.md) [2026: Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md)
 - Some presenters advocate for using ORMs and built-in database tools to simplify application development, while others strongly warn against using ORMs for managing database schemas or complex analytical queries, recommending raw SQL or declarative schema tools instead. [2014: PostgreSQL + JSON -- the best of both worlds](/wiki/talks/2014/14-WUhM13j2aCk.md) [2024: Stop using your ORM to manage your database schema](/wiki/talks/2024/13-PezOrCKBYEM.md)
 
 ## Related topics
@@ -92,9 +92,9 @@ Addresses organizational data scaling, data mesh, data version control, and desi
 
 ### 2026
 
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
-- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh
-- [Edut 710's Living Archive of the Present](/wiki/talks/2026/50-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/48-PZm6fHuELLM.md) — Melanie Shoresh
+- [Edut 710's Living Archive of the Present](/wiki/talks/2026/51-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
 
 ### 2025
 

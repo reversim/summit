@@ -70,7 +70,7 @@ Examines strategies for managing local app data storage, offline-first capabilit
 
 - [Through the AI Glasses: Creating a Drawing Timelapse](/wiki/talks/2026/16-iitLKy_-RHk.md) — Gil Peled
 - [Think Like a Hacker: Field Notes from Inside a Mobile App](/wiki/talks/2026/25-tp2M-npNmhM.md) — Yonatan Bergman
-- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) — Elia Yehuda
 
 ### 2025
 

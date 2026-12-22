@@ -41,7 +41,7 @@ Explores fundamental programming principles, design patterns, refactoring techni
 - [Architecting for a Reasonable Future](/wiki/talks/2021/22-1_MDwZVh99o.md) — Tomer Gabel (2021)
 - [This Place is a Mess, Rewrite Everything!](/wiki/talks/2022/38-X3dGfpK8Ey4.md) — Josef Goldstein (2022)
 - [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz (2026)
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker (2026)
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker (2026)
 
 ### Testing and Quality Assurance
 
@@ -73,9 +73,9 @@ Examines the impact of generative AI, coding assistants, autonomous agents, and 
 - [The Dev Team Has New Teammates (and They’re Autonomous)](/wiki/talks/2025/53-l9Tez1wEkow.md) — Michael Arenzon (2025)
 - [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover (2026)
 - [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik (2026)
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
-- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar (2026)
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/46-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar (2026)
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/55-C5mHT025Qe0.md) — Daniel Ostrovsky (2026)
 
 ### Developer Experience and Craftsmanship
 
@@ -90,7 +90,7 @@ Focuses on developer tooling, cognitive load, deep work, productivity habits, op
 - [The Mysterious Journey of Becoming a Senior Engineer](/wiki/talks/2021/19-s2g9Kz6-Vq4.md) — Shem Magnezi (2021)
 - [A Gentle Introduction To Developer Experience](/wiki/talks/2022/10-QTg8ZBXNri8.md) — Michael Arenzon (2022)
 - [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
 
 ## Different views
 
@@ -109,13 +109,13 @@ Focuses on developer tooling, cognitive load, deep work, productivity habits, op
 - [Taste: The Engineering Skill Nobody Taught Us](/wiki/talks/2026/08-hx2pk8Ge1hA.md) — Alon Wolenitz
 - [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover
 - [How to Navigate T-Rex-Sized Codebases](/wiki/talks/2026/24-f5nweQSxbI0.md) — Omri Bar-Zik
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer
-- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
-- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/46-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/49--BRkUKJAd6w.md) — Eyal Abbas
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/55-C5mHT025Qe0.md) — Daniel Ostrovsky
 
 ### 2025
 

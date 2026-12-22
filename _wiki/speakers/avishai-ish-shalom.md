@@ -6,7 +6,7 @@ Topics: [Scalability](/wiki/topics/scalability.md), [Architecture](/wiki/topics/
 
 ## Talks
 
-- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) (2026)
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md) (2026)
 - [Beyond Big O: real world performance explained](/wiki/talks/2024/36-MVkIplMDDSk.md) (2024)
 - [The Reboot, Reloaded](/wiki/talks/2021/02-dEjeS2avtis.md) (2021)
 - [You don’t have a production environment](/wiki/talks/2019/67-FEMf2prhZ-4.md) (2019)

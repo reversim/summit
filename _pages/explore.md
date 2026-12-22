@@ -19,7 +19,7 @@ figure.viz{margin:1em 0 1.5em;overflow-x:auto}
 .viz-table td:first-child,.viz-table th:first-child{text-align:left}
 </style>
 
-685 Reversim Summit talks from 2013 to 2026 now have a transcript, a summary, and a place in a topic wiki.
+686 Reversim Summit talks from 2013 to 2026 now have a transcript, a summary, and a place in a topic wiki.
 People can search it. AI agents can read it. Here is what you can do with it, from a simple search to analytics.
 
 {% include explore/hero.html %}
@@ -104,7 +104,7 @@ Download https://summit.reversim.com/wiki/talks.jsonl.
 Chart the share of talks per year about AI and LLMs, and about machine learning.
 ```
 
-In 2026, 66% of the talks were about AI and LLMs (37 of 56), up from 45% in 2025 (25 of 56). From 2013 to 2022, it was never more than 7% of a year's talks.
+In 2026, 67% of the talks were about AI and LLMs (38 of 57), up from 45% in 2025 (25 of 56). From 2013 to 2022, it was never more than 7% of a year's talks.
 
 {% include explore/ai.html %}
 

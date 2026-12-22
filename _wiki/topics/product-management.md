@@ -2,89 +2,73 @@
 
 Product strategy, user experience, feature prioritization, and business value delivery.
 
-90 talks, 2013–2026.
+91 talks, 2013–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-Product management and strategy within the Reversim community encompass a diverse set of practices, from lean startup methodologies and user research to iterative experimentation and cross-functional alignment. Speakers emphasize that successful products are driven by a deep understanding of user needs, deliberate metric tracking, and building emotional connections rather than merely accumulating features. A recurring lesson is that technology and code are only means to an end; the core challenges lie in discovering genuine user pain points, establishing controllable distribution channels, and aligning technical execution with clear business value.
+Product management within the Reversim community spans product strategy, user experience, feature prioritization, and business value delivery. A recurring theme across the talks is that building successful products requires moving beyond technical execution to deeply understand user motivations, validate assumptions early, and maintain alignment between engineering and business goals. Speakers emphasize that both software developers and product managers must focus on solving genuine user pain points rather than accumulating bloated feature sets.
 
 ## Start here
 
-- [Building Lightweight Products](/wiki/talks/2013/17-5XfjKHrPxkE.md) — Uri Lavi (2013)
-- [Ignites - Drop your weapons](/wiki/talks/2014/38-UtQS2vsFClM.md) — Moran Shimron (2014)
+- [או בעיברית איך להקטין את שיחות התמיכה מאבא UX for my dad](/wiki/talks/2014/07-QCVkA3BI_UI.md) — בועז קץ (2014)
 - [A call out to engineers to become product managers](/wiki/talks/2016/04-Kh5WMFue5do.md) — Yuval Samet (2016)
+- [Devs are from Mars, Managers are from Venus: How to convince your CEO better code.../ Michael Shalyt](/wiki/talks/2018/05-St3PbiTc5fM.md) (2018)
 
 ## How it changed over the years
 
-Discussions on product management have evolved significantly from early 2013-2014 talks focusing on basic lean validation, minimum viable products, and intuitive user experience design toward advanced, data-driven experimentation platforms and complex AI-powered product automation by 2025-2026. While early years centered on basic hurdles like finding product-market fit and managing developer-product friction, later years introduced sophisticated machine learning models for user personalization, causal uplift modeling, automated LLM agent workflows, and managing the risks of over-engineering in an era of abundant cloud and AI tools.
+Over the years, talks on product management have evolved from early startup bootstrapping, lean methodologies, and basic MVP definitions in 2013 and 2014 toward advanced experimentation platforms, data-driven optimization, and AI-assisted workflows in later years. Discussions shifted from traditional product-market fit to addressing systemic challenges in metrics, feature deprecation, and modern AI-native service paradigms by 2025 and 2026.
 
 ## Themes
 
 ### Lean Startup and Validation
 
-Strategies for early-stage validation, hypothesis testing, and building lightweight products without wasting resources on bloated feature sets.
+Strategies for early-stage validation, finding product-market fit, and applying lean methodologies with limited resources.
 
 - [Doing Lean in B2B](/wiki/talks/2013/06-A9z0e_ppq-A.md) — Oren Raboy (2013)
 - [Building Lightweight Products](/wiki/talks/2013/17-5XfjKHrPxkE.md) — Uri Lavi (2013)
 - [Lean Startup](/wiki/talks/2014/27-lELLLbXjJWM.md) — Panel (2014)
 - [Ignites, Distribution First](/wiki/talks/2015/38-hPfxuRsp3HI.md) — Lital Hassine (2015)
 - [Lean Startup in Action](/wiki/talks/2018/52-RNKzf2-GZb8.md) — Nissim Tapiro (2018)
-- [The art of fake doors](/wiki/talks/2024/14-QSZb576i5RI.md) — Shlomi Cohen (2024)
 
-### User Research and Experience
+### User Experience and Feedback
 
-Techniques for observing real user behavior, gathering qualitative feedback from churned users, and designing emotional connections.
+Techniques for understanding user behavior, capturing qualitative feedback, and designing delightful interactions.
 
 - [Products have feelings too](/wiki/talks/2013/27-EBCDGVzg2H4.md) — Iris Shoor (2013)
-- [The Mathematical Side of User Happiness](/wiki/talks/2013/30-QvMjIi3N1XA.md) — Roee Adler (2013)
 - [או בעיברית איך להקטין את שיחות התמיכה מאבא UX for my dad](/wiki/talks/2014/07-QCVkA3BI_UI.md) — בועז קץ (2014)
 - [The ugly truth - 11 ways to learn what users really think about your product](/wiki/talks/2015/08-rRLkEfPsJYQ.md) — Iris Shoor (2015)
 - [User Research: Digging for Gold](/wiki/talks/2016/39-11LH06WpqwA.md) — Kaleb Loosbrock (2016)
-- [UX/UI and the Trusting Brain](/wiki/talks/2018/10--dJRcPtgNbs.md) — Jonathan Saring (2018)
-- [Accidental Conversion: When better optimization leads to worse outcomes](/wiki/talks/2026/09-OwY797ccYCY.md) — Noa Sabar Dvoskin (2026)
+- [A World without WhatsApp's Blue Lines](/wiki/talks/2017/22-r3uC-af4RV0.md) — Gil Vind Picciotto (2017)
 
-### Metrics and Experimentation
+### Metrics and A/B Testing
 
-Designing meaningful KPIs, executing advanced A/B testing platforms, and avoiding vanity metrics or accidental conversions.
+The mathematical and practical implementation of KPIs, advanced experimentation systems, and data-driven decision making.
 
+- [The Mathematical Side of User Happiness](/wiki/talks/2013/30-QvMjIi3N1XA.md) — Roee Adler (2013)
 - [Creative Thinking in KPI Definitions](/wiki/talks/2014/45-WFl7hQjkHf4.md) — Danya Shwartz (2014)
 - [Experimenting on Humans - Advanced A-B Testing](/wiki/talks/2015/32-fe8rN_er3kU.md) — Talya Gendler (2015)
 - [How I Built Klarna's Experimentation System, and a LISP](/wiki/talks/2018/35-DtsaKDSbVoc.md) — Dotan Nahum (2018)
-- [Data Driven - I don't think it means what you think it means](/wiki/talks/2019/37-lq6lvIkA5VM.md) — Erez Lotan (2019)
 - [5 Mistakes We Made in A/B Testing (We Made Them so You Don’t Have To!)](/wiki/talks/2022/22-Lh4c2Pp5wW8.md) — Nurit Moscovici (2022)
-- [Lies, Damned Lies, Metrics and KPIs](/wiki/talks/2024/37-O4GuA7KQhKM.md) — Roy Osherove (2024)
 
-### Product and Engineering Collaboration
+### Developer and Product Collaboration
 
-Bridging the communication gap between software developers and product managers to improve trust, scoping, and shared vision.
+Bridging the communication gap between software developers and product managers to improve execution and alignment.
 
 - [Ignites - Drop your weapons](/wiki/talks/2014/38-UtQS2vsFClM.md) — Moran Shimron (2014)
 - [A call out to engineers to become product managers](/wiki/talks/2016/04-Kh5WMFue5do.md) — Yuval Samet (2016)
 - [Devs are from Mars, Managers are from Venus: How to convince your CEO better code.../ Michael Shalyt](/wiki/talks/2018/05-St3PbiTc5fM.md) (2018)
 - [The battle of the techies - developers vs product managers](/wiki/talks/2019/28-hYDCgDJEX8o.md) — Dalia Simons (2019)
-- [From Sprints to Cycles: Revolutionizing Agile with Empathy](/wiki/talks/2024/08-AupRgDNGavw.md) — Yonatan Bergman (2024)
 - [I swear, PMs and Developers CAN Actually Like Each Other](/wiki/talks/2025/05-5_bzC_WwEV8.md) — Neta Dror (2025)
-
-### AI and Modern Product Paradigms
-
-Leveraging artificial intelligence, conversational agents, and automated workflows to simulate user personas and build modern service-based products.
-
-- [How we ditched our apps for a chatbot](/wiki/talks/2016/41-hqfJ48KVi-0.md) — Eyal Yavor (2016)
-- [Me, Myself and (A)I - Deploying a Persona-Based Agent When Real Users Don’t Exist](/wiki/talks/2025/16-OhxRa3MI6WY.md) — Reut Beker (2025)
-- [The End of SaaS: The (Re)birth of Service Companies](/wiki/talks/2025/29-h-XVdJfXbhE.md) — Nir Hemed (2025)
-- [In AI We Trust? Summarizing Hotel Reviews at Booking.com](/wiki/talks/2026/28-57BIz7ivOPE.md) — Manor Malchi Betzer (2026)
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky (2026)
 
 ## Different views
 
-- While some speakers advocate for relying heavily on data-driven metrics and automated A/B testing to optimize product decisions, others warn that chasing conversion metrics can lead to accidental conversions or blind spots regarding true user intent. [2015: Experimenting on Humans - Advanced A-B Testing](/wiki/talks/2015/32-fe8rN_er3kU.md) [2019: Sboblegate - how the famous Internet Guru Forced me to roll back the Change...](/wiki/talks/2019/49-icM133fkYZ4.md) [2025: Dating Analysis](/wiki/talks/2025/28-fv7WNb1MzSs.md) [2026: Accidental Conversion: When better optimization leads to worse outcomes](/wiki/talks/2026/09-OwY797ccYCY.md)
-- Some talks emphasize strict adherence to customer feedback and feature requests to drive product value, whereas others argue against blindly accepting customer-suggested solutions or copying features without deeply validating core business strategy. [2014: Lean Startup](/wiki/talks/2014/27-lELLLbXjJWM.md) [2018: Same same, but different: Lessons learned from building the same feature twice a 1Y/ Shachar Brenner](/wiki/talks/2018/06-WgbX7vWCOPA.md)
+- Some talks advocate for relying heavily on metrics and automated experimentation platforms to guide product decisions, while others warn that chasing conversion metrics can lead to accidental conversions and degraded user trust. [2015: Experimenting on Humans - Advanced A-B Testing](/wiki/talks/2015/32-fe8rN_er3kU.md) [2026: Accidental Conversion: When better optimization leads to worse outcomes](/wiki/talks/2026/09-OwY797ccYCY.md)
 
 ## Related topics
 
-[Engineering Culture](/wiki/topics/engineering-culture.md), [Agile](/wiki/topics/agile.md), [Career Growth](/wiki/topics/career-growth.md), [AI and LLMs](/wiki/topics/generative-ai.md)
+[Engineering Management](/wiki/topics/engineering-management.md), [Agile](/wiki/topics/agile.md), [UX Design](/wiki/topics/ux-design.md), [Career Growth](/wiki/topics/career-growth.md)
 
 ## All talks
 
@@ -93,8 +77,9 @@ Leveraging artificial intelligence, conversational agents, and automated workflo
 - [Accidental Conversion: When better optimization leads to worse outcomes](/wiki/talks/2026/09-OwY797ccYCY.md) — Noa Sabar Dvoskin
 - [Some Assembly Required: The Skill of Not Falling for the AI Monster You Built](/wiki/talks/2026/15-WEGC04CbUTk.md) — Elena Levi
 - [In AI We Trust? Summarizing Hotel Reviews at Booking.com](/wiki/talks/2026/28-57BIz7ivOPE.md) — Manor Malchi Betzer
-- [What Game Are You Playing?](/wiki/talks/2026/46-Gbf9D1BR6dU.md) — Ifat Koller
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky
+- [TrialFinder: From Personal Loss to a Search Engine for Hope](/wiki/talks/2026/32-VSs2o6zAGYs.md) — Daniel Korn
+- [What Game Are You Playing?](/wiki/talks/2026/47-Gbf9D1BR6dU.md) — Ifat Koller
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/55-C5mHT025Qe0.md) — Daniel Ostrovsky
 
 ### 2025
 

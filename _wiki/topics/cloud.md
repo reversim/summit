@@ -31,7 +31,7 @@ Strategies for structuring distributed systems, migrating between private data c
 - [Cloud Patterns](/wiki/talks/2016/29-fQjshljdEdA.md) — Tamir Dresher (2016)
 - [Storing your data in the cloud: doing it right](/wiki/talks/2018/39-Lf4WULRsUQI.md) — Orit Wasserman (2018)
 - [Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) — Benny Schnaider (2019)
-- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak (2026)
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md) — Shahar Barak (2026)
 
 ### Serverless & Managed Data Orchestration
 
@@ -49,8 +49,8 @@ Managing unexpected financial spikes, evaluating total cost of ownership, and im
 - [Micro Service - Mega Cost: Architectural Styles and Their Hidden Price Tags](/wiki/talks/2025/54-n53OrKRjHUI.md) — Devora Roth Goldshmidt (2025)
 - [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld (2026)
 - [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson (2026)
-- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom (2026)
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen (2026)
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md) — Avishai Ish-Shalom (2026)
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen (2026)
 
 ### Containers, Kubernetes & Infrastructure Automation
 
@@ -72,7 +72,7 @@ Designing production stability patterns, implementing disaster recovery plans, a
 
 ## Different views
 
-- Some speakers argue that public cloud deployments offer superior agility and scalability compared to private setups, while others demonstrate that private data centers can achieve significantly higher hardware utilization efficiency and lower direct compute costs. [2019: Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) [2026: How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md)
+- Some speakers argue that public cloud deployments offer superior agility and scalability compared to private setups, while others demonstrate that private data centers can achieve significantly higher hardware utilization efficiency and lower direct compute costs. [2019: Public Cloud vs Private Data Center deployments](/wiki/talks/2019/25-2LcRJd3Mq5E.md) [2026: How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md)
 
 ## Related topics
 
@@ -85,9 +85,9 @@ Designing production stability patterns, implementing disaster recovery plans, a
 - [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
 - [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson
 - [The Curious Case of Training a Small but Mighty Agent](/wiki/talks/2026/29-7YVJ931BAvI.md) — Moran Mizrahi & Avinoam Bitton
-- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/32-tsE_-_MNmiQ.md) — Shahar Barak
-- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen
+- [How We Merged Outbrain’s and Teads’ Clouds Without Starting a Holy War](/wiki/talks/2026/33-tsE_-_MNmiQ.md) — Shahar Barak
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen
 
 ### 2025
 

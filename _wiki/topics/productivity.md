@@ -28,7 +28,7 @@ Strategies for eliminating distractions, scheduling time blocks, and protecting 
 
 - [Deep Work for programmers](/wiki/talks/2017/08-7YD2cK1SJ1o.md) — Pavel Brodsky (2017)
 - [Protect Your Code From Cognitive Load](/wiki/talks/2022/37-uNq2Inls1J4.md) — Guy Erez (2022)
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer (2026)
 
 ### Developer Experience and Tooling
 
@@ -51,8 +51,8 @@ Recognizing and addressing stress, maintaining work-life balance, and adopting m
 Integrating artificial intelligence and coding agents into R&D environments while managing context and comprehension debt.
 
 - [Bringing AI into R&D, Taking a Human-Centric Approach](/wiki/talks/2025/20-N2kqMbAB0io.md) — Haim Yadid (2025)
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum (2026)
-- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels (2026)
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum (2026)
+- [Your Agent Doesn't Know You](/wiki/talks/2026/44-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels (2026)
 
 ### Personal Systems and Habits
 
@@ -64,7 +64,7 @@ Applying small routines, second brain concepts, and spaced repetition to enhance
 
 ## Different views
 
-- Some talks recommend aggressive multi-tasking and fast iteration with AI tools, while others warn that AI introduces excessive output and comprehension debt requiring strict focus boundaries. [2026: A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) [2026: Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md)
+- Some talks recommend aggressive multi-tasking and fast iteration with AI tools, while others warn that AI introduces excessive output and comprehension debt requiring strict focus boundaries. [2026: A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) [2026: Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md)
 
 ## Related topics
 
@@ -77,11 +77,11 @@ Applying small routines, second brain concepts, and spaced repetition to enhance
 - [Agentic Web - Building the Future](/wiki/talks/2026/04-A8fnZhykOBg.md) — Liad Yosef
 - [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi
 - [A Yak Walks into a Standup](/wiki/talks/2026/21-Ax3NycVVAQQ.md) — Amit Zur
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) — Shikma Lerer
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum
-- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
-- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) — Shikma Lerer
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum
+- [Your Agent Doesn't Know You](/wiki/talks/2026/44-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/49--BRkUKJAd6w.md) — Eyal Abbas
 
 ### 2025
 

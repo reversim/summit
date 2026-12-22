@@ -48,7 +48,7 @@ Explores the transition from basic logs to comprehensive metrics, distributed tr
 - [Not Broken Yet: Observability Beyond the Obvious](/wiki/talks/2025/15-PpF3gOQoRiQ.md) — Oren Efraim (2025)
 - [The Illusion of Success: Rethinking Frontend Monitoring](/wiki/talks/2025/24-bKfjnMmcQzU.md) — Boris Litvinsky (2025)
 - [Standard Score for Trend Analysis](/wiki/talks/2025/37-rOiINwgpdYs.md) — Guy Louzon (2025)
-- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh (2026)
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/48-PZm6fHuELLM.md) — Melanie Shoresh (2026)
 
 ### Cognitive Biases and Mental Models
 
@@ -57,7 +57,7 @@ Examines how human psychology, cognitive biases, and mental models influence tro
 - [To err is human: Introduction to modern safety thinking](/wiki/talks/2017/42-vhYiL9xxwuE.md) — Avishai Ish Shalom (2017)
 - [Debugging (with) your mind](/wiki/talks/2019/75-JG37q97YDWM.md) — Gilad Ben Yossef (2019)
 - [The (ir)rational Incident Response: How Psychological Biases Affects Incident...](/wiki/talks/2021/26-mrYfZVsjXFs.md) — Boris Cherkasky (2021)
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji (2026)
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji (2026)
 
 ### Resilience, Throttling, and Chaos Engineering
 
@@ -77,7 +77,7 @@ Investigates how large language models, autonomous agents, and structured servic
 - [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ (2026)
 - [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber (2026)
 - [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover (2026)
-- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot (2026)
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot (2026)
 
 ## Different views
 
@@ -96,9 +96,9 @@ Investigates how large language models, autonomous agents, and structured servic
 - [Rubber Ducking for LLMs](/wiki/talks/2026/11-Vj_AInrVjlQ.md) — Moran Weber
 - [Who's Running Something on Our Servers at 3 AM?](/wiki/talks/2026/19-TwriK47qEIg.md) — Yoni Lindenfeld
 - [Who Wants to Be an AI Practitioner? The Million-Token Gameshow](/wiki/talks/2026/23-mmAnZl2ObUY.md) — Rotem Pinchover
-- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
-- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/48-PZm6fHuELLM.md) — Melanie Shoresh
 
 ### 2025
 

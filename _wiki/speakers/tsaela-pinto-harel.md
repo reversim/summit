@@ -6,4 +6,4 @@ Topics: [Career Growth](/wiki/topics/career-growth.md), [Engineering Culture](/w
 
 ## Talks
 
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) (2026)
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) (2026)

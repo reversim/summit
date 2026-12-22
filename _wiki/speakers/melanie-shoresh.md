@@ -6,4 +6,4 @@ Topics: [Debugging](/wiki/topics/debugging.md), [Machine Learning](/wiki/topics/
 
 ## Talks
 
-- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) (2026)
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/48-PZm6fHuELLM.md) (2026)

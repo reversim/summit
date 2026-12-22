@@ -6,4 +6,4 @@ Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Databases](/wiki/topics/d
 
 ## Talks
 
-- [Edut 710's Living Archive of the Present](/wiki/talks/2026/50-hQkOMU49C84.md) (2026)
+- [Edut 710's Living Archive of the Present](/wiki/talks/2026/51-hQkOMU49C84.md) (2026)

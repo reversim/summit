@@ -1,0 +1,74 @@
+{
+ "summary": "The speaker shares their six-month journey of building and living with a personal AI agent running on a virtual private server and connected via WhatsApp. They discuss automating daily tasks like school group chats, negotiating bills, and even making phone calls to local service providers. Through trial and error, the speaker highlights the architectural challenges, such as handling API authentications, token usage, and strict boundary controls. Ultimately, the talk emphasizes the importance of data privacy, maintaining deterministic system-level guardrails, and taking full ownership of a customized AI workflow.",
+ "language": "mixed",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 72,
+   "point": "The speaker built a personal agent running inside a container on a VPS, accessible via WhatsApp to manage daily life."
+  },
+  {
+   "sec": 194,
+   "point": "The agent architecture uses an open-source tool connected to WhatsApp Web, a SQLite database for memory, and Claude Code running in Docker."
+  },
+  {
+   "sec": 308,
+   "point": "Initial issues with token exhaustion and timezone mismatches were resolved by running scheduled batch tasks instead of real-time processing and enforcing local time settings."
+  },
+  {
+   "sec": 482,
+   "point": "Moving from custom Google OAuth scripts to a managed MCP server solved recurring authentication expiration issues for Gmail integrations."
+  },
+  {
+   "sec": 597,
+   "point": "The agent successfully negotiated home insurance rates down by over a thousand shekels through automated email communication while the speaker was abroad."
+  },
+  {
+   "sec": 710,
+   "point": "Relying purely on memory prompts to prevent the agent from sending emails without permission failed, proving that critical safety rules must reside in code or configuration."
+  },
+  {
+   "sec": 881,
+   "point": "Voice calls were integrated using a voice agent platform and telephony API, though real-time Hebrew speech-to-text latency remains a challenge."
+  },
+  {
+   "sec": 1223,
+   "point": "Building a custom agent ensures complete privacy for sensitive personal data while offering full control over rules and extensions."
+  }
+ ],
+ "takeaways": [
+  "Enforce critical safety boundaries and permissions through system configuration rather than relying solely on memory prompts.",
+  "Use scheduled batch jobs instead of real-time event listening for heavy notification streams to drastically reduce token consumption.",
+  "Isolate different use cases into separate agent containers with dedicated contexts and restricted access rights."
+ ],
+ "tags": [
+  "ai agents",
+  "architecture",
+  "automation",
+  "llm applications",
+  "privacy",
+  "whatsapp integration"
+ ],
+ "technologies": [
+  "Claude",
+  "Docker",
+  "SQLite",
+  "AWS",
+  "Gmail",
+  "OpenAI",
+  "Twilio"
+ ],
+ "questions": [
+  "How can I build a personal AI assistant that integrates with messaging apps like WhatsApp?",
+  "What are the best architectural practices for managing agent memory, tool execution, and data privacy?",
+  "How do you handle reliable authentication and state management for third-party service integrations in AI agents?"
+ ],
+ "id": "2026/54-295ekDqnbmY",
+ "year": 2026,
+ "title": "Six Months Living with a Personal Agent: What Works, What Broke, What I Learned",
+ "speaker": "Dvir Arad",
+ "youtube": "https://www.youtube.com/watch?v=295ekDqnbmY",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00426
+}

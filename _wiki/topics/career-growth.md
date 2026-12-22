@@ -39,7 +39,7 @@ Critiques of traditional technical interviews and proposals for more humane, pra
 - [Keep interviewing and nobody explodes: How WeWork uses games as part of our hiring](/wiki/talks/2018/47-SXe4Ryf3SFo.md) — Yonatan Bergman (2018)
 - [C̶r̶a̶c̶k̶i̶n̶g̶ Fixing the coding interview](/wiki/talks/2019/40-xMk4V2pvWVQ.md) — Omri Fima & Yossi Shmueli (2019)
 - [Lessons from hiring engineers and how to screen for culture](/wiki/talks/2019/42-aydH3Rr4GSs.md) — Kfir Amitai (2019)
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum (2026)
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum (2026)
 
 ### Personal Growth and Initiative
 
@@ -88,10 +88,10 @@ Coping with workplace stress, avoiding burnout, redefining work-life balance, an
 - [I Have a Full-Time Job. My Side Projects Don’t](/wiki/talks/2026/12-6aRyox_kObE.md) — Shem Magnezi
 - [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi
 - [A Cellist's Path: Three Bets on the Space Between Fields](/wiki/talks/2026/31-r7yCcJ69B1Q.md) — Neta Maimon
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
-- [From Black To White](/wiki/talks/2026/38-5E1_JWDmBD4.md) — Elia Yehuda
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) — Guy Nahum
-- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [From Black To White](/wiki/talks/2026/39-5E1_JWDmBD4.md) — Elia Yehuda
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) — Guy Nahum
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/46-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
 
 ### 2025
 

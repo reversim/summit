@@ -4638,6 +4638,10 @@
   "llm analytics": [
    "data-science",
    "generative-ai"
+  ],
+  "healthtech": [],
+  "privacy by design": [
+   "security"
   ]
  }
 }

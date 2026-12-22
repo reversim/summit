@@ -6,4 +6,4 @@ Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Security]
 
 ## Talks
 
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) (2026)

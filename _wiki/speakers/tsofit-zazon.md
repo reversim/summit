@@ -6,5 +6,5 @@ Topics: [Security](/wiki/topics/security.md), [Machine Learning](/wiki/topics/ma
 
 ## Talks
 
-- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/44-HCpVF6w9BzI.md) (2026)
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) (2026)
 - [A Picture is Worth a Thousand Words: Optimizing Attack Placement](/wiki/talks/2025/11-Uf3d6oA2zOk.md) (2025)

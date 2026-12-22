@@ -78,7 +78,7 @@ Advancing as an individual contributor, transitioning to staff engineer, avoidin
 - [Individual Contributor Roles Are Actually All About Teamwork](/wiki/talks/2021/38-4cCluLk4Ni4.md) — Tomer Brosh (2021)
 - [Unlocking the Staff Engineer Achievement: Leveling Up from IC](/wiki/talks/2024/16-RKbEZHAt33U.md) — Orit Wasserman (2024)
 - [Beyond Hard Work: Building Your Path to Seniority Through Independence](/wiki/talks/2024/57-gkih0021ZN0.md) — Guy Gadon (2024)
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel (2026)
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) — Tsaela Pinto-Harel (2026)
 
 ## Related topics
 
@@ -89,7 +89,7 @@ Advancing as an individual contributor, transitioning to staff engineer, avoidin
 ### 2026
 
 - [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) — Tsaela Pinto-Harel
 
 ### 2025
 

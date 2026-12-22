@@ -6,4 +6,4 @@ Topics: [Productivity](/wiki/topics/productivity.md), [AI and LLMs](/wiki/topics
 
 ## Talks
 
-- [Where's My Context? (Switched.)](/wiki/talks/2026/35-eEQ2Pc0fnxc.md) (2026)
+- [Where's My Context? (Switched.)](/wiki/talks/2026/36-eEQ2Pc0fnxc.md) (2026)

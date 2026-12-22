@@ -6,4 +6,4 @@ Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wik
 
 ## Talks
 
-- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) (2026)
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/57-760tS4kBUhU.md) (2026)

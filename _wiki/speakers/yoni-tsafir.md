@@ -6,7 +6,7 @@ Topics: [Software Engineering](/wiki/topics/software-engineering.md), [Soft Skil
 
 ## Talks
 
-- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) (2026)
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/46-f4dXyY_DWAc.md) (2026)
 - [קידוד לפי תחושה](/wiki/talks/2025/18-RoRjItepmSo.md) (2025)
 - [LLMs - how do they really work? / אני רק מודל שפה](/wiki/talks/2024/56-km3lh7VCpAA.md) (2024)
 - [לילה קוד](/wiki/talks/2021/36-PX6vj6va7XA.md) (2021)

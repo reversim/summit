@@ -1,0 +1,62 @@
+{
+ "summary": "The speaker explores how game theory and intuition shape our daily professional and personal interactions. By analyzing scenarios like the Prisoner's Dilemma, the speaker demonstrates how hidden rules and structures drive human behavior rather than just individual personalities. The audience learns to identify the games they are playing, recognize systemic failures like free-riding and coordination problems, and design better mechanisms for collaboration. Ultimately, the speaker advocates for starting with cooperation, building a strong reputation, and understanding the rules behind others' actions.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "The speaker introduces the concept that everyday applications and life situations are games with specific rules that shape our behavior."
+  },
+  {
+   "sec": 69,
+   "point": "Intuition acts as a mental model trained over years of playing different life games, but it often fails when we misunderstand the rules."
+  },
+  {
+   "sec": 300,
+   "point": "The Prisoner's Dilemma illustrates why rational individuals often fail to reach a win-win outcome due to dominant strategies."
+  },
+  {
+   "sec": 471,
+   "point": "Collaboration games in the workplace suffer from specific failures like free-riding and lack of coordination."
+  },
+  {
+   "sec": 817,
+   "point": "Mechanism design focuses on changing the rules of a game to naturally elicit the desired human behavior rather than trying to change people."
+  },
+  {
+   "sec": 993,
+   "point": "In repeated games, simple strategies like tit-for-tat with occasional forgiveness prove to be highly effective for building trust and collaboration."
+  },
+  {
+   "sec": 1228,
+   "point": "Screening techniques allow us to reveal people's true preferences and intentions by giving them meaningful choices rather than asking directly."
+  }
+ ],
+ "takeaways": [
+  "Identify the hidden rules and structure of the game you are playing before trying to change your approach.",
+  "Use mechanism design when building organizational processes to encourage positive cooperation rather than relying solely on goodwill.",
+  "Adopt a default strategy of cooperating first, reciprocating actions, and occasionally forgiving mistakes in professional relationships."
+ ],
+ "tags": [
+  "collaboration",
+  "game theory",
+  "mechanism design",
+  "product management",
+  "psychology",
+  "workplace culture"
+ ],
+ "technologies": [],
+ "questions": [
+  "How can software development teams overcome coordination failures and free-riding during code reviews and cross-functional projects?",
+  "What is mechanism design and how can product managers apply it to user onboarding and engagement features?",
+  "Why do rational actors sometimes fail to reach a win-win scenario, and how can we alter the rules to fix this?"
+ ],
+ "id": "2026/47-Gbf9D1BR6dU",
+ "year": 2026,
+ "title": "What Game Are You Playing?",
+ "speaker": "Ifat Koller",
+ "youtube": "https://www.youtube.com/watch?v=Gbf9D1BR6dU",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.0038
+}

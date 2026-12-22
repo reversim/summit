@@ -1,6 +1,6 @@
 # Reversim Summit talk wiki
 
-A wiki of the 685 talks of Reversim Summit 2013–2026, an Israeli software engineering conference.
+A wiki of the 686 talks of Reversim Summit 2013–2026, an Israeli software engineering conference.
 An LLM wrote it from the machine transcripts of the talk videos, in the "LLM wiki" pattern:
 the transcripts are the raw sources, and these pages summarize and connect them.
 
@@ -16,14 +16,14 @@ Also: [Speakers](/wiki/speakers/index.md) · [Technologies](/wiki/technologies.m
 
 - [Software Engineering](/wiki/topics/software-engineering.md): General programming principles, clean code, design patterns, and software craftsmanship. (163 talks)
 - [Architecture](/wiki/topics/architecture.md): System design, software architecture patterns, and scalable infrastructure. (135 talks)
-- [Machine Learning](/wiki/topics/machine-learning.md): Artificial intelligence, deep learning, NLP, computer vision, and modern data science. (120 talks)
+- [Machine Learning](/wiki/topics/machine-learning.md): Artificial intelligence, deep learning, NLP, computer vision, and modern data science. (121 talks)
 - [DevOps](/wiki/topics/devops.md): CI/CD, infrastructure automation, containerization, deployment, and cloud operations. (115 talks)
 - [Engineering Culture](/wiki/topics/engineering-culture.md): Company culture, collaboration, psychological safety, teamwork, and remote work dynamics. (104 talks)
 - [Performance](/wiki/topics/performance.md): Low-level optimization, memory management, latency reduction, and profiling. (98 talks)
 - [Career Growth](/wiki/topics/career-growth.md): Professional development, mentorship, hiring, interviews, and navigating the tech industry. (94 talks)
 - [Data Science](/wiki/topics/data-science.md): Data analysis, data engineering, big data pipelines, and analytics infrastructure. (92 talks)
-- [Product Management](/wiki/topics/product-management.md): Product strategy, user experience, feature prioritization, and business value delivery. (90 talks)
-- [AI and LLMs](/wiki/topics/generative-ai.md): Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents. (89 talks)
+- [Product Management](/wiki/topics/product-management.md): Product strategy, user experience, feature prioritization, and business value delivery. (91 talks)
+- [AI and LLMs](/wiki/topics/generative-ai.md): Artificial intelligence products, chatbots, large language models, prompt engineering, and AI agents. (90 talks)
 - [Productivity](/wiki/topics/productivity.md): Developer workflow, time management, personal efficiency, and developer tools. (85 talks)
 - [Developer Experience](/wiki/topics/developer-experience.md): Developer tooling, documentation, internal platforms, and improving daily developer workflows. (85 talks)
 - [Debugging](/wiki/topics/debugging.md): Troubleshooting, monitoring, observability, logging, and production incident response. (77 talks)
@@ -35,7 +35,7 @@ Also: [Speakers](/wiki/speakers/index.md) · [Technologies](/wiki/technologies.m
 - [Soft Skills](/wiki/topics/soft-skills.md): Public speaking, storytelling, mental health, emotional intelligence, and interpersonal communication. (69 talks)
 - [Databases](/wiki/topics/databases.md): SQL, NoSQL, database design, data persistence, and query optimization. (56 talks)
 - [Infrastructure](/wiki/topics/infrastructure.md): Kubernetes, containers, hardware management, and bare-metal servers. (55 talks)
-- [Security](/wiki/topics/security.md): Cybersecurity, cryptography, vulnerability management, authentication, and web safety. (51 talks)
+- [Security](/wiki/topics/security.md): Cybersecurity, cryptography, vulnerability management, authentication, and web safety. (52 talks)
 - [Microservices](/wiki/topics/microservices.md): Distributed systems, service mesh, API design, and decoupled system architectures. (50 talks)
 - [Startups](/wiki/topics/startups.md): Entrepreneurship, MVP creation, fundraising, and startup growth strategies. (48 talks)
 - [Technical Debt](/wiki/topics/technical-debt.md): Refactoring, legacy code migration, system modernization, and code quality maintenance. (44 talks)
@@ -57,7 +57,7 @@ Also: [Speakers](/wiki/speakers/index.md) · [Technologies](/wiki/technologies.m
 
 ## Years
 
-- [2026](/wiki/years/2026.md): 56 talks. AI Agents and Autonomous Systems, Evaluation, Testing, and Quality Assurance for AI, Cost Optimization and Performance at Scale, Human-AI Collaboration and Developer Workflow
+- [2026](/wiki/years/2026.md): 57 talks. AI Agents, Automation, and Production Architecture, Evaluation, Testing, and Safety in the Age of AI, Cost, Performance, and Infrastructure Optimization, Human-AI Collaboration and Developer Workflow
 - [2025](/wiki/years/2025.md): 56 talks. Artificial Intelligence and Agentic Workflows, Software Engineering, Architecture, and Scale, Developer Productivity, Tools, and AI Adoption, Frontend Engineering and User Experience
 - [2024](/wiki/years/2024.md): 57 talks. Artificial Intelligence and Machine Learning, Architecture, Scalability, and Performance, Frontend Development and Modern Web Standards, Security and Infrastructure Reliability
 - [2022](/wiki/years/2022.md): 56 talks. Machine Learning and Artificial Intelligence, Frontend and Web Engineering, Architecture, Scaling, and Reliability, Developer Experience and Tooling

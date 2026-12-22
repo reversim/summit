@@ -92,8 +92,8 @@ Approaches for navigating career paths, building personal brands as introverts, 
 ### 2026
 
 - [The Layoff Playbook Nobody Gives You](/wiki/talks/2026/17-ZEqkG1ZtIYk.md) — Yuval Simhi
-- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/39-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
-- [Your Agent Doesn't Know You](/wiki/talks/2026/43-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
+- [Duck Debugging Deadlocked Humans: A Practical Guide to Getting Unstuck](/wiki/talks/2026/40-1FQfxnMO5ZU.md) — Lea Cohen Tannoudji
+- [Your Agent Doesn't Know You](/wiki/talks/2026/44-07T2yjFm2HU.md) — Limor Lahiani & Omri Mendels
 
 ### 2025
 

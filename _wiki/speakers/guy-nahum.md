@@ -6,4 +6,4 @@ Topics: [Career Growth](/wiki/topics/career-growth.md), [AI and LLMs](/wiki/topi
 
 ## Talks
 
-- [Hiring Post-Claude](/wiki/talks/2026/40-AeKRSmumxD0.md) (2026)
+- [Hiring Post-Claude](/wiki/talks/2026/41-AeKRSmumxD0.md) (2026)

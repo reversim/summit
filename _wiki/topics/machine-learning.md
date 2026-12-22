@@ -2,73 +2,79 @@
 
 Artificial intelligence, deep learning, NLP, computer vision, and modern data science.
 
-120 talks, 2014–2026.
+121 talks, 2014–2026.
 
 > Written by an LLM from machine transcripts. It can contain errors. Check the transcript before you quote it.
 
 ## Overview
 
-Machine learning and artificial intelligence have been prominent topics across Reversim Summit talks from 2014 through 2026, shifting from early theoretical explorations of neural networks and evolutionary algorithms into massive production systems, generative AI, and agentic workflows. Across the years, speakers emphasized that building robust machine learning applications requires careful data engineering, active learning, rigorous evaluation, and cost awareness rather than naive API calls. The community consistently highlights the challenges of handling missing ground truth, managing data drift, mitigating security and privacy risks, and combining probabilistic models with deterministic software architecture.
+Machine learning and artificial intelligence have evolved from a specialized academic discipline into a pervasive force across the Reversim community. Over the years, talks have progressed from foundational neural networks and traditional machine learning to massive deep learning models, generative AI, and autonomous agents. The community frequently addresses the tension between theoretical complexity and pragmatic engineering, emphasizing that building robust AI systems requires careful attention to data quality, system modularity, and cost efficiency. Rather than treating AI models as magical black boxes, engineers and data scientists advocate for rigorous evaluation architectures, custom pre-processing pipelines, and a human-centric approach to development.
 
 ## Start here
 
-- [Introduction to Deep Learning](/wiki/talks/2014/28-Hf-CVeFG1J0.md) — Al Yaros (2014)
+- [A shallow introduction to deep learning](/wiki/talks/2016/42-KbTFBhy0Aq8.md) — Eyal Gruss (2016)
 - [From Developer to Data Hacker](/wiki/talks/2017/27-qge79roph_E.md) — Omri Fima (2017)
-- [Mastering LLMs for Source Code Classification: From Hype to Hands-On Success](/wiki/talks/2024/05-2duNtWZogRg.md) — Ori Abramovsky (2024)
+- [How we built a scalable end-to-end architecture for real-life machine learning](/wiki/talks/2019/24-hR8zRnIocwY.md) — Eilon Reshef (2019)
 
 ## How it changed over the years
 
-In 2014 and 2015, talks focused on foundational concepts like deep learning basics, genetic algorithms, and early NLP applications. By 2016 to 2018, discussions expanded into unsupervised anomaly detection, open-source morphology analyzers for Hebrew, and deploying neural networks for recommendations. Between 2019 and 2022, the emphasis shifted heavily toward MLOps, explainability, data labeling challenges, and bridging research with production infrastructure. From 2024 to 2026, the focus transformed into mastering large language models, multimodal generative AI, efficient inference, cost optimization, agentic workflows, and addressing security vulnerabilities in open-source AI models.
+In the early years (2014-2016), talks focused on introducing deep learning, natural language processing challenges like Hebrew morphology, and foundational algorithms such as unsupervised anomaly detection and genetic algorithms. By 2017-2019, the community shifted toward production realities, discussing DevOps practices for deep learning, recommendation system architectures, explainable AI, and strategies for handling scarce data labels. Between 2020 and 2023, discussions centered around efficiency, fine-tuning large language models, self-supervised learning, and multi-modal AI applications. From 2024 to 2026, the focus transformed heavily toward generative AI, LLM agents, prompt optimization, mitigation of the double-token tax, cost-aware architectures, and multimodal security guardrails.
 
 ## Themes
 
 ### Foundational Machine Learning and Deep Networks
 
-Explores the core principles of neural networks, hierarchical feature extraction, and traditional machine learning techniques compared to modern deep architectures.
+Explores the core mechanics of artificial neural networks, computer vision, and unsupervised learning techniques to extract features from raw data.
 
 - [Introduction to Deep Learning](/wiki/talks/2014/28-Hf-CVeFG1J0.md) — Al Yaros (2014)
 - [A shallow introduction to deep learning](/wiki/talks/2016/42-KbTFBhy0Aq8.md) — Eyal Gruss (2016)
-- [From Developer to Data Hacker](/wiki/talks/2017/27-qge79roph_E.md) — Omri Fima (2017)
-- [Analysis of Direct and Local Deep Neural Networks for Quantum Atomic Forces](/wiki/talks/2018/42-YKtErsgCG40.md) — Nataly Kuritz (2018)
+- [What I learned from 10 Yrs of "playing" with Neuroevolution -](/wiki/talks/2018/22-c_oAlYJ6k4s.md) — Al Yaros (2018)
+- [We don't need no labels: the future of pretraining and self-supervised learning](/wiki/talks/2018/25-w9WzUijy4h0.md) — Bar Vinograd (2018)
+- [Stop Labelling Everything! How Self-Supervision Can Reduce Labelling Costs](/wiki/talks/2022/43-TQ5UuIphdSg.md) — Shira Navot (2022)
 
-### Natural Language Processing and Hebrew Text Analysis
+### NLP, Chatbots, and Language Models
 
-Focuses on text processing, search mechanics, morphology analysis, and custom natural language tools specifically tailored for complex or low-resource languages like Hebrew.
+Covers natural language processing, chatbots, text normalization, and large language model architectures for generation and classification.
 
+- [Rise of the (content) chat bots - how NLP, search and recommendations play together](/wiki/talks/2016/27-gB_1mJ58aDk.md) — Shaked Bar (2016)
 - [Open Source / HebMorph - Hebrew made searchable](/wiki/talks/2016/33-v8w32wC6ppI.md) — Itamar Syn-Hershko (2016)
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
-
-### Generative AI, Large Language Models, and Agents
-
-Covers the implementation, fine-tuning, prompt optimization, and architectural integration of generative models and autonomous agents in production.
-
+- [Auxiliary Tuning and its Application to Conditional Text Generation](/wiki/talks/2020/09-1GxdGHinpwk.md) — Yoel Zeldes (2020)
 - [Mastering LLMs for Source Code Classification: From Hype to Hands-On Success](/wiki/talks/2024/05-2duNtWZogRg.md) — Ori Abramovsky (2024)
-- [Stable Confusion: A Deep Dive into AI Image and Video Creation](/wiki/talks/2024/11-Jfy5qNshp18.md) — Barak Yoresh (2024)
-- [Optimizing the Deployment of LLMs for Cost Efficiency](/wiki/talks/2025/09-BgJsdS9bLTg.md) — Michael Levinger (2025)
-- [The Curious Case of Training a Small but Mighty Agent](/wiki/talks/2026/29-7YVJ931BAvI.md) — Moran Mizrahi & Avinoam Bitton (2026)
+- [Beyond Doctor GPT: Fine-Tuning Open-Source LLMs for Real-World Clinical Data Research](/wiki/talks/2025/14-DyS09rcCGls.md) — Talia Tron (2025)
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
 
-### MLOps, Monitoring, and Cost Optimization
+### Production MLOps, Architecture, and Cost Optimization
 
-Examines production infrastructure, continuous monitoring, health KPIs, data drift, caching strategies, and cost control for machine learning systems.
+Addresses the engineering challenges of running machine learning and LLM systems in production, focusing on reproducibility, caching, scaling, and cost control.
 
-- [Health KPIs of AI/ML models in production](/wiki/talks/2019/61-kMI5TXJ-AwQ.md) — Ofer Razon (2019)
+- [How we built a scalable end-to-end architecture for real-life machine learning](/wiki/talks/2019/24-hR8zRnIocwY.md) — Eilon Reshef (2019)
 - [Bringing Decades of DevOps Experience To Deep Learning](/wiki/talks/2019/71-JNpbRhaZ3ms.md) — Jesse Freeman (2019)
+- [Optimizing the Deployment of LLMs for Cost Efficiency](/wiki/talks/2025/09-BgJsdS9bLTg.md) — Michael Levinger (2025)
 - [Beyond LLM-as-a-Judge: Math-Based Response Evaluation](/wiki/talks/2026/18-hDRLj5Zg8Jk.md) — Elad Laor (2026)
 - [Optimization in 3D: Cost Aware AI Development](/wiki/talks/2026/22-18FLBtbd-Ww.md) — Mica Rubinson (2026)
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen (2026)
 
-### Anomaly Detection and Unsupervised Learning
+### Data Scarcity, Anomaly Detection, and Evaluation
 
-Discusses techniques for uncovering outliers, fraudulent patterns, and rare edge cases in massive datasets when labeled data is scarce or missing.
+Examines how to handle extreme class imbalance, missing ground truth labels, anomaly detection, and rigorous evaluation methodologies.
 
 - [Anomaly detection in big data sets](/wiki/talks/2016/57-dedGFA5WGNE.md) — David Gruzman (2016)
-- [Massive Scale Anomaly Detection Framework](/wiki/talks/2019/43-YxRNT_8yeFc.md) — Uri Silberstein & Guy Gerson (2019)
+- [Labeling against all odds](/wiki/talks/2019/72-lSrFh4vOno4.md) — Dana Kaner (2019)
 - [Anomaly Detection: The Bad Boy of Data Science](/wiki/talks/2019/73-FOoLZwN-wMQ.md) — Bar Vinograd (2019)
 - [Handling the (Ground) Truth in the Fraud Detection domain](/wiki/talks/2022/50-S2NmneEGq_0.md) — Amir Dolev (2022)
+- [Testing for Data Science: boosting ML reliability with Great Expectations](/wiki/talks/2024/55-wlP-e-GMCCw.md) — Rachel Abo (2024)
+- [Would You Let an LLM Close a Highway? Evaluating GenAI Road Closures at Waze](/wiki/talks/2026/10-3QaUe-DHi1M.md) — Lital Goldhaber Hana (2026)
 
-## Different views
+### AI Agents, Security, and Multimodal Systems
 
-- Some speakers recommend relying on massive foundational language models for complex reasoning tasks, while others advocate for using smaller encoder models, rule-based linguistic graphs, or deterministic scripts to improve speed, lower costs, and ensure precision. [2024: How to generate text without generation?](/wiki/talks/2024/38-OB6cih-UDI8.md) [2026: Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) [2026: How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md)
-- While some presentations emphasize full automation through AI agents to handle complex workflows, others caution against naive automation and stress the necessity of human oversight, deterministic safety floors, and rigorous evaluation. [2026: Reward Hacking: Fusing the Cultures of AI and Security Research](/wiki/talks/2026/20-1rhdjDeKa-A.md) [2026: Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md)
+Explores autonomous agents, multimodal AI models, security vulnerabilities, guardrail bypasses, and ethical deployment in real-world applications.
+
+- [Stable Confusion: A Deep Dive into AI Image and Video Creation](/wiki/talks/2024/11-Jfy5qNshp18.md) — Barak Yoresh (2024)
+- [A Picture is Worth a Thousand Words: Optimizing Attack Placement](/wiki/talks/2025/11-Uf3d6oA2zOk.md) — Tsofit Zazon & Margarita Vald (2025)
+- [Who Bumped My Car? Multimodal Agentic AI for Edge Case Mining in Massive Datasets](/wiki/talks/2025/17-Ltf7OH-01kA.md) — Shira Navot (2025)
+- [The Curious Case of Training a Small but Mighty Agent](/wiki/talks/2026/29-7YVJ931BAvI.md) — Moran Mizrahi & Avinoam Bitton (2026)
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot (2026)
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) — Tsofit Zazon (2026)
 
 ## Related topics
 
@@ -95,14 +101,15 @@ Discusses techniques for uncovering outliers, fraudulent patterns, and rare edge
 - [In AI We Trust? Summarizing Hotel Reviews at Booking.com](/wiki/talks/2026/28-57BIz7ivOPE.md) — Manor Malchi Betzer
 - [The Curious Case of Training a Small but Mighty Agent](/wiki/talks/2026/29-7YVJ931BAvI.md) — Moran Mizrahi & Avinoam Bitton
 - [A Cellist's Path: Three Bets on the Space Between Fields](/wiki/talks/2026/31-r7yCcJ69B1Q.md) — Neta Maimon
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
-- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/36-BXPnRPw_VGs.md) — Shira Navot
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen
-- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/44-HCpVF6w9BzI.md) — Tsofit Zazon
-- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/47-PZm6fHuELLM.md) — Melanie Shoresh
-- [Edut 710's Living Archive of the Present](/wiki/talks/2026/50-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen
-- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev
+- [TrialFinder: From Personal Loss to a Search Engine for Hope](/wiki/talks/2026/32-VSs2o6zAGYs.md) — Daniel Korn
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus
+- [Sleep Tight, the Agent’s On-Call: Autonomous Ops in the Real World](/wiki/talks/2026/37-BXPnRPw_VGs.md) — Shira Navot
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) — Tsofit Zazon
+- [Logs For The AI Era: Observability When Humans Are No Longer The Only Readers](/wiki/talks/2026/48-PZm6fHuELLM.md) — Melanie Shoresh
+- [Edut 710's Living Archive of the Present](/wiki/talks/2026/51-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/57-760tS4kBUhU.md) — Dina Matveev
 
 ### 2025
 

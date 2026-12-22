@@ -75,8 +75,8 @@ Designing robust infrastructure, service graphs, validation layers, and safety g
 - [From Chat to Everything: Building Reusable AI Infrastructure Across All Platforms](/wiki/talks/2025/19-Lwu_KVuOktU.md) — Jenia Barabanov (2025)
 - [Stop Lying to Your Agent! Build a Service Graph It Can Trust](/wiki/talks/2026/05-Iil6igIJ6XE.md) — Alon Nativ (2026)
 - [From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production](/wiki/talks/2026/27-Wudy2TOkzmA.md) — Ortal Ashkenazi (2026)
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus (2026)
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/52-a9pnOlI9wTI.md) — Jenia Barabanov (2026)
 
 ## Different views
 
@@ -98,14 +98,14 @@ Designing robust infrastructure, service graphs, validation layers, and safety g
 - [Rebuilding the Software Factory: The Blueprint for Agentic Builders](/wiki/talks/2026/14-FzvKzVNmFkY.md) — Tal Salmona
 - [From a Single Skill to a Sea of Skills: Architecting LLM Agents in Production](/wiki/talks/2026/27-Wudy2TOkzmA.md) — Ortal Ashkenazi
 - [Minicloud: a High-Fidelity Multi-Cloud Simulator](/wiki/talks/2026/30-uF4O5KnaLUQ.md) — Avi Kivity
-- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/33-vVeNL73ecCY.md) — Nadav Beker
-- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/34-YH8R9cs1aI0.md) — Elai Eckhaus
-- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/49-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
-- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/51-a9pnOlI9wTI.md) — Jenia Barabanov
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
-- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) — Dvir Arad
-- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/54-C5mHT025Qe0.md) — Daniel Ostrovsky
-- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/56-760tS4kBUhU.md) — Dina Matveev
+- [Expired Truths: Engineering Advice That Stopped Being True](/wiki/talks/2026/34-vVeNL73ecCY.md) — Nadav Beker
+- [Ask the Genie for More Wishes: When AI Can’t Keep Up with Real-Time Cyber Security](/wiki/talks/2026/35-YH8R9cs1aI0.md) — Elai Eckhaus
+- [Autoscaling: Cost Optimization Turned Reliability Nightmare](/wiki/talks/2026/50-cFqSZ1vr5gM.md) — Avishai Ish-Shalom
+- [The Agent Acts, The Owner Sleeps: Trust and Control For an Always-On AI Agent](/wiki/talks/2026/52-a9pnOlI9wTI.md) — Jenia Barabanov
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman
+- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/54-295ekDqnbmY.md) — Dvir Arad
+- [Your Agent Failed. You Blamed The Model. You Were Wrong.](/wiki/talks/2026/55-C5mHT025Qe0.md) — Daniel Ostrovsky
+- [Scaling AI Image Generation: Patterns That Actually Hold Up](/wiki/talks/2026/57-760tS4kBUhU.md) — Dina Matveev
 
 ### 2025
 

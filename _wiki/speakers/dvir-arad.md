@@ -6,4 +6,4 @@ Topics: [AI and LLMs](/wiki/topics/generative-ai.md), [Architecture](/wiki/topic
 
 ## Talks
 
-- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/53-295ekDqnbmY.md) (2026)
+- [Six Months Living with a Personal Agent: What Works, What Broke, What I Learned](/wiki/talks/2026/54-295ekDqnbmY.md) (2026)

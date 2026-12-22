@@ -6,4 +6,4 @@ Topics: [Machine Learning](/wiki/topics/machine-learning.md), [AI and LLMs](/wik
 
 ## Talks
 
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) (2026)
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) (2026)

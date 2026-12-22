@@ -31,7 +31,7 @@ Explores how to implement effective caching layers, key-value stores, and data s
 - [The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) — Rami Stern (2022)
 - [Behind the doors of key-value stores](/wiki/talks/2022/13-PuyuDvWhH4E.md) — Eran Gilad (2022)
 - [Optimizing the Deployment of LLMs for Cost Efficiency](/wiki/talks/2025/09-BgJsdS9bLTg.md) — Michael Levinger (2025)
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman (2026)
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman (2026)
 
 ### Memory Management & Garbage Collection
 
@@ -82,7 +82,7 @@ Discusses hardware-software co-design, GPU acceleration, eBPF tracing, and proce
 
 ## Different views
 
-- Some speakers argue that server-side caching and middleware layers mask architectural flaws and introduce update complexities, whereas others emphasize that aggressive caching and eager loading are essential for surviving extreme scale. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) [2026: 4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md)
+- Some speakers argue that server-side caching and middleware layers mask architectural flaws and introduce update complexities, whereas others emphasize that aggressive caching and eager loading are essential for surviving extreme scale. [2013: I want to cache it. Now](/wiki/talks/2013/02-b-Lt5SI72cM.md) [2022: The cache that broke the camel's back](/wiki/talks/2022/12-MKnc31NWIOs.md) [2026: 4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md)
 - Certain talks advocate for client-side SPAs and advanced frontend bundling algorithms, while alternative viewpoints argue for returning to server-side applications with minimal JavaScript to solve performance and maintenance issues. [2019: Bundling at scale: How Javascript bundling works at Facebook](/wiki/talks/2019/44-OvHsP5bUmMY.md) [2026: Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md)
 
 ## Related topics
@@ -96,8 +96,8 @@ Discusses hardware-software co-design, GPU acceleration, eBPF tracing, and proce
 - [Server-Side Apps: The Real Alternative to React](/wiki/talks/2026/06-Nf4cE_Zns3o.md) — Gil Tayar
 - [From a Minute to a Second: Hardcore Engineering Behind Making Video Generation Fast](/wiki/talks/2026/07-ClYXL_LYAGg.md) — Barak Yoresh
 - [Reward Hacking: Fusing the Cultures of AI and Security Research](/wiki/talks/2026/20-1rhdjDeKa-A.md) — Dan Padnos & Elad Meged
-- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/44-HCpVF6w9BzI.md) — Tsofit Zazon
-- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/52-M_26pMqU7vY.md) — Yonatan Zusman
+- [Hear No Evil: When AI Guardrails Can't Hear the Threat](/wiki/talks/2026/45-HCpVF6w9BzI.md) — Tsofit Zazon
+- [4+3 Strategies to Boost Your Caches](/wiki/talks/2026/53-M_26pMqU7vY.md) — Yonatan Zusman
 
 ### 2025
 

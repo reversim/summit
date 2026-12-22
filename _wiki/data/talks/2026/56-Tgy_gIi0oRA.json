@@ -1,0 +1,60 @@
+{
+ "summary": "The speaker addresses the high cost of using large language models to analyze conversational data from voice agents, a problem termed the double-token tax. To solve this at scale without overspending, the speaker proposes hybrid approaches combining classic machine learning techniques like embeddings and clustering with targeted LLM usage. By generating vector embeddings and categorizing data before applying models, teams can efficiently surface insights and answer ad-hoc questions. Ultimately, listeners learn how to maintain high accuracy and consistency while dramatically reducing API and token costs.",
+ "language": "he",
+ "talk_type": "talk",
+ "audience_level": "intermediate",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "The speaker introduces the double-token tax, which occurs when you spend massive amounts of tokens interacting with users via a conversational agent and then spend just as many tokens analyzing those conversations with an LLM."
+  },
+  {
+   "sec": 413,
+   "point": "The first step in analyzing unstructured conversation data without wasting tokens is converting text from each conversation into vector embeddings."
+  },
+  {
+   "sec": 471,
+   "point": "By applying clustering algorithms to the vector embeddings, the system groups millions of conversations into manageable thematic clusters."
+  },
+  {
+   "sec": 706,
+   "point": "To handle cluster drift and ensure historical consistency week over week, a similarity matrix and the Hungarian algorithm are used to map new centroids to previous ones."
+  },
+  {
+   "sec": 939,
+   "point": "Language bias is neutralized by computing and subtracting the average embedding vector per language, unifying all conversations into a shared geometric space."
+  },
+  {
+   "sec": 1293,
+   "point": "For ad-hoc analytics queries, a teacher-student machine learning pipeline utilizes a powerful LLM to label a small sample, which then trains a lightweight proxy model to classify millions of records cheaply."
+  }
+ ],
+ "takeaways": [
+  "Combine classic machine learning methods like clustering and linear models with generative AI to avoid excessive token costs.",
+  "Use vector embeddings and language-specific centroid subtraction to normalize multi-lingual conversational datasets.",
+  "Implement teacher-student classification pipelines to scale predictions across millions of items efficiently."
+ ],
+ "tags": [
+  "clustering",
+  "conversational agents",
+  "cost optimization",
+  "embeddings",
+  "llm analytics",
+  "machine learning"
+ ],
+ "technologies": [
+  "BigQuery"
+ ],
+ "questions": [
+  "How can you analyze millions of conversational agent logs using LLMs without incurring massive token costs?",
+  "How do you handle cluster drift and maintain data labeling consistency over time when reprocessing logs?",
+  "What is the best way to prevent language bias from skewing unsupervised clustering results in a multi-lingual system?"
+ ],
+ "id": "2026/56-Tgy_gIi0oRA",
+ "year": 2026,
+ "title": "Escaping the \"Double-Token Tax\": Scalable LLM Analytics for Conversational Agents",
+ "speaker": "Haim Cohen",
+ "youtube": "https://www.youtube.com/watch?v=Tgy_gIi0oRA",
+ "model": "gemini-3.5-flash-lite",
+ "cost_usd": 0.00462
+}

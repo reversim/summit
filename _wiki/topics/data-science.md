@@ -86,7 +86,7 @@ Fine-tuning, structuring unstructured text, mitigating context degradation, and 
 - [LLMs Stole the Fun, Then Gave It Back With Better Data](/wiki/talks/2026/13-vMvUGXs-0u8.md) — Dean Langsam (2026)
 - [Context Diet](/wiki/talks/2026/26-bRCVyTvp-Sw.md) — Guy Wiener (2026)
 - [In AI We Trust? Summarizing Hotel Reviews at Booking.com](/wiki/talks/2026/28-57BIz7ivOPE.md) — Manor Malchi Betzer (2026)
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen (2026)
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen (2026)
 
 ### Anomaly Detection and Analytics
 
@@ -111,8 +111,8 @@ Statistical methods, streaming algorithms, and unsupervised learning approaches 
 - [Context Diet](/wiki/talks/2026/26-bRCVyTvp-Sw.md) — Guy Wiener
 - [In AI We Trust? Summarizing Hotel Reviews at Booking.com](/wiki/talks/2026/28-57BIz7ivOPE.md) — Manor Malchi Betzer
 - [A Cellist's Path: Three Bets on the Space Between Fields](/wiki/talks/2026/31-r7yCcJ69B1Q.md) — Neta Maimon
-- [Edut 710's Living Archive of the Present](/wiki/talks/2026/50-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
-- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/55-Tgy_gIi0oRA.md) — Haim Cohen
+- [Edut 710's Living Archive of the Present](/wiki/talks/2026/51-hQkOMU49C84.md) — Renana Keydar & Yael Netzer
+- [Escaping the "Double-Token Tax": Scalable LLM Analytics for Conversational Agents](/wiki/talks/2026/56-Tgy_gIi0oRA.md) — Haim Cohen
 
 ### 2025
 

@@ -76,10 +76,10 @@ Critiques traditional technical interviews and outlines creative, culture-focuse
 ### 2026
 
 - [Reward Hacking: Fusing the Cultures of AI and Security Research](/wiki/talks/2026/20-1rhdjDeKa-A.md) — Dan Padnos & Elad Meged
-- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/37-jWubP0bffHQ.md) — Tsaela Pinto-Harel
-- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/45-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
-- [What Game Are You Playing?](/wiki/talks/2026/46-Gbf9D1BR6dU.md) — Ifat Koller
-- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/48--BRkUKJAd6w.md) — Eyal Abbas
+- [Inside the Black Box of an Engineering Journey](/wiki/talks/2026/38-jWubP0bffHQ.md) — Tsaela Pinto-Harel
+- [שיר - יוני ויפתח נפרדים](/wiki/talks/2026/46-f4dXyY_DWAc.md) — Yoni Tsafir & Iftach Bar
+- [What Game Are You Playing?](/wiki/talks/2026/47-Gbf9D1BR6dU.md) — Ifat Koller
+- [What Couples Therapy Taught Me About Working With AI Agents](/wiki/talks/2026/49--BRkUKJAd6w.md) — Eyal Abbas
 
 ### 2025
 

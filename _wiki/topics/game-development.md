@@ -44,7 +44,7 @@ Applying deep reinforcement learning, evolutionary algorithms, and word embeddin
 
 - [What I learned from 10 Yrs of "playing" with Neuroevolution -](/wiki/talks/2018/22-c_oAlYJ6k4s.md) — Al Yaros (2018)
 - [Winning 2048 Game Using Deep Reinforcement Learning](/wiki/talks/2018/43-JhBA-NhV1Eo.md) — Eyal Altshuler (2018)
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen (2026)
 
 ### Procedural Generation and Spatial Computing
 
@@ -61,7 +61,7 @@ Using mathematics, random seed generation, and mobile hardware sensors like LiDA
 
 ### 2026
 
-- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/41-JjzsHq-b1t0.md) — Shmulik Cohen
+- [How to Cheat at Hebrew Codenames (Without an LLM)](/wiki/talks/2026/42-JjzsHq-b1t0.md) — Shmulik Cohen
 
 ### 2025
 
