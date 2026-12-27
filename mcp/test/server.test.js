@@ -105,6 +105,7 @@ test('server.json, the card, and the tools agree', async () => {
   assert.equal(entry.version, VERSION);
   assert.equal(entry.name, card.name);
   assert.deepEqual(entry.remotes, card.remotes);
+  assert.deepEqual(entry.icons, card.icons);
   assert.ok(entry.description.length <= 100);
   for (const t of TOOLS) assert.ok(t.annotations.readOnlyHint && t.outputSchema && t.description.length >= 80);
 });

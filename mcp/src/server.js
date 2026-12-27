@@ -282,6 +282,7 @@ export function createServer(jsonl, { site, fetchText }) {
     version: VERSION,
     description: 'Search the talks, summaries, and transcripts of Reversim Summit (2013 onward). Read-only, free, no login.',
     websiteUrl: `${site}/developers/`,
+    icons: [{ src: `${site}/assets/images/reversim-logo.png`, mimeType: 'image/png', sizes: ['75x75'] }],
     serverInfo: info,
     protocolVersion: PROTOCOLS[0],
     transport: { type: 'streamable-http', endpoint: `${origin}/mcp` },

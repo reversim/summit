@@ -5,6 +5,7 @@
   "description": "Search talks, summaries, and transcripts of Reversim Summit, the Israeli software conference",
   "version": "1.0.0",
   "websiteUrl": "https://summit.reversim.com/developers/",
+  "icons": [{ "src": "https://summit.reversim.com/assets/images/reversim-logo.png", "mimeType": "image/png", "sizes": ["75x75"] }],
   "repository": { "url": "https://github.com/reversim/summit", "source": "github", "subfolder": "mcp" },
   "remotes": [{ "type": "streamable-http", "url": "https://summit-mcp.reversim.com/mcp" }]
 }
