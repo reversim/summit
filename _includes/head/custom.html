@@ -9,6 +9,12 @@ Pages from gen_transcript_pages.py set markdown_url in the front matter.
 {%- else -%}
   {%- assign md_url = page.url | append: "/" | replace: "//", "/" | append: "|" | replace: "/|", ".md" -%}
 {%- endif %}
+<style>
+/* Links in the blue notes: the theme color has a contrast of 2.8 there. This one has more than 4.5. */
+.notice--info a { color: #a5dcee; }
+/* Wrap long code lines. A keyboard cannot scroll a code block sideways. */
+pre.highlight { white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
 <link rel="alternate" type="text/markdown" title="Markdown version" href="{{ site.url }}{{ md_url }}">
 {%- if page.url == "/" %}
 <script type="application/ld+json">
