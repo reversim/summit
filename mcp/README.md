@@ -27,7 +27,8 @@ Deploy again after `_wiki/talks.jsonl` changes, because the talk data is in the 
 
 `server.json` is the entry for the [official registry](https://registry.modelcontextprotocol.io), with the name `com.reversim/summit`.
 Deploy the server before you publish the entry. The registry needs a proof that you own `reversim.com`.
-The podcast entry (`../podcast/mcp/server.json`) uses the same proof, so one login is sufficient for both.
+The steps below use a DNS record. The podcast is already published with an HTTP proof and needs no DNS change.
+Read `HANDOFF.md` (open step 1) before you start: the HTTP proof is simpler, but it needs a different name.
 
 1. Install the tools and make a key. Keep the key out of the repo.
 
@@ -37,8 +38,6 @@ The podcast entry (`../podcast/mcp/server.json`) uses the same proof, so one log
    $SSL genpkey -algorithm Ed25519 -out ~/reversim-mcp-key.pem
    echo "v=MCPv1; k=ed25519; p=$($SSL pkey -in ~/reversim-mcp-key.pem -pubout -outform DER | tail -c 32 | base64)"
    ```
-
-   If you already made the key for the podcast, use that key. Do not make a new one.
 
 2. In Cloudflare, add a TXT record on `reversim.com` (name `@`) with the text from step 1. Wait some minutes.
 

@@ -213,6 +213,7 @@ exclude:
   - Rakefile
   - README
   - AGENTS.md
+  - HANDOFF.md
   - CLAUDE.md
   - tmp
   - scripts
