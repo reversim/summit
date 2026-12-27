@@ -43,18 +43,6 @@
       "tags": ["llms.txt", "index"]
     },
     {
-      "identifier": "urn:air:summit2026.reversim.com:server:agenda",
-      "displayName": "Reversim Summit 2026 agenda (MCP server)",
-      "type": "application/mcp-server-card+json",
-      "url": "https://summit2026.reversim.com/.well-known/mcp/server-card.json",
-      "description": "Read-only MCP server for the Reversim Summit 2026 agenda, sessions, and speakers. No login.",
-      "representativeQueries": [
-        "Which sessions about LLM agents were at Reversim Summit 2026?",
-        "Who spoke at Reversim Summit 2026?"
-      ],
-      "tags": ["mcp", "conference", "agenda"]
-    },
-    {
       "identifier": "urn:air:www.reversim.com:podcast:server",
       "displayName": "Reversim podcast archive (MCP server)",
       "type": "application/mcp-server-card+json",

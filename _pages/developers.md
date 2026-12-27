@@ -49,23 +49,21 @@ Ignore the fields that you do not know.
 The Reversim podcast has its own HTTP API on `mcp.reversim.com`. It searches the episodes and their transcripts.
 Read the [podcast API docs](https://www.reversim.com/api.html) or the [OpenAPI file](https://www.reversim.com/openapi.json).
 
-# Reversim MCP servers
+# Reversim MCP server
 
-Both servers use Streamable HTTP and need no login.
+The server uses Streamable HTTP and needs no login.
 
 | Server | URL | Use it for |
 |---|---|---|
-| Reversim Summit 2026 | `https://summit2026.reversim.com/mcp` | The 2026 agenda, sessions, and speakers |
 | [Reversim podcast](https://www.reversim.com/mcp.html) | `https://mcp.reversim.com/mcp` | Podcast episodes and their transcripts |
 
-To add them to Claude Code:
+To add it to Claude Code:
 
 ```sh
-claude mcp add --transport http reversim-summit-2026 https://summit2026.reversim.com/mcp
 claude mcp add --transport http reversim-podcast https://mcp.reversim.com/mcp
 ```
 
-There is no MCP server for the talks of all years. For those talks, use the data API, the skill, or WebMCP.
+This server has the podcast only. For the summit talks, use the data API, the skill, or WebMCP.
 
 # WebMCP tools
 

@@ -155,6 +155,12 @@ Update it when you change the URL layout or the transcript format.
   (`window.toolManager`) and the older API (`document.modelContext`). Keep each tool a plain literal:
   scanners read the code without running it.
 
+Do not link to `https://summit2026.reversim.com/mcp`. The 2026 site moved to GitHub Pages and its MCP server is switched off
+(`MCP_ENABLED` in the `rs26` repo).
+
+`mcp/` is an MCP server for the talks of all years (a Cloudflare Worker). See `mcp/README.md` for the tests, the deploy, and the
+MCP Registry. The Pages workflow does not deploy it. Deploy it again after `_wiki/talks.jsonl` changes.
+
 Do not publish an A2A agent card or OAuth metadata: the site has no agent endpoint and no login.
 GitHub Pages cannot send different content for `Accept: text/markdown`.
 

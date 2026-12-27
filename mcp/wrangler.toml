@@ -1,0 +1,15 @@
+name = "reversim-summit-mcp"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+account_id = "bddcd14d3bb33ee6bdb8cfff3cab9b37"
+workers_dev = false
+preview_urls = false
+
+# *.reversim.com has a certificate. A name below summit.reversim.com does not.
+routes = [{ pattern = "summit-mcp.reversim.com", custom_domain = true }]
+
+# Import the talk data as text.
+[[rules]]
+type = "Text"
+globs = ["**/*.jsonl"]
+fallthrough = true

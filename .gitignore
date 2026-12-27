@@ -5,3 +5,4 @@ _site/
 /transcripts/
 __pycache__/
 /wiki/
+.wrangler/

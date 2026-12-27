@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.reversim/summit",
+  "title": "Reversim Summit talk archive",
+  "description": "Search talks, summaries, and transcripts of Reversim Summit, the Israeli software conference",
+  "version": "1.0.0",
+  "websiteUrl": "https://summit.reversim.com/developers/",
+  "repository": { "url": "https://github.com/reversim/summit", "source": "github", "subfolder": "mcp" },
+  "remotes": [{ "type": "streamable-http", "url": "https://summit-mcp.reversim.com/mcp" }]
+}

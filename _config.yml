@@ -217,6 +217,7 @@ exclude:
   - tmp
   - scripts
   - skills # scripts/gen_llms.py publishes it unchanged
+  - mcp # the MCP server (Cloudflare Worker)
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
