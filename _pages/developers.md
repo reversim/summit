@@ -13,6 +13,7 @@ You do not need an API key or a login. See [auth.md](/auth.md).
 # Reversim Summit data API
 
 The API is a set of static files. Send an HTTP GET request. There are no query parameters.
+The [OpenAPI file](/openapi.json) describes each URL and the fields of each record.
 
 | URL | Format | Content |
 |---|---|---|

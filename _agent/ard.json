@@ -31,6 +31,18 @@
       "tags": ["dataset", "talks", "analytics"]
     },
     {
+      "identifier": "urn:air:summit.reversim.com:talks:api",
+      "displayName": "Reversim Summit data API (OpenAPI)",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://summit.reversim.com/openapi.json",
+      "description": "OpenAPI file of the read-only data API: all talks, transcripts, and topic overviews as static files. No login.",
+      "representativeQueries": [
+        "Get the data of all Reversim Summit talks.",
+        "Download the transcript of one Reversim Summit talk."
+      ],
+      "tags": ["api", "openapi", "talks", "transcripts"]
+    },
+    {
       "identifier": "urn:air:summit.reversim.com:llms:index",
       "displayName": "Reversim Summit site index for agents",
       "type": "text/plain",

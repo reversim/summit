@@ -144,6 +144,8 @@ Update it when you change the URL layout or the transcript format.
 - `/wiki/llms.txt` and `/transcripts/llms.txt`: `gen_llms.py` writes them with the same links as the root `llms.txt`.
 - `/feeds/talks.schema.jsonl` and `/schemamap.xml`: the talks as schema.org objects, from `_wiki/talks.jsonl`.
   `gen_llms.py` also adds the `schemamap:` line to `robots.txt`.
+- `/openapi.json`: the OpenAPI file of the static data API. The source is `_agent/openapi.json`.
+  Update it when the fields of `talks.jsonl` or `search.json` change.
 - `/auth.md`: tells agents that no login is necessary. The source is `_agent/auth.md`.
 - "When to use this site" in `llms.txt`: the text is `WHEN_TO_USE` in `gen_llms.py`.
 - `_includes/head/custom.html`: adds `<link rel="alternate" type="text/markdown">` to each page.

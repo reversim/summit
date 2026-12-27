@@ -95,6 +95,7 @@ SKILLS_INDEX_PATH = ".well-known/agent-skills/index.json"
 MCP_URL = "https://summit-mcp.reversim.com/mcp"
 AUTH_SRC = ROOT / "_agent" / "auth.md"
 ARD_SRC = ROOT / "_agent" / "ard.json"
+OPENAPI_SRC = ROOT / "_agent" / "openapi.json"
 # The specVersion of the AI Catalog Standard (ai-catalog.io). ARD has its own version, in ard.json.
 AI_CATALOG_VERSION = "0.9"
 
@@ -283,6 +284,7 @@ def main():
     write(SKILL_PATH, skill)
     write(SKILLS_INDEX_PATH, skills_index(skill))
     write("auth.md", AUTH_SRC.read_text(encoding="utf-8"))
+    write("openapi.json", OPENAPI_SRC.read_text(encoding="utf-8"))
     catalog = json.loads(ARD_SRC.read_text(encoding="utf-8"))
     write(".well-known/ard.json", json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
     catalog["specVersion"] = AI_CATALOG_VERSION
@@ -380,6 +382,7 @@ def main():
         lines.append("- [Developer docs](%s): Reversim Summit data API, MCP servers, WebMCP tools, and agent skill" % url(developers))
     if contact:
         lines.append("- [Contact](%s): Email, community group, and how to report an error" % url(contact))
+    lines.append("- [OpenAPI file](%s/openapi.json): The data API: talks, transcripts, and topics" % base)
     lines.append("- [Authentication](%s/auth.md): No credentials are necessary" % base)
     lines += ["", "## Summits by year", ""]
     for p in years:

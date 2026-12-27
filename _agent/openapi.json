@@ -1,0 +1,139 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Reversim Summit data API",
+    "version": "1.0.0",
+    "summary": "Talks, transcripts, and topics of Reversim Summit, 2013 onward.",
+    "description": "Read-only static files. Send HTTP GET. There are no query parameters, no login, and no API key. To search on the server, use the MCP server https://summit-mcp.reversim.com/mcp. An AI wrote the summaries from machine transcripts. We can add fields at any time, but we do not rename or remove fields. A missing file gives HTTP 404 with an HTML page.",
+    "contact": { "name": "Reversim Summit", "url": "https://summit.reversim.com/contact/" }
+  },
+  "externalDocs": { "description": "Developer docs", "url": "https://summit.reversim.com/developers/" },
+  "servers": [{ "url": "https://summit.reversim.com" }],
+  "security": [],
+  "tags": [{ "name": "talks" }, { "name": "transcripts" }, { "name": "topics" }],
+  "paths": {
+    "/wiki/talks.jsonl": {
+      "get": {
+        "operationId": "listTalks",
+        "tags": ["talks"],
+        "summary": "Get all talks",
+        "description": "Returns one JSON object per line, one line per talk. Use it to find talks by year, speaker, topic, or technology. Parse each line with the Talk schema. GitHub Pages sends the file as application/octet-stream.",
+        "responses": {
+          "200": {
+            "description": "JSON Lines. Each line is a Talk.",
+            "content": { "application/octet-stream": { "schema": { "type": "string", "description": "Lines of JSON. Each line matches #/components/schemas/Talk." } } }
+          }
+        }
+      }
+    },
+    "/transcripts/search.json": {
+      "get": {
+        "operationId": "getTranscriptIndex",
+        "tags": ["transcripts"],
+        "summary": "Get all transcript paragraphs",
+        "description": "Returns every transcript paragraph of every talk, with its time. Use it for a full-text search across all talks. The file is about 20 MB, so download it one time and keep it.",
+        "responses": {
+          "200": {
+            "description": "One object per talk.",
+            "content": { "application/json": { "schema": { "type": "array", "items": { "$ref": "#/components/schemas/TranscriptIndexEntry" } } } }
+          }
+        }
+      }
+    },
+    "/transcripts/{year}/{file}.md": {
+      "get": {
+        "operationId": "getTranscript",
+        "tags": ["transcripts"],
+        "summary": "Get the transcript of one talk",
+        "description": "Returns the machine transcript of one talk in Markdown, with a time before each paragraph. The transcript field of a Talk is this path.",
+        "parameters": [{ "$ref": "#/components/parameters/Year" }, { "$ref": "#/components/parameters/File" }],
+        "responses": { "200": { "$ref": "#/components/responses/Markdown" }, "404": { "$ref": "#/components/responses/NotFound" } }
+      }
+    },
+    "/wiki/talks/{year}/{file}.md": {
+      "get": {
+        "operationId": "getTalkSummary",
+        "tags": ["talks"],
+        "summary": "Get the summary page of one talk",
+        "description": "Returns the summary, key points, and takeaways of one talk in Markdown. The wiki field of a Talk is this path.",
+        "parameters": [{ "$ref": "#/components/parameters/Year" }, { "$ref": "#/components/parameters/File" }],
+        "responses": { "200": { "$ref": "#/components/responses/Markdown" }, "404": { "$ref": "#/components/responses/NotFound" } }
+      }
+    },
+    "/wiki/topics/{topic}.md": {
+      "get": {
+        "operationId": "getTopic",
+        "tags": ["topics"],
+        "summary": "Get the overview of one topic",
+        "description": "Returns an overview of one topic across all years in Markdown: the themes, the different views, and the talks. Use it for broad questions.",
+        "parameters": [
+          {
+            "name": "topic", "in": "path", "required": true,
+            "description": "Topic slug, from the topics field of a Talk.",
+            "schema": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "example": "devops"
+          }
+        ],
+        "responses": { "200": { "$ref": "#/components/responses/Markdown" }, "404": { "$ref": "#/components/responses/NotFound" } }
+      }
+    }
+  },
+  "components": {
+    "parameters": {
+      "Year": { "name": "year", "in": "path", "required": true, "description": "Year of the summit.", "schema": { "type": "integer", "minimum": 2013 }, "example": 2026 },
+      "File": { "name": "file", "in": "path", "required": true, "description": "The part of the talk id after the slash: <NN>-<video_id>.", "schema": { "type": "string" }, "example": "53-M_26pMqU7vY" }
+    },
+    "responses": {
+      "Markdown": { "description": "Markdown text.", "content": { "text/markdown": { "schema": { "type": "string" } } } },
+      "NotFound": { "description": "The file does not exist.", "content": { "text/html": { "schema": { "type": "string" } } } }
+    },
+    "schemas": {
+      "Talk": {
+        "type": "object",
+        "description": "One talk. The fields are stable. New fields are possible.",
+        "required": ["id", "year", "title", "speaker", "youtube", "language", "talk_type", "audience_level", "topics", "tags", "technologies", "summary", "key_points", "takeaways", "questions", "wiki", "transcript"],
+        "properties": {
+          "id": { "type": "string", "description": "Talk id: <year>/<file>." },
+          "year": { "type": "integer", "description": "Year of the summit." },
+          "title": { "type": "string", "description": "Title, in Hebrew or English." },
+          "speaker": { "type": "string", "description": "Speaker name. Empty when it is not known." },
+          "youtube": { "type": "string", "format": "uri", "description": "YouTube URL." },
+          "language": { "type": "string", "description": "Spoken language, for example he or en." },
+          "talk_type": { "type": "string", "description": "Kind of talk." },
+          "audience_level": { "type": "string", "description": "Level of the audience." },
+          "topics": { "type": "array", "items": { "type": "string" }, "description": "Topic slugs." },
+          "tags": { "type": "array", "items": { "type": "string" }, "description": "Free tags in English." },
+          "technologies": { "type": "array", "items": { "type": "string" }, "description": "Technologies in the talk." },
+          "summary": { "type": "string", "description": "English summary, written by an AI." },
+          "key_points": {
+            "type": "array",
+            "description": "Key points with their time in the video.",
+            "items": {
+              "type": "object", "required": ["sec", "point"],
+              "properties": { "sec": { "type": "integer", "description": "Time in seconds." }, "point": { "type": "string", "description": "The key point." } }
+            }
+          },
+          "takeaways": { "type": "array", "items": { "type": "string" }, "description": "Takeaways." },
+          "questions": { "type": "array", "items": { "type": "string" }, "description": "Questions that the talk answers." },
+          "wiki": { "type": "string", "description": "Site path of the summary page in Markdown." },
+          "transcript": { "type": "string", "description": "Site path of the transcript in Markdown." }
+        }
+      },
+      "TranscriptIndexEntry": {
+        "type": "object",
+        "description": "The transcript paragraphs of one talk.",
+        "required": ["u", "ti", "s", "y", "p"],
+        "properties": {
+          "u": { "type": "string", "description": "Site path of the transcript page." },
+          "ti": { "type": "string", "description": "Talk title." },
+          "s": { "type": "string", "description": "Speaker name." },
+          "y": { "type": "integer", "description": "Year of the summit." },
+          "p": {
+            "type": "array",
+            "description": "Paragraphs: [time in seconds, text].",
+            "items": { "type": "array", "prefixItems": [{ "type": "integer" }, { "type": "string" }], "minItems": 2, "maxItems": 2 }
+          }
+        }
+      }
+    }
+  }
+}
