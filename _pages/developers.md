@@ -46,7 +46,7 @@ Ignore the fields that you do not know.
 
 # Reversim podcast API
 
-The Reversim podcast has a separate REST API. It searches the episodes and their transcripts.
+The Reversim podcast has its own HTTP API on `mcp.reversim.com`. It searches the episodes and their transcripts.
 Read the [podcast API docs](https://www.reversim.com/api.html) or the [OpenAPI file](https://www.reversim.com/openapi.json).
 
 # Reversim MCP servers
