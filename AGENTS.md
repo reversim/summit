@@ -72,7 +72,8 @@ The `scripts` folder is in the `exclude` list of `_config.yml`, so Jekyll does n
 ### Talk transcripts
 
 `_transcripts/<year>/<NN>-<video_id>.md` holds one machine transcript per talk video.
-`NN` is the position of the video in the year's YouTube playlist.
+`NN` is the position of the video in the year's YouTube playlist at the time of the first publication.
+The file name is the public URL. Do not renumber published files. Give a video that comes later the next free number.
 Each file starts with `# <title>` and the lines `- Speaker:` and `- YouTube:`.
 The script copies the files to `/transcripts/<year>/` without change.
 It also writes `/transcripts/index.md` and `/transcripts/<year>/index.md`, and adds links in `llms.txt`.
@@ -83,6 +84,19 @@ In the `.md` copies, the script changes this link to `/transcripts/<year>/index.
 It writes Jekyll pages into `transcripts/` (ignored by git, do not commit):
 `/transcripts/`, `/transcripts/<year>/`, and `/transcripts/<year>/<NN>-<video_id>/`.
 A talk page embeds the YouTube video. A click on a timestamp plays the video from that time (small inline script).
+
+### Old URLs
+
+`scripts/moved_urls.json` maps the old path of each renamed or removed transcript or wiki page to its current path.
+`gen_llms.py` writes a redirect page (HTML and `.md`) at each old path. GitHub Pages cannot send a 301.
+When you must rename or remove a published page, commit the change, then run:
+
+```sh
+python3 scripts/moved_urls.py --update   # finds talks with the same video in the git history
+python3 scripts/moved_urls.py --check
+```
+
+Add the other entries by hand: a replaced video, or a merged speaker. The deploy job stops if an entry is missing.
 
 ### Talk wiki
 
@@ -183,7 +197,7 @@ Do not edit the generated files. Edit `_pages/*.md` and run the script again.
 
 A push to `main` builds and deploys the site to GitHub Pages
 (`.github/workflows/jekyll-gh-pages.yml`).
-There are no tests and no lint. A push to `main` is a production release.
+There are no tests and no lint. The job stops if an old URL has no redirect (see "Old URLs"). A push to `main` is a production release.
 
 ## Conventions
 

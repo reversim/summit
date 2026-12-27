@@ -13,6 +13,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from moved_urls import exists, read_moved, redirect_html, redirect_md  # noqa: E402
+
 DEFAULT_BASE_URL = "https://summit.reversim.com"
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -316,6 +319,13 @@ def main():
             if f.is_file() and rel.parts[0] != "data" and f.suffix in (".md", ".jsonl"):
                 write("wiki/%s" % rel.as_posix(), f.read_text(encoding="utf-8"))
                 wiki.append(rel.as_posix())
+
+    # Redirect pages for old URLs. They are written after the Jekyll build, so they are not in the sitemap.
+    for old, new in read_moved().items():
+        if exists(old) or not exists(new):
+            sys.exit(f"error: bad entry in scripts/moved_urls.json: {old} -> {new}")
+        write(f"{old}/index.html", redirect_html(f"{base}/{new}/"))
+        write(f"{old}.md", redirect_md(f"{base}/{new}.md"))
 
     talks_file = WIKI_DIR / "talks.jsonl"
     if talks_file.is_file():
