@@ -1,0 +1,12 @@
+{%- comment -%}
+The Markdown copy of this page. Pages from _pages/ use the URL plus .md.
+Pages from gen_transcript_pages.py set markdown_url in the front matter.
+{%- endcomment -%}
+{%- if page.markdown_url -%}
+  {%- assign md_url = page.markdown_url -%}
+{%- elsif page.url == "/" -%}
+  {%- assign md_url = "/index.md" -%}
+{%- else -%}
+  {%- assign md_url = page.url | append: "/" | replace: "//", "/" | append: "|" | replace: "/|", ".md" -%}
+{%- endif %}
+<link rel="alternate" type="text/markdown" title="Markdown version" href="{{ site.url }}{{ md_url }}">

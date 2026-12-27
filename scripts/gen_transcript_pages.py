@@ -57,9 +57,10 @@ document.querySelectorAll('.transcript .ts').forEach(function (a) {
 """
 
 
-def front_matter(title, permalink):
-    return "---\ntitle: %s\npermalink: %s\nlayout: single\nclasses: wide\nauthor_profile: false\n---\n\n" % (
-        json.dumps(title, ensure_ascii=False), permalink)
+def front_matter(title, permalink, markdown_url):
+    """markdown_url is the Markdown copy of the page. _includes/head/custom.html links to it."""
+    return ("---\ntitle: %s\npermalink: %s\nmarkdown_url: %s\nlayout: single\nclasses: wide\n"
+            "author_profile: false\n---\n\n") % (json.dumps(title, ensure_ascii=False), permalink, markdown_url)
 
 
 def esc(s):
@@ -95,7 +96,7 @@ def talk_page(year, t, prev, nxt):
     meta.append('<a href="/transcripts/%d/">Reversim Summit %d transcripts</a>' % (year, year))
     meta.append('<a href="/transcripts/%d/%s">Markdown</a>' % (year, esc(t["name"])))
 
-    out = [front_matter(t["title"], talk_url(year, t)), "<p>%s</p>\n" % " · ".join(meta)]
+    out = [front_matter(t["title"], talk_url(year, t), "/transcripts/%d/%s" % (year, t["name"])), "<p>%s</p>\n" % " · ".join(meta)]
     if vid:
         out.append('<div class="responsive-video-container">\n<iframe id="talk-video" '
                    'src="https://www.youtube.com/embed/%s?enablejsapi=1" title="%s" frameborder="0" '
@@ -118,7 +119,8 @@ def talk_page(year, t, prev, nxt):
 
 
 def year_page(year, talks):
-    out = [front_matter("Reversim Summit %d: talk transcripts" % year, "/transcripts/%d/" % year),
+    out = [front_matter("Reversim Summit %d: talk transcripts" % year, "/transcripts/%d/" % year,
+                        "/transcripts/%d/index.md" % year),
            '<p><a href="/%d">Reversim Summit %d</a> · <a href="/transcripts/">All years</a> · '
            '<a href="/transcripts/%d/index.md">Markdown</a></p>\n' % (year, year, year),
            "<p>%s. Most talks are in Hebrew.</p>\n<ul>\n" % n_talks(talks)]
@@ -201,7 +203,7 @@ SEARCH = r"""
 
 
 def index_page(transcripts):
-    out = [front_matter("Talk transcripts", "/transcripts/"),
+    out = [front_matter("Talk transcripts", "/transcripts/", "/transcripts/index.md"),
            "<p>Transcripts of the Reversim Summit talk videos. Most are machine transcripts and can contain errors. "
            'For agents: <a href="/transcripts/index.md">Markdown index</a>, '
            '<a href="/skills/transcriptions/SKILL.md">skill</a>.</p>\n', SEARCH, "<h2>By year</h2>\n<ul>\n"]
@@ -273,7 +275,7 @@ def wiki_pages():
                "<a href=\"/wiki/\">Wiki index</a> · <a href=\"/explore/\">Explore</a></p>\n\n" % md
         out = WIKI_OUT / (stem + ".html.md")
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(front_matter("Wiki: " + title if stem != "index" else title, permalink) + note
+        out.write_text(front_matter("Wiki: " + title if stem != "index" else title, permalink, "/wiki/" + md) + note
                        + "{% raw %}\n" + body + "\n{% endraw %}\n", encoding="utf-8")
         n += 1
     return n

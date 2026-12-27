@@ -14,6 +14,7 @@ You need only HTTP GET. No API key.
 | URL | Content |
 |---|---|
 | https://summit.reversim.com/llms.txt | Index of the whole site. Start here. |
+| https://summit.reversim.com/developers.md | Data API, MCP servers, and WebMCP tools. |
 | https://summit.reversim.com/llms-full.txt | All site pages in one file (no transcripts). |
 | https://summit.reversim.com/<year>.md | One year: website, photos, YouTube playlist, team, sponsors, agenda (as text). |
 | https://summit.reversim.com/wiki/index.md | **Talk wiki.** Topics, years, speakers, technologies. Start here for questions about content. |

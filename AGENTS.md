@@ -10,7 +10,8 @@ The site links to each year's website, photos, and YouTube playlist.
 
 It is a Jekyll site with the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme.
 The theme is loaded as a `remote_theme`, pinned in `_config.yml`.
-There are no custom layouts, CSS, or JavaScript. All content is Markdown.
+There are no custom layouts or CSS. All content is Markdown.
+The only site-wide JavaScript is `assets/js/webmcp.js` (see "Agent discovery").
 
 ## Layout
 
@@ -18,6 +19,7 @@ There are no custom layouts, CSS, or JavaScript. All content is Markdown.
 - `_pages/<year>.md`: the detail page for one year (`/<year>`).
 - `_pages/media.md`: press, blog, and social links (`/media/`).
 - `_pages/explore.md`: examples and charts made from the talk wiki (`/explore/`).
+- `_pages/developers.md`: the data API, MCP servers, WebMCP, and skill docs (`/developers/`).
 - `_data/navigation.yml`: the top menu.
 - `_config.yml`: site settings, author links, footer links.
 - `assets/images/`: screenshots for the year pages.
@@ -127,11 +129,30 @@ In the `.md` copy, `gen_llms.py` removes the style and replaces each chart with 
 
 ### Agent skill
 
-`_skill/SKILL.md` is a skill file for agents that use the site. It tells them how to find, read, and cite talks.
-The script publishes it at `/skills/transcriptions/SKILL.md` and links it from `llms.txt`.
+`skills/transcriptions/SKILL.md` is a skill file for agents that use the site. It tells them how to find, read, and cite talks.
+The script publishes it at the same path and links it from `llms.txt`.
+The folder is in the `exclude` list of `_config.yml`, because Jekyll must not render it.
+`npx skills add reversim/summit` installs it from this repo.
 Update it when you change the URL layout or the transcript format.
 
-To run it locally, build the site first:
+### Agent discovery
+
+- `/.well-known/agent-skills/index.json`: the skill index. `gen_llms.py` makes it from the skill file, with its digest.
+- `/auth.md`: tells agents that no login is necessary. The source is `_agent/auth.md`.
+- "When to use this site" in `llms.txt`: the text is `WHEN_TO_USE` in `gen_llms.py`.
+- `_includes/head/custom.html`: adds `<link rel="alternate" type="text/markdown">` to each page.
+  Generated pages set `markdown_url` in their front matter. Pages in `_pages/` use the URL plus `.md`.
+  A new page in `_pages/` with a permalink that ends in `/` needs an alias in `gen_llms.py` (as `developers.md` has).
+- `assets/js/webmcp.js`: read-only WebMCP tools for browser agents. It reads `/wiki/talks.jsonl` and
+  `/transcripts/search.json`. Update it when their format changes. It supports the current draft
+  (`window.toolManager`) and the older API (`document.modelContext`).
+
+Do not publish an A2A agent card or OAuth metadata: the site has no agent endpoint and no login.
+GitHub Pages cannot send different content for `Accept: text/markdown`.
+
+### Run the scripts locally
+
+To run them locally, build the site first:
 
 ```sh
 python3 scripts/gen_transcript_pages.py

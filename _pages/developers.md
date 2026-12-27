@@ -1,0 +1,76 @@
+---
+title: "Reversim Summit API and MCP: developer docs"
+permalink: /developers/
+layout: single
+classes: wide
+author_profile: false
+---
+
+Reversim Summit gives developers and AI agents free, read-only access to its talks from 2013 onward.
+You can read the data as JSON or Markdown, connect to an MCP server, or install an agent skill.
+You do not need an API key or a login. See [auth.md](/auth.md).
+
+# Reversim Summit data API
+
+The API is a set of static files. Send an HTTP GET request. There are no query parameters.
+
+| URL | Format | Content |
+|---|---|---|
+| [/wiki/talks.jsonl](/wiki/talks.jsonl) | JSON Lines | One record per talk |
+| [/transcripts/search.json](/transcripts/search.json) | JSON (about 20 MB) | Every transcript paragraph with its time |
+| `/transcripts/<year>/<NN>-<video_id>.md` | Markdown | The transcript of one talk |
+| `/wiki/talks/<year>/<NN>-<video_id>.md` | Markdown | The summary of one talk |
+| [/llms.txt](/llms.txt) | Markdown | An index of the site |
+
+## Example: find talks about Kafka
+
+```sh
+curl -s https://summit.reversim.com/wiki/talks.jsonl \
+  | jq -r 'select(.technologies | index("Kafka")) | "\(.year) \(.title) \(.youtube)"'
+```
+
+## Fields of a talk record
+
+* `id`, `year`, `title`, `speaker`, `youtube`, `language`
+* `talk_type`, `audience_level`, `topics`, `tags`, `technologies`
+* `summary`, `key_points` (a list of `sec` and `point`), `takeaways`, `questions`
+* `wiki` and `transcript`: the site paths of the Markdown pages
+
+An AI wrote the summaries from machine transcripts. Check important details in the video.
+
+# Reversim MCP servers
+
+Both servers use Streamable HTTP and need no login.
+
+| Server | URL | Use it for |
+|---|---|---|
+| Reversim Summit 2026 | `https://summit2026.reversim.com/mcp` | The 2026 agenda, sessions, and speakers |
+| [Reversim podcast](https://www.reversim.com/mcp.html) | `https://mcp.reversim.com/mcp` | Podcast episodes and their transcripts |
+
+To add them to Claude Code:
+
+```sh
+claude mcp add --transport http reversim-summit-2026 https://summit2026.reversim.com/mcp
+claude mcp add --transport http reversim-podcast https://mcp.reversim.com/mcp
+```
+
+There is no MCP server for the talks of all years. For those talks, use the data API, the skill, or WebMCP.
+
+# WebMCP tools
+
+Each page of this site registers tools for AI agents that run in the browser:
+`search_talks`, `get_talk`, `search_transcripts`, `get_transcript`, and `list_topics`.
+The browser must support [WebMCP](https://webmachinelearning.github.io/webmcp/).
+
+# Agent skill
+
+The [transcriptions skill](/skills/transcriptions/SKILL.md) teaches an agent how to find, read, and cite talks.
+
+```sh
+npx skills add reversim/summit
+```
+
+# Source code
+
+The site and its data are on GitHub: [reversim/summit](https://github.com/reversim/summit).
+Other Reversim projects are in the [reversim organization](https://github.com/reversim).

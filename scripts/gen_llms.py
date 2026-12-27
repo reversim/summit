@@ -7,6 +7,8 @@ built site directory. Run it after `jekyll build`. Python 3, stdlib only.
 Usage: python3 scripts/gen_llms.py [--src _pages] [--out _site] [--base-url URL]
 """
 import argparse
+import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -89,6 +91,42 @@ def insert_image_text(body):
 TRANSCRIPTS_DIR = ROOT / "_transcripts"
 WIKI_DIR = ROOT / "_wiki"
 SKILL_PATH = "skills/transcriptions/SKILL.md"
+SKILLS_INDEX_PATH = ".well-known/agent-skills/index.json"
+AUTH_SRC = ROOT / "_agent" / "auth.md"
+
+WHEN_TO_USE = """## When to use this site
+
+Use this site when the user asks about:
+
+- A Reversim Summit talk, speaker, agenda, sponsor, or team, from 2013 onward.
+- What practitioners in the Israeli software industry said about a subject, with a video link as the source.
+- How a technology or an engineering topic changed over the years at a conference.
+- A quote or a moment in a talk video. The transcripts have timestamps.
+
+Do not use it for podcast episodes, for news, or as the official docs of a technology.
+
+How to call it: send HTTP GET requests. No login and no API key.
+
+1. For a question about content, read {base}/wiki/index.md, then the topic and talk pages that match.
+2. For counts and lists, download {base}/wiki/talks.jsonl and compute.
+3. For exact words, read the transcript of the talk. Most talks are in Hebrew.
+4. Cite the talk title, the speaker, the year, and the video link at the correct time."""
+
+
+def skills_index(skill_text):
+    """Agent Skills discovery index (https://github.com/cloudflare/agent-skills-discovery-rfc, v0.2.0)."""
+    front = re.match(r"\A---\n(.*?)\n---\n", skill_text, re.S).group(1)
+    field = lambda k: re.search(r"^%s:\s*(.+)$" % k, front, re.M).group(1).strip()  # noqa: E731
+    return json.dumps({
+        "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+        "skills": [{
+            "name": field("name"),
+            "type": "skill-md",
+            "description": field("description"),
+            "url": "/" + SKILL_PATH,
+            "digest": "sha256:" + hashlib.sha256(skill_text.encode("utf-8")).hexdigest(),
+        }],
+    }, ensure_ascii=False, indent=2) + "\n"
 
 
 def n_talks(talks):
@@ -195,9 +233,10 @@ def main():
         dest.write_text(content, encoding="utf-8")
         written.append(str(dest))
 
-    skill = ROOT / "_skill" / "SKILL.md"
-    if skill.is_file():
-        write(SKILL_PATH, skill.read_text(encoding="utf-8"))
+    skill = (ROOT / SKILL_PATH).read_text(encoding="utf-8")
+    write(SKILL_PATH, skill)
+    write(SKILLS_INDEX_PATH, skills_index(skill))
+    write("auth.md", AUTH_SRC.read_text(encoding="utf-8"))
 
     transcripts = read_transcripts()
     for year, talks in transcripts.items():
@@ -226,7 +265,7 @@ def main():
                 write("wiki/%s" % rel.as_posix(), f.read_text(encoding="utf-8"))
                 wiki.append(rel.as_posix())
 
-    home = media = explore = None
+    home = media = explore = developers = None
     years = []
     for p in pages:
         p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
@@ -238,6 +277,8 @@ def main():
             media = p
         elif p["permalink"].strip("/") == "explore":
             explore = p
+        elif p["permalink"].strip("/") == "developers":
+            developers = p
         m = re.fullmatch(r"/(\d{4})/?", p["permalink"])
         if m:
             p["year"] = int(m.group(1))
@@ -251,6 +292,8 @@ def main():
         write("media.md", media["md"])
     if explore:
         write("explore.md", explore["md"])
+    if developers:
+        write("developers.md", developers["md"])
 
     def url(p):
         return "%s/%s" % (base, p["twin"] if p["permalink"] != "/" else "index.html.md")
@@ -260,6 +303,7 @@ def main():
              "Add `.md` to the page URL (for example %s/2025.md). "
              "The full text of all pages is in %s/llms-full.txt." % (base, base), "",
              "Agent skill: %s/%s explains how to find, read, and cite talks and transcripts." % (base, SKILL_PATH), ""]
+    lines += [WHEN_TO_USE.format(base=base), ""]
     lines += ["## Pages", ""]
     if home:
         lines.append("- [Home](%s): About Reversim Summit and the list of all summits with links" % url(home))
@@ -267,6 +311,9 @@ def main():
         lines.append("- [Media](%s): News, blog posts, and social media links" % url(media))
     if explore:
         lines.append("- [Explore](%s): Examples of what agents can do with the talks, from search to analytics, with data tables" % url(explore))
+    if developers:
+        lines.append("- [Developer docs](%s): Reversim Summit data API, MCP servers, WebMCP tools, and agent skill" % url(developers))
+    lines.append("- [Authentication](%s/auth.md): No credentials are necessary" % base)
     lines += ["", "## Summits by year", ""]
     for p in years:
         lines.append("- [Reversim Summit %d](%s): Website, photos, YouTube playlist, team, sponsors, and agenda" % (p["year"], url(p)))
@@ -296,7 +343,7 @@ def main():
     header ="\n".join(lines) + "\n"
     write("llms.txt", header)
 
-    ordered = [p for p in (home, media, explore) if p] + years
+    ordered = [p for p in (home, media, explore, developers) if p] + years
     full = header + "".join("\n---\n\n" + p["md"] for p in ordered)
     write("llms-full.txt", full)
 

@@ -19,3 +19,5 @@ main:
     url: /explore/
   - title: "<span class='fas fa-fw fa-book'>&nbsp;</span>Wiki"
     url: /wiki/
+  - title: "<span class='fas fa-fw fa-code'>&nbsp;</span>Developers"
+    url: /developers/

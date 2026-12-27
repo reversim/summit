@@ -142,9 +142,9 @@ author:
     #   icon: "fas fa-fw fa-envelope-square"
     #   url: "mailto:team@reversim.com"
 
-    # - label: "GitHub"
-    #   icon: "fab fa-fw fa-github"
-    #   # url: "https://github.com/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/reversim"
 
 # Site Footer
 footer:
@@ -161,15 +161,20 @@ footer:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: https://www.linkedin.com/company/reversim-summit/
-    # - label: "GitHub"
-    #   icon: "fab fa-fw fa-github"
-    #   # url:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: https://github.com/reversim
     # - label: "GitLab"
     #   icon: "fab fa-fw fa-gitlab"
     #   # url:
     # - label: "Instagram"
     #   icon: "fab fa-fw fa-instagram"
     #   url: https://www.instagram.com/reversimplatforma/
+
+
+# WebMCP tools for browser agents. The theme adds this script to every page.
+after_footer_scripts:
+  - /assets/js/webmcp.js
 
 
 # Reading Files
@@ -204,6 +209,7 @@ exclude:
   - CLAUDE.md
   - tmp
   - scripts
+  - skills # scripts/gen_llms.py publishes it unchanged
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
