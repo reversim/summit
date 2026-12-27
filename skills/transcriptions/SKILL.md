@@ -9,6 +9,10 @@ Reversim Summit is a community software conference in Israel, held every year si
 The archive site is https://summit.reversim.com. Every page has a plain Markdown version for agents.
 You need only HTTP GET. No API key.
 
+If your client supports MCP, you can use the MCP server https://summit-mcp.reversim.com/mcp (no login).
+Its tools are `search_talks`, `get_talk`, `get_transcript`, `list_topics`, and `get_topic`.
+The rules in "Use and cite" also apply to its results.
+
 ## Entry points
 
 | URL | Content |

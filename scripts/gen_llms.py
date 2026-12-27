@@ -92,6 +92,7 @@ TRANSCRIPTS_DIR = ROOT / "_transcripts"
 WIKI_DIR = ROOT / "_wiki"
 SKILL_PATH = "skills/transcriptions/SKILL.md"
 SKILLS_INDEX_PATH = ".well-known/agent-skills/index.json"
+MCP_URL = "https://summit-mcp.reversim.com/mcp"
 AUTH_SRC = ROOT / "_agent" / "auth.md"
 ARD_SRC = ROOT / "_agent" / "ard.json"
 # The specVersion of the AI Catalog Standard (ai-catalog.io). ARD has its own version, in ard.json.
@@ -108,7 +109,7 @@ Use this site when the user asks about:
 
 Do not use it for podcast episodes, for news, or as the official docs of a technology.
 
-How to call it: send HTTP GET requests. No login and no API key.
+How to call it: use the MCP server, or send HTTP GET requests. No login and no API key.
 
 1. For a question about content, read {base}/wiki/index.md, then the topic and talk pages that match.
 2. For counts and lists, download {base}/wiki/talks.jsonl and compute.
@@ -365,7 +366,8 @@ def main():
              "Every page of this site has a Markdown version. "
              "Add `.md` to the page URL (for example %s/2025.md). "
              "The full text of all pages is in %s/llms-full.txt." % (base, base), "",
-             "Agent skill: %s/%s explains how to find, read, and cite talks and transcripts." % (base, SKILL_PATH), ""]
+             "Agent skill: %s/%s explains how to find, read, and cite talks and transcripts." % (base, SKILL_PATH), "",
+             "MCP server: %s searches the talks and transcripts (Streamable HTTP, no login)." % MCP_URL, ""]
     lines += [WHEN_TO_USE.format(base=base), ""]
     lines += ["## Pages", ""]
     if home:

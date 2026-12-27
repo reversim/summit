@@ -43,6 +43,20 @@
       "tags": ["llms.txt", "index"]
     },
     {
+      "identifier": "urn:air:summit.reversim.com:talks:server",
+      "displayName": "Reversim Summit talk archive (MCP server)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://summit-mcp.reversim.com/.well-known/mcp/server-card.json",
+      "description": "Read-only MCP server to search the talks, summaries, and transcripts of Reversim Summit (2013 onward). No login.",
+      "capabilities": ["search_talks", "get_talk", "get_transcript", "list_topics", "get_topic"],
+      "representativeQueries": [
+        "Find Reversim Summit talks about microservices and compare their views.",
+        "What exactly did the speaker say about Kafka in this talk?",
+        "Which subjects are most common at Reversim Summit?"
+      ],
+      "tags": ["mcp", "conference", "talks", "transcripts"]
+    },
+    {
       "identifier": "urn:air:www.reversim.com:podcast:server",
       "displayName": "Reversim podcast archive (MCP server)",
       "type": "application/mcp-server-card+json",

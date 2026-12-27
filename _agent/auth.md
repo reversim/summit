@@ -14,10 +14,12 @@ Example:
 curl https://summit.reversim.com/llms.txt
 ```
 
-## Related MCP server
+## MCP servers
 
-The Reversim podcast archive has an MCP server at https://mcp.reversim.com/mcp (Streamable HTTP).
-It also needs no login.
+The MCP servers also need no login. Connect to them with Streamable HTTP.
+
+- Reversim Summit talks: https://summit-mcp.reversim.com/mcp
+- Reversim podcast: https://mcp.reversim.com/mcp
 
 ## What agents cannot do
 
