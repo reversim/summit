@@ -1,5 +1,6 @@
 ---
 title: Reversim Summit / What can you do with 13 years of talks?
+description: "Examples of what you can do with 13 years of Reversim Summit talks: search, trends by topic and year, and charts with their data."
 permalink: /explore/
 layout: single
 classes: wide

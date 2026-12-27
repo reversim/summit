@@ -57,10 +57,37 @@ document.querySelectorAll('.transcript .ts').forEach(function (a) {
 """
 
 
-def front_matter(title, permalink, markdown_url):
-    """markdown_url is the Markdown copy of the page. _includes/head/custom.html links to it."""
-    return ("---\ntitle: %s\npermalink: %s\nmarkdown_url: %s\nlayout: single\nclasses: wide\n"
-            "author_profile: false\n---\n\n") % (json.dumps(title, ensure_ascii=False), permalink, markdown_url)
+def front_matter(title, permalink, markdown_url, description):
+    """markdown_url is the Markdown copy of the page. _includes/head/custom.html links to it.
+    Each page needs its own description. Without it, the theme uses the site description on every page."""
+    return ("---\ntitle: %s\ndescription: %s\npermalink: %s\nmarkdown_url: %s\nlayout: single\nclasses: wide\n"
+            "author_profile: false\n---\n\n") % (json.dumps(title, ensure_ascii=False),
+                                              json.dumps(description, ensure_ascii=False), permalink, markdown_url)
+
+
+def shorten(text, limit=160):
+    """Plain text for a meta description, cut at a word."""
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = " ".join(re.sub(r"[*_`#<>|]", " ", text).split())
+    if len(text) <= limit:
+        return text
+    return text[:limit - 3].rsplit(" ", 1)[0].rstrip(" ,.;:-–—") + "..."
+
+
+def talk_data():
+    """{"<year>/<NN>-<video_id>": talk} from the wiki data."""
+    f = ROOT / "_wiki" / "talks.jsonl"
+    if not f.is_file():
+        return {}
+    return {t["id"]: t for t in map(json.loads, f.read_text(encoding="utf-8").splitlines())}
+
+
+def repeated_titles(talks):
+    """Titles that more than one talk has. Their pages get the year (and the part number) in the title."""
+    seen, twice = set(), set()
+    for title in talks:
+        (twice if title in seen else seen).add(title)
+    return twice
 
 
 def esc(s):
@@ -71,7 +98,7 @@ def talk_url(year, t):
     return "/transcripts/%d/%s/" % (year, t["file"].stem)
 
 
-def talk_page(year, t, prev, nxt):
+def talk_page(year, t, prev, nxt, data, title):
     head, _, body = t["text"].partition("\n---\n")
     human = "human subtitles" in head.lower()
     vm = VIDEO_RE.search(t["youtube"])
@@ -94,9 +121,13 @@ def talk_page(year, t, prev, nxt):
     if t["speaker"]:
         meta.append("<strong>%s</strong>" % esc(t["speaker"]))
     meta.append('<a href="/transcripts/%d/">Reversim Summit %d transcripts</a>' % (year, year))
-    meta.append('<a href="/transcripts/%d/%s">Markdown</a>' % (year, esc(t["name"])))
+    if data:
+        meta.append('<a href="/wiki/talks/%d/%s/">Summary and key points</a>' % (year, t["file"].stem))
+    meta.append('<a rel="nofollow" href="/transcripts/%d/%s">Markdown</a>' % (year, esc(t["name"])))
 
-    out = [front_matter(t["title"], talk_url(year, t), "/transcripts/%d/%s" % (year, t["name"])), "<p>%s</p>\n" % " · ".join(meta)]
+    by = " by %s" % t["speaker"] if t["speaker"] else ""
+    desc = shorten("Transcript and video of a talk%s, Reversim Summit %d. %s" % (by, year, (data or {}).get("summary") or t["title"]))
+    out = [front_matter(title, talk_url(year, t), "/transcripts/%d/%s" % (year, t["name"]), desc), "<p>%s</p>\n" % " · ".join(meta)]
     if vid:
         out.append('<div class="responsive-video-container">\n<iframe id="talk-video" '
                    'src="https://www.youtube.com/embed/%s?enablejsapi=1" title="%s" frameborder="0" '
@@ -120,9 +151,11 @@ def talk_page(year, t, prev, nxt):
 
 def year_page(year, talks):
     out = [front_matter("Reversim Summit %d: talk transcripts" % year, "/transcripts/%d/" % year,
-                        "/transcripts/%d/index.md" % year),
+                        "/transcripts/%d/index.md" % year,
+                        "Transcripts and videos of the %s at Reversim Summit %d (כנס רברסים %d), with the speaker of each talk."
+                        % (n_talks(talks), year, year)),
            '<p><a href="/%d">Reversim Summit %d</a> · <a href="/transcripts/">All years</a> · '
-           '<a href="/transcripts/%d/index.md">Markdown</a></p>\n' % (year, year, year),
+           '<a rel="nofollow" href="/transcripts/%d/index.md">Markdown</a></p>\n' % (year, year, year),
            "<p>%s. Most talks are in Hebrew.</p>\n<ul>\n" % n_talks(talks)]
     for t in talks:
         by = " — %s" % esc(t["speaker"]) if t["speaker"] else ""
@@ -203,7 +236,9 @@ SEARCH = r"""
 
 
 def index_page(transcripts):
-    out = [front_matter("Talk transcripts", "/transcripts/", "/transcripts/index.md"),
+    out = [front_matter("Talk transcripts", "/transcripts/", "/transcripts/index.md",
+                        "Search the full transcripts of the Reversim Summit talks since 2013, in Hebrew and English. "
+                        "Each result opens the video at the correct time."),
            "<p>Transcripts of the Reversim Summit talk videos. Most are machine transcripts and can contain errors. "
            'For agents: <a href="/transcripts/index.md">Markdown index</a>, '
            '<a href="/skills/transcriptions/SKILL.md">skill</a>.</p>\n', SEARCH, "<h2>By year</h2>\n<ul>\n"]
@@ -249,6 +284,24 @@ def wiki_link(m):
     return "](%s)" % url
 
 
+def wiki_description(rel, title, text, data):
+    """The meta description of a wiki page. It comes from the page data or from the page text."""
+    kind = rel.parts[0]
+    if kind == "talks" and data:
+        by = data.get("speaker") or "Reversim Summit"
+        return shorten("%s (%d): %s" % (by, data["year"], data["summary"]))
+    if kind == "speakers":
+        talks = re.findall(r"^- \[(.+?)\]\(/wiki/talks/[^)]*\) \((\d{4})\)", text, re.M)
+        return shorten("%s at Reversim Summit: %s. Videos, transcripts, and summaries."
+                       % (title, "; ".join("%s (%s)" % t for t in talks[:3]) or "talks"), 200)
+    plain = [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip() and b.strip()[0] not in "#>-|<["]
+    if kind == "topics" and rel.stem != "index":
+        return shorten("%s: Reversim Summit talks. %s" % (title, " ".join(plain[:2])))
+    if kind == "years" and rel.stem != "index":
+        return shorten("%s in review: %s" % (title, " ".join(plain[1:2] or plain)))
+    return shorten("%s: %s" % (title, " ".join(plain[:2]) or "The wiki of the Reversim Summit talks since 2013."))
+
+
 def wiki_pages():
     """HTML versions (Jekyll pages) of the talk wiki, for people. Agents use the .md files at the same paths."""
     if WIKI_OUT.exists():
@@ -256,6 +309,8 @@ def wiki_pages():
     if not (WIKI_SRC / "index.md").is_file():
         return 0
     n = 0
+    data = talk_data()
+    twice = repeated_titles(t["title"] for t in data.values())
     for f in sorted(WIKI_SRC.rglob("*.md")):
         rel = f.relative_to(WIKI_SRC)
         if rel.parts[0] == "data":
@@ -264,6 +319,10 @@ def wiki_pages():
         m = re.match(r"# (.+)\n", text)
         title = m.group(1).strip() if m else rel.stem
         body = text[m.end():] if m else text
+        talk = data.get(rel.as_posix()[6:-3]) if rel.parts[0] == "talks" else None
+        desc = wiki_description(rel, title, body, talk)
+        if talk and title in twice:
+            title = "%s (%d, talk %s)" % (title, talk["year"], rel.stem[:2])
         # LLM-written text: no raw HTML, no Liquid, only http(s) or site-relative links.
         body = body.replace("<", "&lt;").replace("{%", "{&#37;").replace("{{", "{&#123;")
         body = re.sub(r"\]\((?!https?://|/)[^)]*\)", "]", body)
@@ -271,11 +330,11 @@ def wiki_pages():
         stem = rel.as_posix()[:-3]
         permalink = "/wiki/" + (stem[:-5] if stem.endswith("index") else stem + "/")
         md = rel.as_posix()
-        note = "<p class=\"notice--info\">For agents: <a href=\"/wiki/%s\">Markdown version</a> · " \
+        note = "<p class=\"notice--info\">For agents: <a rel=\"nofollow\" href=\"/wiki/%s\">Markdown version</a> · " \
                "<a href=\"/wiki/\">Wiki index</a> · <a href=\"/explore/\">Explore</a></p>\n\n" % md
         out = WIKI_OUT / (stem + ".html.md")
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(front_matter("Wiki: " + title if stem != "index" else title, permalink, "/wiki/" + md) + note
+        out.write_text(front_matter("Wiki: " + title if stem != "index" else title, permalink, "/wiki/" + md, desc) + note
                        + "{% raw %}\n" + body + "\n{% endraw %}\n", encoding="utf-8")
         n += 1
     return n
@@ -289,6 +348,8 @@ def main():
     if not transcripts:
         return
     n = 0
+    data = talk_data()
+    twice = repeated_titles(t["title"] for talks in transcripts.values() for t in talks)
     for year, talks in transcripts.items():
         d = OUT / str(year)
         d.mkdir(parents=True)
@@ -296,7 +357,9 @@ def main():
         for i, t in enumerate(talks):
             prev = talks[i - 1] if i > 0 else None
             nxt = talks[i + 1] if i + 1 < len(talks) else None
-            (d / (t["file"].stem + ".html")).write_text(talk_page(year, t, prev, nxt), encoding="utf-8")
+            title = "%s (%d, talk %s)" % (t["title"], year, t["file"].stem[:2]) if t["title"] in twice else t["title"]
+            (d / (t["file"].stem + ".html")).write_text(
+                talk_page(year, t, prev, nxt, data.get("%d/%s" % (year, t["file"].stem)), title), encoding="utf-8")
             n += 1
     (OUT / "index.html").write_text(index_page(transcripts), encoding="utf-8")
     (OUT / "search.json").write_text(search_index(transcripts), encoding="utf-8")

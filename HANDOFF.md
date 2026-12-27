@@ -46,6 +46,8 @@ Direct score of the MCP server: 67 (C). It passes all the tool checks. The missi
    confirm, that the scanner then grades the new server.
 3. **Google Search Console.** The report arrived on 2026-12-27. Done: redirects for the 64 old talk and speaker URLs
    (`scripts/moved_urls.json`), own descriptions and the Hebrew name on the home and year pages.
+   Also done: an own description on every page (before, 1,922 pages had the same one), `lastmod` in the sitemap,
+   one first-level heading per page.
    No change: the `.md` copies that Google crawls but does not index are for agents.
    On 2027-01-03 (owner): inspect `/developers/` again, and start a new validation of the 404 and canonical problems.
 4. **Privacy page** (owner must approve the text). Up to 0.5 points. No draft exists in this repo.

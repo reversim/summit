@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -64,6 +65,10 @@ def twin_path(permalink):
     if p.endswith("/"):
         return p.lstrip("/") + "index.html.md"
     return p.lstrip("/") + ".md"
+
+
+H1_RE = re.compile(r"^# ", re.M)
+LEADING_H1_RE = re.compile(r"\s*# (.+)\n")
 
 
 def demote_headings(body):
@@ -179,6 +184,53 @@ def schema_map(base):
 """ % (base, SCHEMA_FEED_PATH)
 
 
+def change_dates():
+    """{file: date of its last commit} from the git history. Empty if there is no git or only a shallow clone."""
+    git = ["git", "-c", "safe.directory=*", "-c", "core.quotePath=off", "-C", str(ROOT)]
+    try:
+        shallow = subprocess.run(git + ["rev-parse", "--is-shallow-repository"], capture_output=True, text=True, check=True)
+        if shallow.stdout.strip() == "true":
+            return {}
+        log = subprocess.run(git + ["log", "--format=@%cs", "--name-only", "--no-renames"],
+                             capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    dates, day = {}, ""
+    for line in log.splitlines():
+        if line.startswith("@"):
+            day = line[1:]
+        elif line:
+            dates.setdefault(line, day)
+    return dates
+
+
+def add_lastmod(sitemap, base, page_files):
+    """Add <lastmod> to each sitemap URL with a known source. page_files: {url path: source file}."""
+    dates = change_dates()
+    # The HTML of the generated pages also changes when their generator changes.
+    generator = dates.get("scripts/gen_transcript_pages.py", "")
+
+    def source(path):
+        if path in page_files:
+            return page_files[path]
+        path = path.strip("/")
+        for folder in ("transcripts", "wiki"):
+            if path == folder or path.startswith(folder + "/"):
+                name = "_" + path
+                return name + ".md" if (ROOT / (name + ".md")).is_file() else name + "/index.md"
+        return None
+
+    def add(m):
+        path = m.group(1)[len(base):]
+        src = source(path)
+        day = dates.get(src, "")
+        if src and not src.startswith("_pages/"):
+            day = max(day, generator)
+        return "<loc>%s</loc>\n<lastmod>%s</lastmod>" % (m.group(1), day) if day else m.group(0)
+
+    return re.sub(r"<loc>([^<]+)</loc>(?!\s*<lastmod>)", add, sitemap)
+
+
 def n_talks(talks):
     return "1 talk" if len(talks) == 1 else "%d talks" % len(talks)
 
@@ -238,7 +290,12 @@ def transform(title, permalink, body, base, is_home):
         lambda m: "\n\n[Videos (YouTube playlist)](https://www.youtube.com/playlist?list=%s)\n\n" % m.group(1),
         body,
     )
-    body = demote_headings(body)
+    # The Markdown copy starts with the page title as its first-level heading, so the page cannot have a second one.
+    first = LEADING_H1_RE.match(body)
+    if first:
+        body = ("" if title.endswith(first.group(1).strip()) else "## %s\n" % first.group(1)) + body[first.end():]
+    if H1_RE.search(body):
+        body = demote_headings(body)
     body = insert_image_text(body)
     body = re.sub(r"\]\(/transcripts/(\d{4})/\)", r"](/transcripts/\1/index.md)", body)
     # Wiki links for people (HTML) become the Markdown pages for agents.
@@ -275,7 +332,7 @@ def main():
             title, permalink, body = parse_page(f)
         except ValueError as e:
             sys.exit(f"error: {e}")
-        pages.append({"title": title, "permalink": permalink, "body": body})
+        pages.append({"title": title, "permalink": permalink, "body": body, "file": "_pages/" + f.name})
 
     written = []
 
@@ -338,6 +395,11 @@ def main():
         rules = robots.read_text(encoding="utf-8") if robots.is_file() else ""
         if "schemamap:" not in rules:
             write("robots.txt", rules.rstrip("\n") + "\nschemamap: %s/%s\n" % (base, SCHEMA_MAP_PATH))
+
+    sitemap = out / "sitemap.xml"
+    if sitemap.is_file():
+        page_files = {p["permalink"]: p["file"] for p in pages}
+        write("sitemap.xml", add_lastmod(sitemap.read_text(encoding="utf-8"), base, page_files))
 
     home = media = explore = developers = contact = None
     years = []

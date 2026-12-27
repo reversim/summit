@@ -40,6 +40,8 @@ The only site-wide JavaScript is `assets/js/webmcp.js` (see "Agent discovery").
    Copy the format of an existing file of the same kind (agenda, team, or sponsors).
 
 Year pages use `layout: single`. The home page and the media page use `layout: splash`.
+Start the headings in `_pages/` at `##`. The page title is the only first-level heading.
+The `splash` layout does not show the title, so the home page and the media page start with one `#` heading.
 
 ## Run locally
 
@@ -82,6 +84,9 @@ Each year page has a `* [Talk transcripts](/transcripts/<year>/)` link in its li
 In the `.md` copies, the script changes this link to `/transcripts/<year>/index.md`.
 
 `scripts/gen_transcript_pages.py` makes the HTML pages for people. The workflow runs it BEFORE the Jekyll build.
+It gives each page its own `description` from `_wiki/talks.jsonl` or from the page text. Without it, the theme uses the
+site description on every page, and search engines treat the pages as duplicates.
+`scripts/gen_llms.py` adds `<lastmod>` to `sitemap.xml` from the git dates of the source files (`add_lastmod`).
 It writes Jekyll pages into `transcripts/` (ignored by git, do not commit):
 `/transcripts/`, `/transcripts/<year>/`, and `/transcripts/<year>/<NN>-<video_id>/`.
 A talk page embeds the YouTube video. A click on a timestamp plays the video from that time (small inline script).
