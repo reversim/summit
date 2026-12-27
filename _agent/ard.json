@@ -1,0 +1,82 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Reversim Summit",
+    "documentationUrl": "https://summit.reversim.com/developers/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:summit.reversim.com:transcriptions:skill",
+      "displayName": "Reversim Summit archive skill",
+      "type": "application/agent-skills+md",
+      "url": "https://summit.reversim.com/skills/transcriptions/SKILL.md",
+      "description": "Teaches an agent how to find, read, and cite talks from Reversim Summit (2013 onward).",
+      "representativeQueries": [
+        "What did speakers at Reversim Summit say about technical debt?",
+        "Find conference talks in Israel about Kafka.",
+        "Which talks did this speaker give at Reversim Summit?"
+      ],
+      "tags": ["conference", "talks", "transcripts", "software", "israel"]
+    },
+    {
+      "identifier": "urn:air:summit.reversim.com:talks:dataset",
+      "displayName": "Reversim Summit talk data",
+      "type": "application/jsonl",
+      "url": "https://summit.reversim.com/wiki/talks.jsonl",
+      "description": "One JSON record per talk: year, title, speaker, video, topics, technologies, summary, and key points.",
+      "representativeQueries": [
+        "How many Reversim Summit talks were about AI each year?",
+        "List all Reversim Summit talks that discuss Kubernetes."
+      ],
+      "tags": ["dataset", "talks", "analytics"]
+    },
+    {
+      "identifier": "urn:air:summit.reversim.com:llms:index",
+      "displayName": "Reversim Summit site index for agents",
+      "type": "text/plain",
+      "url": "https://summit.reversim.com/llms.txt",
+      "description": "Index of all pages, transcripts, and wiki topics of the site.",
+      "representativeQueries": [
+        "What does the Reversim Summit archive contain?",
+        "Where are the transcripts of the Reversim Summit talks?"
+      ],
+      "tags": ["llms.txt", "index"]
+    },
+    {
+      "identifier": "urn:air:summit2026.reversim.com:server:agenda",
+      "displayName": "Reversim Summit 2026 agenda (MCP server)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://summit2026.reversim.com/.well-known/mcp/server-card.json",
+      "description": "Read-only MCP server for the Reversim Summit 2026 agenda, sessions, and speakers. No login.",
+      "representativeQueries": [
+        "Which sessions about LLM agents were at Reversim Summit 2026?",
+        "Who spoke at Reversim Summit 2026?"
+      ],
+      "tags": ["mcp", "conference", "agenda"]
+    },
+    {
+      "identifier": "urn:air:www.reversim.com:podcast:server",
+      "displayName": "Reversim podcast archive (MCP server)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.reversim.com/.well-known/mcp/server-card.json",
+      "description": "Read-only MCP server to search the episodes and transcripts of the Hebrew podcast Reversim. No login.",
+      "representativeQueries": [
+        "Which Reversim podcast episodes discuss Kafka?",
+        "Find the podcast episodes with this guest."
+      ],
+      "tags": ["mcp", "podcast", "hebrew"]
+    },
+    {
+      "identifier": "urn:air:www.reversim.com:podcast:api",
+      "displayName": "Reversim podcast API",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://www.reversim.com/openapi.json",
+      "description": "Read-only REST API over the episodes and transcripts of the Hebrew podcast Reversim. No login.",
+      "representativeQueries": [
+        "Get the latest episodes of the Reversim podcast.",
+        "Search the Reversim podcast transcripts over HTTP."
+      ],
+      "tags": ["api", "openapi", "podcast"]
+    }
+  ]
+}

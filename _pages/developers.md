@@ -20,6 +20,7 @@ The API is a set of static files. Send an HTTP GET request. There are no query p
 | [/transcripts/search.json](/transcripts/search.json) | JSON (about 20 MB) | Every transcript paragraph with its time |
 | `/transcripts/<year>/<NN>-<video_id>.md` | Markdown | The transcript of one talk |
 | `/wiki/talks/<year>/<NN>-<video_id>.md` | Markdown | The summary of one talk |
+| [/feeds/talks.schema.jsonl](/feeds/talks.schema.jsonl) | JSON Lines | One schema.org `VideoObject` per talk |
 | [/llms.txt](/llms.txt) | Markdown | An index of the site |
 
 ## Example: find talks about Kafka
@@ -37,6 +38,16 @@ curl -s https://summit.reversim.com/wiki/talks.jsonl \
 * `wiki` and `transcript`: the site paths of the Markdown pages
 
 An AI wrote the summaries from machine transcripts. Check important details in the video.
+
+## Changes to the data
+
+We can add fields to a talk record at any time. We do not rename or remove fields.
+Ignore the fields that you do not know.
+
+# Reversim podcast API
+
+The Reversim podcast has a separate REST API. It searches the episodes and their transcripts.
+Read the [podcast API docs](https://www.reversim.com/api.html) or the [OpenAPI file](https://www.reversim.com/openapi.json).
 
 # Reversim MCP servers
 

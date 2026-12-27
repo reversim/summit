@@ -93,6 +93,9 @@ WIKI_DIR = ROOT / "_wiki"
 SKILL_PATH = "skills/transcriptions/SKILL.md"
 SKILLS_INDEX_PATH = ".well-known/agent-skills/index.json"
 AUTH_SRC = ROOT / "_agent" / "auth.md"
+ARD_SRC = ROOT / "_agent" / "ard.json"
+# The specVersion of the AI Catalog Standard (ai-catalog.io). ARD has its own version, in ard.json.
+AI_CATALOG_VERSION = "0.9"
 
 WHEN_TO_USE = """## When to use this site
 
@@ -127,6 +130,48 @@ def skills_index(skill_text):
             "digest": "sha256:" + hashlib.sha256(skill_text.encode("utf-8")).hexdigest(),
         }],
     }, ensure_ascii=False, indent=2) + "\n"
+
+
+SCHEMA_FEED_PATH = "feeds/talks.schema.jsonl"
+SCHEMA_MAP_PATH = "schemamap.xml"
+LANGUAGES = {"he": "he", "en": "en", "mixed": ["he", "en"]}
+
+
+def schema_feed(talks_jsonl, base):
+    """One schema.org VideoObject per talk, as JSON Lines."""
+    out = []
+    for line in talks_jsonl.splitlines():
+        t = json.loads(line)
+        page = base + re.sub(r"\.md$", "/", t["wiki"])
+        video = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "@id": page,
+            "url": page,
+            "name": t["title"],
+            "description": t["summary"],
+            "sameAs": t["youtube"],
+            "keywords": t["tags"],
+            "recordedAt": {"@type": "Event", "name": "Reversim Summit %d" % t["year"], "url": "%s/%d" % (base, t["year"])},
+        }
+        if t["speaker"]:
+            video["creditText"] = t["speaker"]  # Can hold more than one name, so not a Person.
+        if t["language"] in LANGUAGES:
+            video["inLanguage"] = LANGUAGES[t["language"]]
+        out.append(json.dumps(video, ensure_ascii=False))
+    return "\n".join(out) + "\n"
+
+
+def schema_map(base):
+    """Schema Map (https://github.com/nlweb-ai/website/blob/main/SCHEMA_SPEC.md). robots.txt points to it."""
+    return """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:sf="http://schema.org/schemas/schemafeed/0.1">
+  <url>
+    <loc>%s/%s</loc>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+  </url>
+</urlset>
+""" % (base, SCHEMA_FEED_PATH)
 
 
 def n_talks(talks):
@@ -237,6 +282,10 @@ def main():
     write(SKILL_PATH, skill)
     write(SKILLS_INDEX_PATH, skills_index(skill))
     write("auth.md", AUTH_SRC.read_text(encoding="utf-8"))
+    catalog = json.loads(ARD_SRC.read_text(encoding="utf-8"))
+    write(".well-known/ard.json", json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+    catalog["specVersion"] = AI_CATALOG_VERSION
+    write(".well-known/ai-catalog.json", json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
 
     transcripts = read_transcripts()
     for year, talks in transcripts.items():
@@ -265,7 +314,17 @@ def main():
                 write("wiki/%s" % rel.as_posix(), f.read_text(encoding="utf-8"))
                 wiki.append(rel.as_posix())
 
-    home = media = explore = developers = None
+    talks_file = WIKI_DIR / "talks.jsonl"
+    if talks_file.is_file():
+        write(SCHEMA_FEED_PATH, schema_feed(talks_file.read_text(encoding="utf-8"), base))
+        write(SCHEMA_MAP_PATH, schema_map(base))
+        # jekyll-sitemap makes robots.txt. Add the Schema Map to it.
+        robots = out / "robots.txt"
+        rules = robots.read_text(encoding="utf-8") if robots.is_file() else ""
+        if "schemamap:" not in rules:
+            write("robots.txt", rules.rstrip("\n") + "\nschemamap: %s/%s\n" % (base, SCHEMA_MAP_PATH))
+
+    home = media = explore = developers = contact = None
     years = []
     for p in pages:
         p["md"] = transform(p["title"], p["permalink"], p["body"], base, p["permalink"] == "/")
@@ -279,6 +338,8 @@ def main():
             explore = p
         elif p["permalink"].strip("/") == "developers":
             developers = p
+        elif p["permalink"].strip("/") == "contact":
+            contact = p
         m = re.fullmatch(r"/(\d{4})/?", p["permalink"])
         if m:
             p["year"] = int(m.group(1))
@@ -294,6 +355,8 @@ def main():
         write("explore.md", explore["md"])
     if developers:
         write("developers.md", developers["md"])
+    if contact:
+        write("contact.md", contact["md"])
 
     def url(p):
         return "%s/%s" % (base, p["twin"] if p["permalink"] != "/" else "index.html.md")
@@ -313,27 +376,39 @@ def main():
         lines.append("- [Explore](%s): Examples of what agents can do with the talks, from search to analytics, with data tables" % url(explore))
     if developers:
         lines.append("- [Developer docs](%s): Reversim Summit data API, MCP servers, WebMCP tools, and agent skill" % url(developers))
+    if contact:
+        lines.append("- [Contact](%s): Email, community group, and how to report an error" % url(contact))
     lines.append("- [Authentication](%s/auth.md): No credentials are necessary" % base)
     lines += ["", "## Summits by year", ""]
     for p in years:
         lines.append("- [Reversim Summit %d](%s): Website, photos, YouTube playlist, team, sponsors, and agenda" % (p["year"], url(p)))
+
+    def section(path, title, intro, links):
+        """Add a section to llms.txt, and write the same links to <path>/llms.txt."""
+        write("%s/llms.txt" % path, "\n".join(
+            ["# Reversim Summit: %s" % title.lower(), "", "> " + intro, "", "## Links", ""] + links
+            + ["", "## Other", "", "- [Full site index](%s/llms.txt): All pages of the site" % base]) + "\n")
+        lines.extend(["", "## " + title, "", intro, "", "- [Index of this section only](%s/%s/llms.txt)" % (base, path)] + links)
+
     if transcripts:
-        lines += ["", "## Talk transcripts", "",
-                  "- [All transcripts](%s/transcripts/index.md): Machine transcripts of the talk videos, one Markdown file per talk" % base]
+        links = ["- [All transcripts](%s/transcripts/index.md): Machine transcripts of the talk videos, one Markdown file per talk" % base]
         for year in sorted(transcripts, reverse=True):
-            lines.append("- [Transcripts %d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
+            links.append("- [Transcripts %d](%s/transcripts/%d/index.md): %s" % (year, base, year, n_talks(transcripts[year])))
+        section("transcripts", "Talk transcripts",
+                "Machine transcripts with timestamps. Most talks are in Hebrew. Use them for exact words and quotes. "
+                "Each year index lists its talks.", links)
     if wiki:
         topics = re.findall(r"^- \[([^\]]+)\]\(/wiki/topics/([\w-]+)\.md\): (.*)$",
                             (WIKI_DIR / "index.md").read_text(encoding="utf-8"), re.M)
-        lines += ["", "## Talk wiki", "",
-                  "An LLM-written wiki over the transcripts: summaries, topics, speakers, technologies. "
-                  "Start here for questions about what was said at Reversim Summit.", "",
-                  "- [Wiki index](%s/wiki/index.md): Topics, years, speakers, technologies" % base,
+        links = ["- [Wiki index](%s/wiki/index.md): Topics, years, speakers, technologies" % base,
                   "- [Speakers](%s/wiki/speakers/index.md): Every speaker and their talks" % base,
                   "- [Technologies](%s/wiki/technologies.md): Technologies and the talks that discuss them" % base,
                   "- [Talk data](%s/wiki/talks.jsonl): One JSON record per talk (topics, tags, summary, key points), for analytics" % base]
         for name, s, desc in topics:
-            lines.append("- [%s](%s/wiki/topics/%s.md): %s" % (name, base, s, desc))
+            links.append("- [%s](%s/wiki/topics/%s.md): %s" % (name, base, s, desc))
+        section("wiki", "Talk wiki",
+                "An LLM-written wiki over the transcripts: summaries, topics, speakers, technologies. "
+                "Start here for questions about what was said at Reversim Summit.", links)
     lines += ["", "## Related: Reversim podcast", "",
               "The Hebrew podcast \"רברס עם פלטפורמה\" (since 2009) is a separate source by the same community. "
               "Use it for podcast episodes; use this site for conference talks.", "",
@@ -343,7 +418,7 @@ def main():
     header ="\n".join(lines) + "\n"
     write("llms.txt", header)
 
-    ordered = [p for p in (home, media, explore, developers) if p] + years
+    ordered = [p for p in (home, media, explore, developers, contact) if p] + years
     full = header + "".join("\n---\n\n" + p["md"] for p in ordered)
     write("llms-full.txt", full)
 

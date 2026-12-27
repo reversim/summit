@@ -20,6 +20,7 @@ The only site-wide JavaScript is `assets/js/webmcp.js` (see "Agent discovery").
 - `_pages/media.md`: press, blog, and social links (`/media/`).
 - `_pages/explore.md`: examples and charts made from the talk wiki (`/explore/`).
 - `_pages/developers.md`: the data API, MCP servers, WebMCP, and skill docs (`/developers/`).
+- `_pages/contact.md` and `_pages/404.md`: the contact page (`/contact/`) and the page for missing URLs.
 - `_data/navigation.yml`: the top menu.
 - `_config.yml`: site settings, author links, footer links.
 - `assets/images/`: screenshots for the year pages.
@@ -138,14 +139,21 @@ Update it when you change the URL layout or the transcript format.
 ### Agent discovery
 
 - `/.well-known/agent-skills/index.json`: the skill index. `gen_llms.py` makes it from the skill file, with its digest.
+- `/.well-known/ard.json` and `/.well-known/ai-catalog.json`: the catalog of the skill, the data, and the MCP servers.
+  Both come from `_agent/ard.json`. Only `specVersion` is different.
+- `/wiki/llms.txt` and `/transcripts/llms.txt`: `gen_llms.py` writes them with the same links as the root `llms.txt`.
+- `/feeds/talks.schema.jsonl` and `/schemamap.xml`: the talks as schema.org objects, from `_wiki/talks.jsonl`.
+  `gen_llms.py` also adds the `schemamap:` line to `robots.txt`.
 - `/auth.md`: tells agents that no login is necessary. The source is `_agent/auth.md`.
 - "When to use this site" in `llms.txt`: the text is `WHEN_TO_USE` in `gen_llms.py`.
 - `_includes/head/custom.html`: adds `<link rel="alternate" type="text/markdown">` to each page.
+  On the home page it also adds the Organization JSON-LD, from `_config.yml` (`social.links`, `author.email`).
   Generated pages set `markdown_url` in their front matter. Pages in `_pages/` use the URL plus `.md`.
   A new page in `_pages/` with a permalink that ends in `/` needs an alias in `gen_llms.py` (as `developers.md` has).
 - `assets/js/webmcp.js`: read-only WebMCP tools for browser agents. It reads `/wiki/talks.jsonl` and
   `/transcripts/search.json`. Update it when their format changes. It supports the current draft
-  (`window.toolManager`) and the older API (`document.modelContext`).
+  (`window.toolManager`) and the older API (`document.modelContext`). Keep each tool a plain literal:
+  scanners read the code without running it.
 
 Do not publish an A2A agent card or OAuth metadata: the site has no agent endpoint and no login.
 GitHub Pages cannot send different content for `Accept: text/markdown`.

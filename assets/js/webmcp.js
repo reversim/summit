@@ -126,105 +126,206 @@
     });
   }
 
-  var str = { type: 'string' }, num = { type: 'integer' };
-  function obj(properties, required) { return { type: 'object', properties: properties, required: required || Object.keys(properties) }; }
-  function list(items) { return { type: 'array', items: items }; }
-  var BRIEF = {
-    id: str, year: num, title: str, speaker: str, language: str, topics: list(str), summary: str,
-    video: { type: 'string', description: 'YouTube URL of the talk.' }, page: { type: 'string', description: 'Summary page of the talk.' }
-  };
-  var ID = { type: 'string', description: 'Talk id from search_talks or search_transcripts, for example "2013/01-p12xEOD4d5w".' };
-  var YEAR = { type: 'integer', description: 'Only talks of this summit year, for example 2025.' };
-  var LIMIT = { type: 'integer', minimum: 1, maximum: 50, default: 10, description: 'Maximum number of results.' };
+  // Adapts a tool to the current draft (window.toolManager). The tools below use the older, flat format.
+  function adapter(toolManager) {
+    return {
+      registerTool: function (tool) {
+        var ready = toolManager.registerTool({
+          name: tool.name,
+          naturalLanguageProperties: {
+            title: tool.title, description: tool.description, inputSchema: tool.inputSchema, outputSchema: tool.outputSchema,
+            annotations: { effectHint: 'none', outputTrustHint: 'untrusted', audienceHint: 'user' }
+          },
+          execute: tool.execute
+        });
+        if (toolManager.waitForToolsUntil) toolManager.waitForToolsUntil(ready);
+        return ready;
+      }
+    };
+  }
 
-  var TOOLS = [
-    {
-      name: 'search_talks', title: 'Search talks',
-      description: 'Find Reversim Summit talks (2013 onward) by subject, speaker, topic, technology, or year. Use this first for questions about what was presented at the summit. It searches titles and English summaries, so query in English. Returns the talk ids, summaries, and video links.',
-      inputSchema: obj({
+  var modelContext = window.toolManager ? adapter(window.toolManager) : (document.modelContext || navigator.modelContext);
+  if (!modelContext) return;
+
+  // Keep each registration a plain literal, with no loops or shared schema parts. Scanners read this code without running it.
+
+  modelContext.registerTool({
+    name: 'search_talks',
+    title: 'Search talks',
+    description: 'Find Reversim Summit talks (2013 onward) by subject, speaker, topic, technology, or year. Use this first for questions about what was presented at the summit. It searches titles and English summaries, so query in English. Returns the talk ids, summaries, and video links.',
+    inputSchema: {
+      type: 'object',
+      properties: {
         query: { type: 'string', description: 'Words to find. All words must match, for example "kafka" or "technical debt".' },
         speaker: { type: 'string', description: 'Full or partial speaker name.' },
         topic: { type: 'string', description: 'Topic slug from list_topics, for example "devops".' },
         technology: { type: 'string', description: 'Exact technology name, for example "Kubernetes".' },
-        year: YEAR, limit: LIMIT
-      }, []),
-      outputSchema: obj({ total: num, talks: list(obj(BRIEF)) }),
-      run: searchTalks
+        year: { type: 'integer', description: 'Only talks of this summit year, for example 2025.' },
+        limit: { type: 'integer', minimum: 1, maximum: 50, default: 10, description: 'Maximum number of results.' }
+      },
+      required: []
     },
-    {
-      name: 'get_talk', title: 'Get one talk',
-      description: 'Get the summary of one Reversim Summit talk: key points with video links at the correct time, takeaways, and technologies. Use it after search_talks. The summary is written by an AI from a machine transcript.',
-      inputSchema: obj({ id: ID }),
-      outputSchema: obj(Object.assign({}, BRIEF, {
-        technologies: list(str), key_points: list(obj({ seconds: num, point: str, video: str })), takeaways: list(str), transcript: str
-      })),
-      run: getTalk
+    outputSchema: {
+      type: 'object',
+      properties: {
+        total: { type: 'integer' },
+        talks: { type: 'array', items: {
+          type: 'object',
+          properties: {
+            id: { type: 'string' },
+            year: { type: 'integer' },
+            title: { type: 'string' },
+            speaker: { type: 'string' },
+            language: { type: 'string' },
+            topics: { type: 'array', items: { type: 'string' } },
+            summary: { type: 'string' },
+            video: { type: 'string', description: 'YouTube URL of the talk.' },
+            page: { type: 'string', description: 'Summary page of the talk.' }
+          },
+          required: ['id', 'year', 'title', 'speaker', 'language', 'topics', 'summary', 'video', 'page']
+        } }
+      },
+      required: ['total', 'talks']
     },
-    {
-      name: 'search_transcripts', title: 'Search transcripts',
-      description: 'Search the exact words that speakers said in Reversim Summit talks. Use it for quotes and for details that the summaries do not have. Most talks are in Hebrew, so search in Hebrew and in English. Returns passages with the time in the video. The first call loads about 6 MB.',
-      inputSchema: obj({
-        query: { type: 'string', description: 'Words to find in one paragraph, for example "קפקא" or "kafka".' }, year: YEAR, limit: LIMIT
-      }, ['query']),
-      outputSchema: obj({ total: num, passages: list(obj({ talk_id: str, title: str, speaker: str, year: num, seconds: num, text: str, page: str })) }),
-      run: searchTranscripts
+    annotations: { readOnlyHint: true, destructiveHint: false, untrustedContentHint: true },
+    execute: async function (input) { return searchTalks(input || {}); }
+  });
+
+  modelContext.registerTool({
+    name: 'get_talk',
+    title: 'Get one talk',
+    description: 'Get the summary of one Reversim Summit talk: key points with video links at the correct time, takeaways, and technologies. Use it after search_talks. The summary is written by an AI from a machine transcript.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        id: { type: 'string', description: 'Talk id from search_talks or search_transcripts, for example "2013/01-p12xEOD4d5w".' }
+      },
+      required: ['id']
     },
-    {
-      name: 'get_transcript', title: 'Read a transcript',
-      description: 'Read a time range of the transcript of one Reversim Summit talk. Use it to check a quote or to read the text around a search result. Returns 15 minutes by default. The machine transcript can contain errors.',
-      inputSchema: obj({
-        id: ID,
+    outputSchema: {
+      type: 'object',
+      properties: {
+        id: { type: 'string' },
+        year: { type: 'integer' },
+        title: { type: 'string' },
+        speaker: { type: 'string' },
+        language: { type: 'string' },
+        topics: { type: 'array', items: { type: 'string' } },
+        summary: { type: 'string' },
+        video: { type: 'string', description: 'YouTube URL of the talk.' },
+        page: { type: 'string', description: 'Summary page of the talk.' },
+        technologies: { type: 'array', items: { type: 'string' } },
+        key_points: { type: 'array', items: {
+          type: 'object',
+          properties: {
+            seconds: { type: 'integer' },
+            point: { type: 'string' },
+            video: { type: 'string' }
+          },
+          required: ['seconds', 'point', 'video']
+        } },
+        takeaways: { type: 'array', items: { type: 'string' } },
+        transcript: { type: 'string' }
+      },
+      required: ['id', 'year', 'title', 'speaker', 'language', 'topics', 'summary', 'video', 'page', 'technologies', 'key_points', 'takeaways', 'transcript']
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false, untrustedContentHint: true },
+    execute: async function (input) { return getTalk(input || {}); }
+  });
+
+  modelContext.registerTool({
+    name: 'search_transcripts',
+    title: 'Search transcripts',
+    description: 'Search the exact words that speakers said in Reversim Summit talks. Use it for quotes and for details that the summaries do not have. Most talks are in Hebrew, so search in Hebrew and in English. Returns passages with the time in the video. The first call loads about 6 MB.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        query: { type: 'string', description: 'Words to find in one paragraph, for example "קפקא" or "kafka".' },
+        year: { type: 'integer', description: 'Only talks of this summit year, for example 2025.' },
+        limit: { type: 'integer', minimum: 1, maximum: 50, default: 10, description: 'Maximum number of results.' }
+      },
+      required: ['query']
+    },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        total: { type: 'integer' },
+        passages: { type: 'array', items: {
+          type: 'object',
+          properties: {
+            talk_id: { type: 'string' },
+            title: { type: 'string' },
+            speaker: { type: 'string' },
+            year: { type: 'integer' },
+            seconds: { type: 'integer' },
+            text: { type: 'string' },
+            page: { type: 'string' }
+          },
+          required: ['talk_id', 'title', 'speaker', 'year', 'seconds', 'text', 'page']
+        } }
+      },
+      required: ['total', 'passages']
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false, untrustedContentHint: true },
+    execute: async function (input) { return searchTranscripts(input || {}); }
+  });
+
+  modelContext.registerTool({
+    name: 'get_transcript',
+    title: 'Read a transcript',
+    description: 'Read a time range of the transcript of one Reversim Summit talk. Use it to check a quote or to read the text around a search result. Returns 15 minutes by default. The machine transcript can contain errors.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        id: { type: 'string', description: 'Talk id from search_talks or search_transcripts, for example "2013/01-p12xEOD4d5w".' },
         from_seconds: { type: 'integer', minimum: 0, default: 0, description: 'Start time in the video, in seconds.' },
         to_seconds: { type: 'integer', minimum: 0, description: 'End time in seconds. Default: 900 seconds after from_seconds.' }
-      }, ['id']),
-      outputSchema: obj({ id: str, title: str, speaker: str, paragraphs: list(obj({ seconds: num, text: str, video: str })) }),
-      run: getTranscript
-    },
-    {
-      name: 'list_topics', title: 'List topics',
-      description: 'List the topics of the Reversim Summit archive with the number of talks in each. Use it to get a topic slug for search_talks, or to see which subjects the archive has.',
-      inputSchema: obj({}),
-      outputSchema: obj({ topics: list(obj({ topic: str, talks: num, page: str })) }),
-      run: listTopics
-    }
-  ];
-
-  function execute(tool) {
-    return function (input) { return Promise.resolve(input || {}).then(tool.run); };
-  }
-  function registerCurrent(tool) {
-    return window.toolManager.registerTool({
-      name: tool.name,
-      naturalLanguageProperties: {
-        title: tool.title, description: tool.description, inputSchema: tool.inputSchema, outputSchema: tool.outputSchema,
-        annotations: { effectHint: 'none', outputTrustHint: 'untrusted', audienceHint: 'user' }
       },
-      execute: execute(tool)
-    });
-  }
-  function descriptor(tool) {
-    return {
-      name: tool.name, title: tool.title, description: tool.description,
-      inputSchema: tool.inputSchema, outputSchema: tool.outputSchema,
-      annotations: { readOnlyHint: true, untrustedContentHint: true },
-      execute: execute(tool)
-    };
-  }
+      required: ['id']
+    },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        id: { type: 'string' },
+        title: { type: 'string' },
+        speaker: { type: 'string' },
+        paragraphs: { type: 'array', items: {
+          type: 'object',
+          properties: {
+            seconds: { type: 'integer' },
+            text: { type: 'string' },
+            video: { type: 'string' }
+          },
+          required: ['seconds', 'text', 'video']
+        } }
+      },
+      required: ['id', 'title', 'speaker', 'paragraphs']
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false, untrustedContentHint: true },
+    execute: async function (input) { return getTranscript(input || {}); }
+  });
 
-  function registerAll(register) {
-    return Promise.all(TOOLS.map(function (tool) {
-      return new Promise(function (resolve) { resolve(register(tool)); }).catch(function (e) {
-        console.warn('WebMCP: could not register ' + tool.name, e);
-      });
-    }));
-  }
-
-  if (window.toolManager) {
-    var ready = registerAll(registerCurrent);
-    if (window.toolManager.waitForToolsUntil) window.toolManager.waitForToolsUntil(ready);
-  } else if (document.modelContext) {
-    registerAll(function (tool) { return document.modelContext.registerTool(descriptor(tool)); });
-  } else if (navigator.modelContext) {
-    registerAll(function (tool) { return navigator.modelContext.registerTool(descriptor(tool)); });
-  }
+  modelContext.registerTool({
+    name: 'list_topics',
+    title: 'List topics',
+    description: 'List the topics of the Reversim Summit archive with the number of talks in each. Use it to get a topic slug for search_talks, or to see which subjects the archive has.',
+    inputSchema: { type: 'object', properties: {} },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        topics: { type: 'array', items: {
+          type: 'object',
+          properties: {
+            topic: { type: 'string' },
+            talks: { type: 'integer' },
+            page: { type: 'string' }
+          },
+          required: ['topic', 'talks', 'page']
+        } }
+      },
+      required: ['topics']
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false, untrustedContentHint: true },
+    execute: async function (input) { return listTopics(input || {}); }
+  });
 })();

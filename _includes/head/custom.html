@@ -10,3 +10,24 @@ Pages from gen_transcript_pages.py set markdown_url in the front matter.
   {%- assign md_url = page.url | append: "/" | replace: "//", "/" | append: "|" | replace: "/|", ".md" -%}
 {%- endif %}
 <link rel="alternate" type="text/markdown" title="Markdown version" href="{{ site.url }}{{ md_url }}">
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": {{ site.url | append: "/#organization" | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "url": {{ site.url | append: "/" | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "logo": {{ site.url | append: site.og_image | jsonify }},
+  "email": {{ site.author.email | jsonify }},
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": {{ site.author.email | jsonify }},
+    "url": {{ site.url | append: "/contact/" | jsonify }}
+  },
+  "sameAs": {{ site.social.links | jsonify }}
+}
+</script>
+{%- endif %}
