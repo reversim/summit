@@ -1,5 +1,6 @@
 ---
-title: Reversim Summit
+title: Talks, videos, and transcripts (כנס רברסים)
+description: "The archive of Reversim Summit (כנס רברסים), Israel's community-driven software conference: talk videos, transcripts, summaries, and photos since 2013."
 permalink: /
 layout: splash
 classes: wide
@@ -11,20 +12,22 @@ Held annually, it brings together thousands of developers, product managers, dat
 Since 2013, our volunteer team has crafted content-first events focused on deep technical knowledge and meaningful networking.
 Reversim Summit is a non-profit initiative dedicated solely to enriching the software community.
 
+<p lang="he" dir="rtl">כנס רברסים (Reversim Summit) הוא כנס תוכנה של הקהילה בישראל. באתר יש סרטונים, תמלולים ותקצירים של ההרצאות מכל השנים.</p>
+
 This archive serves as a gateway to past summits, featuring video playlists, photos, and historical websites.
 
 Developers and AI agents: see the [API and MCP docs](/developers/).
 
-# [Reversim Summit 2026](http://summit2026.reversim.com/)
-* [Website](http://summit2026.reversim.com/)
+# [Reversim Summit 2026](https://summit2026.reversim.com/)
+* [Website](https://summit2026.reversim.com/)
 * [Photos](https://photos.google.com/share/AF1QipPSHiVNBnZeTQ2aAIjyMfsegh0UEpDPFBDhORgz_GiSJ9pZjjrrJFrtil8CAHIcNw?key=aXVVa2h1Zk91Sm45RzFnN2ZNRkVjY0JWQVpLVmNn)
 * [More »](/2026)
 
 <iframe width="300" height="200" src="https://www.youtube.com/embed/videoseries?list=PLVngI9hMjyTM" title="Reversim Summit 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
-# [Reversim Summit 2025](http://summit2025.reversim.com/)
-* [Website](http://summit2025.reversim.com/)
+# [Reversim Summit 2025](https://summit2025.reversim.com/)
+* [Website](https://summit2025.reversim.com/)
 * [Photos](https://photos.app.goo.gl/Mo9zY33YMrpYBDXo6)
 * [More »](/2025)
 

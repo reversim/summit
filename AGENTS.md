@@ -29,6 +29,7 @@ The only site-wide JavaScript is `assets/js/webmcp.js` (see "Agent discovery").
 
 1. Add a section at the top of the year list in `_pages/home.md`. Copy the format of the previous year.
 2. Create `_pages/<year>.md`. Copy the previous year's page and update the links.
+   Give the page its own `description`, with the Hebrew name "כנס רברסים <year>". Search engines show it.
    Keep the `Talk transcripts` link only if `_transcripts/<year>/` exists.
 3. Add the images to `assets/images/`. Use these names:
    - `<year>-team.<ext>`

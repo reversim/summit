@@ -44,9 +44,10 @@ Direct score of the MCP server: 67 (C). It passes all the tool checks. The missi
 2. **DNS of `summit2026.reversim.com`** (owner). It still points to Firebase, so the old 2026 MCP server still answers.
    The scanner grades that old server as the main MCP server. After the change, scan again. We expect, but did not
    confirm, that the scanner then grades the new server.
-3. **Google Search Console** (owner). The owner has a prompt for another Claude session that can use Search Console.
-   When its report arrives, fix the problems that are in the site code. The sitemap has 1,936 URLs, and the canonical links of
-   the 6 pages that we checked are correct. The scan check for search results gives 0/4.
+3. **Google Search Console.** The report arrived on 2026-12-27. Done: redirects for the 64 old talk and speaker URLs
+   (`scripts/moved_urls.json`), own descriptions and the Hebrew name on the home and year pages.
+   No change: the `.md` copies that Google crawls but does not index are for agents.
+   On 2027-01-03 (owner): inspect `/developers/` again, and start a new validation of the 404 and canonical problems.
 4. **Privacy page** (owner must approve the text). Up to 0.5 points. No draft exists in this repo.
 5. **skills.sh**. The skill is not listed there. Up to 3 points. Nobody has examined how to get the listing.
 

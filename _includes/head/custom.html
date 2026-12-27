@@ -17,6 +17,7 @@ Pages from gen_transcript_pages.py set markdown_url in the front matter.
   "@type": "Organization",
   "@id": {{ site.url | append: "/#organization" | jsonify }},
   "name": {{ site.title | jsonify }},
+  "alternateName": ["כנס רברסים", "רברסים"],
   "url": {{ site.url | append: "/" | jsonify }},
   "description": {{ site.description | jsonify }},
   "logo": {{ site.url | append: site.og_image | jsonify }},

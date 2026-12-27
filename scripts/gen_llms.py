@@ -233,6 +233,7 @@ def transform(title, permalink, body, base, is_home):
     body = INCLUDE_RE.sub(include_md, body)
     body = COMMENT_RE.sub("", body)
     body = BR_RE.sub("", body)
+    body = re.sub(r'<p lang="he"[^>]*>(.*?)</p>', r"\1", body)
     body = IFRAME_RE.sub(
         lambda m: "\n\n[Videos (YouTube playlist)](https://www.youtube.com/playlist?list=%s)\n\n" % m.group(1),
         body,
@@ -244,6 +245,7 @@ def transform(title, permalink, body, base, is_home):
     body = re.sub(r"\]\(/wiki/((?:speakers/)?)\)", r"](/wiki/\1index.md)", body)
     body = re.sub(r"\]\(/wiki/([\w/-]+?)/\)", r"](/wiki/\1.md)", body)
     if is_home:
+        title = "Reversim Summit"  # the HTML title is longer, for search engines
         body = re.sub(r"\]\((/\d{4})/?\)", lambda m: "](%s%s.md)" % (base, m.group(1)), body)
     body = re.sub(r"\]\(/(?!/)", "](%s/" % base, body)
     body = "\n".join(l.rstrip() for l in body.split("\n"))
