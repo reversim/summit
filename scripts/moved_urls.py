@@ -46,10 +46,34 @@ def same_video(path):
     return hits[0].relative_to(ROOT).as_posix()[1:-3] if len(hits) == 1 else None
 
 
+def duplicate_videos():
+    """One video id must have one number inside transcripts, and one inside the wiki.
+    The transcript and the wiki page for the same video are two pages, not a renumber.
+    """
+    bad = []
+    for kind in ("transcripts", "wiki/talks"):
+        root = ROOT / ("_%s" % kind)
+        if not root.is_dir():
+            continue
+        seen = {}
+        for f in sorted(root.glob("*/*.md")):
+            path = f.relative_to(ROOT).as_posix()[1:-3]
+            m = TALK_RE.match(path)
+            if not m:
+                continue
+            prev = seen.get(m[3])
+            if prev:
+                bad.append("video %s is published at /%s/ and /%s/" % (m[3], prev, path))
+            else:
+                seen[m[3]] = path
+    return bad
+
+
 def problems(moved, old):
     out = ["no redirect for the old page /%s/" % p for p in old if p not in moved]
     out += ["the redirect target of /%s/ does not exist: /%s/" % (k, v) for k, v in moved.items() if not exists(v)]
     out += ["/%s/ is a page and also a redirect" % k for k in moved if exists(k)]
+    out += duplicate_videos()
     return out
 
 
