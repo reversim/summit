@@ -16,6 +16,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MOVED_FILE = ROOT / "scripts" / "moved_urls.json"
 TALK_RE = re.compile(r"^(transcripts|wiki/talks)/(\d{4})/\d+-([\w-]{11})$")
+# YouTube id F3xQVdhJu7I was replaced by oCs3ardG2-A. The old number must 404.
+# Do not write a redirect, and do not let --update add one back.
+RETIRED = {
+    "transcripts/2026/42-F3xQVdhJu7I",
+    "wiki/talks/2026/42-F3xQVdhJu7I",
+}
 
 
 def read_moved():
@@ -70,7 +76,8 @@ def duplicate_videos():
 
 
 def problems(moved, old):
-    out = ["no redirect for the old page /%s/" % p for p in old if p not in moved]
+    out = ["no redirect for the old page /%s/" % p for p in old if p not in moved and p not in RETIRED]
+    out += ["retired page /%s/ must not be a redirect" % p for p in RETIRED if p in moved]
     out += ["the redirect target of /%s/ does not exist: /%s/" % (k, v) for k, v in moved.items() if not exists(v)]
     out += ["/%s/ is a page and also a redirect" % k for k in moved if exists(k)]
     out += duplicate_videos()
@@ -98,13 +105,15 @@ def main():
     if sys.argv[1] == "--update":
         # A target that moved again: follow it, so that no redirect points to another redirect.
         for p in old:
+            if p in RETIRED:
+                continue
             new = same_video(p)
             if new and p not in moved:
                 moved[p] = new
         for k, v in moved.items():
             if not exists(v):
                 moved[k] = moved.get(v) or same_video(v) or v
-        moved = {k: v for k, v in moved.items() if not exists(k)}
+        moved = {k: v for k, v in moved.items() if k not in RETIRED and not exists(k)}
         MOVED_FILE.write_text(json.dumps(dict(sorted(moved.items())), indent=2) + "\n", encoding="utf-8")
     bad = problems(moved, old)
     if bad:
